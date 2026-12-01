@@ -1,0 +1,91 @@
+{
+ "id": "8d10f2d8d33ac2573452",
+ "pv": "viral",
+ "plan_usd": 0.0043,
+ "company": "ISRA-HOME",
+ "lang": "ru",
+ "hook": "Квартира у моря без ошибок",
+ "lines": [
+  "Покупка жилья на побережье пугает незнанием местного языка.",
+  "Вы можете выбрать просторные апартаменты прямо у моря.",
+  "Все этапы сделки проходят на понятном вам языке.",
+  "Напишите нам в WhatsApp для подбора актуальных объектов."
+ ],
+ "say": [
+  "Покупка жилья на побережье пугает незнанием местного языка.",
+  "Вы можете выбрать просторные апартаменты прямо у моря.",
+  "Все этапы сделки проходят на понятном вам языке.",
+  "Напишите нам в вотсап для подбора актуальных объектов."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38853971.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_40187584.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_33115859.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35308496.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_34236990.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35645849.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "modern bright luxury apartment sea view balcony daylight",
+  "mediterranean coastline sunny beach modern city buildings",
+  "keys placed on table modern apartment interior daylight"
+ ],
+ "llm_usd": 0.0463,
+ "hookscore": 63.0,
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Сделка под ключ"
+ ],
+ "ad_end": true,
+ "end": "Напишите в WhatsApp · isra-home.ru",
+ "why": "Первая серия стратегии с фокусом на рум-тур и боль репатриантов. Использована механика вирального ролика с интригой стоимости и выбора жилья (9,1 млн просмотров у донора), цель — стимулировать целевые сообщения в WhatsApp.",
+ "qa": {
+  "score": 58,
+  "parts": {
+   "hook": 12,
+   "relevance": 6,
+   "alive": 12,
+   "text": 12,
+   "match": 9,
+   "cta": 7
+  },
+  "rule_break": false,
+  "problems": [
+   "The video consists 100% of generic stock footage (coastal resort footage, generic interior shots, coffee cup) rather than real apartments and locations in Israel (Bat Yam, Netanya, Tel Aviv).",
+   "Hook text plate stays static on screen for too long, obscuring the visual.",
+   "Voiceover sounds synthetic/AI-generated."
+  ],
+  "fix": "Replace generic Mediterranean resort stock clips with authentic video tours of real available apartments and recognizable seafronts in Netanya or Bat Yam."
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0043
+  }
+ }
+}

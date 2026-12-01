@@ -1,0 +1,92 @@
+{
+ "id": "b70654c078a347407e90",
+ "pv": "viral",
+ "plan_usd": 0.004,
+ "company": "Indoor Weather Pros",
+ "lang": "en",
+ "hook": "AC died in Austin heat?",
+ "lines": [
+  "When your AC dies in triple digit Austin heat,",
+  "hands get to work on immediate mechanical repairs.",
+  "Relax in cool comfort without pushing unnecessary replacements.",
+  "Call 512-528-8288 right now for 24/7 emergency dispatch."
+ ],
+ "say": [
+  "When your AC dies in triple digit Austin heat,",
+  "hands get to work on immediate mechanical repairs.",
+  "Relax in cool comfort without pushing unnecessary replacements.",
+  "Call five one two, five two eight, eighty two eighty eight right now for twenty four seven emergency dispatch."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_6269000.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35578330.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_31739419.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/b70654c078a347407e90/prod_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "graphic illustration of AC fans",
+   "cam": null
+  },
+  {
+   "src": "clients/b70654c078a347407e90/gal_0.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "bridge and skyline of Austin",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "digital home thermostat showing high temperature",
+  "hvac technician repairing outdoor condenser unit closeup",
+  "cold airflow blowing ribbons from air conditioning vent"
+ ],
+ "llm_usd": 0.0213,
+ "hookscore": 67.5,
+ "end_text": [
+  "Call 512-528-8288",
+  "Same day AC fix"
+ ],
+ "ad_end": true,
+ "end": "Call 512-528-8288 · indoorweatherpros.com",
+ "why": "Series 1 directly follows Mike's brief focusing on an AC breakdown in Austin heat leading straight to an emergency phone call. It leverages the heat crisis format inspired by high-performing HVAC emergency content (3.4M+ views) to trigger instant local inbound calls.",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 11,
+   "relevance": 7,
+   "alive": 8,
+   "text": 13,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Repeated footage: shots at 0:08 and 0:10 are exact duplicates of earlier stock/icon clips",
+   "Heavy industrial mechanical machinery shown (0:01-0:03, 0:10) which does not look like residential/commercial Austin HVAC repair",
+   "Flat clip-art icon used at 0:06 and 0:11 instead of real HVAC equipment or repair work",
+   "Stock shot of hands working on machinery creates fake impression of client crew"
+  ],
+  "fix": "Replace the heavy industrial stock footage, duplicated clips, and 2D line icon with real footage of Indoor Weather Pros technicians servicing residential and commercial AC units in Austin."
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.004
+  }
+ }
+}

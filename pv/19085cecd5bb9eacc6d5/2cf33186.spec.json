@@ -1,0 +1,139 @@
+{
+ "id": "19085cecd5bb9eacc6d5",
+ "pv": "viral",
+ "plan_usd": 0.0047,
+ "company": "margarita.royal",
+ "lang": "ru",
+ "hook": "Почему косы стягивают кожу головы?",
+ "lines": [
+  "Слишком сильное натяжение прядей быстро повреждает корни волос.",
+  "Качественное плетение требует точного разделения каждого мягкого пробора.",
+  "Красивая прическа носится легко и без неприятных ощущений.",
+  "Напишите нам в WhatsApp для консультации и записи."
+ ],
+ "say": [
+  "Слишком сильное натяжение прядей быстро повреждает корни волос.",
+  "Качественное плетение требует точного разделения каждого мягкого пробора.",
+  "Красивая прическа носится легко и без неприятных ощущений.",
+  "Напишите нам в вотсап для консультации и записи."
+ ],
+ "shots": [
+  {
+   "src": "clients/19085cecd5bb9eacc6d5/donor_tt7704277996621876511_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "tt7704277996621876511",
+    "media": "https://v16m.tiktokcdn-us.com/4cf3a341d5abfcb9f9ff1b3834875ea1/6b0fc779/video/tos/useast8/tos-useast8-ve-0068c001-tx2/osvCCiXEBRAriDitqmECbaAG04QuIFlVWB4sR/?a=1233&bti=NTY6QGo0QHM6OjZANDQuYCMucCMxNDNg&&bt=2115&ft=aEKfuqT0mmjPD12zkGWS3wUYp8nyaeF~O5&mime_type=video_mp4&rc=ZjU1aDxpZGdkOTU5Z2lmNkBpMzk0d3I5cjVrZTMzaTczNEAvXjY2YWMtNjQxNjUxXmJjYSNpYTRqMmRrY2lhLS1kMTJzcw%3D%3D&vvpl=1&l=2026120201232640B1D451387673428415&btag=e000b0000",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "automatic braider moving along scalp",
+   "cam": null
+  },
+  {
+   "src": "clients/19085cecd5bb9eacc6d5/donor_tt7270254566212504878_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "tt7270254566212504878",
+    "media": "https://v19.tiktokcdn-us.com/792e4f017e5191b60fc85567840eb7e4/6b0fc7b7/video/tos/useast5/tos-useast5-ve-0068c001-tx/oMFkQKei3WSJfiyKDgnAoD5NRskgRBnETSDzb6/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1208&ft=gKfIn8QLodzR12NvmgL6lIxR8ilEt3_45SY&mime_type=video_mp4&rc=N2hoN2Y5M2Y3ZmlkZDxmNEBpams6NTk6ZmxsbTMzZzczNEAvYi5eYC4wNS8xLmBgL2IvYSMvMW9vcjRfLmZgLS1kMS9zcw%3D%3D&vvpl=1&l=2026120201233064FE7305E0B41C2ADF63&btag=e00090000",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "hands parting and braiding hair sections",
+   "cam": null
+  },
+  {
+   "src": "clients/19085cecd5bb9eacc6d5/donor_tt7704277996621876511_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "tt7704277996621876511",
+    "media": "https://v16m.tiktokcdn-us.com/4cf3a341d5abfcb9f9ff1b3834875ea1/6b0fc779/video/tos/useast8/tos-useast8-ve-0068c001-tx2/osvCCiXEBRAriDitqmECbaAG04QuIFlVWB4sR/?a=1233&bti=NTY6QGo0QHM6OjZANDQuYCMucCMxNDNg&&bt=2115&ft=aEKfuqT0mmjPD12zkGWS3wUYp8nyaeF~O5&mime_type=video_mp4&rc=ZjU1aDxpZGdkOTU5Z2lmNkBpMzk0d3I5cjVrZTMzaTczNEAvXjY2YWMtNjQxNjUxXmJjYSNpYTRqMmRrY2lhLS1kMTJzcw%3D%3D&vvpl=1&l=2026120201232640B1D451387673428415&btag=e000b0000",
+    "start": 7.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "automated braiding machine creating cornrows",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_33651587.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7450918.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_8328591.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "braiding hair neat clean parting macro",
+  "braided hairstyle close up neat lines",
+  "hands braiding cornrows hair daylight detail"
+ ],
+ "llm_usd": 0.04,
+ "niche": "hair braiding",
+ "hookscore": 69.2,
+ "end_text": [
+  "Запись в WhatsApp",
+  "Брейды без боли"
+ ],
+ "ad_end": true,
+ "end": "Запись в WhatsApp",
+ "palette": {
+  "key": "b0724e",
+  "band": "b0724e",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "b0724e",
+  "band": "b0724e"
+ },
+ "why": "Серия 1 «Анатомия прически» в связке с вирусным триггером чистого разделения волос ролика #7 (138 млн просмотров). Хук опирается на главную боль клиенток при некачественном натяжении и ведет к записи через WhatsApp.\nЧасть кадров — из вирусного ролика вашей ниши (16.8 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "qa": {
+  "score": 64,
+  "parts": {
+   "hook": 16,
+   "relevance": 8,
+   "alive": 15,
+   "text": 14,
+   "match": 13,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Чужие вирусные видео и стоковые кадры выдаются за процесс работы и услуги мастера (нарушение подлинности)",
+   "В кадре плетение волос машинкой из интернета, не отражающее реальную работу мастера"
+  ],
+  "fix": "Замените все сторонние вирусные ролики и стоковые кадры на реальные видео процесса плетения и готовых работ мастера Margarita Royal.",
+  "attempts": 2,
+  "ladder": [
+   "base:64",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.0038
+  }
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "id": "955b0588c0787bf99c09_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Handydk_pro",
+ "lang": "en",
+ "hook": "Tired of exposed messy cords?",
+ "lines": [
+  "Messy hanging cables can easily ruin your living room.",
+  "Custom built-in media walls completely hide all wiring.",
+  "Integrated lighting and clean marble framing elevate every home.",
+  "Message us on WhatsApp today for your custom quote."
+ ],
+ "say": [
+  "Messy hanging cables can easily ruin your living room.",
+  "Custom built-in media walls completely hide all wiring.",
+  "Integrated lighting and clean marble framing elevate every home.",
+  "Message us on WhatsApp today for your custom quote."
+ ],
+ "shots": [
+  {
+   "src": "clients/955b0588c0787bf99c09/donor_oiDf8-9LVsXOd_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDf8-9LVsXOd",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQO9ueyiNP_fq_9-RBP2N-GtZhssbw2866yxYb3O2l2wfAHf1qI--Pnm4qjBibiK648Yb3QZ4RPEcgCNp3qJeDGKpeIazltcyuLuoDg.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=PfqMhME63bIQ7kNvwFV2r8n&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjc3OTE0MTM5NTg1NDA5MiwiYXNzZXRfYWdlX2RheXMiOjEzLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d65e168633759bca&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82RURENjY2MzgwRjE0OTVFOEIwMzUzRjZFMzA3MTA3Nl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZCQTMzNzgxN0Q2QTRGNDM5RDM0MzlDQ0E1NzlGMzZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYzPH6qOfvCRUCKAJDMywXQDREGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=y3YDnFLIeVSJt4DXiFF0GA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwvm6Y64l9rw0Qwl7bhetTYbiBS-m3mcuxPxWduZeuskYbh5z7Nn1DluQkqP6ZE_II-nCJDJyr7tRLCfzPuMr5zLr8Dq_5rytSYRZpmqNPQNDzh7YYQe80aAhjM&oh=00_AQV0GM5iI3om1MxuEGTAiP1-fj_o7nPVRDJlJs-Z_A6RFw&oe=6B12E2CD",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "shows": "fireplace transition to media wall",
+   "cam": null
+  },
+  {
+   "src": "clients/955b0588c0787bf99c09/donor_oiDf8-9LVsXOd_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDf8-9LVsXOd",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQO9ueyiNP_fq_9-RBP2N-GtZhssbw2866yxYb3O2l2wfAHf1qI--Pnm4qjBibiK648Yb3QZ4RPEcgCNp3qJeDGKpeIazltcyuLuoDg.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=PfqMhME63bIQ7kNvwFV2r8n&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjc3OTE0MTM5NTg1NDA5MiwiYXNzZXRfYWdlX2RheXMiOjEzLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d65e168633759bca&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82RURENjY2MzgwRjE0OTVFOEIwMzUzRjZFMzA3MTA3Nl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZCQTMzNzgxN0Q2QTRGNDM5RDM0MzlDQ0E1NzlGMzZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaYzPH6qOfvCRUCKAJDMywXQDREGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=y3YDnFLIeVSJt4DXiFF0GA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwvm6Y64l9rw0Qwl7bhetTYbiBS-m3mcuxPxWduZeuskYbh5z7Nn1DluQkqP6ZE_II-nCJDJyr7tRLCfzPuMr5zLr8Dq_5rytSYRZpmqNPQNDzh7YYQe80aAhjM&oh=00_AQV0GM5iI3om1MxuEGTAiP1-fj_o7nPVRDJlJs-Z_A6RFw&oe=6B12E2CD",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "shows": "workers mounting marble wall panel",
+   "cam": null
+  },
+  {
+   "src": "clients/955b0588c0787bf99c09/donor_oiDePHlGnMku9_2.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDePHlGnMku9",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOENgKAl53uWsxClqusiyNDk1RXkP951n2aOzRz4NxIcEsYkQPKoRWg3lhO7xHhFcpmoh0fqTo0g-8chLnmrMZ6Zvxao496AS7ipSU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=ZjxMLeeq5-oQ7kNvwEMnGz-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEyMDMwOTIzMzgwNDkxOSwiYXNzZXRfYWdlX2RheXMiOjU1LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=42777812625f652a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODNBQUFGNzIwRDc0QUE2QjYwQzhEN0FFRUU2RkJEMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDQkI2REY3MEQ0MTQ3NkNBRTM1QkI4RUE2QUNDREFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbumdueyrr9AxUCKAJDMywXQDIIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=y3YDnFLIeVSJt4DXiFF0GA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ylwafDgKPGF2eMcftGv9KjbNd71woaUus2MxerPeB9Qdw7_SZ4qCBakIahuhY9GJOtlczMnSuPpJD5h9Siavejb8bwMFZtUuBP07UFIZ6MEHHkoYRf2VKGZZY&oh=00_AQWAsDvtDTzO7SX4cvgYnaetNzNr4B5NGMvBzX5xsOWDnA&oe=6B13022A",
+    "start": 12.0,
+    "dur": 2.2
+   },
+   "shows": "finished backlit media accent wall",
+   "cam": null
+  },
+  {
+   "src": "clients/955b0588c0787bf99c09/donor_oiDePHlGnMku9_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDePHlGnMku9",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOENgKAl53uWsxClqusiyNDk1RXkP951n2aOzRz4NxIcEsYkQPKoRWg3lhO7xHhFcpmoh0fqTo0g-8chLnmrMZ6Zvxao496AS7ipSU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=ZjxMLeeq5-oQ7kNvwEMnGz-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEyMDMwOTIzMzgwNDkxOSwiYXNzZXRfYWdlX2RheXMiOjU1LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=42777812625f652a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODNBQUFGNzIwRDc0QUE2QjYwQzhEN0FFRUU2RkJEMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDQkI2REY3MEQ0MTQ3NkNBRTM1QkI4RUE2QUNDREFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbumdueyrr9AxUCKAJDMywXQDIIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=y3YDnFLIeVSJt4DXiFF0GA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ylwafDgKPGF2eMcftGv9KjbNd71woaUus2MxerPeB9Qdw7_SZ4qCBakIahuhY9GJOtlczMnSuPpJD5h9Siavejb8bwMFZtUuBP07UFIZ6MEHHkoYRf2VKGZZY&oh=00_AQWAsDvtDTzO7SX4cvgYnaetNzNr4B5NGMvBzX5xsOWDnA&oe=6B13022A",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "shows": "illuminated modern media wall setup",
+   "cam": null
+  },
+  {
+   "src": "clients/955b0588c0787bf99c09/donor_oiDePHlGnMku9_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDePHlGnMku9",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOENgKAl53uWsxClqusiyNDk1RXkP951n2aOzRz4NxIcEsYkQPKoRWg3lhO7xHhFcpmoh0fqTo0g-8chLnmrMZ6Zvxao496AS7ipSU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=ZjxMLeeq5-oQ7kNvwEMnGz-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEyMDMwOTIzMzgwNDkxOSwiYXNzZXRfYWdlX2RheXMiOjU1LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=42777812625f652a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODNBQUFGNzIwRDc0QUE2QjYwQzhEN0FFRUU2RkJEMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDQkI2REY3MEQ0MTQ3NkNBRTM1QkI4RUE2QUNDREFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbumdueyrr9AxUCKAJDMywXQDIIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=y3YDnFLIeVSJt4DXiFF0GA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ylwafDgKPGF2eMcftGv9KjbNd71woaUus2MxerPeB9Qdw7_SZ4qCBakIahuhY9GJOtlczMnSuPpJD5h9Siavejb8bwMFZtUuBP07UFIZ6MEHHkoYRf2VKGZZY&oh=00_AQWAsDvtDTzO7SX4cvgYnaetNzNr4B5NGMvBzX5xsOWDnA&oe=6B13022A",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "shows": "custom media wall with fireplace",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "modern living room media wall daylight",
+  "electric fireplace built in modern wall",
+  "slat wood wall paneling detail closeup"
+ ],
+ "llm_usd": 0.0193,
+ "niche": "custom media walls",
+ "hookscore": 70.8,
+ "end_text": [
+  "Message on WhatsApp",
+  "Clean Custom Media Walls"
+ ],
+ "ad_end": true,
+ "end": "Message on WhatsApp",
+ "why": "Серия 1 («Room Transformation») с опорой на популярный ролик профиля (9,598 просмотров). Ролик решает главную боль аудитории — торчащие провода и голый гипсокартон, демонстрируя аккуратный монтаж под ключ с переводом в WhatsApp.",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 5,
+   "alive": 14,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": true,
+  "problems": [
+   "Used viral clips from another business showing construction and finished work presented as own portfolio",
+   "Hook shot shows a completed TV setup without clearly visible messy cords",
+   "Last shot holds on the same finished wall angle for too long"
+  ],
+  "fix": "Replace all footage from another company with Handydk_pro's authentic media wall installation and portfolio clips, starting with a clear view of messy exposed wires.",
+  "attempts": 1,
+  "ladder": [
+   "base:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 3,
+  "by": {
+   "viral": 0.0008,
+   "script": 0.0035
+  }
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "id": "955b0588c0787bf99c09",
+ "pv": "viral",
+ "plan_usd": 0.0043,
+ "company": "Handydk_pro",
+ "lang": "en",
+ "hook": "Upgrade to a Modern Media Wall",
+ "lines": [
+  "Enjoy seamless finishes, ambient lighting, and sleek wall designs.",
+  "Precise installation brings flawless balance to your entertainment space.",
+  "Hidden storage keeps media equipment organized and out of sight.",
+  "Message us on WhatsApp for your custom room quote."
+ ],
+ "say": [
+  "Enjoy seamless finishes, ambient lighting, and sleek wall designs.",
+  "Precise installation brings flawless balance to your entertainment space.",
+  "Hidden storage keeps media equipment organized and out of sight.",
+  "Message us on WhatsApp for your custom room quote."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_37674124.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "Floating media console accent wall lighting",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7817161.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_39982041.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_13582933.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_36030668.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "Modern living room media wall setup",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "modern media wall fireplace led lighting living room",
+  "carpenter framing wall studs level laser measurement",
+  "living room interior tv mounted wood slat wall daylight"
+ ],
+ "llm_usd": 0.0187,
+ "niche": "custom media walls",
+ "hookscore": 70.8,
+ "end_text": [
+  "Message on WhatsApp",
+  "Clean Custom Media Walls"
+ ],
+ "ad_end": true,
+ "end": "Message on WhatsApp",
+ "why": "Серия 1 «Room Transformation»: цепляем зрителя конкретной болью торчащих проводов и пустой стены, используя проверенную формулу «Before / After» из стратегии (у лидеров ниши собирает миллионы просмотров), с выводом на расчет сметы в WhatsApp.",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 9,
+   "alive": 10,
+   "text": 12,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": true,
+  "problems": [
+   "All footage is generic stock presenting other projects as the business's own work",
+   "Shot repeats at 0:00-0:01 and 0:08-0:09, as well as 0:01-0:03 and 0:09-0:11",
+   "Shot at 0:05-0:08 shows a generic living room without a media wall"
+  ],
+  "fix": "Replace the generic and repeated stock footage with authentic portfolio clips showing real media wall installations, before-and-after transformations, and craft details.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 3,
+  "by": {
+   "viral": 0.0008,
+   "script": 0.0035
+  }
+ }
+}

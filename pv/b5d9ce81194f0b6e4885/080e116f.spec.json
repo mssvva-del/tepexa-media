@@ -1,0 +1,114 @@
+{
+ "id": "b5d9ce81194f0b6e4885",
+ "pv": "viral",
+ "plan_usd": 0.0051,
+ "company": "Maison Éclore",
+ "lang": "en",
+ "hook": "Why your fragrance disappears so fast",
+ "lines": [
+  "Most standard perfumes burst instantly and quickly fade away.",
+  "True emotional resonance begins with delicate botanical essences.",
+  "Masterful laboratory extraction yields rich and concentrated elixirs.",
+  "Explore the Extrait Brut collection on our site today."
+ ],
+ "say": [
+  "Most standard perfumes burst instantly and quickly fade away.",
+  "True emotional resonance begins with delicate botanical essences.",
+  "Masterful laboratory extraction yields rich and concentrated elixirs.",
+  "Explore the Extrait Brut collection on our site today."
+ ],
+ "shots": [
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_3.jpg",
+   "dur": 1.8,
+   "own": true,
+   "shows": "brown perfume bottle against black background",
+   "cam": null
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_0.jpg",
+   "dur": 1.8,
+   "own": true,
+   "shows": "collection of colorful perfume bottles",
+   "cam": null
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_1.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "shows": "three luxury perfume bottles displayed",
+   "cam": null
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_2.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "shows": "dark textured perfume bottle display",
+   "cam": null
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_4.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "perfume bottle in open box",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "luxury perfume bottle mist spray dark aesthetic cinematic",
+  "amber glass fragrance bottle close up dramatic lighting",
+  "macro perfume mist droplets slow motion dark background"
+ ],
+ "llm_usd": 0.0235,
+ "niche": "niche perfumery",
+ "hookscore": 73.6,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Explore on site",
+  "Extrait Brut series"
+ ],
+ "offer": "Extrait Brut collection",
+ "ad_end": true,
+ "end": "Explore on site · maison-eclore.com",
+ "why": "Серия 1: Архитектура флакона и линейка Extrait Brut. В основе хука вирусная формула ошибки при выборе парфюма с опорой на донора #0 (7,1M просмотров) для привлечения ценителей селективных ароматов на сайт бренда.",
+ "qa": {
+  "score": 70,
+  "parts": {
+   "hook": 12,
+   "relevance": 18,
+   "alive": 8,
+   "text": 12,
+   "match": 12,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Static slideshow with looped/repeated photos instead of real dynamic video",
+   "Images repeat exactly in the second half (e.g., 0:00 vs 0:06, 0:02 vs 0:08, 0:04 vs 0:09)",
+   "First 2 seconds lack dynamic motion to strongly hook the viewer"
+  ],
+  "fix": "Replace static photo zooms and repeated product pictures with cinematic live footage of the perfume being sprayed, unboxed, and worn.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "nostock:70"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0008,
+   "script": 0.0044
+  }
+ }
+}

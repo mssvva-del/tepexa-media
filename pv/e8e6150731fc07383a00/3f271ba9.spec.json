@@ -1,0 +1,104 @@
+{
+ "id": "e8e6150731fc07383a00",
+ "pv": "viral",
+ "plan_usd": 0.0049,
+ "company": "by_nadia.beauty",
+ "lang": "pl",
+ "hook": "Ciężki podkład? Zmień 1 krok",
+ "lines": [
+  "Ciężki podkład tworzy sztuczny efekt maski na twarzy.",
+  "Odpowiednio dobrane kosmetyki gwarantują lekki i świeży wygląd.",
+  "Precyzyjna technika aplikacji podkreśla naturalne rysy twarzy.",
+  "Zarezerwuj swój termin przez profil już dziś."
+ ],
+ "say": [
+  "Ciężki podkład tworzy sztuczny efekt maski na twarzy.",
+  "Odpowiednio dobrane kosmetyki gwarantują lekki i świeży wygląd.",
+  "Precyzyjna technika aplikacji podkreśla naturalne rysy twarzy.",
+  "Zarezerwuj swój termin przez profil już dziś."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_8999074.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8479189.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_17937202.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_37574824.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8999288.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35141835.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "makeup artist applying foundation brush closeup daylight",
+  "beauty contouring palette cosmetics application macro",
+  "clean glowing facial skin makeup transformation"
+ ],
+ "llm_usd": 0.0435,
+ "niche": "makeup artist",
+ "hookscore": 75.0,
+ "end_text": [
+  "Zarezerwuj termin",
+  "Naturalny efekt"
+ ],
+ "ad_end": true,
+ "end": "Zarezerwuj termin",
+ "why": "Series #1 focusing on client makeup transformations, adapted with the viral contrast reveal mechanic seen in video #0 (81M views) and Series #2's concrete problem-solution hook to highlight flawless, skin-like artistry.",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 8,
+   "alive": 14,
+   "text": 11,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Talking head in stock footage speaking while Polish voiceover plays over it (fake person effect)",
+   "Entire video is made of generic stock footage instead of real makeup artistry by Nadia",
+   "Captions cover faces in the lower third"
+  ],
+  "fix": "Replace stock clips—especially those with speaking faces—with authentic footage of Nadia performing makeup applications and client results.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "hook"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.004
+  }
+ }
+}

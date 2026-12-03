@@ -1,0 +1,114 @@
+{
+ "id": "b5d9ce81194f0b6e4885",
+ "pv": "viral",
+ "plan_usd": 0.0051,
+ "company": "Maison Éclore",
+ "lang": "en",
+ "hook": "Tired of smelling like everyone else?",
+ "lines": [
+  "Most designer fragrances smell identical on everyone around.",
+  "Maison Éclore crafts architectural scents with raw presence.",
+  "Every sculptural bottle holds concentrated rare pure extract.",
+  "Explore the collections and pre-order on our site."
+ ],
+ "say": [
+  "Most designer fragrances smell identical on everyone around.",
+  "May-zohn Ay-klor crafts architectural scents with raw presence.",
+  "Every sculptural bottle holds concentrated rare pure extract.",
+  "Explore the collections and pre-order on our site."
+ ],
+ "shots": [
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_3.jpg",
+   "dur": 1.8,
+   "own": true,
+   "shows": "brown perfume bottle product display",
+   "cam": null
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_0.jpg",
+   "dur": 1.8,
+   "own": true,
+   "shows": "colorful luxury perfume bottles display",
+   "cam": null
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_1.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "shows": "three elegant perfume bottles lineup",
+   "cam": null
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_2.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "shows": "black textured perfume bottle centerpiece",
+   "cam": null
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_4.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "boxed perfume in luxury packaging",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "luxury perfume bottle mist slow motion",
+  "minimalist glass bottle warm morning daylight",
+  "amber glass perfume mist dark background"
+ ],
+ "llm_usd": 0.0215,
+ "niche": "niche perfumery",
+ "hookscore": 69.2,
+ "end_text": [
+  "Explore the collection",
+  "maison-eclore.com"
+ ],
+ "ad_end": true,
+ "end": "Explore the collection · maison-eclore.com",
+ "why": "Серия 1 из стратегии (Архитектура флакона Maison Éclore). Опирается на вирусную механику обзора ультранишевых коллекций флаконов (донор #2 с 7.1M просмотров) с целью перевести ценителей парфюмерии на сайт для предзаказа.\nЧасть кадров — из вирусного ролика вашей ниши (9.7 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "qa": {
+  "score": 82,
+  "parts": {
+   "hook": 14,
+   "relevance": 19,
+   "alive": 13,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Static image slideshow with slow 2.5D push-ins feels somewhat lifeless",
+   "Hook text overlay is a bit generic in design"
+  ],
+  "fix": "Incorporate real video clips with liquid motion, mist sprays, or dynamic camera pans around the flacons instead of static renders with digital zoom.",
+  "attempts": 3,
+  "ladder": [
+   "base:47",
+   "nostock:50",
+   "nodonor:82"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "text",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.004
+  }
+ }
+}

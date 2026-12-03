@@ -1,0 +1,96 @@
+{
+ "id": "b5d9ce81194f0b6e4885",
+ "pv": "viral",
+ "plan_usd": 0.0042,
+ "company": "Maison Éclore",
+ "lang": "en",
+ "hook": "Tired of mass produced generic perfumes?",
+ "lines": [
+  "Most perfumes feel like mass produced identical copies.",
+  "True artistic perfumery embraces sculptured forms and mood.",
+  "Unique sculptural objects evoke deep emotions and natural beauty.",
+  "Explore the new collection on our website."
+ ],
+ "say": [
+  "Most perfumes feel like mass produced identical copies.",
+  "True artistic perfumery embraces sculptured forms and mood.",
+  "Unique sculptural objects evoke deep emotions and natural beauty.",
+  "Explore the new collection on our website."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38502397.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8453909.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_7815973.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7483109.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/gal_3.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "perfume bottle Agave Blood Maison Eclore",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "luxury perfume bottle mist slow motion macro",
+  "minimalist dark glass bottle on stone pedestal",
+  "hands holding heavy luxury perfume cap close up"
+ ],
+ "llm_usd": 0.0224,
+ "niche": "niche perfume",
+ "hookscore": 63.8,
+ "engine": "fish",
+ "fish_voice": "536d3a5e000945adb7038665781a4aca",
+ "end_text": [
+  "Explore on site",
+  "Sculptural French perfum"
+ ],
+ "ad_end": true,
+ "end": "Explore on site · maison-eclore.com",
+ "why": "Серия 1 из стратегии (Архитектура флакона Maison Éclore). Опирается на механику вирусного обзора ультранишевой парфюмерии (ролик 7, более 7.1 млн просмотров) и тренд на сенсорный макро-ASMR флаконов (100–134 тыс. просмотров у Le Labo), цель — показать тактильную уникальность флакона и направить на предзаказ на сайт.",
+ "qa": {
+  "score": 72,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 13,
+   "text": 12,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Static product photo with minimal animation held for several seconds at the climax",
+   "Generic abstract stock footage used for most of the video instead of brand-specific flacons",
+   "Hook card overlay covers too much of the screen"
+  ],
+  "fix": "Replace generic artistic stock b-roll and the static bottle packshot with dynamic macro video footage showcasing Maison Éclore's actual bottles and textures in motion.",
+  "attempts": 1,
+  "ladder": [
+   "base:72"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0042
+  }
+ }
+}

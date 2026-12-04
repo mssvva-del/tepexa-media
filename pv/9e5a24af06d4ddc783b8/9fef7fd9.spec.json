@@ -1,0 +1,124 @@
+{
+ "id": "9e5a24af06d4ddc783b8",
+ "pv": "viral",
+ "plan_usd": 0.0053,
+ "company": "Sayana Media",
+ "lang": "en",
+ "hook": "Losing Leads at 2 AM?",
+ "lines": [
+  "Potential clients browse your website while you are sleeping.",
+  "Sayana Media connects custom sites with smart AI assistants.",
+  "Every incoming chat inquiry gets qualified and booked instantly.",
+  "Claim your free website audit on sayanamedia.com now."
+ ],
+ "say": [
+  "Potential clients browse your website while you are sleeping.",
+  "Sayana Media connects custom sites with smart A I assistants.",
+  "Every incoming chat inquiry gets qualified and booked instantly.",
+  "Claim your free website audit on sayanamedia dot com now."
+ ],
+ "shots": [
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/gal_6.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "AI chat interface UI screens",
+   "cam": null
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/prod_0.jpg",
+   "dur": 1.8,
+   "own": true,
+   "shows": "futuristic woman with AI neural network",
+   "cam": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/gal_2.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "shows": "website landing page mockup for gym",
+   "cam": null
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/gal_3.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "shows": "sports video player UI interface screen",
+   "cam": null
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/gal_4.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "shows": "green website homepage interface design",
+   "cam": null
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/gal_5.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "portfolio of website design templates",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "smartphone glowing screen dark office desk close up",
+  "laptop keyboard typing hands code interface bright daylight",
+  "modern website interface scrolling on laptop screen"
+ ],
+ "llm_usd": 0.0235,
+ "niche": "web development ai",
+ "hookscore": 81.0,
+ "end_text": [
+  "Claim audit on site",
+  "24/7 AI systems"
+ ],
+ "offer": "Free website audit",
+ "ad_end": true,
+ "end": "Claim audit on site · sayanamedia.com",
+ "why": "Серия 1 («Знакомство с Sayana Media»). Хук основан на проблеме потери ночных лидов из вирусной стратегии и доноре с 4.4M просмотров, цель — конверсия в бесплатный аудит на сайте.\nЧасть кадров — из вирусного ролика вашей ниши (4.5 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "qa": {
+  "score": 68,
+  "parts": {
+   "hook": 12,
+   "relevance": 13,
+   "alive": 10,
+   "text": 13,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Static screenshots and stock AI graphics make the video feel like a lifeless slideshow",
+   "Letterboxed horizontal UI screenshots on vertical video with blurred bars",
+   "Opening shot lacks dynamic motion to grab attention immediately"
+  ],
+  "fix": "Replace static screenshot cutaways with active screen recordings of AI chat widgets in real-time action and screen mockups scrolling on mobile devices.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:62",
+   "nodonor:68"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0044
+  }
+ }
+}

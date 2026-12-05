@@ -1,0 +1,99 @@
+{
+ "id": "bbcfca29f3729bb72d19",
+ "pv": "viral",
+ "plan_usd": 0.0042,
+ "company": "Vibex",
+ "lang": "en",
+ "hook": "Why PR pitches actually get rejected",
+ "lines": [
+  "Most PR pitches fail because journalists ignore product releases.",
+  "Top media outlets publish exclusive industry data and research.",
+  "Vibex turns original data into earned Tier-1 press features.",
+  "Book a strategy call at Vibex agency to start."
+ ],
+ "say": [
+  "Most P R pitches fail because journalists ignore product releases.",
+  "Top media outlets publish exclusive industry data and research.",
+  "Vibex turns original data into earned Tier-one press features.",
+  "Book a strategy call at Vibex agency to start."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_8480283.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6931251.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_32536829.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/bbcfca29f3729bb72d19/gal_2.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Financial data report and charts",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8062336.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "laptop screen financial charts data daylight",
+  "newspaper print press running close up",
+  "hands typing analytics report on laptop desk"
+ ],
+ "llm_usd": 0.0222,
+ "niche": "digital pr agency",
+ "hookscore": 82.2,
+ "end_text": [
+  "Book strategy call",
+  "Earned Tier-1 PR"
+ ],
+ "offer": "Strategy call",
+ "ad_end": true,
+ "end": "Book strategy call · Vibex.agency",
+ "why": "Серия «Ответ на частый вопрос» по прямому запросу из брифа клиента. Формула опирается на виральный разбор ошибок линкбилдинга и кейсовый подход DECTA с фокусом на твердые данные вместо пустых пресс-релизов.",
+ "qa": {
+  "score": 66,
+  "parts": {
+   "hook": 13,
+   "relevance": 9,
+   "alive": 11,
+   "text": 13,
+   "match": 10,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Shots repeat identically in the second half (0:00 is reused at 0:08, 0:01 reused at 0:09)",
+   "Generic stock footage of stock charts and notebooks instead of actual PR coverage, publications, or Tier-1 media logos"
+  ],
+  "fix": "Replace the duplicated stock scenes with real examples of published Tier-1 media articles and PR coverage results to demonstrate Vibex's actual work.",
+  "attempts": 2,
+  "ladder": [
+   "base:66",
+   "refill:65"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0042
+  }
+ }
+}

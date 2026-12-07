@@ -1,0 +1,99 @@
+{
+ "id": "e8e6150731fc07383a00",
+ "pv": "viral",
+ "plan_usd": 0.0051,
+ "company": "by_nadia.beauty",
+ "lang": "pl",
+ "hook": "Makijaż bez efektu maski istnieje",
+ "lines": [
+  "Ciężki podkład często dodaje lat i niepotrzebnie obciąża cerę.",
+  "Odpowiednio dobrane kosmetyki sypkie dają upragniony, lekki efekt świeżości.",
+  "Precyzyjne pędzle pomagają subtelnie wymodelować każdy detal Twojej twarzy.",
+  "Napisz do mnie w wiadomości prywatnej i zarezerwuj termin."
+ ],
+ "say": [
+  "Ciężki podkład często dodaje lat i niepotrzebnie obciąża cerę.",
+  "Odpowiednio dobrane kosmetyki sypkie dają upragniony, lekki efekt świeżości.",
+  "Precyzyjne pędzle pomagają subtelnie wymodelować każdy detal Twojej twarzy.",
+  "Napisz do mnie w wiadomości prywatnej i zarezerwuj termin."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_4813451.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8479189.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8479190.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "professional makeup artist applying glow powder cheekbones macro",
+  "delicate natural bridal eyeshadow blending hands daylight studio",
+  "makeup artist contouring jawline with brush detailed view"
+ ],
+ "llm_usd": 0.0682,
+ "niche": "makeup artist",
+ "hookscore": 52.6,
+ "ideascore_first": 58,
+ "engine": "fish",
+ "fish_voice": "536d3a5e000945adb7038665781a4aca",
+ "end_text": [
+  "Napisz wiadomość prywatn",
+  "Naturalny efekt bez mask"
+ ],
+ "ad_end": true,
+ "end": "Napisz wiadomość prywatną",
+ "why": "Follows Series #1 focusing directly on authentic makeup transformations and uses Donor 1's split-reveal transformation mechanic (15M views) to capture attention and drive direct Instagram DM bookings.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 64,
+  "parts": {
+   "hook": 14,
+   "relevance": 9,
+   "alive": 11,
+   "text": 12,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Repetitive b-roll loop: the same stock powder splash clip and brush dipping clip alternate repeatedly throughout the video",
+   "Lack of genuine client results or real makeup application showcase, making it feel generic and artificial",
+   "No real portfolio or behind-the-scenes footage of Nadia's makeup work"
+  ],
+  "fix": "Replace the stock footage loops with real before-and-after clips of Nadia's makeup artistry showing actual natural-looking client results.",
+  "attempts": 1,
+  "ladder": [
+   "base:64"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0042
+  }
+ }
+}

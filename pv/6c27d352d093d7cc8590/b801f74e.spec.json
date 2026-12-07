@@ -1,0 +1,113 @@
+{
+ "id": "6c27d352d093d7cc8590_h1",
+ "company": "Ольга Емцева",
+ "lang": "ru",
+ "hook": "Куда уходит твоя энергия?",
+ "ownvoice": {
+  "src": "clients/6c27d352d093d7cc8590/raw/oiDggYKDhtpA8.mp4",
+  "segs": [
+   [
+    1.5,
+    7.2
+   ],
+   [
+    26.3,
+    27.95
+   ],
+   [
+    30.15,
+    32.4
+   ],
+   [
+    50.1,
+    56.45
+   ]
+  ]
+ },
+ "lines": [
+  "Самая большая потеря энергии происходит там, где ты даже не замечаешь, что сама её отдаёшь.",
+  "на страх потерять деньги,",
+  "на попытки всем понравиться.",
+  "Хочешь узнать, какие программы управляют твоей жизнью? Напиши вирус в комментариях."
+ ],
+ "shots": [
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/t0a.mp4",
+   "ss": 0,
+   "dur": 1.7,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/t0b.mp4",
+   "ss": 0,
+   "dur": 1.7,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/t1.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/t2.mp4",
+   "ss": 0,
+   "dur": 1.24,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/t3.mp4",
+   "ss": 0,
+   "dur": 1.77,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/t4.mp4",
+   "ss": 0,
+   "dur": 2.25,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/g2.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/sea.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/lake2.mp4",
+   "ss": 0,
+   "dur": 1.34,
+   "own": true
+  },
+  {
+   "src": "clients/6c27d352d093d7cc8590/cut/card2.mp4",
+   "ss": 0,
+   "dur": 2.66,
+   "own": true
+  }
+ ],
+ "cam_end": true,
+ "end_text": [
+  "Напиши «ВИРУС» в комментариях",
+  "Два крыла женщины"
+ ],
+ "ad_end": true,
+ "end": "Напиши «ВИРУС» в комментариях",
+ "caption_style": {
+  "key": "d4b26a",
+  "band": "3a2a14"
+ },
+ "palette": {
+  "key": "d4b26a",
+  "band": "3a2a14",
+  "from": "hand"
+ },
+ "kind": "own",
+ "lines_fixed": true
+}

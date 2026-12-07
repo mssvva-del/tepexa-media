@@ -1,0 +1,105 @@
+{
+ "id": "255bb16344e5c784b4f4",
+ "pv": "viral",
+ "plan_usd": 0.0041,
+ "company": "BOXROOM",
+ "lang": "ru",
+ "hook": "Куда деть гору коробок дома?",
+ "lines": [
+  "Коробки и сезонные вещи снова заняли всё пространство.",
+  "Во время переезда или уборки дома скапливается лишнее.",
+  "Индивидуальный бокс BOXROOM надёжно сохранит всё ваше имущество.",
+  "Бронируйте бокс на сайте boxroom.kz прямо сейчас."
+ ],
+ "say": [
+  "Коробки и сезонные вещи снова заняли всё пространство.",
+  "Во время переезда или уборки дома скапливается лишнее.",
+  "Индивидуальный бокс Боксрум надёжно сохранит всё ваше имущество.",
+  "Бронируйте бокс на сайте боксрум точка кз прямо сейчас."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7205543.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "stock/pexels_4554449.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7647328.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "woman packing moving storage boxes",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8960371.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_4553195.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "cardboard boxes stacked in room",
+   "cam": null
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "storage facility hallway with orange doors",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "clean modern storage unit boxes daylight",
+  "cluttered apartment balcony moving boxes interior",
+  "bright warehouse storage locker hallway"
+ ],
+ "llm_usd": 0.0218,
+ "niche": "self storage",
+ "hookscore": 63.0,
+ "ideascore": 74,
+ "end_text": [
+  "Забронируйте на сайте",
+  "Доступ 24/7"
+ ],
+ "offer": "Аренда от 5 000 тг/м²",
+ "ad_end": true,
+ "end": "Забронируйте на сайте · boxroom.kz",
+ "why": "Серия №1 по стратегии: решение проблемы захламленного балкона и наглядное высвобождение пространства. Формула опирается на вирусную механику домашней организации (донор #0 с 2,2 млн просмотров).",
+ "qa": {
+  "score": 70,
+  "parts": {
+   "hook": 14,
+   "relevance": 11,
+   "alive": 12,
+   "text": 13,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Слишком много абстрактных стоковых экранов и повторяющихся перебивок с мессенджером вместо показа реальных боксов BOXROOM",
+   "Финальный кадр с боксами статичен и длится слишком долго (более 5 секунд)",
+   "Повторный кадр с падающими коробками на 00:10 выглядит как визуальный мусор"
+  ],
+  "fix": "Replace the fake chat graphics and duplicate cardboard box shot with real video footage showing the actual Boxroom storage facility and the process of placing items into the units.",
+  "attempts": 1,
+  "ladder": [
+   "base:70"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0041
+  }
+ }
+}

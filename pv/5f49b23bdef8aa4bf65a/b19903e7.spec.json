@@ -1,0 +1,100 @@
+{
+ "id": "5f49b23bdef8aa4bf65a_h1",
+ "company": "Find My Next Trip",
+ "lang": "en",
+ "engine": "fish",
+ "fish_voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+ "hook": "Don't know where to go? Perfect.",
+ "lines": [
+  "Most travel apps ask: where do you want to go?",
+  "Find My Next Trip starts with your budget, dates and who's coming.",
+  "Its radar finds trips you'd never search for: Madeira, Slovenia, Sicily.",
+  "Get early access at Find My Next Trip dot app."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_8828772.mp4",
+   "ss": 2.0,
+   "dur": 1.3,
+   "own": false
+  },
+  {
+   "src": "clients/5f49b23bdef8aa4bf65a/cut/c_old.jpg",
+   "dur": 1.45,
+   "own": true
+  },
+  {
+   "src": "clients/5f49b23bdef8aa4bf65a/cut/c_hero.jpg",
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_4407781.mp4",
+   "ss": 1.0,
+   "dur": 1.0,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_9141836.mp4",
+   "ss": 3.0,
+   "dur": 0.95,
+   "own": false
+  },
+  {
+   "src": "clients/5f49b23bdef8aa4bf65a/cut/c_radar.jpg",
+   "dur": 1.6,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_38965935.mp4",
+   "ss": 1.0,
+   "dur": 0.8,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_39420115.mp4",
+   "ss": 1.0,
+   "dur": 0.95,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_28321787.mp4",
+   "ss": 2.0,
+   "dur": 0.7,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_28962376.mp4",
+   "ss": 1.0,
+   "dur": 0.8,
+   "own": false
+  },
+  {
+   "src": "clients/5f49b23bdef8aa4bf65a/cut/c_our.jpg",
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_34467289.mp4",
+   "ss": 2.0,
+   "dur": 1.54,
+   "own": false
+  }
+ ],
+ "end_text": [
+  "Get early access",
+  "findmynexttrip.app"
+ ],
+ "ad_end": true,
+ "end": "Get early access · findmynexttrip.app",
+ "caption_style": {
+  "key": "2ee6d6",
+  "band": "07151a"
+ },
+ "palette": {
+  "key": "2ee6d6",
+  "band": "07151a",
+  "from": "hand"
+ },
+ "kind": "own"
+}

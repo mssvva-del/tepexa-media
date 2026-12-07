@@ -1,0 +1,137 @@
+{
+ "id": "5f49b23bdef8aa4bf65a",
+ "pv": "viral",
+ "plan_usd": 0.0051,
+ "company": "Find My Next Trip",
+ "lang": "en",
+ "hook": "Planning trips completely backwards?",
+ "lines": [
+  "Most people start trip planning by guessing cities blindly.",
+  "Open tabs create endless chaos and hidden extra costs.",
+  "Anywhere Radar matches destinations directly to your real budget.",
+  "Join our early access list at the link today."
+ ],
+ "say": [
+  "Most people start trip planning by guessing cities blindly.",
+  "Open tabs create endless chaos and hidden extra costs.",
+  "Anywhere Radar matches destinations directly to your real budget.",
+  "Join our early access list at the link today."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_8937988.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/5f49b23bdef8aa4bf65a/donor_igDSQixVOjloM_1.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "igDSQixVOjloM",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOiIki-j4EvPpVTptCR-W9xPsnoxeAjb0WsxzqMzzXsNslTniUq2cj7kMjcNwxCI4b16nNp_89y7m91wj-yiF91kVQXWeAdz1kquiI.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=5wCJubedJOIQ7kNvwGh9ECK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODQyNzQzMTMxODI5MTczLCJhc3NldF9hZ2VfZGF5cyI6MzU3LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3caf6796eddbf8c5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRTRCNjQ1NzRDOEMzRjM5NUUzQTM2MENEMDFGNEQ5RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDAzNDk1MjY3ODI1Mjk0XzkyMzExNDE4ODc3NTc5OTk4NC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm6s6T0I2e_wIVAigCQzMsF0AyVT987ZFoGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXwB2WswQEA&_nc_gid=40D0uVVnMS-ir2C-Y_JtOg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uy6Eq3ibC9DWscOhLMMMdMjBTlZm_Qzs5ntbeL-m72LfhyGMU2vGwrixF3eVP8eFwSv4HXFcHBowt9pumtdjRce0i6cd_R36kTPgHWqiQDANWWP_uHjwZjc0Ygk&oh=00_AQWnPVIHTfS7aAleuSK_lsZ5OPKdPrPSYD4VwA9pFWSDnA&oe=6B187928",
+    "start": 6.0,
+    "dur": 1.5
+   },
+   "free": "bottom",
+   "shows": "browsing trip planning mobile app",
+   "cam": null
+  },
+  {
+   "src": "clients/5f49b23bdef8aa4bf65a/donor_igDSQixVOjloM_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDSQixVOjloM",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOiIki-j4EvPpVTptCR-W9xPsnoxeAjb0WsxzqMzzXsNslTniUq2cj7kMjcNwxCI4b16nNp_89y7m91wj-yiF91kVQXWeAdz1kquiI.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=5wCJubedJOIQ7kNvwGh9ECK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODQyNzQzMTMxODI5MTczLCJhc3NldF9hZ2VfZGF5cyI6MzU3LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3caf6796eddbf8c5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRTRCNjQ1NzRDOEMzRjM5NUUzQTM2MENEMDFGNEQ5RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDAzNDk1MjY3ODI1Mjk0XzkyMzExNDE4ODc3NTc5OTk4NC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm6s6T0I2e_wIVAigCQzMsF0AyVT987ZFoGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXwB2WswQEA&_nc_gid=40D0uVVnMS-ir2C-Y_JtOg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uy6Eq3ibC9DWscOhLMMMdMjBTlZm_Qzs5ntbeL-m72LfhyGMU2vGwrixF3eVP8eFwSv4HXFcHBowt9pumtdjRce0i6cd_R36kTPgHWqiQDANWWP_uHjwZjc0Ygk&oh=00_AQWnPVIHTfS7aAleuSK_lsZ5OPKdPrPSYD4VwA9pFWSDnA&oe=6B187928",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "shows": "selecting trip details in app",
+   "cam": null
+  },
+  {
+   "src": "clients/5f49b23bdef8aa4bf65a/donor_tt7525469363105795359_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "tt7525469363105795359",
+    "media": "https://v45.tiktokcdn-us.com/baec720cb343fc33190933e836183db2/6b16d8ce/video/tos/useast8/tos-useast8-ve-0068c003-tx2/osrvArAbfAIwcrpBQBRoRqBm1iEViEnOPeNEY1/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1392&ft=aEKfuqT0m7jPD12SyzAS3wUL9bzFaeF~O5&mime_type=video_mp4&rc=ZTNpaDY0OTQ0ZjRpOmZlZUBpM2Vmbm85cjN3NDMzaTczNEBhMy80NmAtXi4xMGNiXzQvYSNncWE0MmRjX2thLS1kMTJzcw%3D%3D&vvpl=1&l=20261207100206A0BCD5DB24FF0103D2B9&btag=e00095000",
+    "start": 13.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "vacuum packing travel clothes",
+   "cam": null
+  },
+  {
+   "src": "clients/5f49b23bdef8aa4bf65a/prod_0.jpg",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_39446158.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "hands scrolling travel app on modern smartphone daylight",
+  "laptop screen with flight search tabs desk daylight",
+  "scenic sunny mountain coastline view aerial daylight"
+ ],
+ "llm_usd": 0.022,
+ "niche": "travel app",
+ "hookscore": 63.0,
+ "ideascore": 87,
+ "end_text": [
+  "Join early access",
+  "Smart trip radar"
+ ],
+ "offer": "Early Access",
+ "ad_end": true,
+ "end": "Join early access · findmynexttrip.app",
+ "why": "Серия 1 из стратегии по формуле вирусных разборов тревел-инструментов (донор с 40 млн просмотров). Хук ломает привычный паттерн поиска по городам и ведет на регистрацию в ранний доступ.\nЧасть кадров — из вирусного ролика вашей ниши (40.1 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 5,
+   "alive": 12,
+   "text": 8,
+   "match": 8,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Multiple clips feature interfaces/apps from other businesses presented as the product workflow",
+   "Text on screen in third-party clip (Roamify) is mirrored/flipped (0:01-0:04)",
+   "Voice mentions 'Anywhere Radar' while app title on card/CTA is 'Find My Next Trip'",
+   "Random vacuum bag packing clip completely unrelated to booking/tabs problem"
+  ],
+  "fix": "Replace competitor app footage and unrelated stock clips with actual screen recordings or UI mockups of Find My Next Trip, and fix mirrored video.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "text",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "alive"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.0041
+  }
+ }
+}

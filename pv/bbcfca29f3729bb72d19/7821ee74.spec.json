@@ -1,0 +1,103 @@
+{
+ "id": "bbcfca29f3729bb72d19_h1",
+ "company": "Vibex",
+ "lang": "en",
+ "engine": "fish",
+ "fish_voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+ "hook": "605 links from ONE report",
+ "lines": [
+  "Journalists don't quote products. They quote numbers.",
+  "For the payments firm DECTA, we published stablecoin research.",
+  "Reuters, Forbes and Yahoo Finance cited it. 605 links, all earned.",
+  "Want your data in the news? Book a call with Vibex."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_39134702.mp4",
+   "ss": 1.0,
+   "dur": 1.5,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_38071228.mp4",
+   "ss": 1.0,
+   "dur": 1.5,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_34771072.mp4",
+   "ss": 1.0,
+   "dur": 1.0,
+   "own": false
+  },
+  {
+   "src": "clients/bbcfca29f3729bb72d19/cut/v_report.jpg",
+   "dur": 1.8,
+   "own": true
+  },
+  {
+   "src": "clients/bbcfca29f3729bb72d19/cut/v_ff.jpg",
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "clients/bbcfca29f3729bb72d19/cut/v_reuters.jpg",
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/bbcfca29f3729bb72d19/cut/v_cmc.jpg",
+   "dur": 0.6,
+   "own": true
+  },
+  {
+   "src": "clients/bbcfca29f3729bb72d19/cut/v_yahoo.jpg",
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/bbcfca29f3729bb72d19/cut/v_ah1.jpg",
+   "dur": 0.8,
+   "own": true
+  },
+  {
+   "src": "clients/bbcfca29f3729bb72d19/cut/v_ah2.jpg",
+   "dur": 0.8,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_38071228.mp4",
+   "ss": 4.5,
+   "dur": 1.4,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_39134702.mp4",
+   "ss": 5.5,
+   "dur": 1.3,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_34771072.mp4",
+   "ss": 6.0,
+   "dur": 2.02,
+   "own": false
+  }
+ ],
+ "end_text": [
+  "Book a call",
+  "vibex.agency"
+ ],
+ "ad_end": true,
+ "end": "Book a call · vibex.agency",
+ "caption_style": {
+  "key": "2bd4c5",
+  "band": "1d3fd8"
+ },
+ "palette": {
+  "key": "2bd4c5",
+  "band": "1d3fd8",
+  "from": "hand"
+ },
+ "kind": "own"
+}

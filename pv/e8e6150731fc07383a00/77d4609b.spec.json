@@ -1,0 +1,74 @@
+{
+ "id": "e8e6150731fc07383a00_h1",
+ "company": "by_nadia.beauty",
+ "lang": "pl",
+ "engine": "fish",
+ "fish_voice": "ebd78f5f61154a2b9586d78e1ce03650",
+ "hook": "Przed i po. Bez efektu maski",
+ "lines": [
+  "Ta sama twarz. Zobacz różnicę.",
+  "Lekki makijaż, który podkreśla urodę, a nie ją zakrywa.",
+  "Skóra wygląda świeżo, a rysy zostają Twoje.",
+  "Napisz do mnie i zarezerwuj termin w Warszawie."
+ ],
+ "shots": [
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/old.mp4",
+   "ss": 0,
+   "dur": 2.1,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/denim.mp4",
+   "ss": 0,
+   "dur": 2.3,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/pink.mp4",
+   "ss": 0,
+   "dur": 2.2,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/red_b.mp4",
+   "ss": 0,
+   "dur": 0.9,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/red_a.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/black.mp4",
+   "ss": 0.6,
+   "dur": 1.8,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/brun.mp4",
+   "ss": 0,
+   "dur": 1.49,
+   "own": true
+  }
+ ],
+ "end_text": [
+  "Zarezerwuj termin",
+  "by_nadia.beauty · Warszawa"
+ ],
+ "ad_end": true,
+ "end": "Napisz do mnie · Zarezerwuj termin",
+ "caption_style": {
+  "key": "e0a080",
+  "band": "8a4b32"
+ },
+ "palette": {
+  "key": "e0a080",
+  "band": "8a4b32",
+  "from": "hand"
+ },
+ "kind": "own"
+}

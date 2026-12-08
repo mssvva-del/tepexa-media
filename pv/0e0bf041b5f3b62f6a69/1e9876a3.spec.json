@@ -1,0 +1,115 @@
+{
+ "id": "0e0bf041b5f3b62f6a69",
+ "pv": "viral",
+ "plan_usd": 0.0046,
+ "company": "Preen.co.il",
+ "lang": "he",
+ "hook": "טעות באבחון הורסת את העור",
+ "lines": [
+  "טיפול ללא בדיקת עומק פיגמנט גורם לכוויות וצלקות.",
+  "קוסמטיקאי מקצועי בודק היסטוריה רפואית ועובי שכבת העור.",
+  "התאמה אישית מדויקת מבטיחה תוצאה טבעית ובטוחה לחלוטין.",
+  "היכנסו לאתר פרין ובחרו את הטיפול המתאים."
+ ],
+ "say": [
+  "טיפול ללא בדיקת עומק פיגמנט גורם לכוויות וצלקות.",
+  "קוסמטיקאי מקצועי בודק היסטוריה רפואית ועובי שכבת העור.",
+  "התאמה אישית מדויקת מבטיחה תוצאה טבעית ובטוחה לחלוטין.",
+  "היכנסו לאתר פרין ובחרו את הטיפול המתאים."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_30978239.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/s0.png",
+   "dur": 1.5,
+   "fit": "pad"
+  },
+  {
+   "src": "stock/pexels_32810110.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/s1.png",
+   "dur": 1.5,
+   "fit": "pad"
+  },
+  {
+   "src": "stock/pexels_32810119.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7011327.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/s2.png",
+   "dur": 3,
+   "fit": "pad"
+  }
+ ],
+ "stock_queries": [
+  "aesthetic clinic facial skin diagnostic device macro",
+  "dermatologist hands holding sterile tool daylight clinic",
+  "serum pipette application on clean skin close up"
+ ],
+ "llm_usd": 0.0502,
+ "niche": "aesthetic clinic",
+ "hookscore": 63.0,
+ "ideascore_first": 56,
+ "disc": "מידע כללי בלבד, אינו מהווה ייעוץ רפואי.",
+ "end_text": [
+  "היכנסו לאתר פרין",
+  "תוצאה טבעית ובטוחה"
+ ],
+ "ad_end": true,
+ "end": "היכנסו לאתר פרין · Preen.co.il",
+ "why": "Серия #1 (стандарты работы и безопасность). Формат построен на разоблачении клинических ошибок и предупреждении о рисках по механике DermDoctor (более 5.6 млн просмотров на разборе естественных процедур без передозировок).",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "logo",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 70,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 13,
+   "text": 12,
+   "match": 12,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Repeated stock footage clip of hands holding a dropper bottle used twice (00:06 and 00:13)",
+   "Screenshots of website feel static with loading spinners and interrupt the pacing",
+   "Hebrew captions are broken down into very small disjointed fragments"
+  ],
+  "fix": "Replace the repeated dropper bottle shot with diverse beauty treatment visuals and replace static website screenshots with active navigation recordings.",
+  "attempts": 1,
+  "ladder": [
+   "base:70"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 1,
+  "by": {
+   "script": 0.0046
+  }
+ }
+}

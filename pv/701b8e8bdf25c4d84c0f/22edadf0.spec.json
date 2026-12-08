@@ -1,0 +1,91 @@
+{
+ "id": "701b8e8bdf25c4d84c0f_h2",
+ "company": "Клиника д-ра Френкина",
+ "lang": "ru",
+ "hook": "Не хватает зуба?",
+ "lines": [
+  "Не хватает зуба? Поможет имплантация.",
+  "От одного импланта до всей челюсти.",
+  "Клиника доктора Френкина в Реховоте.",
+  "Пишите в WhatsApp или звоните: Черниховски 67."
+ ],
+ "say": [
+  "Не хвата́ет зу́ба? Помо́жет импланта́ция.",
+  "От одного импла́нта до всей че́люсти.",
+  "Кли́ника до́ктора Фре́нкина в Рехово́те.",
+  "Пиши́те в вотса́п или звони́те: Чернихо́вски шестьдеся́т семь."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_6630297.mp4",
+   "ss": 2.0,
+   "dur": 1.15,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_6502003.mp4",
+   "ss": 3.0,
+   "dur": 1.45,
+   "own": false
+  },
+  {
+   "src": "clients/701b8e8bdf25c4d84c0f/cut/p_f04.jpg",
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_33258813.mp4",
+   "ss": 1.0,
+   "dur": 1.1,
+   "own": false
+  },
+  {
+   "src": "clients/701b8e8bdf25c4d84c0f/cut/f18.jpg",
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "clients/701b8e8bdf25c4d84c0f/cut/p_f05.jpg",
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "clients/701b8e8bdf25c4d84c0f/cut/p_f07.jpg",
+   "dur": 1.2,
+   "own": true
+  },
+  {
+   "src": "clients/701b8e8bdf25c4d84c0f/cut/p_f06.jpg",
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/701b8e8bdf25c4d84c0f/cut/p_f08.jpg",
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "clients/701b8e8bdf25c4d84c0f/cut/p_f19.jpg",
+   "dur": 1.4,
+   "own": true
+  }
+ ],
+ "end_text": [
+  "WhatsApp 054-935-3342",
+  "Черниховски 67, Реховот"
+ ],
+ "ad_end": true,
+ "end": "WhatsApp 054-935-3342 · Черниховски 67, Реховот",
+ "caption_style": {
+  "key": "2fa6c8",
+  "band": "0d3b55"
+ },
+ "palette": {
+  "key": "2fa6c8",
+  "band": "0d3b55",
+  "from": "hand"
+ },
+ "kind": "own",
+ "hook_sub": false,
+ "hook_dur": 1.3
+}

@@ -1,0 +1,149 @@
+{
+ "id": "c2a7e3787c424ffca8a3",
+ "pv": "viral",
+ "plan_usd": 0.0043,
+ "company": "Oumua",
+ "lang": "en",
+ "hook": "Your lungs are an untrained muscle",
+ "lines": [
+  "Shallow breathing causes fatigue and spikes daily stress levels.",
+  "Inhale against calibrated resistance using the Oumua smart trainer.",
+  "Our companion app tracks every single breath in realtime.",
+  "Tap the link in bio to start training."
+ ],
+ "say": [
+  "Shallow breathing causes fatigue and spikes daily stress levels.",
+  "Inhale against calibrated resistance using the Oh-moo-ah smart trainer.",
+  "Our companion app tracks every single breath in real time.",
+  "Tap the link in bio to start training."
+ ],
+ "shots": [
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDWFFtt8MXQP_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDWFFtt8MXQP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t16/f2/m266/AQOjSmoLQqzleZzw08MyqfXMnbeIrMo1X1inLRZLw0-7ope2MfeAf-vHRZ179UmZD7aggNO8wXjgOwgdnJbGWznfNUQBtarZQco.mp4?strext=1&_nc_cat=102&_nc_sid=8bf8fe&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=kvfAQ-SH8HwQ7kNvwEJv-u8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmNvbXByZXNzZWRfc291cmNlIiwieHB2X2Fzc2V0X2lkIjoxNDk0MDczMDI1Mzg5MzI2LCJhc3NldF9hZ2VfZGF5cyI6MjYzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=Br-9MzWCVaWDggDXuT-M8w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyN337xe7s5bmmAhP3-IovrMJIsZG9beyoORPGR4Htes1RKzBKlEaFr8ptrhEnhdQMdMpJZKlRak38vxp6tXJecpADhH7_H6M4-DU_bFXXriFhCKPNw1UsrpkYs&oh=00_AQWbij0WtVOr-RcTJUsHgU8PRSwFsRzhRWgz4fyhZqDAzA&oe=6B1A0736",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "Swimmer training in outdoor pool",
+   "cam": null
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDZdiHleNV3i_0_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Man holding device talking directly",
+   "cam": true
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDaQxngttM9b_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDaQxngttM9b",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOZvyWxiNs8wWQVFoMO_-rTRsnOySQq3E2bzgHjCEEsHgzXQYQn0a7hGvaTmqK2j0bVMTBdLvfm7NdEYjq6E1L2_QhCBpegTf6jAuM.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=A0tG95wi5gAQ7kNvwFI_x4a&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODQzMTIwNTk1MzM3MTY5LCJhc3NldF9hZ2VfZGF5cyI6MTU5LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7f16d1c1dfb07606&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81MDRCMjc3MjFBNkY3RTBBNDY2NzgzNkE3M0U2QUQ5Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzEyNDMxRjk4OTJBNkQ4RDc2MkE4RUQ2Q0I5OTYxOUFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACai_7P5ibT_AhUCKAJDMywXQCuZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=0wNS2GWA3vkUsR46ebjk6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyvWFZJ-9PEpcBJklIvNpjR6DsYTamT8L_xFZFDUARGkhdLhtRLT7BP7H_SLEK7Y-FiXeEnEJ6q7ILsxkZRM47TMCJokop_0Bzshb8L7i24qYqegOrSr3ynqtAE&oh=00_AQV5-oGx95fd3fkVQ6zlh7lt5Z-LlBFmwxF_yjOE6NnbZA&oe=6B1A00C0",
+    "start": 2.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Device closeup and user resting",
+   "cam": null
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDZsmILqNw15_0.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDZsmILqNw15",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPk-5af1WksxKR7LutWKSWwtwolW-nDD08xSj3syU6vvo2k6d4S4YdOUB56d476S8JwaxxNxlm9JHJHOIlpjVvbvnpFiGcw6G0ygOc.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=fnci1twQLAIQ7kNvwGZTUzo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODkwMDI4MzAwNzk0OTI0LCJhc3NldF9hZ2VfZGF5cyI6MTczLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a060067ec8acb866&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80QjRGNzY2OUQ5NzNBOEI0QzY5MTQzMDNFMTVCOEM5Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MyNDdBQzM3RjlGN0FBNEZDNzg3NjI2OEFDODIzM0JCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY8KvLu96UAxUCKAJDMywXQCOZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=0wNS2GWA3vkUsR46ebjk6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Ux8lXH4A7iNQcWd5_yQpXmZS3tavcBBBiwO7C4Q2Ur8SOcUpfyUbPH67suwq_9gEb7uhqwDrGEpG7IYMEw3efSX8JK1wJh__pQFAUYisiHgEUo7yaeuh-4eebi8&oh=00_AQUROmoCBLEvLkF2l8KB_vkq5sBglvn8a97JFvu7jr1epw&oe=6B1A19F3",
+    "start": 4.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Box packaging and companion app",
+   "cam": null
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDaQxngttM9b_1_still.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Person inhaling through respiratory trainer",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "hands holding compact sleek breathing device close up",
+  "smartphone screen showing live respiratory graph bar biofeedback",
+  "person exhaling through handheld breath trainer gadget"
+ ],
+ "llm_usd": 0.0468,
+ "niche": "breathing trainer",
+ "hookscore": 62.0,
+ "ideascore_first": 61,
+ "disc": "Not medical advice. For general fitness and wellness.",
+ "end_text": [
+  "Link in bio",
+  "Smart breath training"
+ ],
+ "ad_end": true,
+ "end": "Link in bio",
+ "palette": {
+  "key": "0076fd",
+  "band": "0076fd",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "0076fd",
+  "band": "0076fd"
+ },
+ "why": "Series #1 implementation addressing client's core vision: demonstrates inhaling and exhaling against resistance paired with live AI biofeedback, using the proven lung muscle hook structure from Oumua's 552k-view video.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "d3",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [
+   "phone",
+   "chat"
+  ],
+  "ending": "comment",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 77,
+  "parts": {
+   "hook": 12,
+   "relevance": 18,
+   "alive": 16,
+   "text": 8,
+   "match": 13,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [
+   "Captions in the opening seconds overlap with existing text and the hook graphic, making them illegible and chaotic.",
+   "Dynamic captions at 00:10-00:13 cut directly across the person's face and device.",
+   "Talking head at 00:07-00:08 and 00:12-00:14 moves lips while AI voiceover plays, looking like a fake dub"
+  ],
+  "fix": "Clean up the text layering by keeping the hook only in the first two seconds, adjusting caption placement away from faces, and ensuring captions do not overlap graphic titles.",
+  "attempts": 1,
+  "ladder": [
+   "base:77"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0043
+  }
+ }
+}

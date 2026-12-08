@@ -1,0 +1,94 @@
+{
+ "id": "e8e6150731fc07383a00_h2",
+ "company": "by_nadia.beauty",
+ "lang": "pl",
+ "engine": "fish",
+ "fish_voice": "ebd78f5f61154a2b9586d78e1ce03650",
+ "hook": "Fryzura ślubna: przed i po",
+ "lines": [
+  "Proste włosy… a teraz ślubne fale.",
+  "Makijaż i fryzura w jednych rękach.",
+  "Look dopasowany do Ciebie i Twojej sukni.",
+  "Napisz do mnie na Direct i zarezerwuj termin."
+ ],
+ "shots": [
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_before.mp4",
+   "ss": 0,
+   "dur": 1.15,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_after.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_masc.mp4",
+   "ss": 0,
+   "dur": 0.8,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_mres.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_veil.mp4",
+   "ss": 0,
+   "dur": 0.75,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_bride1.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_curly.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_lace.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_bride2.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/cut/h2_blonde.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true
+  }
+ ],
+ "end_text": [
+  "Napisz na Direct",
+  "@by_nadia.beauty · Warszawa"
+ ],
+ "ad_end": true,
+ "end": "Napisz na Direct · Zarezerwuj termin",
+ "caption_style": {
+  "key": "e0a080",
+  "band": "8a4b32"
+ },
+ "palette": {
+  "key": "e0a080",
+  "band": "8a4b32",
+  "from": "hand"
+ },
+ "kind": "own",
+ "hook_sub": false,
+ "hook_dur": 1.6
+}

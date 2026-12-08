@@ -1,0 +1,108 @@
+{
+ "id": "0e0bf041b5f3b62f6a69",
+ "pv": "viral",
+ "plan_usd": 0.0053,
+ "company": "Preen.co.il",
+ "lang": "he",
+ "hook": "סימנים שהטיפול עלול להרוס פנים",
+ "lines": [
+  "שלושה סימנים שהטיפול האסתטי עלול להרוס את הפנים.",
+  "הזרקה באזורים לא מתאימים פוגעת באנטומיה הטבעית של העור.",
+  "התאמה רפואית מדויקת שומרת על הבעה חיה וללא גושים.",
+  "היכנסו לאתר לבחירת פרוטוקול טיפול בטוח ומדויק עבורכם."
+ ],
+ "say": [
+  "שלושה סימנים שהטיפול האסתטי עלול להרוס את הפנים.",
+  "הזרקה באזורים לא מתאימים פוגעת באנטומיה הטבעית של העור.",
+  "התאמה רפואית מדויקת שומרת על הבעה חיה וללא גושים.",
+  "היכנסו לאתר פרין נקודה סי או נקודה איי אל לבחירת טיפול בטוח ומדויק."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_5356203.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "gloved hand holding medical syringe",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_32810119.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_30978239.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7477550.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "extreme close up of skin",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "aesthetic clinic treatment daylight macro skin",
+  "dermatologist hands sterile medical tools macro",
+  "close up clean face glowing natural skin daylight"
+ ],
+ "llm_usd": 0.0482,
+ "niche": "aesthetic medicine",
+ "hookscore": 68.8,
+ "ideascore_first": 54,
+ "disc": "מידע כללי בלבד, אינו מהווה ייעוץ רפואי.",
+ "end_text": [
+  "היכנסו לאתר עכשיו",
+  "תוצאה טבעית ובטוחה"
+ ],
+ "ad_end": true,
+ "end": "היכנסו לאתר עכשיו · Preen.co.il",
+ "why": "Серия #1, адаптированная под виральный формат разбора эстетических рисков (5.6M просмотров) с четким хуком о 3 признаках некачественного вмешательства. Цель — снять страх неестественного результата и перевести аудиторию на сайт за консультацией.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "logo",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 64,
+  "parts": {
+   "hook": 12,
+   "relevance": 10,
+   "alive": 12,
+   "text": 12,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Generic stock footage repeats multiple times (syringe shot appears three times)",
+   "Voice promises 3 signs but only discusses one general concept, causing a narrative disconnect",
+   "Visuals become repetitive and lack real clinical proof"
+  ],
+  "fix": "List all 3 clear warning signs matching the voiceover and replace repetitive syringe b-roll with diverse, high-quality aesthetic medicine demonstrations.",
+  "attempts": 1,
+  "ladder": [
+   "base:64"
+  ],
+  "fails": [
+   "relevance",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0044
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "da28918c2cea7e6c3f0b_own",
+ "pv": "own",
+ "plan_usd": 0.0064,
+ "company": "Oumua",
+ "lang": "en",
+ "hook": "Train your lungs for peak endurance",
+ "lines": [
+  "Unbox the ultimate breathing trainer for your daily workouts.",
+  "Breathe through adjustable resistance to increase your lung capacity.",
+  "Ten daily minutes build vital endurance and stamina fast.",
+  "Visit our link in bio to get your trainer."
+ ],
+ "say": [
+  "Unbox the ultimate breathing trainer for your daily workouts.",
+  "Breathe through adjustable resistance to increase your lung capacity.",
+  "Ten daily minutes build vital endurance and stamina fast.",
+  "Visit our link in bio to get your trainer."
+ ],
+ "shots": [
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/own_1.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "own": true,
+   "shows": "unboxing and holding breathing device",
+   "cam": null
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/igp_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "man using breathing training device",
+   "cam": null
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "shows": "hands holding blue breathing device",
+   "cam": null
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/igp_2.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "man presenting breathing device features",
+   "cam": true
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/igp_3.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "product kit layout and accessories",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "female runner breathing deeply athletic woman outdoor daylight",
+  "hands holding compact breathing resistance trainer device outdoors",
+  "running track athlete training endurance breathing technique sunlight"
+ ],
+ "llm_usd": 0.0429,
+ "niche": "breathing trainer",
+ "hookscore": 64.5,
+ "ideascore_first": 55,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Check bio link",
+  "Smart breath trainer"
+ ],
+ "ad_end": true,
+ "end": "Check bio link",
+ "palette": {
+  "key": "0076fd",
+  "band": "0076fd",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "0076fd",
+  "band": "0076fd"
+ },
+ "why": "Following Series 1 and donor #1 (1.95M views routine breakdown format), this script addresses the blindspot where runners neglect respiratory muscles, answering 'who is it for' with functional conditioning.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 75,
+  "parts": {
+   "hook": 11,
+   "relevance": 18,
+   "alive": 13,
+   "text": 10,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Multiple static text-overlay / UI graphic cuts slow down the pacing",
+   "Hook caption overlaps with animated subtitle text in the first 2 seconds",
+   "Word-by-word captions jump erratically across the center of the screen"
+  ],
+  "fix": "Remove the persistent blue overlay badge and chat graphic to let clean product usage footage shine, placing captions neatly at the lower third.",
+  "attempts": 1,
+  "ladder": [
+   "base:75"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "clean_windows": 0.0004,
+   "fit_filter": 0.002,
+   "script": 0.004
+  }
+ }
+}

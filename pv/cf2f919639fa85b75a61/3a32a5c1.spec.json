@@ -1,0 +1,164 @@
+{
+ "id": "cf2f919639fa85b75a61_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Oumua",
+ "lang": "en",
+ "hook": "Lungs Fatigue Faster Than Muscles",
+ "lines": [
+  "Athletic stamina drops when respiratory muscles get exhausted.",
+  "Oumua trains your lungs using dual airflow resistance.",
+  "Real-time smart metrics measure your capacity daily.",
+  "Get Oumua Pro for $69 on oumua.me."
+ ],
+ "say": [
+  "Athletic stamina drops when respiratory muscles get exhausted.",
+  "Oh-moo-ah trains your lungs using dual airflow resistance.",
+  "Real-time smart metrics measure your capacity daily.",
+  "Get Oh-moo-ah Pro for sixty nine dollars on oumua dot me."
+ ],
+ "shots": [
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7584751994506611998_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "ot7584751994506611998",
+    "media": "https://v45.tiktokcdn-eu.com/5bae54f3de7003b1c3e60f02a4ff4bf2/6b198cf9/video/tos/alisg/tos-alisg-ve-37c799-sg/oQAJAc6oyidC1CTQI0iBx9fAErk3AnDKiqChmI/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=717&ft=ERfCrmZWD0hQ12NvC.HOlIxR9iQ.xq_45SY&mime_type=video_mp4&rc=PDc3aWQ5PDdmM2k7Zjg6aEBpM3RobGs5cmo6ODMzaTczNEBjMS5jYV9iNmIxYzBhX141YSMtYWRuMmRzNC5hLS1kMTJzcw%3D%3D&vvpl=1&l=202612081716113547554F6643D038D9F2&btag=e0008d000&sp_exp=hash_v0",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "woman on treadmill and unboxing",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/gal_25.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "animated running person icon graphics",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7568479858368482591_1_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "woman using smart breathing trainer",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/gal_24.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "animated wind breath icon graphics",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7584751994506611998_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7584751994506611998",
+    "media": "https://v45.tiktokcdn-eu.com/5bae54f3de7003b1c3e60f02a4ff4bf2/6b198cf9/video/tos/alisg/tos-alisg-ve-37c799-sg/oQAJAc6oyidC1CTQI0iBx9fAErk3AnDKiqChmI/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=717&ft=ERfCrmZWD0hQ12NvC.HOlIxR9iQ.xq_45SY&mime_type=video_mp4&rc=PDc3aWQ5PDdmM2k7Zjg6aEBpM3RobGs5cmo6ODMzaTczNEBjMS5jYV9iNmIxYzBhX141YSMtYWRuMmRzNC5hLS1kMTJzcw%3D%3D&vvpl=1&l=202612081716113547554F6643D038D9F2&btag=e0008d000&sp_exp=hash_v0",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "mobile breathing analysis app interface",
+   "cam": null,
+   "screen_demo": true
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/gal_26.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "animated heart outline icon graphics",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7584751994506611998_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7584751994506611998",
+    "media": "https://v45.tiktokcdn-eu.com/5bae54f3de7003b1c3e60f02a4ff4bf2/6b198cf9/video/tos/alisg/tos-alisg-ve-37c799-sg/oQAJAc6oyidC1CTQI0iBx9fAErk3AnDKiqChmI/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=717&ft=ERfCrmZWD0hQ12NvC.HOlIxR9iQ.xq_45SY&mime_type=video_mp4&rc=PDc3aWQ5PDdmM2k7Zjg6aEBpM3RobGs5cmo6ODMzaTczNEBjMS5jYV9iNmIxYzBhX141YSMtYWRuMmRzNC5hLS1kMTJzcw%3D%3D&vvpl=1&l=202612081716113547554F6643D038D9F2&btag=e0008d000&sp_exp=hash_v0",
+    "start": 19.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "mobile analytics interface and user",
+   "cam": null,
+   "screen_demo": true
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "woman inhaling with breathing trainer",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "athlete running track shoes close up daylight",
+  "gym barbell weights lifting hands close up",
+  "smart fitness tracker screen displaying heart rate"
+ ],
+ "llm_usd": 0.0224,
+ "niche": "breathing trainer",
+ "hookscore": 66.5,
+ "ideascore": 80,
+ "end_text": [
+  "Visit oumua.me",
+  "Oumua Pro $69"
+ ],
+ "ad_end": true,
+ "end": "Visit oumua.me · www.oumua.me",
+ "why": "Follows the client's request for athletic training in action using the viral contrarian anatomy mechanic (tested with 1.95M+ views) to highlight respiratory muscle fatigue, driving visitors to the $69 site offer.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [
+   "phone",
+   "counter"
+  ],
+  "ending": "logo",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 67,
+  "parts": {
+   "hook": 12,
+   "relevance": 14,
+   "alive": 12,
+   "text": 11,
+   "match": 13,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Opening second starts on a static blurred abstract graphic instead of leading directly with the athletic workout footage",
+   "Repeated footage of the treadmill runner and app screen appears at the end rather than fresh demonstration shots"
+  ],
+  "fix": "Start immediately with the athlete on the treadmill using or needing the device, and replace the generic blue icon graphics with actual live-action usage and app demonstration.",
+  "attempts": 1,
+  "ladder": [
+   "base:67"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0039
+  }
+ }
+}

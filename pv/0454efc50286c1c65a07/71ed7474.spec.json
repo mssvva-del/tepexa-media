@@ -1,0 +1,180 @@
+{
+ "id": "0454efc50286c1c65a07",
+ "pv": "viral",
+ "plan_usd": 0.005,
+ "company": "CAPS LOCK",
+ "lang": "ru",
+ "hook": "Как выспаться при пересадке?",
+ "lines": [
+  "Устали от шумного зала ожидания в аэропорту?",
+  "Отдохните в капсуле CAPS LOCK прямо в терминале.",
+  "Внутри ортопедический матрас 160 сантиметров и звукоизоляция.",
+  "Бронируйте часы сна на сайте capslock.kz прямо сейчас."
+ ],
+ "say": [
+  "Устали от шумного зала ожидания в аэропорту?",
+  "Отдохните в капсуле Капс Лок прямо в терминале.",
+  "Внутри ортопедический матрас сто шестьдесят сантиметров и звукоизоляция.",
+  "Бронируйте часы сна на сайте капслок кз прямо сейчас."
+ ],
+ "shots": [
+  {
+   "src": "clients/0454efc50286c1c65a07/donor_ot7241604278043905286_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "ot7241604278043905286",
+    "media": "https://v45.tiktokcdn-eu.com/cce520eed60b7b6568dd1c7e0a7ac5c4/6b1a771c/video/tos/useast2a/tos-useast2a-ve-0068c002/o8RfrTnWoaqKEG2RQVLflFAwgGeMckb7tAznfD/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=1201&ft=tyFEr8buoTfR12NvHqUOlIxRBmPhZQ_45SY&mime_type=video_mp4&rc=aTtkOGloNDZoOjUzM2hkPEBpam05cTw6Zm9vazMzNzczM0BgMl9eXi8yNWMxLTUuMi82YSNmM2NxcjRfY3NgLS1kMTZzcw%3D%3D&vvpl=1&l=202612090955027D0B5A5BBE3696169E0E&btag=e0008d000",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "Man presenting sleep capsule pods",
+   "cam": true
+  },
+  {
+   "src": "clients/0454efc50286c1c65a07/donor_ot7709150156456791316_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7709150156456791316",
+    "media": "https://v45.tiktokcdn-eu.com/1910773c77f686cfa6ca79261c5bde72/6b1a7710/video/tos/alisg/tos-alisg-pve-0037c001/oAr4IwIGteeGdeCPZrM8RigE1WLT4GAeyxFg7A/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=300&ft=tyFEr8buoTfR12NvHqUOlIxRBmPhZQ_45SY&mime_type=video_mp4&rc=OGRnNGc5MzszaDs3NjY3OEBpMzU8aHk5cjk5ZTMzODczNEA1YS4zMWEyXzAxNGAtXjUzYSNkbzNjMmQ0YnJhLS1kMWBzcw%3D%3D&vvpl=1&l=202612090955027D0B5A5BBE3696169E0E&btag=e000bd000",
+    "start": 9.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Capsule hotel pods with lights",
+   "cam": null
+  },
+  {
+   "src": "clients/0454efc50286c1c65a07/donor_ot7236406530063502598_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7236406530063502598",
+    "media": "https://v45.tiktokcdn-eu.com/89cb2fbcc0fadae1fb4404cb8f05cbe1/6b1a7731/video/tos/useast2a/tos-useast2a-ve-0068c002/ocZBXPbERoNAvJebcrQgD9nks38eDBlOBQJDwb/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=1078&ft=tyFEr8buoTfR12NvHqUOlIxRBmPhZQ_45SY&mime_type=video_mp4&rc=ZWUzO2ZlOTM5Ozs7ODxpNkBpM2V0O2g6ZnNoazMzNzczM0BiYjJjMS4xNTIxXmJjXzZjYSNzLmMwcjRfLmpgLS1kMTZzcw%3D%3D&vvpl=1&l=202612090955027D0B5A5BBE3696169E0E&btag=e00095000",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "Man talking inside sleep capsule",
+   "cam": true
+  },
+  {
+   "src": "clients/0454efc50286c1c65a07/donor_ot7711447760356199732_1.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "ot7711447760356199732",
+    "media": "https://v45.tiktokcdn-eu.com/dbe9119eb310d99caa23ded55b93ff21/6b1a7706/video/tos/alisg/tos-alisg-pve-0037c001/o4DNkEwxE01Ah7Xk7iipAigCIAPB2whucIfoT4/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=431&ft=tyFEr8buoTfR12NvHqUOlIxRBmPhZQ_45SY&mime_type=video_mp4&rc=OmloZ2c6aWVlNTQ1N2czM0BpanJraG45cnI8ZjMzODczNEAtMTNeL140X2ExNjZjNS8zYSNkNG9vMmRzLi9hLS1kMWBzcw%3D%3D&vvpl=1&l=202612090955027D0B5A5BBE3696169E0E&btag=e000bd000",
+    "start": 12.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Blue lit capsule hotel interior",
+   "cam": null
+  },
+  {
+   "src": "clients/0454efc50286c1c65a07/donor_ot7241604278043905286_1.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "ot7241604278043905286",
+    "media": "https://v45.tiktokcdn-eu.com/cce520eed60b7b6568dd1c7e0a7ac5c4/6b1a771c/video/tos/useast2a/tos-useast2a-ve-0068c002/o8RfrTnWoaqKEG2RQVLflFAwgGeMckb7tAznfD/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=1201&ft=tyFEr8buoTfR12NvHqUOlIxRBmPhZQ_45SY&mime_type=video_mp4&rc=aTtkOGloNDZoOjUzM2hkPEBpam05cTw6Zm9vazMzNzczM0BgMl9eXi8yNWMxLTUuMi82YSNmM2NxcjRfY3NgLS1kMTZzcw%3D%3D&vvpl=1&l=202612090955027D0B5A5BBE3696169E0E&btag=e0008d000",
+    "start": 21.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Shower room and guest talking",
+   "cam": null
+  },
+  {
+   "src": "clients/0454efc50286c1c65a07/donor_ot7711447760356199732_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "ot7711447760356199732",
+    "media": "https://v45.tiktokcdn-eu.com/dbe9119eb310d99caa23ded55b93ff21/6b1a7706/video/tos/alisg/tos-alisg-pve-0037c001/o4DNkEwxE01Ah7Xk7iipAigCIAPB2whucIfoT4/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=431&ft=tyFEr8buoTfR12NvHqUOlIxRBmPhZQ_45SY&mime_type=video_mp4&rc=OmloZ2c6aWVlNTQ1N2czM0BpanJraG45cnI8ZjMzODczNEAtMTNeL140X2ExNjZjNS8zYSNkNG9vMmRzLi9hLS1kMWBzcw%3D%3D&vvpl=1&l=202612090955027D0B5A5BBE3696169E0E&btag=e000bd000",
+    "start": 2.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Futuristic bathroom and lounge lobby",
+   "cam": null
+  },
+  {
+   "src": "clients/0454efc50286c1c65a07/donor_ot7714329583704755476_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7714329583704755476",
+    "media": "https://v45.tiktokcdn-eu.com/39b4257806e7242745660406c3bf0bec/6b1a7703/video/tos/alisg/tos-alisg-pve-0037c001/ocfMWFlezR6tfYadQNd9Q8MfwmOTsIAw3GyGAO/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=248&ft=tyFEr8buoTfR12NvHqUOlIxRBmPhZQ_45SY&mime_type=video_mp4&rc=PGk1ZDk4Zjk0PDo2NzRoM0BpM2k4dXE5cmVmZjMzODczNEAtMzFeMjEyNjExYl40Yy5eYSNnbS5fMmRzbzRhLS1kMWBzcw%3D%3D&vvpl=1&l=202612090955027D0B5A5BBE3696169E0E&btag=e000b5000",
+    "start": 9.0,
+    "dur": 2.2
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "Receptionist working at front desk",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "modern airport terminal boarding gate daylight",
+  "futuristic sleeping capsule interior lighting detail",
+  "cozy clean hotel bed white linen close up"
+ ],
+ "llm_usd": 0.0267,
+ "niche": "capsule hotel",
+ "hookscore": 78.8,
+ "ideascore": 73,
+ "end_text": [
+  "Бронируйте на сайте",
+  "Сон прямо в терминале"
+ ],
+ "ad_end": true,
+ "end": "Бронируйте на сайте · capslock.kz",
+ "why": "Серия 1 из стратегии: обзор одноместной капсулы для транзитных пассажиров. Хук бьет в острую боль усталости во время ожидания рейса, опираясь на вирусный формат собственного хита на 3,6 млн просмотров с демонстрацией капсулы изнутри.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [
+   "counter"
+  ],
+  "ending": "comment",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 84,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 16,
+   "text": 12,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Replace shots where people are actively speaking to camera with silent b-roll of the capsules and amenities, or match the voiceover to the on-screen speaker.",
+  "attempts": 1,
+  "ladder": [
+   "base:84"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 1,
+  "by": {
+   "script": 0.005
+  }
+ }
+}

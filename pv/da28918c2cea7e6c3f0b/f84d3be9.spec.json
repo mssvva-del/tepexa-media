@@ -1,0 +1,104 @@
+{
+ "id": "da28918c2cea7e6c3f0b",
+ "pv": "viral",
+ "plan_usd": 0.0039,
+ "company": "Oumua",
+ "lang": "en",
+ "hook": "Your lungs fail before legs do",
+ "lines": [
+  "Most runners stop because their breathing gives out first.",
+  "Traditional cardio builds leg power but ignores your diaphragm.",
+  "Oumua adds dual resistance to each breath you take.",
+  "Tap the link in bio to start training."
+ ],
+ "say": [
+  "Most runners stop because their breathing gives out first.",
+  "Traditional cardio builds leg power but ignores your diaphragm.",
+  "O-moo-ah adds dual resistance to each breath you take.",
+  "Tap the link in bio to start training."
+ ],
+ "shots": [
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "shows": "person displaying blue breathing device",
+   "cam": null
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/own_1.mp4",
+   "ss": 1,
+   "dur": 3,
+   "own": true,
+   "shows": "hands unboxing black breathing device",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "runner tying shoes close up morning sunlight",
+  "athlete deep breath chest rising close up",
+  "compact handheld fitness device on wooden table"
+ ],
+ "llm_usd": 0.0415,
+ "niche": "fitness tech",
+ "hookscore": 62.0,
+ "ideascore_first": 65,
+ "end_text": [
+  "Link in bio",
+  "Dual resistance training"
+ ],
+ "ad_end": true,
+ "end": "Link in bio",
+ "palette": {
+  "key": "0076fd",
+  "band": "0076fd",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "0076fd",
+  "band": "0076fd"
+ },
+ "why": "Following Series 1 and the critique feedback, the video directly addresses the running plateau bottleneck where lungs give out before legs, guiding viewers directly to the profile link.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "scribble",
+  "transitions": "sharp",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 71,
+  "parts": {
+   "hook": 11,
+   "relevance": 18,
+   "alive": 12,
+   "text": 8,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Multiple overlapping and conflicting text captions clutter the screen simultaneously in the first two seconds",
+   "Repetitive shot of the man holding the blue device used multiple times (0:01-0:03, 0:06-0:07, 0:08-0:14)",
+   "The static chat graphic at 0:03-0:04 slows down the visual momentum"
+  ],
+  "fix": "Clean up the overlapping caption layers in the intro and replace repeated shots of holding the device with dynamic clips of runners or active breathwork workouts.",
+  "attempts": 1,
+  "ladder": [
+   "base:71"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 1,
+  "by": {
+   "script": 0.0039
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "da28918c2cea7e6c3f0b_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Oumua",
+ "lang": "en",
+ "hook": "Hit an oxygen wall too fast?",
+ "lines": [
+  "Most athletes hit an oxygen wall before muscles fatigue.",
+  "Oumua trains both inhalation and exhalation under resistance.",
+  "It helps runners and gym goers increase stamina.",
+  "Check our link in bio to learn more."
+ ],
+ "say": [
+  "Most athletes hit an oxygen wall before muscles fatigue.",
+  "Ohmua trains both inhalation and exhalation under resistance.",
+  "It helps runners and gym goers increase stamina.",
+  "Check our link in bio to learn more."
+ ],
+ "shots": [
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/own_1.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "own": true,
+   "shows": "unboxing black respiratory device",
+   "cam": null
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/igp_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "man using lung training device",
+   "cam": null
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "shows": "hands holding blue breathing device",
+   "cam": null
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/igp_6.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "woman inhaling from breathing trainer",
+   "cam": null
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/igp_2.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "man presenting lung trainer app",
+   "cam": true
+  },
+  {
+   "src": "clients/da28918c2cea7e6c3f0b/igp_3.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "product set and accessories display",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "athlete holding compact breathing resistance device close up",
+  "exhausted runner resting hands on knees outdoor track",
+  "smart phone fitness application showing breath training metrics"
+ ],
+ "llm_usd": 0.0421,
+ "niche": "breathing trainer",
+ "hookscore": 63.0,
+ "ideascore_first": 52,
+ "end_text": [
+  "Visit Link In Bio",
+  "Smart Breath Resistance"
+ ],
+ "ad_end": true,
+ "end": "Visit Link In Bio",
+ "palette": {
+  "key": "0076fd",
+  "band": "0076fd",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "0076fd",
+  "band": "0076fd"
+ },
+ "why": "Follows Series 1 and donor format #1 (1.95M views), presenting a targeted physical conditioning breakdown that answers who respiratory training is built for.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "pov",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 75,
+  "parts": {
+   "hook": 12,
+   "relevance": 18,
+   "alive": 11,
+   "text": 10,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Multiple static screenshots and graphic slides are used instead of dynamic video footage (03-06s fake chat screen, 06-07s static bundle layout, 07-09s static photo)",
+   "Cluttered text overlays in the first 2 seconds overlap background text",
+   "The hook text overlay clashes visually with existing video text in the opening frame"
+  ],
+  "fix": "Replace the static graphics, fake chat animation, and still marketing slides with real footage of athletes actively using the Oumua device during workouts.",
+  "attempts": 1,
+  "ladder": [
+   "base:75"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0039
+  }
+ }
+}

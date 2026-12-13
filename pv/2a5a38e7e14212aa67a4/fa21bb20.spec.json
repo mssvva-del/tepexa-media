@@ -1,0 +1,107 @@
+{
+ "id": "2a5a38e7e14212aa67a4_r",
+ "pv": "viral",
+ "plan_usd": 0.0,
+ "company": "Stability",
+ "lang": "ru",
+ "hook": "Хватит делать рутину вручную",
+ "lines": [
+  "Ручная обработка данных на экранах отнимает рабочие часы.",
+  "Платформа Stability быстро берет цифровые процессы на себя.",
+  "Инструмент запускается за 3 клика без сложного обучения.",
+  "Тестируйте Stability по ссылке на нашем официальном сайте."
+ ],
+ "say": [
+  "Ручная обработка данных на экранах отнимает рабочие часы.",
+  "Платформа Стабилити быстро берет цифровые процессы на себя.",
+  "Инструмент запускается за три клика без сложного обучения.",
+  "Тестируйте Стабилити по ссылке на нашем официальном сайте."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_5473802.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7989854.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_38860085.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7818617.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_29380115.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "clients/2a5a38e7e14212aa67a4/s0.png",
+   "dur": 3,
+   "fit": "pad"
+  }
+ ],
+ "stock_queries": [
+  "laptop keyboard hands typing fast code screen daylight",
+  "digital dashboard analytics screen close up clean",
+  "software interface clicking mouse screen high contrast"
+ ],
+ "llm_usd": 0.0404,
+ "niche": "saas ai tools",
+ "hookscore": 63.0,
+ "ideascore_first": 58,
+ "end_text": [
+  "Тестируйте Stability",
+  "Запуск в 3 клика"
+ ],
+ "ad_end": true,
+ "end": "Тестируйте Stability · stability.com",
+ "why": "Серия «Инструмент в деле» по формуле вирусного донора #3 (3,5 млн просмотров) на контрасте старой ручной рутины и быстрого решения в 3 клика для привлечения пользователей на сайт.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "scribble",
+  "transitions": "graphic",
+  "scenes": [
+   "card3d"
+  ],
+  "ending": "logo",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 5,
+   "alive": 12,
+   "text": 10,
+   "match": 8,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "В кадре показан скриншот продажи домена GoDaddy 'stability.com is for sale', а не реальная платформа компании",
+   "Использованы случайные стоковые кадры без демонстрации реального продукта или интерфейса"
+  ],
+  "fix": "Замените скриншот продажи домена GoDaddy и случайные стоковые кадры на реальную запись экрана интерфейса платформы Stability.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ }
+}

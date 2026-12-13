@@ -1,0 +1,121 @@
+{
+ "id": "2a5a38e7e14212aa67a4",
+ "pv": "viral",
+ "plan_usd": 0.0037,
+ "company": "stability.com",
+ "lang": "ru",
+ "hook": "Хватит вручную сводить отчеты часами",
+ "lines": [
+  "Ручной сбор данных и таблиц отнимает целые часы.",
+  "Сервис автоматически собирает аналитику в 1 наглядный отчет.",
+  "Все ключевые показатели бизнеса обновляются без вашего участия.",
+  "Переходите на сайт и тестируйте сервис прямо сейчас."
+ ],
+ "say": [
+  "Ручной сбор данных и таблиц отнимает целые часы.",
+  "Сервис автоматически собирает аналитику в один наглядный отчет.",
+  "Все ключевые показатели бизнеса обновляются без вашего участия.",
+  "Переходите на сайт и тестируйте сервис прямо сейчас."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38901962.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_10822.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "fingers typing on laptop keyboard",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_41263.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "command line interface on monitor",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_34771079.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "hands working on laptop computer",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_34459460.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "programming code scrolling on screen",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_5473802.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "modern laptop dashboard analytics screen close up",
+  "fingers typing code dashboard bright screen daylight",
+  "computer display data visualization graphs high contrast"
+ ],
+ "llm_usd": 0.0401,
+ "niche": "saas",
+ "hookscore": 63.0,
+ "ideascore_first": 47,
+ "end_text": [
+  "Тестируйте на сайте",
+  "Автоматические отчеты"
+ ],
+ "offer": "Тестовый период preview",
+ "ad_end": true,
+ "end": "Тестируйте на сайте · stability.com",
+ "why": "Серия «Инструмент в деле». Использована конфликтная формула донора #3 (3,5 млн просмотров) с отказом от рутины ради демонстрации конкретного решения задачи в интерфейсе.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [
+   "card3d"
+  ],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 56,
+  "parts": {
+   "hook": 12,
+   "relevance": 7,
+   "alive": 11,
+   "text": 10,
+   "match": 8,
+   "cta": 7
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Replace generic stock footage of coding and keyboards with screencasts showing the actual analytics dashboard and report generation interface of stability.com.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:56"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "alive",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0037
+  }
+ }
+}

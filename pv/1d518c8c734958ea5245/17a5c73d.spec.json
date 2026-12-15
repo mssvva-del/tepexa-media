@@ -1,0 +1,131 @@
+{
+ "id": "1d518c8c734958ea5245_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Assaia",
+ "lang": "en",
+ "hook": "Tired of predictable dinner spots?",
+ "lines": [
+  "Most New York dinner spots feel completely predictable lately.",
+  "Assaia brings authentic Georgian fine dining to Brooklyn tables.",
+  "Savor piping hot khinkali and freshly baked melted khachapuri.",
+  "Book your table on Assaia.us for dinner tonight."
+ ],
+ "say": [
+  "Most New York dinner spots feel completely predictable lately.",
+  "Ass-eye-a brings authentic Georgian fine dining to Brooklyn tables.",
+  "Savor piping hot khinkali and freshly baked melted khachapuri.",
+  "Book your table on Ass-eye-a dot U S for dinner tonight."
+ ],
+ "shots": [
+  {
+   "src": "clients/1d518c8c734958ea5245/own_1.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "own": true,
+   "shows": "Georgian flags outside restaurant lounge",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "elegant restaurant dining hall interior",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/gal_4.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "hot steaming Georgian khinkali dumplings",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/gal_3.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "fresh baked Adjarian khachapuri dish",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_3.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "served food dishes and venue",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "shows": "restaurant exterior and banquet interior",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Assaia restaurant website banner page",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "steaming hot soup dumplings plate close up",
+  "cheese bread cutting macro shot dining table",
+  "pouring white wine into glass restaurant ambiance"
+ ],
+ "llm_usd": 0.0496,
+ "niche": "georgian restaurant",
+ "hookscore": 65.4,
+ "ideascore": 72,
+ "end_text": [
+  "Book your table",
+  "Authentic Georgian flavo"
+ ],
+ "ad_end": true,
+ "end": "Book your table · Assaia.us",
+ "why": "Серия №1 из стратегии (Знакомство с Assaia) с опорой на вирусный формат гастрономического фуд-тура (5.6 млн просмотров). Хук бьет по скуке от однотипных ресторанов в NYC и переводит зрителя в бронь стола на сайте.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 63,
+  "parts": {
+   "hook": 12,
+   "relevance": 14,
+   "alive": 12,
+   "text": 10,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "TTS voice severely mispronounces brand name Assaia as letters A-S-S-A-I-A",
+   "Voiceover and visuals are misaligned (speaks of khinkali over restaurant hall shot, shows khinkali when speaking about khachapuri)",
+   "Static website screenshots used repeatedly at 0:06-0:07 and at the end",
+   "Hook text overlaps with animated captions in the first 2 seconds"
+  ],
+  "fix": "Pronounce 'Assaia' properly in the voiceover, sync the khinkali and khachapuri footage exactly to their spoken names, and replace website screenshots with real video of the restaurant and dishes.",
+  "attempts": 1,
+  "ladder": [
+   "base:63"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 1,
+  "by": {
+   "script": 0.0045
+  }
+ }
+}

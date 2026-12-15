@@ -1,0 +1,140 @@
+{
+ "id": "a456e57646b251d84baf",
+ "pv": "viral",
+ "plan_usd": 0.0049,
+ "company": "Dentovox",
+ "lang": "en",
+ "hook": "Who answers line two right now?",
+ "lines": [
+  "Every missed dental call costs your clinic hundreds in production.",
+  "Dentovox answers every single incoming call in under 1 second.",
+  "Our AI speaks English and Spanish, booking directly into Dentrix.",
+  "Call us now to claim your 10% discount today."
+ ],
+ "say": [
+  "Every missed dental call costs your clinic hundreds in production.",
+  "Dentovox answers every single incoming call in under one second.",
+  "Our AI speaks English and Spanish, booking directly into Dentrix.",
+  "Call us now to claim your ten percent discount today."
+ ],
+ "shots": [
+  {
+   "src": "clients/a456e57646b251d84baf/donor_tt7223889244941569323_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "tt7223889244941569323",
+    "media": "https://v16m.tiktokcdn-us.com/2ca70055a24c0af46ccb8c12ac81d5f0/6b21c5e9/video/tos/useast5/tos-useast5-ve-0068c002-tx/oYtBAp5ABQAhD0w7PRzZpyURIICRhaInDfuCxc/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1124&ft=gKfIn8s6ogVP12NvJA.JlIxR5PBO63_45SY&mime_type=video_mp4&rc=NjY0MzozNjRkNTo7NGg7Z0BpM3M6cWk6ZnY5azMzZzczNEAtMDMuMzJhXzYxM2MuLjAwYSNrNS1xcjRvZS1gLS1kMS9zcw%3D%3D&vvpl=1&l=202612151657300742E8979921661A2453&btag=e000b8000",
+    "start": 7.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 0,
+   "shows": "dental receptionist talking at desk",
+   "cam": null
+  },
+  {
+   "src": "clients/a456e57646b251d84baf/donor_tt7190737908888948014_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "tt7190737908888948014",
+    "media": "https://v16m.tiktokcdn-us.com/409e01ab3d570ee03680983ded618b41/6b21c5e0/video/tos/useast5/tos-useast5-ve-0068c004-tx/13e9918eac8e4b8eb1ac4ca6ae0541e3/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=447&ft=gKfIn8s6ogVP12NvJA.JlIxR5PBO63_45SY&mime_type=video_mp4&rc=ZzxmOzpkOGZoNTg2ODVoOkBpanc4OzQ6ZjhkaTMzZzczNEBeY2ExYl8zNS4xYWMwYTJgYSNyYmdicjRnMDJgLS1kMS9zcw%3D%3D&vvpl=1&l=202612151657300742E8979921661A2453&btag=e000b0000",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 0,
+   "shows": "dental assistant writing with pen",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7448471.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35332817.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_5356843.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6763348.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_5356209.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "modern dental office reception desk daylight",
+  "dentist schedule calendar interface screen close up",
+  "dental clinic treatment room sunlight interior"
+ ],
+ "llm_usd": 0.0219,
+ "niche": "dental ai receptionist",
+ "hookscore": 75.8,
+ "ideascore": 76,
+ "end_text": [
+  "Call us today",
+  "10% off your plan"
+ ],
+ "offer": "10% discount",
+ "ad_end": true,
+ "end": "Call us today · dentovox.com",
+ "why": "Built on Series #1 and the front-desk operational tension format (donor #0, 3.6M views). It targets dental practice owners by highlighting missed incoming revenue and immediately answers with bilingual AI scheduling and the 10% launch discount.\nSome shots come from a viral video in your niche (3.6M views) to boost reach; your product and call to action open and close the video.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "pov",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "offer",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 65,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 12,
+   "text": 10,
+   "match": 11,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Generic stock dental chairs repeat multiple times (05-08s and 12-16s)",
+   "Trello/project management demo screen at 09s does not demonstrate Dentrix booking or voice AI",
+   "Repetitive empty dental chair shots"
+  ],
+  "fix": "Remove clips showing competitor clinic branding, avoid repeating the empty chair stock video, and adjust caption placement so it does not cover the hook sticker.",
+  "attempts": 2,
+  "ladder": [
+   "base:65",
+   "refill:63"
+  ],
+  "fails": [
+   "relevance",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0007,
+   "script": 0.0041
+  }
+ }
+}

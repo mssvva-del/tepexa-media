@@ -1,0 +1,123 @@
+{
+ "id": "1d518c8c734958ea5245",
+ "pv": "viral",
+ "plan_usd": 0.0044,
+ "company": "Assaia",
+ "lang": "en",
+ "hook": "Craving Authentic Georgian Food in Brooklyn?",
+ "lines": [
+  "Experience genuine Georgian fine dining right here in Brooklyn.",
+  "Assaia serves handcrafted hot khachapuri and traditional dishes.",
+  "Celebrate special evenings in our vibrant festive banquet lounge.",
+  "Reserve your evening table online at Assaia dot us."
+ ],
+ "say": [
+  "Experience genuine Georgian fine dining right here in Brooklyn.",
+  "Ass-eye-a serves handcrafted hot khachapuri and traditional dishes.",
+  "Celebrate special evenings in our vibrant festive banquet lounge.",
+  "Reserve your evening table online at Ass-eye-a dot us."
+ ],
+ "shots": [
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_2.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 0,
+   "shows": "Opulent chandelier in restaurant lounge",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_3.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "Freshly baked Adjarian khachapuri bread",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_1.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "Collage of Georgian dining dishes",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 2,
+   "shows": "Microphone in festive banquet lounge",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 3,
+   "shows": "Website homepage for Assaia restaurant",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "georgian khachapuri cheese boat oven daylight",
+  "steaming meat dumplings served restaurant table",
+  "elegant outdoor restaurant patio garden evening table"
+ ],
+ "llm_usd": 0.0233,
+ "niche": "georgian restaurant",
+ "hookscore": 61.9,
+ "ideascore": 70,
+ "end_text": [
+  "Reserve your table",
+  "Georgian fine dining"
+ ],
+ "ad_end": true,
+ "end": "Reserve your table · Assaia.us",
+ "why": "Серия #1 по стратегии (Знакомство с Assaia) на основе вирусного формата гастрономического обзора (донор #3, 5,6 млн просмотров). Ролик нацелен на привлечение жителей Нью-Йорка и фуди на ужины в ресторан и летний сад.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "graphic",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 64,
+  "parts": {
+   "hook": 11,
+   "relevance": 14,
+   "alive": 10,
+   "text": 11,
+   "match": 10,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Generic messenger animation at 0:02-0:04 slows down pacing and hides authentic restaurant visuals",
+   "Repeated shots of the microphone and chandelier reduce dynamic interest",
+   "Voiceover mispronounces the brand name awkwardly as letters ('S-I-A')",
+   "Animated chat interface at 0:02 feels unnatural and cheapens fine dining vibe"
+  ],
+  "fix": "Replace the fake text chat graphics and duplicated microphone shots with real appetizing clips of Georgian dishes, guest gatherings, and atmosphere, ensuring the voiceover pronounces Assaia naturally.",
+  "attempts": 1,
+  "ladder": [
+   "base:64"
+  ],
+  "fails": [
+   "hook",
+   "alive"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0044
+  }
+ }
+}

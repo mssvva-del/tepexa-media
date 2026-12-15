@@ -1,0 +1,189 @@
+{
+ "id": "b8cd1e137b146241e31a_s4",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "El orden real de tu rutina",
+ "lines": [
+  "Aplicar tus texturas en el orden incorrecto arruina todo.",
+  "Escribe RUTINA en comentarios y te enviamos la guia paso a paso."
+ ],
+ "say": [
+  "Aplicar tus texturas en el orden incorrecto arruina todo.",
+  "Escribe RUTINA en comentarios y te enviamos la guía paso a paso."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_tt7709035388039367943_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "tt7709035388039367943",
+    "media": "https://v16m.tiktokcdn-us.com/2cc7a39d4dd0136195111a0487d0c334/6b21ef77/video/tos/alisg/tos-alisg-pve-0037c001/o8RGr7AkLx7fRFwhhk1G7OfAIPwu39Fg4AeLGf/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=607&ft=aEKfuqT0mmjPD127DIrS3wUH68SPEeF~O5&mime_type=video_mp4&rc=MzdlODMzODM7aTk3OWk6NkBpM2lrOnM5cml5ZTMzODczNEAyYzFhNTRfXzQxLi8uNC5jYSNiNGUxMmRjcXFhLS1kMWBzcw%3D%3D&vvpl=1&l=20261215195442758E27E9D2E3C90115A3&btag=e000b8000",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "shows": "applying pink serum to face",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igDLxbKR2toRd_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "igDLxbKR2toRd",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQO8SWvtIC8eWUeO4Km-cC4vusmyDStgt0vh4YAunbwJEGriozYKgOi247U1IyHJxcKYwgRVMypOXmzqb0yoV76WuX8ZnaGx0_eCXyY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=Bs0ZyzLWkZEQ7kNvwE8cdb_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTYzNzk0MDczMzMyMTAwLCJhc3NldF9hZ2VfZGF5cyI6NTI3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX21jIl19&ccb=17-1&vs=e6b599b407560888&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NzQ2M0ZBRjhENUZEQzI1RjU3NTMxQkNBQzNBOTM4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zNjkzOTg2ODkwOTAyOTY4Xzg3OTcxNTM4ODYzNjkxOTA2OTUubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoimvZeRsYACFQIoAkMzLBdAL8zMzMzMzRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=U9WNFYKpZP4FYuAdxkfEUA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3ziJckdewg61l8eY47oTl8p-OCM00U8dcLg2xNPK5G6ZnKHUv03JkvPcoSMMyAdPS5U8IVcowYZ2aWVdXeGG89nhnJQNfj7pCSwpJgIuiuKjGSFQ18VkOxA0Ds&oh=00_AQVM8QGv16dJxo71WX9etQ4VrKT1wgiblypcSpRU29o_GQ&oe=6B23652B",
+    "start": 2.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "shows": "woman scooping pink face cream",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igDLxbKR2toRd_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDLxbKR2toRd",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQO8SWvtIC8eWUeO4Km-cC4vusmyDStgt0vh4YAunbwJEGriozYKgOi247U1IyHJxcKYwgRVMypOXmzqb0yoV76WuX8ZnaGx0_eCXyY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=Bs0ZyzLWkZEQ7kNvwE8cdb_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTYzNzk0MDczMzMyMTAwLCJhc3NldF9hZ2VfZGF5cyI6NTI3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX21jIl19&ccb=17-1&vs=e6b599b407560888&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NzQ2M0ZBRjhENUZEQzI1RjU3NTMxQkNBQzNBOTM4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zNjkzOTg2ODkwOTAyOTY4Xzg3OTcxNTM4ODYzNjkxOTA2OTUubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoimvZeRsYACFQIoAkMzLBdAL8zMzMzMzRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=U9WNFYKpZP4FYuAdxkfEUA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3ziJckdewg61l8eY47oTl8p-OCM00U8dcLg2xNPK5G6ZnKHUv03JkvPcoSMMyAdPS5U8IVcowYZ2aWVdXeGG89nhnJQNfj7pCSwpJgIuiuKjGSFQ18VkOxA0Ds&oh=00_AQVM8QGv16dJxo71WX9etQ4VrKT1wgiblypcSpRU29o_GQ&oe=6B23652B",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "woman holding skincare beauty device",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_tt7709035388039367943_1.mp4",
+   "ss": 0,
+   "dur": 2.6,
+   "donor": {
+    "id": "tt7709035388039367943",
+    "media": "https://v16m.tiktokcdn-us.com/2cc7a39d4dd0136195111a0487d0c334/6b21ef77/video/tos/alisg/tos-alisg-pve-0037c001/o8RGr7AkLx7fRFwhhk1G7OfAIPwu39Fg4AeLGf/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=607&ft=aEKfuqT0mmjPD127DIrS3wUH68SPEeF~O5&mime_type=video_mp4&rc=MzdlODMzODM7aTk3OWk6NkBpM2lrOnM5cml5ZTMzODczNEAyYzFhNTRfXzQxLi8uNC5jYSNiNGUxMmRjcXFhLS1kMWBzcw%3D%3D&vvpl=1&l=20261215195442758E27E9D2E3C90115A3&btag=e000b8000",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "woman applying pink sheet mask",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7716639362733116711_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "ot7716639362733116711",
+    "media": "https://v45.tiktokcdn-eu.com/9eec5094b2f1b4fa60844b57bf5dcd50/6b22ecf3/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oUEQXFRdKFXqDAaBBfEBwzwfQmEkDEbEar7rI1/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=602&ft=7Xz8TB95IxRfAhEv-RbzVgmaQ6KXtBawm7QEebNYH-LD1Inz&mime_type=video_mp4&rc=ZDdpZmlnNTU6NDkzNjplZkBpanRna3k5cjpqZjQzZjM2NUBgMDEwYWBgXmExYi8wYmFeYSNuLzJfMmRjMl9hLS1kLTNzcw%3D%3D&vvpl=1&l=2026121519561625CAD2A665B7E16B935F&btag=e000bd000",
+    "start": 6.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "Close up of false eyelashes application",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718865814119615783_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718865814119615783",
+    "media": "https://v45.tiktokcdn-eu.com/69470d1bc9cd957e01e50477c2cf80f1/6b22ecf1/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oAHdgCeIDMFescwM6ggdSIyPQJEWfAG9rv6GLD/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=658&ft=7Xz8TB95IxRfAhEv-RbzVgmaQ6KXtBawm7QEebNYH-LD1Inz&mime_type=video_mp4&rc=aDY0ZDNmZGlkNTloNDw1aUBpM2h5amo5cjhoZjQzZjM2NUAxMS42YjBfX2AxYjUtXy41YSNnYF8tMmRza2NhLS1kLTNzcw%3D%3D&vvpl=1&l=2026121519561625CAD2A665B7E16B935F&btag=e000bd000",
+    "start": 4.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "Marking eyebrow with cosmetic pencil",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718343446209039649_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7718343446209039649",
+    "media": "https://v45.tiktokcdn-eu.com/d2c9bf496376575a565d412b0c13ce5b/6b22ecf3/video/tos/useast2a/tos-useast2a-ve-4864-euttp/okTIJlILDDEHBmedaIFsQCEEBElCQICfwBBrtR/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=719&ft=7Xz8TB95IxRfAhEv-RbzVgmaQ6KXtBawm7QEebNYH-LD1Inz&mime_type=video_mp4&rc=ODVlODVlNTdnO2g1NThoOUBpMzs2c2w5cjNrZjQzZjM2NUAxLzQ2NDFiXi4xLmJjYDAvYSMxcGBoMmRrLmJhLS1kLTNzcw%3D%3D&vvpl=1&l=2026121519561625CAD2A665B7E16B935F&btag=e000bd000",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "Blending foundation with makeup brush",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "woman applying facial serum morning light",
+  "aesthetic skincare textures cream drops",
+  "clean beauty routine dropper serum face"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "¿Dudas sobre el orden correcto para cuidar tu piel cada mañana? Te ayudamos a estructurar tus pasos diarios sin complicaciones. Escribe RUTINA en comentarios y recibe nuestra guía. #rutinadiaria #cuidadofacial #skincaretips #maquillaje #bellezanatural\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Ответ на частый вопрос",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия 'Ответ на частый вопрос'. Донор №0 набрал 35 млн просмотров на теме правильного порядка утренней рутины. Видео дает четкий ответ на запрос клиента из брифа и ведет к лид-магниту.\nЧасть кадров — из вирусного ролика вашей ниши (17.9 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.",
+ "hookscore": 60.5,
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "scribble",
+  "transitions": "sharp",
+  "scenes": [
+   "chat",
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "anton-mont"
+ },
+ "palette": {
+  "key": "aa7961",
+  "band": "955739",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "aa7961",
+  "band": "955739"
+ },
+ "qa": {
+  "score": 65,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 15,
+   "text": 8,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Mirrored foreign text overlay is visible on the video at 00:05",
+   "Messenger mock-up at 00:03 breaks the skincare aesthetic and slows down pacing"
+  ],
+  "fix": "Replace the static chat graphic with dynamic skincare application footage and remove the clip with mirrored foreign text overlay.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:65",
+   "nodonor:61"
+  ],
+  "fails": [
+   "relevance",
+   "text",
+   "rule_break",
+   "foreign_footage",
+   "hook"
+  ]
+ },
+ "date": "2026-12-17 10:11 UTC"
+}

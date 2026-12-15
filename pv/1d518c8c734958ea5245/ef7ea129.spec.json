@@ -1,0 +1,127 @@
+{
+ "id": "1d518c8c734958ea5245_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Assaia",
+ "lang": "en",
+ "hook": "Brooklyn's best kept dining secret",
+ "lines": [
+  "Craving an unforgettable night out in South Brooklyn?",
+  "Discover authentic Georgian fine dining at restaurant Assaia.",
+  "Indulge in freshly baked khachapuri and lavish feasts.",
+  "Reserve your evening table directly on our website."
+ ],
+ "say": [
+  "Craving an unforgettable night out in South Brooklyn?",
+  "Discover authentic Georgian fine dining at restaurant Uh-sigh-uh.",
+  "Indulge in freshly baked khachapuri and lavish feasts.",
+  "Reserve your evening table directly on our website."
+ ],
+ "shots": [
+  {
+   "src": "clients/1d518c8c734958ea5245/own_1.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "own": true,
+   "shows": "Georgian flag and restaurant party interior",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_3.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Close-up of freshly baked khachapuri",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "shows": "Restaurant exterior and banquet hall setup",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_1.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Feast spread with gourmet dishes",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/gal_0.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "Decorated banquet table with hanging lights",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Website homepage header for Assaia restaurant",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "freshly baked cheese pie high angle daylight",
+  "steaming meat dumplings on plate table close up",
+  "restaurant garden patio evening lights cozy"
+ ],
+ "llm_usd": 0.0245,
+ "niche": "georgian restaurant",
+ "hookscore": 62.6,
+ "ideascore": 75,
+ "end_text": [
+  "Reserve your table",
+  "Georgian Fine Dining"
+ ],
+ "ad_end": true,
+ "end": "Reserve your table · Assaia.us",
+ "why": "Серия 1 (Знакомство с Assaia) с адаптацией формулы гастрономического шоукейса из донора (5,6 млн просмотров). Ролик демонстрирует эстетичную подачу грузинских блюд и закрытый сад ресторана для привлечения гостей на вечерний ужин.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "pov",
+  "captions": "card",
+  "transitions": "sharp",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 66,
+  "parts": {
+   "hook": 11,
+   "relevance": 14,
+   "alive": 11,
+   "text": 10,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Hook frame has cluttered split-screen collage with overlaid text covering food dishes",
+   "Static photo of website and logo card at 0:05-0:06 and 0:08-0:09 interrupt the video flow with slide-like graphics",
+   "0:02-0:05 uses a generic fake messaging graphic instead of showcasing delicious food or restaurant vibe."
+  ],
+  "fix": "Replace the fake text animation, website screenshot, and logo graphic with vibrant high-definition video clips of Georgian dishes, the dining hall, and guests enjoying their night.",
+  "attempts": 1,
+  "ladder": [
+   "base:66"
+  ],
+  "fails": [
+   "hook",
+   "alive"
+  ]
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 1,
+  "by": {
+   "script": 0.0046
+  }
+ }
+}

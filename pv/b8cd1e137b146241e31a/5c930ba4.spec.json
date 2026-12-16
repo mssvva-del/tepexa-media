@@ -1,0 +1,109 @@
+{
+ "id": "b8cd1e137b146241e31a_s11",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¡Deja de usar la brocha equivocada!",
+ "lines": [
+  "Un corte demasiado recto crea parches oscuros al instante.",
+  "Escribe RUTINA en comentarios y te enviamos la solucion."
+ ],
+ "say": [
+  "Un corte demasiado recto crea parches oscuros al instante.",
+  "Escribe RUTINA en comentarios y te enviamos la solucion."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igDQmTVelCI3q_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "igDQmTVelCI3q",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOv5JmWjYwlKyz5tCcDxfzOChTOE4aFWRrd0bF3oThM01P_si1sABEGEAJ8ty230x6CqnySYNp2Daj_mp6WpRS9xjGnoFJ5wdC_OM0.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=ylxXlBnZ1n8Q7kNvwFfDD-k&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg4OTQ5MzkwNTI1NzQ2OCwiYXNzZXRfYWdlX2RheXMiOjQwNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=192b07973e0d72ee&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wRjRERjNCODA0NjE4OUZFMzM1NzkwMDY4QUUxQTNCM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NzIyMTg3MzkxMDY4NTdfNTQ0NzU0MDIwMDA1MzEwODMwNC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm-M-50IKf2wYVAigCQzMsF0Amu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=xOgJ7cztpeC_UV1FXyyW-w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3Kp2f2MdrR9jV4Sm8bQ2crF1L6eKWAZnx-D9RNCA3hlT7mhAvoYlH-6hlLP89qiz83Ud-4uBDhLu4sCqPpAmWHn6sFncsmczA1qEL8VuX8jOu0uJ9DKGeN2sZI&oh=00_AQV9rRfZQ3UB62kZ0Cnj0yigMOfAhKlVBk4uZsLbC1A4xA&oe=6B2433BA",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "Woman applying makeup with brush",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_21147.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_8479190.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "Hand holding makeup brush over cosmetics",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_189018.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "Hand opening lipstick tube close up",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "makeup brush blending eyeshadow macro",
+  "applying eye shadow woman close up",
+  "soft eye makeup brush detail"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "El corte de las cerdas define la limpieza de tu mirada sin horas difuminando. Escribe RUTINA en comentarios para recibir nuestra guia. #brochasdemaquillaje #ojosahumados #sombrasdeojos #maquillajehacks\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Шпаргалка по кистям",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия шпаргалок по кистям. Донор 0 с 6 млн просмотров задает тренд разбора правильных форм инструмента.\nЧасть кадров — из вирусного ролика вашей ниши (49.7 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.",
+ "hookscore": 63.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 49,
+  "parts": {
+   "hook": 11,
+   "relevance": 5,
+   "alive": 10,
+   "text": 10,
+   "match": 6,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "Breaks rules: visible foreign brand 'MARIO' on the brush at 00:01",
+   "Footage mismatch: video talks about brush cut causing patches, but shows lipstick, hair styling, and random b-roll completely unrelated to the voiceover",
+   "Uses repetitive generic messenger template screen instead of engaging content"
+  ],
+  "fix": "Replace random b-roll (lipstick, hair salon, chat screens) with real macro video demonstrating how the wrong brush creates patches and how Encanto's brush blends eyeshadow seamlessly.",
+  "attempts": 3,
+  "ladder": [
+   "base:49",
+   "nostock:49",
+   "nodonor:42"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "text"
+  ]
+ },
+ "date": "2026-12-19 10:19 UTC"
+}

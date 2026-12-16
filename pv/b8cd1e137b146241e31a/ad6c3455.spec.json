@@ -1,0 +1,111 @@
+{
+ "id": "b8cd1e137b146241e31a_s15",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Por qué tu contorno mancha",
+ "lines": [
+  "Arrastrar una brocha plana crea líneas duras difíciles de difuminar.",
+  "Escribe RUTINA en comentarios para aprender a corregirlo."
+ ],
+ "say": [
+  "Arrastrar una brocha plana crea líneas duras difíciles de difuminar.",
+  "Escribe RUTINA en comentarios para aprender a corregirlo."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_tt7619390455364472086_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "tt7619390455364472086",
+    "media": "https://v16m.tiktokcdn-us.com/8bc5238ef968ea28ffd783f3a264385c/6b22c5a3/video/tos/useast2a/tos-useast2a-ve-68c810-euttp/okFFmIpeQgRdEuvEFYAKFIED9gIkvaCB5afk1v/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1724&ft=BIcq8V~3wUxl7K2gUtIvk84jWLpiEn88njKJFLShgG0P3-I&mime_type=video_mp4&rc=NTM2NTlpN2g8ZmY7ZGRlNEBpandyeXE5cmVyOTMzbzczNUBeMDUzNjBhXi0xLmI1L19iYSNwMWhvMmRrMXJhLS1kMTFzcw%3D%3D&vvpl=1&l=20261216110825E96C8BB66AD2E72F9EF5&btag=e070b8000",
+    "start": 1.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 0,
+   "shows": "woman applying concealer along jawline",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_8.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "compact powder palette silk",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8479190.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "hand holding makeup brush near palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_7.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "eyeshadow palette close up",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "contour makeup brush blending cheekbone close up",
+  "cream contour applied with dense brush",
+  "woman blending face contouring softly"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "-20% con Tarjeta Club",
+ "caption": "El contorno no debe verse como una raya marcada en la mejilla. Escribe RUTINA en comentarios y te ayudamos a elegir la forma ideal. #contornofacial #brochasprofesionales #makeuphacks #pieldeseda #maquillajefacil\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Разбор ошибок нанесения",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Разбор ошибок нанесения». Формула разбора пятен и четких линий на лице на базе вирусного тренда контуринга с 14 млн просмотров (донор 10). Цель — охват и привлечение комментариев.\nЧасть кадров — из вирусного ролика вашей ниши (14.0 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.",
+ "hookscore": 66.7,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 58,
+  "parts": {
+   "hook": 10,
+   "relevance": 10,
+   "alive": 8,
+   "text": 11,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Hook starts with a static product palette photo instead of an engaging motion clip"
+  ],
+  "fix": "Start immediately with the active application mistake clip and replace static palette photos with dynamic video clips of brush blending.",
+  "attempts": 3,
+  "ladder": [
+   "base:58",
+   "nostock:38",
+   "nodonor:40"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "foreign_footage",
+   "text",
+   "match",
+   "rule_break"
+  ]
+ },
+ "date": "2026-12-21 10:37 UTC"
+}

@@ -1,0 +1,145 @@
+{
+ "id": "92ae336e9ba4fdbce6d2_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "El Moderno",
+ "lang": "es",
+ "hook": "3 detalles para renovar tu mesa",
+ "lines": [
+  "La decoración genérica le quita personalidad a tu hogar.",
+  "Reunimos jarrones de diseño y cerámica con carácter único.",
+  "Cada pieza aporta calma y equilibrio a tus espacios.",
+  "Descubre toda la colección en nuestra tienda online."
+ ],
+ "say": [
+  "La decoración genérica le quita personalidad a tu hogar.",
+  "Reunimos jarrones de diseño y cerámica con carácter único.",
+  "Cada pieza aporta calma y equilibrio a tus espacios.",
+  "Descubre toda la colección en nuestra tienda online."
+ ],
+ "shots": [
+  {
+   "src": "clients/92ae336e9ba4fdbce6d2/donor_oiDeHcUbbCUHB_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDeHcUbbCUHB",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m367/AQO9JgOxsjXiPa_VSnWhSc-0_gtF21JeMLtF3l_pHshDToF7fMm2fAmkW85Gb3WtT78kBopfGS6yl3d0xkNOTVEL19i5GX3QHR0eGuw.mp4?_nc_cat=103&_nc_sid=9ca052&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=o1QqlMdUxmEQ7kNvwEqEj3q&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNjQ4MDExNjEzNzE0OTgzLCJhc3NldF9hZ2VfZGF5cyI6NzEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNSwiYml0cmF0ZSI6MjIwNjUyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyIsInFlX2dyb3VwcyI6WyJvaWxfcyJdfQ%3D%3D&ccb=17-1&_nc_gid=fdbxIBE2k5p4kmG9ak_97Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U26AOwttkX65q3OfH9nmIHa0HEkYiq104qvF8aIbzAWsAjHUDxy86KMrqdOcG3YIdL3XwDeu_SOqgiiO-9AvBqkXw6z74GFvHf1Cm14vwUsoNzwrfUUxdoImoZM&oh=00_AQXAWSQdyRt-eNl98JrWsFBSk-ofvDXLB7F1CtWg6xsbbQ&oe=6B284BCC",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "hand arranging flowers in vase",
+   "cam": null
+  },
+  {
+   "src": "clients/92ae336e9ba4fdbce6d2/donor_oiDeZSCC3MLo9_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDeZSCC3MLo9",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m367/AQN4r71VYs9nD1ffjYgpgCE8viVSZGdfBHjD9QBbXazrk55uFYlos1DSgMEkkHw2xYbHhOgeFdPsZh3VNWOuJr_o7g7zYSo0DJxx8HA.mp4?_nc_cat=108&_nc_sid=9ca052&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=w0MC0sVLRYQQ7kNvwHzVpKS&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LW0zX3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNzg1ODY1NDMyNjU1MTM1LCJhc3NldF9hZ2VfZGF5cyI6NjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMiwiYml0cmF0ZSI6MjcwMzI5NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyIsInFlX2dyb3VwcyI6WyJvaWxfcyJdfQ%3D%3D&ccb=17-1&_nc_gid=fdbxIBE2k5p4kmG9ak_97Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-xrJizViTf_vSGTuRpQJ_YCJ1el3NxUIxx1J1Hz2ppXuP84TOGE1HQiW9iwsqGDu8-AUvKRGD5G7_dWJhguL2BfNT82XyeT05me4PrOROTAi3uLYL__ipPf2cw&oh=00_AQUKO9PKgGWEnZ0Ow2sJVjicKUiMH9_1pH3r2hffEbK1Pg&oe=6B283F89",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "store interior with quirky vases",
+   "cam": null
+  },
+  {
+   "src": "clients/92ae336e9ba4fdbce6d2/donor_oiDeHcUbbCUHB_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDeHcUbbCUHB",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m367/AQO9JgOxsjXiPa_VSnWhSc-0_gtF21JeMLtF3l_pHshDToF7fMm2fAmkW85Gb3WtT78kBopfGS6yl3d0xkNOTVEL19i5GX3QHR0eGuw.mp4?_nc_cat=103&_nc_sid=9ca052&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=o1QqlMdUxmEQ7kNvwEqEj3q&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNjQ4MDExNjEzNzE0OTgzLCJhc3NldF9hZ2VfZGF5cyI6NzEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNSwiYml0cmF0ZSI6MjIwNjUyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyIsInFlX2dyb3VwcyI6WyJvaWxfcyJdfQ%3D%3D&ccb=17-1&_nc_gid=fdbxIBE2k5p4kmG9ak_97Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U26AOwttkX65q3OfH9nmIHa0HEkYiq104qvF8aIbzAWsAjHUDxy86KMrqdOcG3YIdL3XwDeu_SOqgiiO-9AvBqkXw6z74GFvHf1Cm14vwUsoNzwrfUUxdoImoZM&oh=00_AQXAWSQdyRt-eNl98JrWsFBSk-ofvDXLB7F1CtWg6xsbbQ&oe=6B284BCC",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "shelves displaying decorative vases",
+   "cam": null
+  },
+  {
+   "src": "clients/92ae336e9ba4fdbce6d2/donor_oiDeHcUbbCUHB_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDeHcUbbCUHB",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m367/AQO9JgOxsjXiPa_VSnWhSc-0_gtF21JeMLtF3l_pHshDToF7fMm2fAmkW85Gb3WtT78kBopfGS6yl3d0xkNOTVEL19i5GX3QHR0eGuw.mp4?_nc_cat=103&_nc_sid=9ca052&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=o1QqlMdUxmEQ7kNvwEqEj3q&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNjQ4MDExNjEzNzE0OTgzLCJhc3NldF9hZ2VfZGF5cyI6NzEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozNSwiYml0cmF0ZSI6MjIwNjUyMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyIsInFlX2dyb3VwcyI6WyJvaWxfcyJdfQ%3D%3D&ccb=17-1&_nc_gid=fdbxIBE2k5p4kmG9ak_97Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U26AOwttkX65q3OfH9nmIHa0HEkYiq104qvF8aIbzAWsAjHUDxy86KMrqdOcG3YIdL3XwDeu_SOqgiiO-9AvBqkXw6z74GFvHf1Cm14vwUsoNzwrfUUxdoImoZM&oh=00_AQXAWSQdyRt-eNl98JrWsFBSk-ofvDXLB7F1CtWg6xsbbQ&oe=6B284BCC",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "hand placing ceramic cup on plate",
+   "cam": null
+  },
+  {
+   "src": "clients/92ae336e9ba4fdbce6d2/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "illustrated print with palm trees",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "modern ceramic vase wooden table morning light",
+  "minimalist aesthetic interior decor coffee table daylight",
+  "curated ceramic mugs coasters shelf bright studio"
+ ],
+ "llm_usd": 0.0292,
+ "niche": "home decor",
+ "hookscore": 72.5,
+ "ideascore": 73,
+ "end_text": [
+  "Visita nuestra web",
+  "Diseño con carácter"
+ ],
+ "ad_end": true,
+ "end": "Visita nuestra web · elmoderno.es",
+ "why": "Basado en el vídeo viral de la propia tienda sobre vestir la mesa (6.066 visualizaciones) y la demanda del cliente de destacar objetos de diseño y decoración. Busca inspirar al espectador mostrando piezas singulares para generar visitas a elmoderno.es.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "d3",
+  "captions": "scribble",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "film"
+ },
+ "qa": {
+  "score": 78,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 14,
+   "text": 11,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Static flat artwork/illustration shown at 0:04 and 0:10 clashes with tableware theme and contains burned-in UI numbers like 2/3 and 3/3",
+   "Repeated footage: the palm tree poster illustration appears at 0:04 and is reused at 0:10-0:13"
+  ],
+  "fix": "Replace the static palm tree illustration and footage with leftover burned-in text/UI with clean, dynamic clips showing the curated ceramic tableware and vases.",
+  "attempts": 1,
+  "ladder": [
+   "base:78"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0054
+  }
+ }
+}

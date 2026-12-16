@@ -1,0 +1,113 @@
+{
+ "id": "b8cd1e137b146241e31a_s15",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Cuatro brochas esenciales para casa",
+ "lines": [
+  "Descubre las brochas precisas para tu rutina diaria.",
+  "Aplica polvos y base sin dejar molestas rayas.",
+  "Ahorra tiempo y consigue siempre un acabado impecable.",
+  "Escribe RUTINA en comentarios y pide la Tarjeta Club con veinte por ciento de descuento."
+ ],
+ "say": [
+  "Descubre las brochas precisas para tu rutina diaria.",
+  "Aplica polvos y base sin dejar molestas rayas.",
+  "Ahorra tiempo y consigue siempre un acabado impecable.",
+  "Escribe RUTINA en comentarios y pide la Tarjeta Club con veinte por ciento de descuento."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7311588.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "Hand reaching for makeup brushes on vanity",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8581282.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "Hand holding makeup brushes at desk",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8479189.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "dipping makeup brush in loose powder",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_263172.mp4",
+   "ss": 1,
+   "dur": 2.4
+  },
+  {
+   "src": "stock/pixabay_73847.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "set of luxury makeup brushes on vanity",
+  "woman applying foundation smooth finish brush",
+  "holding elegant makeup brushes bundle"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "El kit que simplifica tu aplicacion diaria ya esta disponible en nuestra tienda online. Escribe RUTINA en comentarios y accede al 20% de descuento con la Tarjeta Club. #setdebrochas #ofertabelleza #automaquillaje #maquillajeimpecable\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Шпаргалка по кистям",
+ "kind": "offer",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Прямой продающий ролик оффера на наборы кистей с активацией клубной скидки 20% по слову RUTINA.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.",
+ "hookscore": 54.6,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 46,
+  "parts": {
+   "hook": 8,
+   "relevance": 6,
+   "alive": 10,
+   "text": 8,
+   "match": 6,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Template violation: uses the forbidden repetitive chat-bubble graphic template.",
+   "Unrelated and random stock footage: typing on a laptop in the hook (0:00) and sand pouring through fingers (0:04-0:05).",
+   "Fails viral guidelines: does not show real brush action, macro blending, or educational value, feeling like generic catalogue stock."
+  ],
+  "fix": "Replace all laptop and sand stock clips with dynamic macro footage demonstrating the actual makeup brushes applying foundation and powder on real skin.",
+  "attempts": 2,
+  "ladder": [
+   "base:46",
+   "nostock:42"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "text",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "date": "2026-12-20 10:11 UTC"
+}

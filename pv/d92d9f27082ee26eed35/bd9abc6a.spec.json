@@ -1,0 +1,120 @@
+{
+ "id": "d92d9f27082ee26eed35",
+ "pv": "viral",
+ "plan_usd": 0.0055,
+ "company": "Korean Kiosk",
+ "lang": "ru",
+ "hook": "90% выбирают корейский уход неправильно",
+ "lines": [
+  "Случайные банки из трендов часто только забивают поры.",
+  "В Korean Kiosk собирают понятную трехступенчатую систему ухода.",
+  "Более 100 проверенных брендов и только оригинальные формулы.",
+  "Заказывайте на koreankiosk.ru с доставкой от 5000 рублей."
+ ],
+ "say": [
+  "Случайные банки из трендов часто только забивают поры.",
+  "В Кориан Киоск собирают понятную трехступенчатую систему ухода.",
+  "Более ста проверенных брендов и только оригинальные формулы.",
+  "Заказывайте на кориан киоск точка ру с доставкой от пяти тысяч рублей."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7477550.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/d92d9f27082ee26eed35/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "line": 1,
+   "shows": "woman talking about skincare diagnostics",
+   "cam": true
+  },
+  {
+   "src": "stock/pexels_7815524.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7011327.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7316102.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_40572.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "korean skincare serum dropping pipette macro",
+  "cleansing foam bubbles lathering hands close up",
+  "moisturizer cream texture swipe skin daylight"
+ ],
+ "llm_usd": 0.0496,
+ "niche": "korean cosmetics",
+ "hookscore": 68.8,
+ "ideascore": 83,
+ "ideascore_first": 57,
+ "end_text": [
+  "Выбирайте на сайте",
+  "100+ корейских брендов"
+ ],
+ "ad_end": true,
+ "end": "Выбирайте на сайте · koreankiosk.ru",
+ "why": "Серия «Знакомство с Korean Kiosk». Хук построен на механике вирусного тренда K-beauty рутины (донор 3, 17M просмотров) с разбором ошибки хаотичного выбора банок для привлечения заказов на сайте.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 9,
+   "alive": 12,
+   "text": 11,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Voiceover talks over a girl on camera who is visibly speaking herself at 08-10s (fake testimonial / dubbed speech rule violation)",
+   "Repetitive, boring stock video of hands lathering soap used multiple times across the edit",
+   "Too many generic stock cuts instead of showcasing real store shelves and authentic products"
+  ],
+  "fix": "Replace the stock laptop illustration and the muted talking-head video with real footage of Korean Kiosk store shelves, real skincare packages, and consultants helping clients.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0046
+  }
+ }
+}

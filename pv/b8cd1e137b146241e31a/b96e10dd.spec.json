@@ -1,0 +1,111 @@
+{
+ "id": "b8cd1e137b146241e31a_s17",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Solo necesitas 3 brochas diarias",
+ "lines": [
+  "Para tu rutina diaria no necesitas estuches gigantescos.",
+  "Elige una brocha suave profesional para el rostro.",
+  "Combínala con paletas ideales para un difuminado perfecto.",
+  "Escribe RUTINA en comentarios y llévate veinte por ciento con Tarjeta Club."
+ ],
+ "say": [
+  "Para tu rutina diaria no necesitas estuches gigantescos.",
+  "Elige una brocha suave profesional para el rostro.",
+  "Combínala con paletas ideales para un difuminado perfecto.",
+  "Escribe RUTINA en comentarios y llévate veinte por ciento con Tarjeta Club."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_10.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "CTR makeup brush set",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_11.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "single CTR makeup brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_8.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "compact powder palette silk",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_7.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "eyeshadow palette close up",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_5.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "applying brow gel wand",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "woman picking makeup brushes from holder bathroom vanity",
+  "applying blush gently with angled soft brush",
+  "aesthetic makeup brushes set lying on clean beige table"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "-20% con Tarjeta Club",
+ "caption": "Simplifica tu rutina matutina con las 3 herramientas esenciales para tu día a día. Escribe RUTINA en comentarios y aprovecha un 20% con tu Tarjeta Club. #rutinadiaria #brochasbasicas #automaquillaje #encantoshop #cuidadopersonal\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Ответ на частый вопрос: подбор домашнего ухода",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Прямой ответ на запрос клиента из брифа (vision2: «Как подобрать домашний уход»). Демонстрация простоты утреннего макияжа и экспертная помощь без перегруза.\nЧасть кадров — из вирусного ролика вашей ниши (18.6 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.",
+ "hookscore": 68.2,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 8,
+   "relevance": 9,
+   "alive": 5,
+   "text": 12,
+   "match": 9,
+   "cta": 6
+  },
+  "rule_break": true,
+  "problems": [
+   "Breaks explicit rule: video is composed of static catalogue photos/slideshow rather than viral live demonstration or product in action"
+  ],
+  "fix": "Replace the static product catalogue photos with real video clips demonstrating makeup application with the specific 3 brushes in action.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:44"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "rule_break",
+   "match",
+   "foreign_footage"
+  ]
+ },
+ "date": "2026-12-22 10:11 UTC"
+}

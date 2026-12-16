@@ -1,0 +1,90 @@
+{
+ "id": "57a64e3205bd8eefcfeb_x",
+ "plan_usd": 0.0108,
+ "company": "Lenari Massage",
+ "lang": "en",
+ "hook": "Shoulders feel like stone?",
+ "lines": [
+  "Most of us have faced this at least once.",
+  "At Lenari Massage we do deep tissue massage with care.",
+  "Calm, clean and unhurried, the way it should be.",
+  "Message Lenari Massage today"
+ ],
+ "say": [
+  "Most of us have faced this at least once.",
+  "At Lenari Massage we do deep tissue massage with care.",
+  "Calm, clean and unhurried, the way it should be.",
+  "Message Lenari Massage today"
+ ],
+ "shots": [
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/beauty/12.mp4",
+   "ss": 0.2,
+   "dur": 1.6,
+   "shows": "spa candles and folded towels"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/beauty/07.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "manicured hands with pink nails"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/beauty/00.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "jars of cosmetic products"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/beauty/11.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "filing natural fingernail close up"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/beauty/13.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "crystals and candle on tray"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/beauty/09.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "nail file buffing a fingernail"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/beauty/08.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "fingers holding twisting lipstick"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/beauty/16.mp4",
+   "ss": 0.2,
+   "dur": 3,
+   "shows": "floating candles with flower petals"
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "beauty",
+ "express": {
+  "category": "beauty",
+  "template": "pain"
+ },
+ "music": "/home/runner/work/tepexa-preview/tepexa-preview/express/music/m872.mp3",
+ "end_text": [
+  "Message us today",
+  "Deep tissue care in Jack"
+ ],
+ "ad_end": true,
+ "end": "Message us today",
+ "cost": {
+  "usd": 0.011,
+  "calls": 1,
+  "by": {
+   "express_script": 0.0108
+  }
+ }
+}

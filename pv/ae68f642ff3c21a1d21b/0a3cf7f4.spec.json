@@ -1,0 +1,90 @@
+{
+ "id": "ae68f642ff3c21a1d21b_x",
+ "plan_usd": 0.0109,
+ "company": "Лестницы ФЕБ",
+ "lang": "ru",
+ "hook": "Смотрите на узлы и соединения",
+ "lines": [
+  "Ровные линии, чистые соединения.",
+  "Так выглядят деревянные лестницы от Лестниц ФЕБ.",
+  "Работаем в Москве и Московской области.",
+  "Напишите в Лестницы ФЕБ сегодня"
+ ],
+ "say": [
+  "Ровные линии, чистые соединения.",
+  "Так выглядят деревянные лестницы от Лестниц Фэб.",
+  "Работаем в Москве и Московской области.",
+  "Напишите в Лестницы Фэб сегодня"
+ ],
+ "shots": [
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/home/00.mp4",
+   "ss": 0.2,
+   "dur": 1.6,
+   "shows": "modern black kitchen cabinets interior"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/home/01.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "luxurious classic kitchen island interior"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/home/09.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "paint roller inside paint tray"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/home/16.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "modern renovated bathroom vanity area"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/home/07.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "man drilling into indoor wall"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/home/03.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "carving wood with chisel closeup"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/home/02.mp4",
+   "ss": 0.2,
+   "dur": 2.2,
+   "shows": "man setting table in kitchen"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/home/20.mp4",
+   "ss": 0.2,
+   "dur": 3,
+   "shows": "miter saw on woodshop workbench"
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "home",
+ "express": {
+  "category": "home",
+  "template": "detail"
+ },
+ "music": "/home/runner/work/tepexa-preview/tepexa-preview/express/music/m1077.mp3",
+ "end_text": [
+  "Напишите нам сегодня",
+  "Лестницы на заказ"
+ ],
+ "ad_end": true,
+ "end": "Напишите нам сегодня",
+ "cost": {
+  "usd": 0.011,
+  "calls": 1,
+  "by": {
+   "express_script": 0.0109
+  }
+ }
+}

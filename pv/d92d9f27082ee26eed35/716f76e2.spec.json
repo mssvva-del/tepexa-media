@@ -1,0 +1,124 @@
+{
+ "id": "d92d9f27082ee26eed35",
+ "pv": "viral",
+ "plan_usd": 0.0056,
+ "company": "Korean Kiosk",
+ "lang": "ru",
+ "hook": "Хватит скупать весь корейский уход",
+ "lines": [
+  "Девять из десяти девушек покупают абсолютно лишние баночки.",
+  "Мы подберем идеальный уход точно под потребности кожи.",
+  "Вашему лицу нужно лишь качественное базовое увлажнение.",
+  "Соберите базовый понятный уход на сайте koreankiosk.ru."
+ ],
+ "say": [
+  "Девять из десяти девушек покупают абсолютно лишние баночки.",
+  "Мы подберем идеальный уход точно под потребности кожи.",
+  "Вашему лицу нужно лишь качественное базовое увлажнение.",
+  "Соберите базовый понятный уход на сайте кореан киоск точка ру."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7311588.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "clients/d92d9f27082ee26eed35/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "line": 0,
+   "shows": "Girl talking about skin diagnostics",
+   "cam": true
+  },
+  {
+   "src": "clients/d92d9f27082ee26eed35/donor_igC7aB7sbPtIF_2.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "igC7aB7sbPtIF",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOpi-WRzuM79KJHpabQQyvo-RT1_NDXE05FQnwJAuBIhLetB5-fhdF2_ILmXfIN--DXmK_EvqpRRc6S1mXolMkrgLsyR2MBS6brNiQ.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=uKCXvIkl93sQ7kNvwEwOi__&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODMwNzgxNTYyMzE4OTYwLCJhc3NldF9hZ2VfZGF5cyI6OTM0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4b528c339fa686c3&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC8yNzQwODRENERDQTA2RjYwNTkwQTU3NTBGNDFEOEJBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NDc0NjMzNTQyMjAzNjBfNjE1MDE2MzM0MzM2NTA1ODEwNC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm4MHD_uzl-QIVAigCQzMsF0AgAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=OjA8BUTShhOHD5wOZw8_9Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4YTscwAVT1YnNs2-4vIbFzJCEeDOH8-9uZNCYV4N6HZglwk5yLj2yNn0uOS8wccRcLTdvL3emHBcHGGJDaPBS-lqBrRvMiWS4I3xeiV_mQByYx2bZyaczdzX4c&oh=00_AQV8LxZa5GN8BW-llMHQakekLwuKxwS05Xh1M_qI7R7vqQ&oe=6B24623C",
+    "start": 6.5,
+    "dur": 1.5
+   },
+   "free": "top",
+   "line": 1,
+   "shows": "Woman displaying glowing hydrated face",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7614398.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7754395.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "korean skincare bottles aesthetic daylight",
+  "woman applying facial cream close up texture",
+  "skincare bottles arranged on clean shelf"
+ ],
+ "llm_usd": 0.0727,
+ "niche": "korean skincare",
+ "hookscore": 63.0,
+ "ideascore": 91,
+ "ideascore_first": 66,
+ "end_text": [
+  "Соберите базовый уход",
+  "koreankiosk.ru"
+ ],
+ "ad_end": true,
+ "end": "Соберите базовый уход · koreankiosk.ru",
+ "why": "Серия «Диагностика и ошибки». Взят формат разбора перегруженной рутины из вирусного донора #1 (28M просмотров): вместо хаотичных покупок предлагаем понятную 3-этапную базу с переходом на сайт.\nЧасть кадров — из вирусного ролика вашей ниши (44.4 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 13,
+   "relevance": 7,
+   "alive": 11,
+   "text": 10,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Использовано чужое видео (вирусный ролик другого магазина/блогера) с говорящим человеком на 0:06-0:07, поверх которого наложен диктор"
+  ],
+  "fix": "Уберите чужое говорящее лицо на 6-й секунде и замените повторяющиеся стоки с баночками на живые кадры полок и консультантов реальных магазинов Korean Kiosk.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "rule_break",
+   "foreign_footage",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.0011,
+   "script": 0.0045
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "id": "ae68f642ff3c21a1d21b_x",
+ "plan_usd": 0.0178,
+ "company": "INNAILS",
+ "lang": "ru",
+ "hook": "Как делают гель-лак без сколов",
+ "lines": [
+  "Сначала всегда аккуратная подготовка ногтя и кутикулы.",
+  "Потом цвет, слой за слоем, без спешки.",
+  "Финиш делается вручную, вблизи, до мелочей.",
+  "Напишите INNAILS в WhatsApp."
+ ],
+ "say": [
+  "Сначала всегда аккуратная подготовка ногтя и кутикулы.",
+  "Потом цвет, слой за слоем, без спешки.",
+  "Финиш делается вручную, вблизи, до мелочей.",
+  "Напишите Иннейлс в Вотсапп."
+ ],
+ "shots": [
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c91.mp4",
+   "ss": 0.2,
+   "shows": "cuticle care with a pusher, pink gloves",
+   "dur": 1.8
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c04.mp4",
+   "ss": 0.2,
+   "shows": "gloved nail tech painting a nail, salon table",
+   "dur": 2.4
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/igp_3.jpg",
+   "dur": 2.0,
+   "own": true,
+   "label": "hands"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c25.mp4",
+   "ss": 0.2,
+   "shows": "gloved nail tech with a polish brush by the lamp",
+   "dur": 2.4
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/igp_5.jpg",
+   "dur": 2.0,
+   "own": true,
+   "label": "hands"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c07.mp4",
+   "ss": 0.2,
+   "shows": "gloved nail tech painting a nail, close",
+   "dur": 3
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "nails",
+ "express": {
+  "category": "nails",
+  "template": "howbuilt"
+ },
+ "music": "/home/runner/work/tepexa-preview/tepexa-preview/express/music/m1147.mp3",
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Маникюр в Хайфе"
+ ],
+ "ad_end": true,
+ "end": "Напишите в WhatsApp · +972 53-283-7586",
+ "cost": {
+  "usd": 0.018,
+  "calls": 3,
+  "by": {
+   "express_script": 0.0172,
+   "clean_windows": 0.0004,
+   "own_labels": 0.0003
+  }
+ }
+}

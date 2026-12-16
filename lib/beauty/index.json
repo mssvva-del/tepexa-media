@@ -201,5 +201,19 @@
   "q": "spa room candles",
   "shows": "cozy spa meditation room interior",
   "src": "pixabay_200090.mp4"
+ },
+ {
+  "f": "29.mp4",
+  "kind": "result",
+  "q": "manicured hands (picked by eye)",
+  "shows": "pastel multicolor manicure on two hands",
+  "src": "pexels_6767643.mp4"
+ },
+ {
+  "f": "30.mp4",
+  "kind": "result",
+  "q": "manicured hands (picked by eye)",
+  "shows": "manicured hands with flowers on table",
+  "src": "pexels_7689593.mp4"
  }
 ]

@@ -1,0 +1,127 @@
+{
+ "id": "b8cd1e137b146241e31a_s16",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Cerdas cortadas versus pelo natural",
+ "lines": [
+  "El corte mecánico pincha tu piel y absorbe producto.",
+  "Escribe RUTINA en comentarios y descubre la diferencia."
+ ],
+ "say": [
+  "El corte mecánico pincha tu piel y absorbe producto.",
+  "Escribe RUTINA en comentarios y descubre la diferencia."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igDQmTVelCI3q_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "igDQmTVelCI3q",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOv5JmWjYwlKyz5tCcDxfzOChTOE4aFWRrd0bF3oThM01P_si1sABEGEAJ8ty230x6CqnySYNp2Daj_mp6WpRS9xjGnoFJ5wdC_OM0.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=ylxXlBnZ1n8Q7kNvwEMLw-L&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg4OTQ5MzkwNTI1NzQ2OCwiYXNzZXRfYWdlX2RheXMiOjQwNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=192b07973e0d72ee&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wRjRERjNCODA0NjE4OUZFMzM1NzkwMDY4QUUxQTNCM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83NzIyMTg3MzkxMDY4NTdfNTQ0NzU0MDIwMDA1MzEwODMwNC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm-M-50IKf2wYVAigCQzMsF0Amu2RaHKwIGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ES0smiGL-66X1nilXlzEgQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-IVzICEeMDfN5G-8OI8hBtFO9KY8as2VVkU-LbtKn4SsNYzHqp5yJu5Cl3y5xq_cBHWDzXBb_9EROPaV2IS934wK7WFLGusCmCPDDXqv_DTKW-LZqPeUXZ5Ywc&oh=00_AQX9Vz-gKTLdnEtlddb2z5lGFffl_uJ08HQJ514OmaAtag&oe=6B2433BA",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 0,
+   "shows": "woman applying eyeshadow with brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_11.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "single CTR makeup brush",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_5124256.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "Close up of eyeshadow palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717978874012765462_0.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7717978874012765462",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e/tt7717978874012765462.mp4",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "line": 1,
+   "shows": "hand holding eyeshadow palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_10.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "CTR makeup brush set",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "macro closeup soft makeup brush bristles fingers feeling softness",
+  "makeup brush bristles detail soft texture slow motion",
+  "professional makeup brushes collection macro table"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "-20% con Tarjeta Club",
+ "caption": "Una brocha ensamblada a mano cuida la textura de tu piel sin raspar. Escribe RUTINA en comentarios para conocer nuestras herramientas. #brochasencanto #cuidadodelapiel #pincelesmaquillaje #calidadprofesional #bellezaconsciente\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Анатомия инструмента",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Анатомия инструмента». Формула сравнения текстуры ворса из стратегии бренда с опорой на популярный ролик CTR о 20 кистях (17 тыс. просмотров). Цель — экспертный вирусный охват.\nЧасть кадров — из вирусного ролика вашей ниши (49.7 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.",
+ "hookscore": 56.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 60,
+  "parts": {
+   "hook": 11,
+   "relevance": 10,
+   "alive": 10,
+   "text": 12,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Video discusses cut bristles vs natural hair, but mostly shows an eyeshadow palette rather than demonstrating brush bristles in action",
+   "Static photo of brush on plain background feels like catalog slideshow"
+  ],
+  "fix": "Replace the generic eyeshadow palette clips with macro video showing the cut bristles versus natural hair bristles in action on the skin.",
+  "attempts": 3,
+  "ladder": [
+   "base:60",
+   "nostock:56",
+   "nodonor:44"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "foreign_footage",
+   "match",
+   "text",
+   "rule_break"
+  ]
+ },
+ "date": "2026-12-21 17:53 UTC"
+}

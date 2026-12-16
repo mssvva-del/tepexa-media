@@ -1,0 +1,104 @@
+{
+ "id": "ae68f642ff3c21a1d21b_x",
+ "plan_usd": 0.0209,
+ "company": "INNAILS",
+ "lang": "ru",
+ "hook": "Признайся, ты тоже залипла?",
+ "lines": [
+  "Вот такой глянец хочется трогать каждую минуту.",
+  "Руки, которые сами просятся в кадр.",
+  "Пришли оттенок, на который ты давно засматриваешься.",
+  "Напиши INNAILS в WhatsApp"
+ ],
+ "say": [
+  "Вот такой глянец хочется трогать каждую минуту.",
+  "Руки, которые сами просятся в кадр.",
+  "Пришли оттенок, на который ты давно засматриваешься.",
+  "Напиши Иннейлс в Ватсап."
+ ],
+ "shots": [
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/igp_3_c.jpg",
+   "dur": 1.8,
+   "own": true,
+   "strength": 8,
+   "label": "hands"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c82.mp4",
+   "ss": 0.2,
+   "shows": "nude manicure, hand with a ring",
+   "kind": "result",
+   "dur": 2.4
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c19.mp4",
+   "ss": 0.2,
+   "shows": "red and white swirl nail art, dark background",
+   "kind": "result",
+   "dur": 2.4
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c06.mp4",
+   "ss": 0.2,
+   "shows": "red and white swirl nail art, blue background",
+   "kind": "result",
+   "dur": 2.4
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c82.mp4",
+   "ss": 2.2,
+   "shows": "nude manicure, hand with a ring",
+   "kind": "result",
+   "dur": 2.4
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c75.mp4",
+   "ss": 0.2,
+   "shows": "gloved nail tech, nude almond nails up close",
+   "kind": "process",
+   "dur": 2.6
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "nails",
+ "express": {
+  "category": "nails",
+  "template": "tested"
+ },
+ "music": "/home/runner/work/tepexa-preview/tepexa-preview/express/music/m1147.mp3",
+ "spare": [
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c19.mp4",
+   "ss": 2.2,
+   "shows": "red and white swirl nail art, dark background",
+   "kind": "result",
+   "dur": 2.2
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/nails/c06.mp4",
+   "ss": 2.2,
+   "shows": "red and white swirl nail art, blue background",
+   "kind": "result",
+   "dur": 2.2
+  }
+ ],
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "end_text": [
+  "Напиши в WhatsApp",
+  "Маникюр и педикюр, Хайфа"
+ ],
+ "ad_end": true,
+ "end": "Напиши в WhatsApp · +972 53-283-7586",
+ "cost": {
+  "usd": 0.021,
+  "calls": 3,
+  "by": {
+   "express_script": 0.0192,
+   "clean_windows": 0.0014,
+   "own_labels": 0.0002
+  }
+ }
+}

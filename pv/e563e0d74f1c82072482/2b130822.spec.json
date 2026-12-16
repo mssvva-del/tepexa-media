@@ -1,0 +1,196 @@
+{
+ "id": "e563e0d74f1c82072482",
+ "pv": "viral",
+ "plan_usd": 0.0053,
+ "company": "Tartine Bakery",
+ "lang": "en",
+ "hook": "Store bread skips this slow step",
+ "lines": [
+  "Commercial loaves rush dough with quick chemical yeast shortcuts.",
+  "Tartine relies on slow natural fermentation for deep flavor.",
+  "We pair our rustic country toast with fresh eggs.",
+  "Pick up your warm daily loaf at Tartine."
+ ],
+ "say": [
+  "Commercial loaves rush dough with quick chemical yeast shortcuts.",
+  "Tar teen relies on slow natural fermentation for deep flavor.",
+  "We pair our rustic country toast with fresh eggs.",
+  "Pick up your warm daily loaf at Tar teen."
+ ],
+ "shots": [
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=zm_WVTQprrQQ7kNvwHMpdV7&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfYmFzZWxpbmVfMV92MSIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo3ODcyOTQ1OTY1MzA5NTgsImFzc2V0X2FnZV9kYXlzIjoxMTY0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjMsImJpdHJhdGUiOjI4NDYxNDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=R0FqowUd-5aHX-_aathrvw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U74z_nXLo6Bo2hFDgjiMMTpu0LVRLMSRJ-2c2Nl5oClBPi1h8DYlKeUjJECPaAyuOU1HKyxa41WS897435_7_z1O-TqILe-mSPLH-6LuBME-UJodWSQG5GvfYAk&oh=00_AQVP4iqoNAKjsZ49GQb78070awKeG9d1-GibT4o_I1bdGA&oe=6B24617A",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "baker stretching natural sourdough dough",
+   "cam": null
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=zm_WVTQprrQQ7kNvwHMpdV7&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfYmFzZWxpbmVfMV92MSIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjo3ODcyOTQ1OTY1MzA5NTgsImFzc2V0X2FnZV9kYXlzIjoxMTY0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjMsImJpdHJhdGUiOjI4NDYxNDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=R0FqowUd-5aHX-_aathrvw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U74z_nXLo6Bo2hFDgjiMMTpu0LVRLMSRJ-2c2Nl5oClBPi1h8DYlKeUjJECPaAyuOU1HKyxa41WS897435_7_z1O-TqILe-mSPLH-6LuBME-UJodWSQG5GvfYAk&oh=00_AQVP4iqoNAKjsZ49GQb78070awKeG9d1-GibT4o_I1bdGA&oe=6B24617A",
+    "start": 16.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "lifting fermented dough from container",
+   "cam": null
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDgxt_29uoV5_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDgxt_29uoV5",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMobfwEa1TUq6VJI3e7rdYlkYLt3qQBqXlXv1CM16bmKxuvd6YTpTpQmQZVlYtlJLa24jA20X5WQGCzXvdOIJjxi7uNcJ6nYvMOJYw.mp4?_nc_cat=111&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=xFlkC9Gd_uYQ7kNvwH_zqyS&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LWFkdl9xODAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjU2NzA2NzM0MzM1MjQyNywiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTE1ODcwODY4MDIzOTkyNCwiYXNzZXRfYWdlX2RheXMiOjUsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxMywiYml0cmF0ZSI6NTg5NjM3NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=R0FqowUd-5aHX-_aathrvw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVAgAAAA&_nc_enc=U5sTX2yQzjGoh5-DhNqAUD6ZajbbMj7VwefkUKtRC3jzv_3Utk12tVqOLnhRdD03AD4LpWF5GlvzK7qn2_t7XYnSUYLGWi_Clj6tlXV3g9krz3SMTQMF-iGmCvI&oh=00_AQX90aA9xkt3hIN0pNE5nSJZKhWmT1cBGAG3JCsTHvdI9Q&oe=6B285FB4",
+    "start": 2.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 3,
+   "shows": "pouring beaten eggs into pan",
+   "cam": null
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDXm9Mrjkosn_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDXm9Mrjkosn",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPFviBZDD1JZvlJapLxgko7PWXXCxbYEyIyKVfpUyq0B133n4H8OL4qdHUqa6UUQiFAQwNO9XUaEivuo05RmD5FPupleZs-3mFJAA8.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=MdbtxAFSxrAQ7kNvwHYgnvY&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfYmFzZWxpbmVfMV92MSIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxODU3NzM4NjkwMTAwMDgzNywiYXNzZXRfYWdlX2RheXMiOjIzMywidmlfdXNlY2FzZV9pZCI6MTA4MjcsImR1cmF0aW9uX3MiOjEzLCJiaXRyYXRlIjoyNTkzNDY2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=lcsFw_ZpK4eL3YnWF_18gQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1r0hm7JWJxDmSfd1ra9Tdqm4LmKzLupcLa80LG-uexrwy3f2ueBvg5l0vXLSKhYI-p4ViJqr3gLwKmQgRWCeGXnHYbOY-0aJ1qx2Jkjb-RgliaS2qKqzFQaF2A&oh=00_AQUZ2euCD4U9BskhG5gCZbCjVuCJdFFsyt0pr_kKUi8clA&oe=6B2468A7",
+    "start": 7.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 3,
+   "shows": "folding cooked herb rolled omelet",
+   "cam": null
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDfsKBl2uvWU_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDfsKBl2uvWU",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQOqDHDOWInkSH8sJu0tRowOZ-R3vcmMSPlKdD4GAv1LDLNmAW--SN6tDdsqdf5K6IHivkktiy-iHWD0Xr4Y6ZrrJk-9WUQ9sqajURY.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=L52LZuGcyKEQ7kNvwECSPZe&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LW0zX3E4MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjozNTg0NTE5MjA1MDQzOTEzLCJhc3NldF9hZ2VfZGF5cyI6MzIsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6NDI4MzMzMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=R0FqowUd-5aHX-_aathrvw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4WjIwkZleFYtQCkTDNuQns48X4ve24v7fWnscL4W3nmYSSsbC8wFsaKj6iAHFYufn-QfOl0qBhIpNHh6awueZ95zcpnIQH_K4tE-Ca6DyShGxEFJylEu9mBpyM&oh=00_AQWZnv87FoXBvHZyc3MDmijVdFtyRKvMdebnwCvtYxwI-w&oe=6B287877",
+    "start": 3.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "line": 3,
+   "shows": "scrambled eggs placed on toast",
+   "cam": null
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDfsKBl2uvWU_1.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDfsKBl2uvWU",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQOqDHDOWInkSH8sJu0tRowOZ-R3vcmMSPlKdD4GAv1LDLNmAW--SN6tDdsqdf5K6IHivkktiy-iHWD0Xr4Y6ZrrJk-9WUQ9sqajURY.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=L52LZuGcyKEQ7kNvwECSPZe&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LW0zX3E4MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjozNTg0NTE5MjA1MDQzOTEzLCJhc3NldF9hZ2VfZGF5cyI6MzIsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxMCwiYml0cmF0ZSI6NDI4MzMzMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=R0FqowUd-5aHX-_aathrvw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4WjIwkZleFYtQCkTDNuQns48X4ve24v7fWnscL4W3nmYSSsbC8wFsaKj6iAHFYufn-QfOl0qBhIpNHh6awueZ95zcpnIQH_K4tE-Ca6DyShGxEFJylEu9mBpyM&oh=00_AQWZnv87FoXBvHZyc3MDmijVdFtyRKvMdebnwCvtYxwI-w&oe=6B287877",
+    "start": 6.5,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "line": 3,
+   "shows": "adding toppings to egg toast",
+   "cam": null
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDXm9Mrjkosn_2.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDXm9Mrjkosn",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPFviBZDD1JZvlJapLxgko7PWXXCxbYEyIyKVfpUyq0B133n4H8OL4qdHUqa6UUQiFAQwNO9XUaEivuo05RmD5FPupleZs-3mFJAA8.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=MdbtxAFSxrAQ7kNvwHYgnvY&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfYmFzZWxpbmVfMV92MSIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxODU3NzM4NjkwMTAwMDgzNywiYXNzZXRfYWdlX2RheXMiOjIzMywidmlfdXNlY2FzZV9pZCI6MTA4MjcsImR1cmF0aW9uX3MiOjEzLCJiaXRyYXRlIjoyNTkzNDY2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=lcsFw_ZpK4eL3YnWF_18gQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1r0hm7JWJxDmSfd1ra9Tdqm4LmKzLupcLa80LG-uexrwy3f2ueBvg5l0vXLSKhYI-p4ViJqr3gLwKmQgRWCeGXnHYbOY-0aJ1qx2Jkjb-RgliaS2qKqzFQaF2A&oh=00_AQUZ2euCD4U9BskhG5gCZbCjVuCJdFFsyt0pr_kKUi8clA&oe=6B2468A7",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 3,
+   "shows": "plated egg breakfast with greens",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "artisan sourdough dough folding bowl daylight close up",
+  "bread scoring razor sourdough oven steam rising",
+  "sourdough loaf crust cracking open hands close up"
+ ],
+ "llm_usd": 0.0733,
+ "niche": "artisan bakery",
+ "hookscore": 58.2,
+ "ideascore": 88,
+ "ideascore_first": 65,
+ "end_text": [
+  "Pick up your loaf",
+  "Baked fresh daily"
+ ],
+ "offer": "Country loaves and morning buns daily",
+ "ad_end": true,
+ "end": "Pick up your loaf · tartinebakery.com",
+ "why": "Modeled directly after Tartine's own viral 3.3M view dough-folding Reel (donor #1) and Series 1 of the strategy. It uses a bold 5-word craft contrast hook to drive local foot traffic and daily sourdough pickup.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "warm"
+ },
+ "qa": {
+  "score": 75,
+  "parts": {
+   "hook": 11,
+   "relevance": 18,
+   "alive": 14,
+   "text": 13,
+   "match": 9,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "The opening shot shows cooking scrambled eggs in a pan while the hook text talks about bread and dough fermentation, causing severe visual mismatch",
+   "At 00:03-00:05 there is a blank dark blue graphic screen with text instead of footage showing natural fermentation or bakery craft",
+   "The voiceover discusses commercial yeast shortcuts and dough, but eggs are shown multiple times throughout"
+  ],
+  "fix": "Start immediately with the dough stretching shot to match the bread hook, and replace the blank dark blue graphic at 00:03 with footage of sourdough loaves or bakery fermentation.",
+  "attempts": 1,
+  "ladder": [
+   "base:75"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.015,
+  "calls": 4,
+  "by": {
+   "express_script": 0.0102,
+   "viral": 0.0009,
+   "script": 0.0045
+  }
+ }
+}

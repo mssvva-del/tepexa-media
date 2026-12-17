@@ -1,0 +1,136 @@
+{
+ "id": "756d7574cb3c1ad88e3f",
+ "pv": "viral",
+ "plan_usd": 0.0041,
+ "company": "Bean There Coffee",
+ "lang": "en",
+ "hook": "Tired of noisy morning coffee spots?",
+ "lines": [
+  "Crowded noisy cafes make morning focus nearly impossible.",
+  "Bean There serves fresh pastries and dialed-in espresso.",
+  "Enjoy cozy laptop seating designed for quiet focus.",
+  "Call 512 555 0142 to connect with us."
+ ],
+ "say": [
+  "Crowded noisy cafes make morning focus nearly impossible.",
+  "Bean There serves fresh pastries and dialed in espresso.",
+  "Enjoy cozy laptop seating designed for quiet focus.",
+  "Call five one two, five five five, zero one four two to connect with us."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_28889083.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_36526564.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_92480.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_32653815.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "espresso machine extracting fresh coffee",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_40935125.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "barista tamping coffee grounds",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8510297.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "fresh croissants and apricots displayed",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_31362995.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "barista pulling espresso shot bottomless portafilter close up daylight",
+  "freshly baked croissants on bakery tray warm lighting",
+  "hands typing on laptop next to specialty latte cozy wooden cafe table"
+ ],
+ "llm_usd": 0.0668,
+ "niche": "coffee shop",
+ "hookscore": 69.2,
+ "ideascore": 72,
+ "ideascore_first": 67,
+ "end_text": [
+  "Call 512 555 0142",
+  "Fresh bakes daily"
+ ],
+ "offer": "House-made fresh pastries baked every morning",
+ "ad_end": true,
+ "end": "Call 512 555 0142 · +1 512 555 0142",
+ "why": "Following Series #1 and the cozy workday positioning, this video leverages Tanner Colson's viral espresso extraction pacing (11.3M views) to address remote workers' pain of noisy spaces and drive phone inquiries.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "minimal",
+  "transitions": "graphic",
+  "scenes": [
+   "offer",
+   "counter"
+  ],
+  "ending": "comment",
+  "font": "anton-mont",
+  "grade": "warm"
+ },
+ "qa": {
+  "score": 56,
+  "parts": {
+   "hook": 13,
+   "relevance": 13,
+   "alive": 11,
+   "text": 7,
+   "match": 8,
+   "cta": 4
+  },
+  "rule_break": false,
+  "problems": [
+   "Severe text overlap and messy layout on the end screen (00:15-00:17)",
+   "Repeated/duplicate stock shot of espresso pouring at 00:00, 00:03, and 00:12",
+   "Visual mismatch when discussing laptop seating while showing a coffee grinder and pastries (00:07-00:10)",
+   "Graphics glitch with overlapping dark blue title card cut off at 00:05-00:06"
+  ],
+  "fix": "Replace the solid graphic card at 4s and the repeated espresso clip with actual cozy cafe seating visuals that match the voiceover, and clean up the overlapping cluttered end screen CTA.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:56"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "text",
+   "cta",
+   "foreign_footage",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0041
+  }
+ }
+}

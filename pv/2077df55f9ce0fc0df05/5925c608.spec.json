@@ -1,0 +1,136 @@
+{
+ "id": "2077df55f9ce0fc0df05_x",
+ "plan_usd": 0.0752,
+ "company": "Blue Bottle Coffee",
+ "lang": "ru",
+ "hook": "Вот что такое свежий кофе",
+ "lines": [
+  "Свежее — каждый день.",
+  "Простые ингредиенты, сделано по-настоящему.",
+  "Попробуй — и поверишь.",
+  "Напиши Blue Bottle Coffee в директ в Instagram"
+ ],
+ "say": [
+  "Свежее — каждый день.",
+  "Простые ингредиенты, сделано по-настоящему.",
+  "Попробуй — и поверишь.",
+  "Напиши Блю Боттл Кофи в директ в Инстаграм"
+ ],
+ "shots": [
+  {
+   "src": "/home/circleci/Projects/tepexa-media/lib/food/25.mp4",
+   "ss": 0.2,
+   "shows": "steaming dark coffee cups backlit",
+   "kind": "result",
+   "color": null,
+   "macro_long": null,
+   "dur": 1.8
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/igp_2.jpg",
+   "dur": 2.0,
+   "own": true,
+   "strength": 9,
+   "kind": "product",
+   "fit_ok": true,
+   "seen": "зёрна и эспрессо на подносе"
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDd13fqMMiRV_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDd13fqMMiRV",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNDQhA-MV8053u_i2iDfd5s3y9zJTcWvRNyiOU2_BUn8bYfDYL0LcSPj1b94YQi6R7gBabYLbY09M2UD7PMt621IXhb_mPHVChF0Z4.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=KnwPYLvUQGIQ7kNvwGtBYmu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzkxNzQzNjgzMzU1MTA5ODAsImFzc2V0X2FnZV9kYXlzIjo3OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8c500a1e9555dcc5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzM3NzVFOUJBQTE0NDExQkE5ODA2MDkxQjNGNEQ0OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE3NDVENkI2MTc1RUIwRERFRkMwRkU1RDQ4OTY2Njg1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaI94HPrLiWiwEVAigCQzMsF0AxCn752yLRGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=JjDyUq-bHPDiReuX9C3kwQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9ajEKzjrvqAlyBWIZF2uSJOlIsY26hvKaEEVY6VfyHd1JWEGRwrLL5_-wK5SuuqVYhfSSI_18u6MdtLq23xzc3fSbzyccNzs-45uZsL2WlcMoCFQ4nSwM5_jiw&oh=00_AQVPLsbYNGEFW0QGbj3VrviVkpqs1RzZeCLDJiKVg7ildA&oe=6B25C06F",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8,
+   "kind": "process",
+   "fit_ok": true,
+   "seen": "обжарка кофейных зёрен в барабане",
+   "wlen": 1.95
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/tt7708903899855457568_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "tt7708903899855457568",
+    "media": "https://v16m.tiktokcdn-us.com/24186092a7fc120adb40563bbdaa209d/6b241a87/video/tos/useast2a/tos-useast2a-ve-0068-euttp/ocAQ7F9bbe32DhkGjf5D4RIfgMEBGLCExVgpIu/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=809&ft=arR-IqGHmDgPD12au-rS3wUBVznAMeF~O5&mime_type=video_mp4&rc=O2k7NDhlPGc4NzppPGdlM0BpM2s6eHk5cnByZTMzZjczNUAvYWIzLjFiNjYxXi9jNTY0YSNrb2FvMmRzYXFhLS1kMTNzcw%3D%3D&vvpl=1&l=20261217112217DA88D6FFA661CC032A46&btag=e07090000",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "kind": "process",
+   "fit_ok": true,
+   "seen": "взбивание карамельного кофе в кувшине",
+   "wlen": 1.95
+  },
+  {
+   "src": "/home/circleci/Projects/tepexa-media/lib/food/24.mp4",
+   "ss": 0.2,
+   "shows": "steaming coffee cup on table",
+   "kind": "result",
+   "color": null,
+   "macro_long": null,
+   "dur": 2.1666666666666665
+  },
+  {
+   "src": "/home/circleci/Projects/tepexa-media/lib/food/20.mp4",
+   "ss": 0.2,
+   "shows": "table spread with fruits pastries",
+   "kind": "result",
+   "dur": 2.6
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "food",
+ "express": {
+  "category": "food",
+  "template": "reveal",
+  "type": "venue",
+  "source": "own",
+  "niche": "food",
+  "proof_views": null
+ },
+ "music": "/home/circleci/project/express/music/m474.mp3",
+ "spare": [
+  {
+   "src": "clients/2077df55f9ce0fc0df05/igp_3_c_c.jpg",
+   "dur": 2.2,
+   "own": true,
+   "strength": 9,
+   "kind": "dish",
+   "fit_ok": true,
+   "seen": "кружка кофе и сахар на столе"
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/igp_5_c_c.jpg",
+   "dur": 2.2,
+   "own": true,
+   "strength": 9,
+   "kind": "dish",
+   "fit_ok": true,
+   "seen": "чёрный кофе и подарочная коробка"
+  }
+ ],
+ "end_text": [
+  "Напиши нам в директ",
+  "Спешелти-кофе и выпечка"
+ ],
+ "ad_end": true,
+ "end": "Напиши нам в директ",
+ "cost": {
+  "usd": 0.075,
+  "calls": 10,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0017,
+   "clean_windows": 0.0034,
+   "fit_check": 0.026,
+   "express_script": 0.044
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "id": "ae68f642ff3c21a1d21b",
+ "pv": "viral",
+ "plan_usd": 0.0061,
+ "company": "INNAILS",
+ "lang": "ru",
+ "hook": "Идеальный стильный маникюр в Хайфе",
+ "lines": [
+  "Мечтаете об аккуратном дизайне ногтей без затеков?",
+  "Студия в Хайфе создает тонкое и чистое покрытие.",
+  "Мы бережно заботимся о вашей коже и кутикуле.",
+  "Напишите нам в WhatsApp для записи на удобное время."
+ ],
+ "say": [
+  "Мечтаете об аккуратном дизайне ногтей без затеков?",
+  "Студия в Хайфе создает тонкое и чистое покрытие.",
+  "Мы бережно заботимся о вашей коже и кутикуле.",
+  "Напишите нам в вотсап для записи на удобное время."
+ ],
+ "shots": [
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiBul8PEnD3rJ_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiBul8PEnD3rJ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMui_z7xDaHrKNNS46Beo38hOnYfgchzYxy5ey5bflo28TTD6cjnjOAAS7Q_wcGdEf8ANcD0dp1AP_ZPRB1NyjAuGTnWWDNb4xG98g.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=k9F1fM4d1MUQ7kNvwE11yGo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy42NDAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjo4NzA1Njg0MDc5MzIwMjEsImFzc2V0X2FnZV9kYXlzIjoyODQ0LCJ2aV91c2VjYXNlX2lkIjoxMDE0NiwiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3a05d5ccfef2e3e0&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8xRjRFODQyRkNDNjEyQTIxMzA3QTBGRkEyQUE0NDZCMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HTlFQdFJiNW5fckswdjhCQUhUeHBmSFUwYzlVYnBrd0FBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm6vGoi-DxiwMVAigCQzMsF0A1xBiTdLxqGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XEngEA&_nc_gid=A5f_AyTDIP-8upiXVcqDcA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7a_8Sw9pz6wHGGAmR7FqYxZamsiWaoTmV7eAcEFB6cK1jG-uUGgN9xE59Citv_dIk-GEmo7sEeJhBMEOq5nGxxBGWt4KG6TLa6N9G-0iuTeQkiLgmyv8H0o3BA&oh=00_AQVvHRBj_qGPjPc-ypJtVFqC6hR6nlx83W9jQRKHYq9xjw&oe=6B2580A0",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "manicure sample tip floral art",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCnH7rb7qSgt_1.mp4",
+   "ss": 0,
+   "dur": 1.65,
+   "donor": {
+    "id": "oiCnH7rb7qSgt",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQM0kIJBxcV4Lx6PoS-TyfavrgridvPnrXCsRJFJvRL-lK3gsEZHUyDKhZqdDJPMFgNdaxc5pD-PtynbwDJfPrRf1A2dLQP_W8qgDs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=x4Uzx6EIia0Q7kNvwEDbnUw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzUyMjIzMzQxNDY3MzczMiwiYXNzZXRfYWdlX2RheXMiOjE0MzksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=820dfd876af38706&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC81QTQ0MDBBQzUwQjM1M0Q3QTU1Qzk2NTg2NTFGN0I5MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSkRfVEJPZ20ya0FiaFVEQUs4Q1gzV1dyS2NpYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmiJX79_vcwQwVAigCQzMsF0ApIcrAgxJvGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=A5f_AyTDIP-8upiXVcqDcA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4l1gvXuf2vDv75WEVvrmW-70kK7LTCZvmfTPSGYjgnzePJDqMzrxcqM4MFDVX-RxehWPx_KfKEx606oY4rqn6BgMSFwj4c3RjjVFY-h4fjIFFHM7JRQ4Dqy9OU&oh=00_AQWC2EuZtCSw3G7eTV5aMiJyP7QNvB-CwTGeWOQpc9kfQw&oe=6B256A17",
+    "start": 11.0,
+    "dur": 1.6984580000000005
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "nail art stickers and decals",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCp-R_jEo0TY_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwFsA3iM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=A5f_AyTDIP-8upiXVcqDcA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2jl0LjH4aB6B8nLlY3PXT090QNxy69CZmFXMMSWKpP4lB2lUe3GDfOyExqZIPH3sHGUfAtH3-1VKS22OoA-kpC-RMY7QUIP3uQ5yGyzcbZhOBGjiZWP3oI_9jc&oh=00_AQVOOyyB31WnNO0f_KKQoWp2p_diriQVdxBWYMXo9TAeGw&oe=6B256EFD",
+    "start": 41.5,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "manicurist holding client hands",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCp-R_jEo0TY_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwFsA3iM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=A5f_AyTDIP-8upiXVcqDcA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2jl0LjH4aB6B8nLlY3PXT090QNxy69CZmFXMMSWKpP4lB2lUe3GDfOyExqZIPH3sHGUfAtH3-1VKS22OoA-kpC-RMY7QUIP3uQ5yGyzcbZhOBGjiZWP3oI_9jc&oh=00_AQVOOyyB31WnNO0f_KKQoWp2p_diriQVdxBWYMXo9TAeGw&oe=6B256EFD",
+    "start": 30.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "skin treatment on client wrist",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiB2_3KlnnoQA_1_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiB2_3KlnnoQA",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m84/AQPTfmdIVKOJoPP0yVgcGhen_TZhTN9LSFkMMD4kVxMuxxkn0rvEDHAm-Jlw2LApofJiAebfRM2rhzeK8sDRqzTE4uAsAs7cz-PBwWU.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=QD9BJL8l8zoQ7kNvwGbuGqB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy43MjAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxMDM5Mzg0ODYwNTg1NDQzLCJhc3NldF9hZ2VfZGF5cyI6MjYzNSwidmlfdXNlY2FzZV9pZCI6MTAxNDYsImR1cmF0aW9uX3MiOjI5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b99eb953069e5d12&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9BODQxQjVBRDZBQzhCRDM3RjZBQkI5Q0NGQ0NENjg4Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HRjF3akJjWjl5OFZ3aWNEQU9YWWZzbS1aQklDYnBrd0FBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmxrez1pTU2AMVAigCQzMsF0A9kOVgQYk3GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XEngEA&_nc_gid=A5f_AyTDIP-8upiXVcqDcA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9x1D3K-MXGA5boLUX7OO-U_jUP3D_0BvLPrEMf1MyeFal8OBzHhLMkbsXE283E09iseXItWaMhRykx5IgEqaMIoM8-lo922G7C_Xl8O_icxzFIp49oIEarczGw&oh=00_AQW0CRMqm1ixJuVt1ZYF8LlTweGz88tDraZphMx4cdR4Lw&oe=6B2581A6",
+    "start": 11.5,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "interior of cozy beauty salon",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "close up gel polish manicure glossy shine",
+  "manicurist applying nude nail polish brush macro",
+  "clean natural manicure hands daylight close up"
+ ],
+ "llm_usd": 0.0267,
+ "niche": "nail salon",
+ "hookscore": 63.0,
+ "ideascore": 75,
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "end_text": [
+  "Запись в WhatsApp",
+  "Маникюр в Хайфе"
+ ],
+ "ad_end": true,
+ "end": "Запись в WhatsApp · +972 53-283-7586",
+ "why": "Серия 1 из стратегии с макро-демонстрацией идеального блика. Формула залипательного макро-глянца (как у донора с 83+ млн просмотров) привлекает ценительниц аккуратного натурального покрытия в Хайфе.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 82,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 14,
+   "text": 14,
+   "match": 13,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры с массажем рук повторяются несколько раз за ролик, создавая ощущение зацикленности"
+  ],
+  "fix": "Замените повторы процедурного столика и массажа на крупные планы готовых красивых ногтей клиенток.",
+  "attempts": 1,
+  "ladder": [
+   "base:82"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.0011,
+   "script": 0.005
+  }
+ }
+}

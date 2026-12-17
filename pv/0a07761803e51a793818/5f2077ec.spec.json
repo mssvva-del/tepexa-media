@@ -1,0 +1,151 @@
+{
+ "id": "0a07761803e51a793818_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "innails_israel",
+ "lang": "ru",
+ "hook": "Бережный маникюр и профессиональный уход",
+ "lines": [
+  "Бережная аппаратная обработка кожи обеспечивает идеальную чистоту рук.",
+  "Чистый срез подчеркивает натуральную красоту и здоровый блеск.",
+  "Мы подбираем профессиональные сыворотки для глубокого питания кутикулы.",
+  "Напишите нам в директ для подбора времени визита."
+ ],
+ "say": [
+  "Бережная аппаратная обработка кожи обеспечивает идеальную чистоту рук.",
+  "Чистый срез подчеркивает натуральную красоту и здоровый блеск.",
+  "Мы подбираем профессиональные сыворотки для глубокого питания кутикулы.",
+  "Напишите нам в директ для подбора времени визита."
+ ],
+ "shots": [
+  {
+   "src": "clients/0a07761803e51a793818/donor_oiCp-R_jEo0TY_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwF_y7zv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=wVR_ojfEUa5M88qy8FVc5Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzspBYXzc-NcK3CyP4TRoO3m-B_E2iDcyVQrQ1uTvF9FKubYwg6oX-bHOON02U1a5bPC2g4lkY4VE_3mXco6HN_D37PtiJK2-inheVTZ5fnGbA5V8IqYElJlA2o&oh=00_AQWQ9RW8mdwJO95uZDPnO8fo1dplsZRQEBPe2IHYeyySPg&oe=6B25A73D",
+    "start": 30.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "master treating client wrist area",
+   "cam": null
+  },
+  {
+   "src": "clients/0a07761803e51a793818/igp_5.jpg",
+   "dur": 1.5,
+   "own": true,
+   "strength": 7,
+   "shows": "natural glossy manicured nails",
+   "cam": null
+  },
+  {
+   "src": "clients/0a07761803e51a793818/donor_oiCp-R_jEo0TY_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwF_y7zv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=wVR_ojfEUa5M88qy8FVc5Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzspBYXzc-NcK3CyP4TRoO3m-B_E2iDcyVQrQ1uTvF9FKubYwg6oX-bHOON02U1a5bPC2g4lkY4VE_3mXco6HN_D37PtiJK2-inheVTZ5fnGbA5V8IqYElJlA2o&oh=00_AQWQ9RW8mdwJO95uZDPnO8fo1dplsZRQEBPe2IHYeyySPg&oe=6B25A73D",
+    "start": 35.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "specialist applying serum with dropper",
+   "cam": null
+  },
+  {
+   "src": "clients/0a07761803e51a793818/donor_oiCp-R_jEo0TY_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwF_y7zv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=wVR_ojfEUa5M88qy8FVc5Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzspBYXzc-NcK3CyP4TRoO3m-B_E2iDcyVQrQ1uTvF9FKubYwg6oX-bHOON02U1a5bPC2g4lkY4VE_3mXco6HN_D37PtiJK2-inheVTZ5fnGbA5V8IqYElJlA2o&oh=00_AQWQ9RW8mdwJO95uZDPnO8fo1dplsZRQEBPe2IHYeyySPg&oe=6B25A73D",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "hand treatment glove inside heating device",
+   "cam": null
+  },
+  {
+   "src": "clients/0a07761803e51a793818/igp_3.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "shows": "manicured thumb with marble nail art",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "manicure nail cleaning macro daylight",
+  "cuticle care close up hands",
+  "neat gel polish manicure hands"
+ ],
+ "llm_usd": 0.026,
+ "niche": "nail salon",
+ "hookscore": 63.0,
+ "ideascore": 70,
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "end_text": [
+  "Напишите в директ",
+  "Чистый маникюр"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "why": "Серия 1 из стратегии (демонстрация макро-блика и чистоты кутикулы крупным планом). Вдохновлено эстетикой чистых срезов и макро-ракурсов лидеров ниши (NailzKatKat, 7.2 млн просмотров на макро-результатах), цель — вернуть активность в профиль и привлечь заявки в Direct.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 72,
+  "parts": {
+   "hook": 12,
+   "relevance": 18,
+   "alive": 10,
+   "text": 12,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Повторяющиеся кадры идут по второму кругу с 0:09, превращая ролик в цикличную нарезку",
+   "Слабый заголовок-хук без интриги, боли или явной выгоды для зрителя",
+   "Рассинхрон видеоряда и озвучки: когда говорится про кутикулу и срез, показывают аппаратную обработку ладони или капли"
+  ],
+  "fix": "Замените повторы во второй половине новыми уникальными кадрами процесса и результата, синхронизировав показ кутикулы со словами о ней.",
+  "attempts": 1,
+  "ladder": [
+   "base:72"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 14,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0018,
+   "clean_windows": 0.0039,
+   "own_labels": 0.0001,
+   "fit_check": 0.0227,
+   "express_script": 0.0436,
+   "viral": 0.0011,
+   "script": 0.0047
+  }
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "id": "c870944230576faac656",
+ "pv": "viral",
+ "plan_usd": 0.0058,
+ "company": "Bellroy",
+ "lang": "ru",
+ "hook": "Что помещается в тонкую сумку?",
+ "lines": [
+  "Обычно сумки для города раздуваются от мелочей.",
+  "Слинг Bellroy сохраняет плоский профиль при любой загрузке.",
+  "Внутри есть отдельные карманы для техники и ключей.",
+  "Напишите нам в директ для подбора идеальной модели."
+ ],
+ "say": [
+  "Обычно сумки для города раздуваются от мелочей.",
+  "Слинг Бéлрой сохраняет плоский профиль при любой загрузке.",
+  "Внутри есть отдельные карманы для техники и ключей.",
+  "Напишите нам в директ для подбора идеальной модели."
+ ],
+ "shots": [
+  {
+   "src": "clients/c870944230576faac656/donor_oiDfArSV5SZOJ_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDfArSV5SZOJ",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMuXYSPt92nodaj7OAhDF-hudy8rUrwHVG9xbnIksRw4OXVek0ZAraMv2_V-oAqjUrzAH2mMKjwlty9OQTqypgAa-Dl2hu_NEtR7Gw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=oB8wCyvOtFEQ7kNvwFexFoA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU1MTE2OTk3ODY4NDEyMCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4fed630e8d0fa2e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUNDMDQ5RjMwQ0Y0RTFBOTI2NkVCMjlFOUMwMzQwM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOTkzNzE5ODI5QTQ4MTU4MzZCNDM1MURFRDJCOTFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawy7rF0ZGICRUCKAJDMywXQEAPO2RaHKwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nAuK5lHssyDaQ-mk1B6Kcw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5t55nPMpV_46Xm108sojr_QoB6i4vbzUMnskxzGV6xVa7XZCWQYgkpROVe9WgUpwbUve4E0NkfbeeTolRHFoGO21PpNb_Og8E98Z07OSnqi08iy3etTDEcZ3Oc&oh=00_AQWGnk1wWcB0AeC-6SoPON97fHWlvYghfivCQ9R4ojHtjg&oe=6B25A831",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 0,
+   "shows": "packing items inside sling bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDfArSV5SZOJ_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDfArSV5SZOJ",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMuXYSPt92nodaj7OAhDF-hudy8rUrwHVG9xbnIksRw4OXVek0ZAraMv2_V-oAqjUrzAH2mMKjwlty9OQTqypgAa-Dl2hu_NEtR7Gw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=oB8wCyvOtFEQ7kNvwFexFoA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU1MTE2OTk3ODY4NDEyMCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4fed630e8d0fa2e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUNDMDQ5RjMwQ0Y0RTFBOTI2NkVCMjlFOUMwMzQwM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOTkzNzE5ODI5QTQ4MTU4MzZCNDM1MURFRDJCOTFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawy7rF0ZGICRUCKAJDMywXQEAPO2RaHKwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nAuK5lHssyDaQ-mk1B6Kcw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5t55nPMpV_46Xm108sojr_QoB6i4vbzUMnskxzGV6xVa7XZCWQYgkpROVe9WgUpwbUve4E0NkfbeeTolRHFoGO21PpNb_Og8E98Z07OSnqi08iy3etTDEcZ3Oc&oh=00_AQWGnk1wWcB0AeC-6SoPON97fHWlvYghfivCQ9R4ojHtjg&oe=6B25A831",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 2,
+   "shows": "hands opening bellroy sling compartments",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDgr1vBJIsN4_1.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDgr1vBJIsN4",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMKrVXec8fHmj5Y0LAhMxM2yqNrXdaLflEf8IU6D6-qpYThRiWG8pWKq3PpcSZcYQ982k0Uddsx4SghiEdoSj3BiL4e6PEMr8UE1GY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=jXmMv2-zF4AQ7kNvwGPukaP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ3MTI0NDQwMTEyOTE0NywiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=44ff6f98776acc93&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNzcyMEZDODcwRUU0NjNFOUEzRjZDOTZCQjdCQTI5OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ1NUUzNDkyRjhDQTQ4NUI5NkJGMUNEQTQxNTMwRUU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb22sH-2IWdBRUCKAJDMywXQDwRqfvnbIsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nAuK5lHssyDaQ-mk1B6Kcw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyyQo__VNUSN-sW42s05jfgx5NtjNtyXZhA6iEDeL1bUSAkD1sIrMEbaBsAQFE9vMEXUEeISUU1VthnOmX1A6b035NMfWj65eiWInhyBc4QB5K3PX33fVibtK8c&oh=00_AQXTT5i9Ug4qKAZYYE68cJHiac-mornxdyCuJsGCUFtZMw&oe=6B25C2A6",
+    "start": 8.0,
+    "dur": 2.2
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "organizing everyday carry in bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDejZkhkN6kn_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDejZkhkN6kn",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMk57fAkTwyCLuFp332bRZJuP5m8UxTAkhLWJwVHr9wOO38wVnkCvKMJgaoZwjtMV_u3GkrJ82WNn8zp_U0xlhKqcZSjyaw1voI2Lo.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=d88VgGlLbbwQ7kNvwGuVikB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjI3MTY1NDMwMzI2NCwiYXNzZXRfYWdlX2RheXMiOjYyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9af729870afcb0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OURGM0UyNzI4QUI0NzQzOUFFQ0M4NzY0RDMzQ0E3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYxQ0ZCQ0U0RTQ4RTQyRjlBMEFDRDk4RkRGMTI2RTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA2PKbgsqzBhUCKAJDMywXQEG4UeuFHrgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nAuK5lHssyDaQ-mk1B6Kcw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyjnZDjuaSMqlUfo9ZuGomWffC1pHYCQSCXtVoIE8NgfXVbxsSTn3sz8wfCR0VmlxFqGPOkYDGfFgHMTyPuXlpIhPwD_ccwEHjecowzEKC_-QySXyEGW3blkazs&oh=00_AQUGjbLMJOyCZ5oatNmQtUAPqZMy1zPzRSqNLGO5R2Cncw&oe=6B25C0D9",
+    "start": 28.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "accessing top pocket of backpack",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/igp_4_c.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 6,
+   "line": 3,
+   "shows": "gift boxes and travel luggage",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "person packing minimalist tech pouch daylight hands",
+  "close up waterproof fabric zipper smooth pull",
+  "compact sling bag organization flat lay table"
+ ],
+ "llm_usd": 0.0266,
+ "niche": "everyday carry",
+ "hookscore": 63.0,
+ "ideascore": 76,
+ "end_text": [
+  "Напишите в директ",
+  "Продуманный органайзинг"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "palette": {
+  "key": "fc5b13",
+  "band": "fc5b13",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "fc5b13",
+  "band": "fc5b13"
+ },
+ "why": "Серия «Что внутри» из стратегии и механика вирусных роликов о слингах EDC (донор #6 с 2.2M просмотров). Показываем практичную вместимость плоской сумки без хаоса и перегруза, конвертируя интерес в обращение в Директ.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "marker",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "vivid"
+ },
+ "qa": {
+  "score": 82,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 14,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры с коробками и чемоданом (00:05-00:07 и 00:11-00:13) не соответствуют рассказу о компактном слинге и карманах"
+  ],
+  "fix": "Замените кадры со статичными коробками и большим рюкзаком на демонстрацию наполнения и плоского профиля именно слинга Bellroy.",
+  "attempts": 1,
+  "ladder": [
+   "base:82"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.077,
+  "calls": 13,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0042,
+   "_donor_clips": 0.0018,
+   "fit_check": 0.0207,
+   "express_script": 0.0442,
+   "viral": 0.0009,
+   "script": 0.005
+  }
+ }
+}

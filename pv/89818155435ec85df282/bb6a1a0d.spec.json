@@ -1,0 +1,164 @@
+{
+ "id": "89818155435ec85df282",
+ "pv": "viral",
+ "plan_usd": 0.0058,
+ "company": "Tiimo",
+ "lang": "ru",
+ "hook": "Ступор перед бесконечным списком задач?",
+ "lines": [
+  "Обычные бесконечные списки дел часто вызывают паралич внимания.",
+  "Tiimo заменяет стресс на понятный таймлайн и таймеры.",
+  "Приложение мягко делит день на отрезки без вины.",
+  "Напишите нам в директ, чтобы протестировать визуальный планер."
+ ],
+ "say": [
+  "Обычные бесконечные списки дел часто вызывают паралич внимания.",
+  "Тиимо заменяет стресс на понятный таймлайн и таймеры.",
+  "Приложение мягко делит день на отрезки без вины.",
+  "Напишите нам в директ, чтобы протестировать визуальный планер."
+ ],
+ "shots": [
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPvJ1e6E3N2_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDPvJ1e6E3N2",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNljgDz0q3oGwUL1sWaxOrgJoMnHcxIcVqo-agahCp4UcEJcErZdVthoGQqEFg_3VB-kmuj5LNBDXveFEYX1G6pNht5uHjDY-b0SAQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=nZFXsJqHK7UQ7kNvwE4UVku&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUyNTczODc4MTc2NzA0MSwiYXNzZXRfYWdlX2RheXMiOjQzMCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjczLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=70f2c4ab93d1b5a1&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DRTRCRDBBOTA0ODU4MUVFQ0VERDU4QzBFRDM4Nzg4NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTE1NTI1ODE3Mjg0MzA0Xzg2NDE3ODMyMTAxNjM4NTc3NzEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoLW2-HX6bUFFQIoAkMzLBdAUmIcrAgxJxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=JkBOE4rRpVt50U6JZoewnw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0XAnG4-YCEX31LVoEc3oS7P1GdOHCzLIH8HthciHG5V3iK7xRyVC99QCgf9C4XedwDp4rvDLBdv90SrpeCDZWLwWbw36jOijD9Dd4-XtNP0GmbEvx87uQWEs9U&oh=00_AQUF6ahLaBgsGDzBehpEfNH50iIY8eK3ufFi8Sj7d76cqQ&oe=6B25979D",
+    "start": 18.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "ui": true,
+   "line": 0,
+   "shows": "man showing to-do app on phone",
+   "cam": true
+  },
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPyjmwVj3XM_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDPyjmwVj3XM",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPL265_wfBRgsecjHI3La0AJE2uq2Zntn149qR0ueegOoquRou6j_wv5mAiJQ34V8PdTiVoiW-4GP935l4bIW0SrLMCSGtw2iqyawg.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=DmJGCaBPFn0Q7kNvwEMtE8U&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ3OTA2NDQyODcyMTA5NDEsImFzc2V0X2FnZV9kYXlzIjo0MjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=963b4d80e60aa52f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQTREMTI0RTYwNEJBMjcyMzYyNTYyM0Q1OEEzNjNCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjY4MDEyMDkxMjUxMjc0XzY4NjY3MTQxNTk1MTM5MTkzNjEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW8Ke1vYlYFQIoAkMzLBdARtmZmZmZmhgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=JkBOE4rRpVt50U6JZoewnw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6sF8UdfSOC8iPklQIjDfrmoW7nXz7NMu3Em33gbd12_x2u7e0SwGw0CPuAXMD5emUXp7T2qGP0sBlN_75VxQV052nsgbOynBylFRDQ100J4CH2atYSslLuZm8E&oh=00_AQUl0bH2OgZhOPEtbqgeuV2QrHayddp2jzrqq1cKEyRcDQ&oe=6B25A1D6",
+    "start": 28.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "ui": true,
+   "line": 1,
+   "shows": "woman showing Tiimo task timer app",
+   "cam": null
+  },
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPvJ1e6E3N2_1.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDPvJ1e6E3N2",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNljgDz0q3oGwUL1sWaxOrgJoMnHcxIcVqo-agahCp4UcEJcErZdVthoGQqEFg_3VB-kmuj5LNBDXveFEYX1G6pNht5uHjDY-b0SAQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=nZFXsJqHK7UQ7kNvwE4UVku&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUyNTczODc4MTc2NzA0MSwiYXNzZXRfYWdlX2RheXMiOjQzMCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjczLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=70f2c4ab93d1b5a1&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DRTRCRDBBOTA0ODU4MUVFQ0VERDU4QzBFRDM4Nzg4NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTE1NTI1ODE3Mjg0MzA0Xzg2NDE3ODMyMTAxNjM4NTc3NzEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoLW2-HX6bUFFQIoAkMzLBdAUmIcrAgxJxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=JkBOE4rRpVt50U6JZoewnw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0XAnG4-YCEX31LVoEc3oS7P1GdOHCzLIH8HthciHG5V3iK7xRyVC99QCgf9C4XedwDp4rvDLBdv90SrpeCDZWLwWbw36jOijD9Dd4-XtNP0GmbEvx87uQWEs9U&oh=00_AQUF6ahLaBgsGDzBehpEfNH50iIY8eK3ufFi8Sj7d76cqQ&oe=6B25979D",
+    "start": 41.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "ui": true,
+   "line": 1,
+   "shows": "hand holding phone with app screen",
+   "cam": null
+  },
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPyjmwVj3XM_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDPyjmwVj3XM",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPL265_wfBRgsecjHI3La0AJE2uq2Zntn149qR0ueegOoquRou6j_wv5mAiJQ34V8PdTiVoiW-4GP935l4bIW0SrLMCSGtw2iqyawg.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=DmJGCaBPFn0Q7kNvwEMtE8U&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ3OTA2NDQyODcyMTA5NDEsImFzc2V0X2FnZV9kYXlzIjo0MjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=963b4d80e60aa52f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQTREMTI0RTYwNEJBMjcyMzYyNTYyM0Q1OEEzNjNCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjY4MDEyMDkxMjUxMjc0XzY4NjY3MTQxNTk1MTM5MTkzNjEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW8Ke1vYlYFQIoAkMzLBdARtmZmZmZmhgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=JkBOE4rRpVt50U6JZoewnw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6sF8UdfSOC8iPklQIjDfrmoW7nXz7NMu3Em33gbd12_x2u7e0SwGw0CPuAXMD5emUXp7T2qGP0sBlN_75VxQV052nsgbOynBylFRDQ100J4CH2atYSslLuZm8E&oh=00_AQUl0bH2OgZhOPEtbqgeuV2QrHayddp2jzrqq1cKEyRcDQ&oe=6B25A1D6",
+    "start": 13.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "ui": true,
+   "line": 3,
+   "shows": "hand holding phone next to decor",
+   "cam": null
+  },
+  {
+   "src": "clients/89818155435ec85df282/igp_6.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "ui": true,
+   "line": 2,
+   "shows": "phone screen daily routine checklist",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "smartphone app interface screen close up daylight",
+  "person holding phone tapping app screen desk daylight",
+  "modern desk visual planner phone screen flat lay"
+ ],
+ "llm_usd": 0.0801,
+ "niche": "productivity app",
+ "hookscore": 74.3,
+ "ideascore": 75,
+ "end_text": [
+  "Напишите в директ",
+  "Визуальный планер дня"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "why": "Серия 1 из стратегии (знакомство с Tiimo) и формула вирусного донора #1 (53,6 тыс. просмотров про неработающие бумажные списки дел). Фокусируем внимание на преодолении СДВГ-паралича и ведем зрителя в директ за ссылкой на приложение.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [
+   "phone",
+   "chat"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "cold"
+ },
+ "qa": {
+  "score": 79,
+  "parts": {
+   "hook": 14,
+   "relevance": 16,
+   "alive": 15,
+   "text": 10,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Remove the overlaid foreign text fragments from the opening screencast and replace the static graphic slide at 0:04 with dynamic in-app interface usage.",
+  "attempts": 1,
+  "ladder": [
+   "base:79"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.035,
+  "calls": 13,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0032,
+   "clean_windows": 0.0046,
+   "fit_check": 0.0215,
+   "viral": 0.0009,
+   "script": 0.0049
+  }
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "89818155435ec85df282",
+ "pv": "viral",
+ "plan_usd": 0.0059,
+ "company": "Tiimo",
+ "lang": "ru",
+ "hook": "Список дел вызывает ступор?",
+ "lines": [
+  "Бесконечные списки дел часто вызывают лишь паралич и тревогу.",
+  "Визуальный планер Tiimo разбивает задачи на мягкие цветные таймлайны.",
+  "Приложение поддерживает ваш фокус без чувства вины и штрафов.",
+  "Напишите нам в директ и протестируйте визуальное расписание."
+ ],
+ "say": [
+  "Бесконечные списки дел часто вызывают лишь паралич и тревогу.",
+  "Визуальный планер Тиимо разбивает задачи на мягкие цветные таймлайны.",
+  "Приложение поддерживает ваш фокус без чувства вины и штрафов.",
+  "Напишите нам в директ и протестируйте визуальное расписание."
+ ],
+ "shots": [
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDR1_ffTiB5H_0.mp4",
+   "ss": 0,
+   "dur": 1.25,
+   "donor": {
+    "id": "oiDR1_ffTiB5H",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNbOJqCDpViInCbXrmkYVneghiQswhsOM2ePwYU1BJT7ugEfDFYVqBkFlFJVAmfuA8kOKxC7A5UHM2gmcwlJ6MXFbYaKa1f34TuCwE.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Q9fS5_pPvuIQ7kNvwFthrCh&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTkxNzk3MjIzODkzMDc5NywiYXNzZXRfYWdlX2RheXMiOjM3NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=60dd87dd0e99139d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQzRGNUZDRUY1OTVBOTg0NTQzMDMzQ0UxOTU4MjBBQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84Mzk4MjQ1NzU2MzE5NzZfNzM3NTE3NjgwNDgxMjE3OTA0OS5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm2s3s39aY6AYVAigCQzMsF0AgAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=bpNJM5arNknDFOMrKDJlwg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U033VctzyHz1M2mHJfsKRz1EUHtCwJWHRNUg75YPFe6K1V3AEzXsgSOdeqNUuxgvJS543n_KAJy0GKxm8fsu3i6jjQCk7sgISQk2hmwotRgwOjcVJm87WspA8_o&oh=00_AQVOazBlEqdcBIqw2Rhvb7ZtsAztMpv8wvBgPB0CGXnMQw&oe=6B25AC9F",
+    "start": 0.0,
+    "dur": 1.3
+   },
+   "free": "top",
+   "own": true,
+   "strength": 2,
+   "ui": true,
+   "line": 1,
+   "shows": "cat beside planner app interface",
+   "cam": null
+  },
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPyjmwVj3XM_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDPyjmwVj3XM",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPL265_wfBRgsecjHI3La0AJE2uq2Zntn149qR0ueegOoquRou6j_wv5mAiJQ34V8PdTiVoiW-4GP935l4bIW0SrLMCSGtw2iqyawg.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=DmJGCaBPFn0Q7kNvwE7ekja&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ3OTA2NDQyODcyMTA5NDEsImFzc2V0X2FnZV9kYXlzIjo0MjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=963b4d80e60aa52f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQTREMTI0RTYwNEJBMjcyMzYyNTYyM0Q1OEEzNjNCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjY4MDEyMDkxMjUxMjc0XzY4NjY3MTQxNTk1MTM5MTkzNjEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW8Ke1vYlYFQIoAkMzLBdARtmZmZmZmhgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=bpNJM5arNknDFOMrKDJlwg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyKb_j0QU_BAQApTZkaIl200TJW667AQIHXrgOM9HAJho7NdVJkDiyL2YZPL1m85lNkVf89j9SdroLuF2qNmCTD2i7qGPDrNYFB68wiTnjgYNJBlKLad3hmEWJs&oh=00_AQVSWILRnglQTeSPuW8LcFf2yzjiC1rFiKG3uhc9P2vGFg&oe=6B25A1D6",
+    "start": 25.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 3,
+   "ui": true,
+   "line": 2,
+   "shows": "holding phone focus timer app",
+   "cam": null
+  },
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPyjmwVj3XM_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDPyjmwVj3XM",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPL265_wfBRgsecjHI3La0AJE2uq2Zntn149qR0ueegOoquRou6j_wv5mAiJQ34V8PdTiVoiW-4GP935l4bIW0SrLMCSGtw2iqyawg.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=DmJGCaBPFn0Q7kNvwE7ekja&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ3OTA2NDQyODcyMTA5NDEsImFzc2V0X2FnZV9kYXlzIjo0MjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=963b4d80e60aa52f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQTREMTI0RTYwNEJBMjcyMzYyNTYyM0Q1OEEzNjNCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjY4MDEyMDkxMjUxMjc0XzY4NjY3MTQxNTk1MTM5MTkzNjEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW8Ke1vYlYFQIoAkMzLBdARtmZmZmZmhgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=bpNJM5arNknDFOMrKDJlwg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyKb_j0QU_BAQApTZkaIl200TJW667AQIHXrgOM9HAJho7NdVJkDiyL2YZPL1m85lNkVf89j9SdroLuF2qNmCTD2i7qGPDrNYFB68wiTnjgYNJBlKLad3hmEWJs&oh=00_AQVSWILRnglQTeSPuW8LcFf2yzjiC1rFiKG3uhc9P2vGFg&oe=6B25A1D6",
+    "start": 5.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "strength": 2,
+   "ui": true,
+   "line": 3,
+   "shows": "holding phone showing app store",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_10758629.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "coffee cup near laptop keyboard",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7657453.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "phone with green screen mockup",
+   "cam": null
+  },
+  {
+   "src": "clients/89818155435ec85df282/igp_1.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "ui": true,
+   "line": 1,
+   "shows": "hands holding visual planner phones",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "hands holding smartphone colorful schedule app interface daylight",
+  "close up smartphone screen visual timer ticking desk daylight",
+  "person organizing routine on phone screen soft morning daylight"
+ ],
+ "llm_usd": 0.0264,
+ "niche": "adhd planner app",
+ "hookscore": 63.0,
+ "ideascore": 74,
+ "end_text": [
+  "Напишите в директ",
+  "Визуальный планер дня"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "why": "Серия #1 из стратегии (Знакомство с Tiimo) с опорой на вирусный формат с контрастом списков задач и визуального таймлайна (донор #1, 53,6 тыс. просмотров). Цель — привлечь русскоговорящих пользователей с СДВГ и прокрастинацией написать в директ.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "card",
+  "transitions": "graphic",
+  "scenes": [
+   "card3d"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "cold"
+ },
+ "qa": {
+  "score": 66,
+  "parts": {
+   "hook": 13,
+   "relevance": 13,
+   "alive": 13,
+   "text": 8,
+   "match": 11,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Foreign text burned into original video clips clashes with dynamic Russian subtitles",
+   "A green screen phone frame is left unkeyed at 0:01 and 0:10",
+   "Subtitles and baked-in text overlap heavily",
+   "The same phone clip repeats three times (0:00, 0:03, 0:16)"
+  ],
+  "fix": "Remove clips with unedited green screens and burned-in English text, and place clean recordings of the Tiimo app interface.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:66"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "text",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.131,
+  "calls": 16,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0039,
+   "_donor_clips": 0.0018,
+   "fit_check": 0.0234,
+   "express_script": 0.0961,
+   "viral": 0.0009,
+   "script": 0.0049
+  }
+ }
+}

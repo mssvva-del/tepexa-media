@@ -1,0 +1,132 @@
+{
+ "id": "e512d731bb1bc245a595",
+ "pv": "viral",
+ "plan_usd": 0.0056,
+ "company": "Notion",
+ "lang": "ru",
+ "hook": "Хаос в десятках разных приложений",
+ "lines": [
+  "Хаос в разрозненных стикерах и заметках отнимает ваше время.",
+  "Мы наводим идеальный порядок в процессах нашей студии.",
+  "Организуйте задачи, тексты и ссылки в едином удобном окне.",
+  "Напишите ШАБЛОН в директ, чтобы получить готовую систему."
+ ],
+ "say": [
+  "Хаос в разрозненных стикерах и заметках отнимает ваше время.",
+  "Мы наводим идеальный порядок в процессах нашей студии.",
+  "Организуйте задачи, тексты и ссылки в едином удобном окне.",
+  "Напишите ШАБЛОН в директ, чтобы получить готовую систему."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7252935.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "clients/e512d731bb1bc245a595/donor_oiDggOkkzoraZ_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDggOkkzoraZ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNj7Ekfq9oAXCb-KYra3KvD7No3592QR31EkEHs_fnPWOqW8YYF7kJRMOUgmez9DR0wzd_M-Bt2VTOkJWjqWMxsI9GbKRUAvTcYpuE.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=-JHiW5fU4aIQ7kNvwFrgL4d&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY4MTI1Njc2NjcyNjQ4OSwiYXNzZXRfYWdlX2RheXMiOjEzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6ODMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=eb23e7710cafdb94&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80NjYwOTE1MDQzREE0QzlEOUM0MEIzNjM4QkJEQzZCM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I1NTlEMDk1QzhDNTQ5NDRCM0Q2QkU3MUYyMkREQTJBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACayhduFg8b8BRUCKAJDMywXQFTdT987ZFoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=aMkDAd8hKdxUmzXqbAkGwQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7FU0T6dkrWhJzyzwWL8XBb7pBx-1BSXFlymjSYB9HFJ46efIRYUQzIujoG5yJLYf3zfjpL3IVJEHYyCXHQgsCv2IsT39MaZoX04OCU36F0CouHY7797--W4hHE&oh=00_AQW_b5ZWlwo5Iqbw1fJstk_796r2oRzwIxKYlyJNwxzjXw&oe=6B2596E4",
+    "start": 38.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "people setting up office studio space",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8472302.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_39892.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7448471.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "laptop screen organizing digital workspace clean desk",
+  "minimalist digital productivity dashboard typing hands",
+  "tablet screen kanban board tasks management daylight"
+ ],
+ "llm_usd": 0.0772,
+ "niche": "productivity software",
+ "hookscore": 76.5,
+ "ideascore": 91,
+ "ideascore_first": 55,
+ "end_text": [
+  "Пишите ШАБЛОН в директ",
+  "Вся работа в одном месте"
+ ],
+ "ad_end": true,
+ "end": "Пишите ШАБЛОН в директ",
+ "why": "Серия 1 «Знакомство с Notion». Использована механика вирусного донора #8 (1,8 млн просмотров) с сильным утверждением о прекращении хаоса в разных приложениях и демонстрацией единого рабочего пространства.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "sharp",
+  "scenes": [
+   "chat",
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "cold"
+ },
+ "qa": {
+  "score": 55,
+  "parts": {
+   "hook": 11,
+   "relevance": 6,
+   "alive": 12,
+   "text": 11,
+   "match": 7,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры не соответствуют продукту Notion: вместо интерфейса показаны разборка полов, стикеры на доске и ремонт помещения",
+   "Видеоряд в финале (люди двигают панели и диван) полностью оторван от темы организации задач в приложении"
+  ],
+  "fix": "Замените случайные кадры офисной суеты и ремонта на реальный скринкаст готового шаблона в интерфейсе Notion.",
+  "attempts": 2,
+  "ladder": [
+   "base:55",
+   "refill:50"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "match",
+   "foreign_footage",
+   "alive",
+   "rule_break"
+  ]
+ },
+ "cost": {
+  "usd": 0.032,
+  "calls": 15,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0043,
+   "niche_keep": 0.0003,
+   "_donor_clips": 0.0037,
+   "fit_check": 0.0182,
+   "viral": 0.0008,
+   "script": 0.0048
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "id": "fa48a601531b1c116b19",
+ "pv": "viral",
+ "plan_usd": 0.006,
+ "company": "parkrun",
+ "lang": "ru",
+ "hook": "Как пробежать 5 км без страха",
+ "lines": [
+  "Многие боятся прийти на пробежку из-за низкого темпа.",
+  "Каждую субботу мы собираемся в парках на дистанцию 5 км.",
+  "У нас нет тайм-лимитов, поэтому можно бежать или просто идти.",
+  "Напишите нам в директ, чтобы узнать место субботнего старта."
+ ],
+ "say": [
+  "Многие боятся прийти на пробежку из-за низкого темпа.",
+  "Каждую субботу мы собираемся в парках на дистанцию пять километров.",
+  "У нас нет тайм-лимитов, поэтому можно бежать или просто идти.",
+  "Напишите нам в директ, чтобы узнать место субботнего старта."
+ ],
+ "shots": [
+  {
+   "src": "clients/fa48a601531b1c116b19/donor_oiDS_9lWpFI8r_0_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDS_9lWpFI8r",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOKZ2tHdkFvxIoFXaRkIQbC6ozXAHckO4QvjkL_2P-7JjGQR2_p-kdTwW61eig7O4TZeI-G1iDiBfCxIgaN2JbQugn9p0eIblkIyCE.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=rsCt1kzVAq8Q7kNvwH_aTdK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNDk3NzE2NDQ2NzA1MywiYXNzZXRfYWdlX2RheXMiOjM0OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=815142af78a79715&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wQTQxNzVENUEyNkJENDEwREEyMzFEQzJDMjNCMkE4Nl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDA3Mjg2NjY0MDg4MTc4XzcwMzc3NzAxODA4NTc3ODU5MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtrtgoq3g7oFFQIoAkMzLBdAR3MzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=U6TnaBQIXf2zXx8WQqzkJQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzK5cTuafl3TIQlgDoNlnPgZMEcOty9HTkFARVa_xoNnRxiVCge6Cdk8Vhzk2QuFjDphWzYaqhqJvKaFBWTo4ly_QLb6HrXj-9qKjIF8L14BQxgZCq-Nezgq1Gc&oh=00_AQW6TtvjV-9WKs9qY3gNYDJyVv73mADAcPUdE4DGI3p3Wg&oe=6B259AF1",
+    "start": 23.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 7,
+   "line": 0,
+   "shows": "blurry grass while running",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7263165.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fa48a601531b1c116b19/donor_oiDfZPG6zlNAP_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDfZPG6zlNAP",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP9d75RGu2fBqVnK1pa4NChfI8VSUH-66f982WtLdgUiwplsC9FCBtOx3YNdW_RYxyCR6AlB9vsDm5-2tlxbl7mxH5DsHd4Nbt4Dgw.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=swgZ0tQwwhMQ7kNvwGXV6ki&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg0ODc4NDI5NzYxMjgxNzYsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=68469d644d31341c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85OUMwMDA5NUFFNzU0NDgwQTIyMzc1NzkzQTU4NzE1MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBEOUY0MEExMDE2RjRDRDNBMEY3RDcwNDBGNUZFRDEzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbg8oqUjKbXQRUCKAJDMywXQDF5mZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=fZjBF0NHGL3CF_xf0mCwQw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwcKDGwlwMvXWzU488DNpgZBt4-gYkbE5sbrY5fIy-tRrqbpDVjxe3Ni-j1Z8D69okCWR-hPQ-EcrHT055c-NaunfkzV4kYZvF3CVkPoxoBBClsTL04H8dqvGk8&oh=00_AQW1XsHiq4CWt0uA8pQ54ppzp_uWPV9mkpJf1q-vqQBc0A&oe=6B25BAB3",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "runners at park seaside path",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_25752547.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fa48a601531b1c116b19/donor_oiDS_9lWpFI8r_2_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDS_9lWpFI8r",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOKZ2tHdkFvxIoFXaRkIQbC6ozXAHckO4QvjkL_2P-7JjGQR2_p-kdTwW61eig7O4TZeI-G1iDiBfCxIgaN2JbQugn9p0eIblkIyCE.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=rsCt1kzVAq8Q7kNvwH_aTdK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNDk3NzE2NDQ2NzA1MywiYXNzZXRfYWdlX2RheXMiOjM0OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=815142af78a79715&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wQTQxNzVENUEyNkJENDEwREEyMzFEQzJDMjNCMkE4Nl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDA3Mjg2NjY0MDg4MTc4XzcwMzc3NzAxODA4NTc3ODU5MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtrtgoq3g7oFFQIoAkMzLBdAR3MzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=U6TnaBQIXf2zXx8WQqzkJQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzK5cTuafl3TIQlgDoNlnPgZMEcOty9HTkFARVa_xoNnRxiVCge6Cdk8Vhzk2QuFjDphWzYaqhqJvKaFBWTo4ly_QLb6HrXj-9qKjIF8L14BQxgZCq-Nezgq1Gc&oh=00_AQW6TtvjV-9WKs9qY3gNYDJyVv73mADAcPUdE4DGI3p3Wg&oe=6B259AF1",
+    "start": 42.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 3,
+   "shows": "volunteer barcode and happy runner",
+   "cam": true
+  },
+  {
+   "src": "clients/fa48a601531b1c116b19/igp_7_c.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 5,
+   "line": 1,
+   "shows": "park kiosk with wooden fence",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "people running in city park morning sunlight",
+  "group of runners crossing finish line high five",
+  "running shoes on park trail morning sun"
+ ],
+ "llm_usd": 0.0266,
+ "niche": "running community",
+ "hookscore": 78.8,
+ "ideascore": 79,
+ "end_text": [
+  "Напишите в директ",
+  "Суббота 5 км"
+ ],
+ "offer": "бесплатные забеги на 5 км",
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "palette": {
+  "key": "fca402",
+  "band": "ca8302",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "fca402",
+  "band": "ca8302"
+ },
+ "why": "Серия «Знакомство с субботой», адаптирующая тему дебютного забега из вирусного ролика parkrun (57 тыс. просмотров) по формуле «Как [результат] без [боли]». Цель: снять страх медленного темпа и пригласить русскоязычных участников в Direct.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 71,
+  "parts": {
+   "hook": 13,
+   "relevance": 12,
+   "alive": 12,
+   "text": 13,
+   "match": 13,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Повторяются одни и те же кадры со стадиона и лесной тропинки на протяжении всего ролика",
+   "Несоответствие локации: стадион с резиновым покрытием вместо парковых дорожек Parkrun"
+  ],
+  "fix": "Замените кадры бега по стадиону на живые видео участников и волонтеров на реальных трассах в парке, показав людей разного возраста и темпа.",
+  "attempts": 1,
+  "ladder": [
+   "base:71"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.033,
+  "calls": 10,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0039,
+   "_donor_clips": 0.0016,
+   "fit_check": 0.0216,
+   "viral": 0.0009,
+   "script": 0.005
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "ae68f642ff3c21a1d21b_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "INNAILS",
+ "lang": "ru",
+ "hook": "Тонкое покрытие без лишнего объема",
+ "lines": [
+  "Устали от толстого покрытия и затеков под кутикулу?",
+  "В Хайфе я делаю тонкое выравнивание и чистый маникюр.",
+  "Качественные материалы обеспечивают аккуратный вид ногтей без лишнего объема.",
+  "Напишите в WhatsApp, чтобы выбрать удобное время для записи."
+ ],
+ "say": [
+  "Устали от толстого покрытия и затеков под кутикулу?",
+  "В Хайфе я делаю тонкое выравнивание и чистый маникюр.",
+  "Качественные материалы обеспечивают аккуратный вид ногтей без лишнего объема.",
+  "Напишите в вотсап, чтобы выбрать удобное время для записи."
+ ],
+ "shots": [
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCp-R_jEo0TY_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwGeoJqu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=We6PnyQHfez5OGmy-BMqXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwicPLS3O4I9hJT_3XmRrMk9DTcaYDL4YPGyKPI8OmQG2SrGNySvDttyxhoe5dOqRMOU49MNCKo_Ssg6Hn6FyL0XWmCR_2Zdtbzbl-tVt__HwMugSS8xpqj9NKA&oh=00_AQUZgdqze_qoY7UPYzg2Un1z2ZNCCNKmSdVlHOPimTNLzA&oe=6B256EFD",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "applying cream during hand treatment",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/igp_5.jpg",
+   "dur": 1.5,
+   "own": true,
+   "strength": 7,
+   "shows": "natural glossy nude manicure",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCp-R_jEo0TY_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwGeoJqu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=We6PnyQHfez5OGmy-BMqXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwicPLS3O4I9hJT_3XmRrMk9DTcaYDL4YPGyKPI8OmQG2SrGNySvDttyxhoe5dOqRMOU49MNCKo_Ssg6Hn6FyL0XWmCR_2Zdtbzbl-tVt__HwMugSS8xpqj9NKA&oh=00_AQUZgdqze_qoY7UPYzg2Un1z2ZNCCNKmSdVlHOPimTNLzA&oe=6B256EFD",
+    "start": 30.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "hand massage and skin treatment",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCp-R_jEo0TY_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwGeoJqu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=We6PnyQHfez5OGmy-BMqXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwicPLS3O4I9hJT_3XmRrMk9DTcaYDL4YPGyKPI8OmQG2SrGNySvDttyxhoe5dOqRMOU49MNCKo_Ssg6Hn6FyL0XWmCR_2Zdtbzbl-tVt__HwMugSS8xpqj9NKA&oh=00_AQUZgdqze_qoY7UPYzg2Un1z2ZNCCNKmSdVlHOPimTNLzA&oe=6B256EFD",
+    "start": 41.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "applying hand massage in salon",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/igp_3.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "shows": "detailed nail design on thumb",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "manicure close up nail polish application",
+  "nail artist applying gel base coat macro",
+  "clean manicure neat cuticle natural daylight"
+ ],
+ "llm_usd": 0.0533,
+ "niche": "nail salon",
+ "hookscore": 69.2,
+ "ideascore": 75,
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "end_text": [
+  "Запись в WhatsApp",
+  "Маникюр в Хайфе"
+ ],
+ "ad_end": true,
+ "end": "Запись в WhatsApp · +972 53-283-7586",
+ "why": "Серия 1 из стратегии (эстетика чистоты и идеальное выравнивание). Формула хука бьет по частой боли клиенток — толстым «пирожкам» на ногтях, конвертируя просмотры в заявки на аккуратный маникюр в Хайфе через WhatsApp.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 82,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 14,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры с кремом для рук повторяются и занимают слишком много времени вместо демонстрации самого маникюра и процесса тонкого покрытия"
+  ],
+  "fix": "Замените повторяющиеся кадры с кремом на видео процесса выравнивания ногтевой пластины базой и нанесения тонкого слоя покрытия под кутикулу.",
+  "attempts": 1,
+  "ladder": [
+   "base:82"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 1,
+  "by": {
+   "script": 0.005
+  }
+ }
+}

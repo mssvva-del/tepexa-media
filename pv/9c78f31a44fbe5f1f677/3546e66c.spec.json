@@ -1,0 +1,161 @@
+{
+ "id": "9c78f31a44fbe5f1f677",
+ "pv": "viral",
+ "plan_usd": 0.0049,
+ "company": "Tough Mudder",
+ "lang": "ru",
+ "hook": "10 000 вольт прямо в грязи",
+ "lines": [
+  "Обычные забеги и беговые дорожки больше не цепляют.",
+  "Здесь падают все, но до финиша доходят вместе.",
+  "Трассы Tough Mudder созданы для проверки характера и дружбы.",
+  "Напишите в директ, чтобы выбрать дату ближайшего старта."
+ ],
+ "say": [
+  "Обычные забеги и беговые дорожки больше не цепляют.",
+  "Здесь падают все, но до финиша доходят вместе.",
+  "Трассы Таф Маддер созданы для проверки характера и дружбы.",
+  "Напишите в директ, чтобы выбрать дату ближайшего старта."
+ ],
+ "shots": [
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiDA6skHptcSI_0_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDA6skHptcSI",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPnA3GWpNvm2X7l8B628DuOQg_gpkfVgSSt0sLzMgVOIvMtD04cDR7uDdlDKngzyhxJx6sQs-AEelyywxjKDfCsF9WHHdWZ6HVSanc.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=SCKyLXYCiqkQ7kNvwETrjcU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY3MTA4NTQ1Njc4MzQwNSwiYXNzZXRfYWdlX2RheXMiOjc5OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=67ddaf2f402d8b33&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC84OTRBRjExRTM2REYyNjdEQ0U5QzZGOTQ1NDZDOUQ4Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83MjAyOTAxMjAzMDM4ODFfNjI1MTk2MzA0OTM1MTAzMDUyMy5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm2uDT8Pz19wUVAigCQzMsF0AY7peNT987GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXwB2XmnQEA&_nc_gid=JQCBTXEupTeonJ4M87OT8g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwnw7tAx3M5VJAS9jSE--aUPT4LfX9xoD17FjHCs6VELnNh-MgwiNrX_CN6ifYC0v_hZsiGS35HVzgyufP7aYz3Hv8TmQnfRTexc4FyWcPxlcQ7Fju4y_JrhJfU&oh=00_AQUqLqnwGx2cAc66ApNIk1J0nYYXkwqy267vzJFVS_6X2Q&oe=6B298C5A",
+    "start": 2.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "man jumping in mud pool",
+   "cam": null
+  },
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiCucd3udNqRe_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCucd3udNqRe",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQMrE1ap8rb850iitLfqsDfC3Kv_i6gLzjoaaV7AEr9i3UCkoAj3uLF4p77nrdU6WvX_IFZkW0xfLsbTFuKVdP7VWRlFSxVn_bCiQEM.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=8GwSI82mWM4Q7kNvwHAPMEO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NjE5NjkwMDE3NzEwMjY2OSwiYXNzZXRfYWdlX2RheXMiOjEyNTcsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4cf3b1c57b691bd5&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9EMzRDNEVDNkRBNEFBMkJCRDJFQThBNDBGN0UxNUU5Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSEdGWUJVRklyeEJDUUVDQUliMkpVMC12YXRSYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmmp2enIiDghYVAigCQzMsF0AnIcrAgxJvGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=JQCBTXEupTeonJ4M87OT8g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-hiNQUCbYk3L_M-axbqMwRr9ggfx2RAh3We4KxPLsZ2-n9tq6w5_jfsA69rYkzqsakcSu4R06XaCeA07lfFTHMVr4u_2U-P3gKJfTj_1o8PRFsNSJMILlq4YZk&oh=00_AQXqSi9cOor0qbqW7UFmGI1XlKOWUZPm5HcvUp_LwjbY5A&oe=6B25A379",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "man crawling through muddy water",
+   "cam": null
+  },
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiDAjZPqONaIL_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDAjZPqONaIL",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQP5cLwQUIQJqTIxXJkPzlEBbOSR0xAS_RoxCT8SXn7hxi_oZu8b9arcKhN8_gWNz1N4sAfEihNSs0HJcMiT2L1YDH-p9RB1-bOKYVk.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=X9ZR7Gt8I3cQ7kNvwE2bisM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI2NzIxMzIyNDI2ODUzNywiYXNzZXRfYWdlX2RheXMiOjgwNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8b12ee2c78bd79df&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9EODRDMzVDNTFDNkFDNjA0MzRGRjZGN0UwMUY5MDU5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjgxMTkxODE1NTcyMjIzXzgxNjM1Nzc5OTM1MzAwNTY3MDEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvLLsqHCocAEFQIoAkMzLBdAIDMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=JQCBTXEupTeonJ4M87OT8g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyNm0Lio8VmVFLV_j7S0CsktyEwn4HbGnsJvg_sjIRVe8wglz5zNIn98E77qq44LdDm-nVHqz0IrR8P5tqZDKu2PMb03fqT2yYnLSdGw5-dhV3yX3aRh6exNyUE&oh=00_AQVICw6ZR40r2FLv8OeDdQPF40O2Bk3EWJFVt8He82iIeA&oe=6B29B613",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "muddy woman running on course",
+   "cam": null
+  },
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiDAjZPqONaIL_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDAjZPqONaIL",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQP5cLwQUIQJqTIxXJkPzlEBbOSR0xAS_RoxCT8SXn7hxi_oZu8b9arcKhN8_gWNz1N4sAfEihNSs0HJcMiT2L1YDH-p9RB1-bOKYVk.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=X9ZR7Gt8I3cQ7kNvwE2bisM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI2NzIxMzIyNDI2ODUzNywiYXNzZXRfYWdlX2RheXMiOjgwNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8b12ee2c78bd79df&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9EODRDMzVDNTFDNkFDNjA0MzRGRjZGN0UwMUY5MDU5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjgxMTkxODE1NTcyMjIzXzgxNjM1Nzc5OTM1MzAwNTY3MDEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvLLsqHCocAEFQIoAkMzLBdAIDMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=JQCBTXEupTeonJ4M87OT8g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyNm0Lio8VmVFLV_j7S0CsktyEwn4HbGnsJvg_sjIRVe8wglz5zNIn98E77qq44LdDm-nVHqz0IrR8P5tqZDKu2PMb03fqT2yYnLSdGw5-dhV3yX3aRh6exNyUE&oh=00_AQVICw6ZR40r2FLv8OeDdQPF40O2Bk3EWJFVt8He82iIeA&oe=6B29B613",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "woman wading in muddy pool",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_50109.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "mud run obstacle course racers running through mud",
+  "extreme obstacle course crawl through muddy water daylight",
+  "athletic team helping hands climbing muddy wooden ramp wall"
+ ],
+ "llm_usd": 0.0531,
+ "niche": "obstacle course race",
+ "hookscore": 68.8,
+ "ideascore": 81,
+ "ideascore_first": 65,
+ "end_text": [
+  "Напишите в директ",
+  "Командные забеги с препя"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "palette": {
+  "key": "e75823",
+  "band": "e75823",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "e75823",
+  "band": "e75823"
+ },
+ "why": "Серия 1 «Анатомия испытания». Использована вирусная механика шокового препятствия Electroshock Therapy (собственное видео донора #1 набрало 14,1 млн просмотров), цель — вовлечь русскоязычных любителей спорта и направить в Директ.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 75,
+  "parts": {
+   "hook": 16,
+   "relevance": 12,
+   "alive": 14,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры теннисного корта на 0:04 и 0:11 абсолютно не связаны с забегами с препятствиями Tough Mudder и сбивают с толку",
+   "Повторяющиеся дубли одних и тех же сцен забега ухудшают динамику",
+   "Кадр с теннисным кортом повторяется дважды (на 0:04 и на 0:11)"
+  ],
+  "fix": "Замените неуместные кадры теннисного корта на реальные динамичные съемки преодоления препятствий и командного финиша Tough Mudder.",
+  "attempts": 1,
+  "ladder": [
+   "base:75"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 1,
+  "by": {
+   "script": 0.0049
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "c870944230576faac656_x",
+ "plan_usd": 0.0468,
+ "company": "Bellroy",
+ "lang": "ru",
+ "hook": "Такое я пробую впервые",
+ "lines": [
+  "Смотри, что у меня сегодня: рюкзак для поездок.",
+  "А теперь главное — зацени вблизи: продуманный органайзер.",
+  "Ну как? Хочешь тоже попробовать? Тогда тебе сюда:",
+  "Напиши Bellroy в Instagram"
+ ],
+ "say": [
+  "Смотри, что у меня сегодня: рюкзак для поездок.",
+  "А теперь главное — зацени вблизи: продуманный органайзер.",
+  "Ну как? Хочешь тоже попробовать? Тогда тебе сюда:",
+  "Напиши Беллрой в директ Инстаграм"
+ ],
+ "shots": [
+  {
+   "src": "clients/c870944230576faac656/donor_oiDejZkhkN6kn_0.mp4",
+   "ss": 0,
+   "dur": 1.8,
+   "donor": {
+    "id": "oiDejZkhkN6kn",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMk57fAkTwyCLuFp332bRZJuP5m8UxTAkhLWJwVHr9wOO38wVnkCvKMJgaoZwjtMV_u3GkrJ82WNn8zp_U0xlhKqcZSjyaw1voI2Lo.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=d88VgGlLbbwQ7kNvwE9HvZv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjI3MTY1NDMwMzI2NCwiYXNzZXRfYWdlX2RheXMiOjYyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9af729870afcb0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OURGM0UyNzI4QUI0NzQzOUFFQ0M4NzY0RDMzQ0E3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYxQ0ZCQ0U0RTQ4RTQyRjlBMEFDRDk4RkRGMTI2RTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA2PKbgsqzBhUCKAJDMywXQEG4UeuFHrgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=KaOeja-E1Shjl9g3IoxMSg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-oQvynSnChEAQzltU5PzxXZ_htMPvBJ5Kpi7Dxcg5LqJaxiZXsxCt-dEyJLV-nWehmm4G64g-qpiMC2DRWffiFG3c1ARzuMI1sTYuLLEqgLwufVv1rQfKSgrSk&oh=00_AQX6Wwt1-VfijCDLEcXppyZjd5gYDb8tS1wqq4Ho9kIZDg&oe=6B25C0D9",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "kind": "product",
+   "fit_ok": true,
+   "seen": "рюкзак и вещи для поездки сверху",
+   "wlen": 1.95
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDdmCCFCtQQ3_2.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDdmCCFCtQQ3",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMnMewpz9x5YaQr8ps8ou652E1l24E9ExnDaMLpYCu9uX-x2HLfzLsp20jfIzDWymWWKiFRjFsdKOZOQlGBNyjawT0rkNJ6GNGjhtA.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=gXjtNlNtLPUQ7kNvwEtCWel&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjMwMzg0NjgyNzAzMDg0NCwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7695680c51fde4ac&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENjEyODhDQjg3RTI0RTNFQkRBNDdGN0RGOEM2MjU5Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5NDNGMzUyQThDRDE5QjUwMTY2NzlGMDRCMjZGQjgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb45O-7xNWXCBUCKAJDMywXQDJwo9cKPXEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=KaOeja-E1Shjl9g3IoxMSg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9iXIMhE7w6YZHxU3N7dBtkWD_xAaSBKV8Wjn8iYnKI_Z1EFhACYjW2-obDyZtPAfZPTtFJrraRtIdBbFy3MDuCYUNWC60AXowjhmIBwcswhapA3Orejl2wNvPI&oh=00_AQWLbACjDTTByHgRe4wBdESpGGs5-1T-C_rWD515D21cTQ&oe=6B25B101",
+    "start": 14.5,
+    "dur": 1.5
+   },
+   "own": true,
+   "strength": 8,
+   "kind": "detail",
+   "fit_ok": true,
+   "seen": "рыжий чехол и кремовая сумка крупно",
+   "wlen": 1.45
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDejZkhkN6kn_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDejZkhkN6kn",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMk57fAkTwyCLuFp332bRZJuP5m8UxTAkhLWJwVHr9wOO38wVnkCvKMJgaoZwjtMV_u3GkrJ82WNn8zp_U0xlhKqcZSjyaw1voI2Lo.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=d88VgGlLbbwQ7kNvwE9HvZv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjI3MTY1NDMwMzI2NCwiYXNzZXRfYWdlX2RheXMiOjYyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9af729870afcb0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OURGM0UyNzI4QUI0NzQzOUFFQ0M4NzY0RDMzQ0E3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYxQ0ZCQ0U0RTQ4RTQyRjlBMEFDRDk4RkRGMTI2RTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA2PKbgsqzBhUCKAJDMywXQEG4UeuFHrgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=KaOeja-E1Shjl9g3IoxMSg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-oQvynSnChEAQzltU5PzxXZ_htMPvBJ5Kpi7Dxcg5LqJaxiZXsxCt-dEyJLV-nWehmm4G64g-qpiMC2DRWffiFG3c1ARzuMI1sTYuLLEqgLwufVv1rQfKSgrSk&oh=00_AQX6Wwt1-VfijCDLEcXppyZjd5gYDb8tS1wqq4Ho9kIZDg&oe=6B25C0D9",
+    "start": 23.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "kind": "in_use",
+   "fit_ok": true,
+   "seen": "руки раскрывают органайзер в рюкзаке",
+   "wlen": 1.95
+  },
+  {
+   "src": "clients/c870944230576faac656/igp_4_c.jpg",
+   "dur": 3.6,
+   "own": true,
+   "strength": 9,
+   "kind": "package",
+   "fit_ok": true,
+   "seen": "подарки, пакеты и чемодан с лентой"
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "online-store",
+ "express": {
+  "category": "shop",
+  "template": "check_it",
+  "type": "shop",
+  "source": "own",
+  "niche": "online-store",
+  "proof_views": 24554191
+ },
+ "music": "/home/circleci/project/express/music/m872.mp3",
+ "pv": "own",
+ "end_text": [
+  "Напиши Bellroy в Instagr",
+  "Всему своё место"
+ ],
+ "ad_end": true,
+ "end": "Напиши Bellroy в Instagram",
+ "cost": {
+  "usd": 0.047,
+  "calls": 12,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0036,
+   "clean_windows": 0.0066,
+   "fit_check": 0.0218,
+   "express_script": 0.0148
+  }
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "id": "c870944230576faac656",
+ "pv": "viral",
+ "plan_usd": 0.0051,
+ "company": "Bellroy",
+ "lang": "ru",
+ "hook": "Хаос в сумке крадет время?",
+ "lines": [
+  "Постоянный беспорядок в вещах отнимает время и раздражает.",
+  "Продуманные сумки и слинги Bellroy упорядочат каждый предмет.",
+  "Специальные защитные отделения сохранят технику и мелкие аксессуары.",
+  "Напишите нам в директ для подбора удобной модели."
+ ],
+ "say": [
+  "Постоянный беспорядок в вещах отнимает время и раздражает.",
+  "Продуманные сумки и слинги Бэлрой упорядочат каждый предмет.",
+  "Специальные защитные отделения сохранят технику и мелкие аксессуары.",
+  "Напишите нам в директ для подбора удобной модели."
+ ],
+ "shots": [
+  {
+   "src": "clients/c870944230576faac656/donor_oiDfArSV5SZOJ_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDfArSV5SZOJ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMuXYSPt92nodaj7OAhDF-hudy8rUrwHVG9xbnIksRw4OXVek0ZAraMv2_V-oAqjUrzAH2mMKjwlty9OQTqypgAa-Dl2hu_NEtR7Gw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=oB8wCyvOtFEQ7kNvwGzVduA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU1MTE2OTk3ODY4NDEyMCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4fed630e8d0fa2e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUNDMDQ5RjMwQ0Y0RTFBOTI2NkVCMjlFOUMwMzQwM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOTkzNzE5ODI5QTQ4MTU4MzZCNDM1MURFRDJCOTFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawy7rF0ZGICRUCKAJDMywXQEAPO2RaHKwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_z5m92aoUL5BYiKnqMiGuA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5b-ZLPKTXx9Vkt-6pFsXNyu_tc4PxpTKA38BiPKlx_fUvMhf29cxyw9ydNGUjQ4ss3Auy0GcBH2ch6pFHcKjiXafzOGeb_EU80AHDrzcuhJ1vAIP5aPF6vcL8M&oh=00_AQU7YgmKoRAplAC9myJ8F-cv28eKPqD6Femrz263oaaebw&oe=6B25A831",
+    "start": 10.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "hands packing phone into sling bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDejZkhkN6kn_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDejZkhkN6kn",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMk57fAkTwyCLuFp332bRZJuP5m8UxTAkhLWJwVHr9wOO38wVnkCvKMJgaoZwjtMV_u3GkrJ82WNn8zp_U0xlhKqcZSjyaw1voI2Lo.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=d88VgGlLbbwQ7kNvwEQvCuo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjI3MTY1NDMwMzI2NCwiYXNzZXRfYWdlX2RheXMiOjYxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9af729870afcb0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OURGM0UyNzI4QUI0NzQzOUFFQ0M4NzY0RDMzQ0E3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYxQ0ZCQ0U0RTQ4RTQyRjlBMEFDRDk4RkRGMTI2RTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA2PKbgsqzBhUCKAJDMywXQEG4UeuFHrgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_z5m92aoUL5BYiKnqMiGuA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8Yy4NisFogDSIxA6THxR_na2HIfgBCIOh0jo7ZzcAbGrIp2dI6usXJR3NxwhDo-7nfnvlIJDipIa_m5skEehIxto0dDgkM3AUte5PNKrfR_b9CYm_nWcshfsLM&oh=00_AQXC1BMYkJGVoQgEWWJXg-_AOlP-cVMtitj7dX03B35iWw&oe=6B258899",
+    "start": 13.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "packing backpack with travel essentials",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDfArSV5SZOJ_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDfArSV5SZOJ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMuXYSPt92nodaj7OAhDF-hudy8rUrwHVG9xbnIksRw4OXVek0ZAraMv2_V-oAqjUrzAH2mMKjwlty9OQTqypgAa-Dl2hu_NEtR7Gw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=oB8wCyvOtFEQ7kNvwGzVduA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU1MTE2OTk3ODY4NDEyMCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4fed630e8d0fa2e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUNDMDQ5RjMwQ0Y0RTFBOTI2NkVCMjlFOUMwMzQwM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOTkzNzE5ODI5QTQ4MTU4MzZCNDM1MURFRDJCOTFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawy7rF0ZGICRUCKAJDMywXQEAPO2RaHKwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_z5m92aoUL5BYiKnqMiGuA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5b-ZLPKTXx9Vkt-6pFsXNyu_tc4PxpTKA38BiPKlx_fUvMhf29cxyw9ydNGUjQ4ss3Auy0GcBH2ch6pFHcKjiXafzOGeb_EU80AHDrzcuhJ1vAIP5aPF6vcL8M&oh=00_AQU7YgmKoRAplAC9myJ8F-cv28eKPqD6Femrz263oaaebw&oe=6B25A831",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "packing accessories into sling bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDejZkhkN6kn_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDejZkhkN6kn",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMk57fAkTwyCLuFp332bRZJuP5m8UxTAkhLWJwVHr9wOO38wVnkCvKMJgaoZwjtMV_u3GkrJ82WNn8zp_U0xlhKqcZSjyaw1voI2Lo.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=d88VgGlLbbwQ7kNvwEQvCuo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjI3MTY1NDMwMzI2NCwiYXNzZXRfYWdlX2RheXMiOjYxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9af729870afcb0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OURGM0UyNzI4QUI0NzQzOUFFQ0M4NzY0RDMzQ0E3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYxQ0ZCQ0U0RTQ4RTQyRjlBMEFDRDk4RkRGMTI2RTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA2PKbgsqzBhUCKAJDMywXQEG4UeuFHrgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_z5m92aoUL5BYiKnqMiGuA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8Yy4NisFogDSIxA6THxR_na2HIfgBCIOh0jo7ZzcAbGrIp2dI6usXJR3NxwhDo-7nfnvlIJDipIa_m5skEehIxto0dDgkM3AUte5PNKrfR_b9CYm_nWcshfsLM&oh=00_AQXC1BMYkJGVoQgEWWJXg-_AOlP-cVMtitj7dX03B35iWw&oe=6B258899",
+    "start": 23.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "organizing gear inside backpack compartments",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDgr1vBJIsN4_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDgr1vBJIsN4",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMKrVXec8fHmj5Y0LAhMxM2yqNrXdaLflEf8IU6D6-qpYThRiWG8pWKq3PpcSZcYQ982k0Uddsx4SghiEdoSj3BiL4e6PEMr8UE1GY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=jXmMv2-zF4AQ7kNvwHIktz1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ3MTI0NDQwMTEyOTE0NywiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=44ff6f98776acc93&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNzcyMEZDODcwRUU0NjNFOUEzRjZDOTZCQjdCQTI5OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ1NUUzNDkyRjhDQTQ4NUI5NkJGMUNEQTQxNTMwRUU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb22sH-2IWdBRUCKAJDMywXQDwRqfvnbIsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_z5m92aoUL5BYiKnqMiGuA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxQjtueNcWAPpy23v0AClv832bFHr2a2_4tFnnvbBUg27KiSfTKzkpMIMMIpc8Jfcs4PODVxF_v7bacuk494lNPMMXL9YUG95p5sw63QoO1Zx4iw5rHiAC_u2lI&oh=00_AQVOXRr9V_vZsMxtfDzkzyiSIPX5xvC_-eT6D9vokU7VJQ&oe=6B258A66",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "organizing everyday carry into black pouch",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDgFNuUSk3aJ_1.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDgFNuUSk3aJ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMcdupAddFEsWObwXocHvcQ1hfQB_aN-JsHvlHqlu_ppBgjfOE6shW3OPR6-O2SWgRSinIc-t5ibPKrUqAfSrCveApRaYajeUUCnd4.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=CTlA-9-9_hYQ7kNvwH8I5wP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2NTIyMzcyOTEwMTgzMzksImFzc2V0X2FnZV9kYXlzIjoyNCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=cac67c1f2579077f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENzI2ODBDRjU4Njg0RDhFQTQ2QzNGMTc1NjZGMjE0M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdDQTg5QkYyQzJCMTQ5MkM5M0FDMENFOTJDRTMyN0FEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbG4fqfjYeiQhUCKAJDMywXQDNcKPXCj1wYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=_z5m92aoUL5BYiKnqMiGuA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7DCmaGHCEaY8htUriLbykhLRq8qaXNV9uPDGAKN5bcegcNfYcfRZtQnHaFGKvhsNIteRwx9DeCsia8NMQQoXm0ArnsdgqKnMpzs8g1c5X71oFQFp3GRFaacli0&oh=00_AQX8pum8a90oRQv6guFB2AvP-V4HHI_UB6uAz8A0UdR_ww&oe=6B25827F",
+    "start": 12.0,
+    "dur": 2.2
+   },
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "close up leather Bellroy wallets",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/igp_6_c.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "line": 3,
+   "shows": "display of Bellroy bags collection",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "minimalist sling bag organizer hands packing",
+  "compact tech pouch everyday carry organized",
+  "man organizing laptop and charger backpack interior"
+ ],
+ "llm_usd": 0.0812,
+ "niche": "bags and wallets",
+ "hookscore": 66.8,
+ "ideascore": 63,
+ "ideascore_first": 62,
+ "end_text": [
+  "Напишите в директ",
+  "Порядок каждый день"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "palette": {
+  "key": "fc5b13",
+  "band": "fc5b13",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "fc5b13",
+  "band": "fc5b13"
+ },
+ "why": "Серия «Что внутри» на основе механики вирусных EDC-роликов про организацию пространства (донор №9, 2.2M просмотров). Цель — показать внутреннюю эргономику сумок Bellroy и мотивировать зрителя написать в Директ за подбором.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "marker",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "vivid"
+ },
+ "qa": {
+  "score": 87,
+  "parts": {
+   "hook": 17,
+   "relevance": 18,
+   "alive": 16,
+   "text": 13,
+   "match": 14,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Видео выполнено качественно, можно лишь немного ускорить темп демонстрации мелких отделений.",
+  "attempts": 1,
+  "ladder": [
+   "base:87"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.033,
+  "calls": 13,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0047,
+   "niche_keep": 0.0003,
+   "_donor_clips": 0.0036,
+   "fit_check": 0.0188,
+   "script": 0.0051
+  }
+ }
+}

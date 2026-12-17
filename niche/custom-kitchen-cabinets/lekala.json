@@ -1,0 +1,114 @@
+[
+ {
+  "id": "save_this_new_home",
+  "hook": "Save this for your new home",
+  "lines": [
+   "7 details worth saving before you build.",
+   "Make it look expensive, start with {result}.",
+   "Every small detail changes the whole room.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Сохрани это для нового дома",
+   "lines": [
+    "7 деталей, которые стоит сохранить до начала ремонта.",
+    "Хочешь, чтобы выглядело дорого, начни с {result}.",
+    "Каждая мелкая деталь меняет всю комнату.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "any"
+  ],
+  "source_text": "SAVE THIS FOR YOUR NEW HOME 🤍👇 7 details worth saving. Make it look expensive",
+  "src": "tt7672055885996281110",
+  "proof_views": 5442106,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "make_it_look_expensive",
+  "hook": "Make it look expensive",
+  "lines": [
+   "Details worth saving for your new home.",
+   "Seamless and clean, just like {result}.",
+   "Save this before you plan your kitchen.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Сделай так, чтобы выглядело дорого",
+   "lines": [
+    "Детали, которые стоит сохранить для нового дома.",
+    "Всё бесшовно и чисто, как на {result}.",
+    "Сохрани это, пока планируешь кухню.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "any"
+  ],
+  "source_text": "Make it look expensive. SAVE THIS FOR YOUR NEW HOME. 7 details worth saving",
+  "src": "tt7672055885996281110",
+  "proof_views": 5442106,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "welcome_to_my_home",
+  "hook": "If you like this style",
+  "lines": [
+   "Then welcome to my home.",
+   "This is my type, see {result}.",
+   "Take a look around and get inspired.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Если тебе нравится этот стиль",
+   "lines": [
+    "Тогда добро пожаловать ко мне домой.",
+    "Это мой типаж, смотри {result}.",
+    "Осмотрись и вдохновись.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "any"
+  ],
+  "source_text": "if you like this style… then welcome to my home. this is my type...",
+  "src": "tt7694593487290895638",
+  "proof_views": 4931340,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "this_is_my_type",
+  "hook": "This is my type",
+  "lines": [
+   "If you like this style, welcome.",
+   "Then welcome to my home, see {result}.",
+   "Your kitchen can look like this too.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Это мой типаж",
+   "lines": [
+    "Если тебе нравится этот стиль, добро пожаловать.",
+    "Тогда добро пожаловать ко мне домой, смотри {result}.",
+    "Твоя кухня тоже может выглядеть так.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "any"
+  ],
+  "source_text": "this is my type... if you like this style… then welcome to my home",
+  "src": "tt7694593487290895638",
+  "proof_views": 4931336,
+  "copy": "niche research 17.12"
+ }
+]

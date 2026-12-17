@@ -1,0 +1,172 @@
+{
+ "id": "9c78f31a44fbe5f1f677",
+ "pv": "viral",
+ "plan_usd": 0.0057,
+ "company": "Tough Mudder",
+ "lang": "ru",
+ "hook": "Препятствие Электрошок на трассе",
+ "lines": [
+  "Это препятствие Электрошок, где кричат даже опытные профи.",
+  "Красная вода и грязевые рвы бросают жесткий вызов.",
+  "Здесь незнакомцы подают руку и вытаскивают из грязи.",
+  "Пиши СТАРТ в Директ: пришлем актуальные даты забегов."
+ ],
+ "say": [
+  "Это препятствие Электрошок, где кричат даже опытные профи.",
+  "Красная вода и грязевые рвы бросают жесткий вызов.",
+  "Здесь незнакомцы подают руку и вытаскивают из грязи.",
+  "Пиши СТАРТ в Директ: пришлем актуальные даты забегов."
+ ],
+ "shots": [
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiDA6skHptcSI_0_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDA6skHptcSI",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t2/f2/m367/AQPnA3GWpNvm2X7l8B628DuOQg_gpkfVgSSt0sLzMgVOIvMtD04cDR7uDdlDKngzyhxJx6sQs-AEelyywxjKDfCsF9WHHdWZ6HVSanc.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=SCKyLXYCiqkQ7kNvwFYMqcF&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzIuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY3MTA4NTQ1Njc4MzQwNSwiYXNzZXRfYWdlX2RheXMiOjc5OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=67ddaf2f402d8b33&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC84OTRBRjExRTM2REYyNjdEQ0U5QzZGOTQ1NDZDOUQ4Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83MjAyOTAxMjAzMDM4ODFfNjI1MTk2MzA0OTM1MTAzMDUyMy5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm2uDT8Pz19wUVAigCQzIsF0AY7peNT987GBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXwB2XmnQEA&_nc_gid=gwXVCkTp1x2k43YiY27Vgg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4hQRkwCJyfpkwO3Xd2kgVqzG9Gu9M3rxY4QRCqZnR1r7SMkvx40avXHPra_hzKdhoDvRFGNYV1OZjdIkvFWfjopu7nGbg_fWnno5wfwwICtsAqf7tMnaTUFwiw&oh=00_AQVBLo_U8Oc2_hmPrCcLjU0HnZCCBM6Dgq4eWU5YSecYnQ&oe=6B298C5A",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "people running through hanging electric wires",
+   "cam": null
+  },
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiDg8uqeUstCE_0_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDg8uqeUstCE",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t16/f2/m84/AQNcDlzkUo22PYL9gmAT5C4Ch6EtSzq3Y9gjh1CvUEBbFq54OhdhHnAEWbRqsZ3NbFvD-0il-KCT3mLx5O0XkSexY-hg8tV0urFA5cA.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=A8CtTqbll5YQ7kNvwH5c55r&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzIuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcwNzIyMDUxNzQxODU3MiwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjo3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=87c5db598da2e1eb&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wQzg3QzEyNzM3MUU0NzgwODZDMjY2Rjk0N0M1OTU4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlBRjlCOTQ3RjQxMjQwQTA4MjM2NUQxRTg5MDI0NjE0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaY2fOHqK2IBhUCKAJDMiwXQBxDlYEGJN0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=gwXVCkTp1x2k43YiY27Vgg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9bkx0MfB2z7lFvUJDYO1sBiXE6VX2_TgsxUG4fe7_dHWfZwALveq4nIemykWIT3H0mb-1C1La9jgwTyzuzalHSjW7HNXG80SdATBEVMdOrEHDa4bKoFwP4SYpc&oh=00_AQVLqpBR3CYFFTF6IrAMZ_hiwYnw6rZoH-7tXOLsTQel0w&oe=6B25A568",
+    "start": 2.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 2,
+   "line": 1,
+   "shows": "people jumping into red water pool",
+   "cam": null
+  },
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiCucd3udNqRe_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiCucd3udNqRe",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t2/f2/m82/AQMrE1ap8rb850iitLfqsDfC3Kv_i6gLzjoaaV7AEr9i3UCkoAj3uLF4p77nrdU6WvX_IFZkW0xfLsbTFuKVdP7VWRlFSxVn_bCiQEM.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=8GwSI82mWM4Q7kNvwEnT5pG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzIuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NjE5NjkwMDE3NzEwMjY2OSwiYXNzZXRfYWdlX2RheXMiOjEyNTcsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=4cf3b1c57b691bd5&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9EMzRDNEVDNkRBNEFBMkJCRDJFQThBNDBGN0UxNUU5Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSEdGWUJVRklyeEJDUUVDQUliMkpVMC12YXRSYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmmp2enIiDghYVAigCQzIsF0AnIcrAgxJvGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=gwXVCkTp1x2k43YiY27Vgg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7nI5p5yZxA4o05qh9_hzDelRdAVr3jE0msjWw4VRPUTpd6ljIMuPxJUzgpsvS8Wj7xvUBQIxesJb3yw_jOmQuG4CElZAl1EiBLVZp045hAoU_2rkTd8F8_3cFc&oh=00_AQU3yaV2JSIfDRrt5vMeAURv6VJhB68gd1W81FAb-QZzVw&oe=6B25A379",
+    "start": 5.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "muddy obstacle crawl through water",
+   "cam": null
+  },
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiDAjZPqONaIL_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDAjZPqONaIL",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t2/f2/m367/AQP5cLwQUIQJqTIxXJkPzlEBbOSR0xAS_RoxCT8SXn7hxi_oZu8b9arcKhN8_gWNz1N4sAfEihNSs0HJcMiT2L1YDH-p9RB1-bOKYVk.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=X9ZR7Gt8I3cQ7kNvwGj7WN1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzIuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI2NzIxMzIyNDI2ODUzNywiYXNzZXRfYWdlX2RheXMiOjgwNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8b12ee2c78bd79df&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9EODRDMzVDNTFDNkFDNjA0MzRGRjZGN0UwMUY5MDU5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjgxMTkxODE1NTcyMjIzXzgxNjM1Nzc5OTM1MzAwNTY3MDEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvLLsqHCocAEFQIoAkMyLBdAIDMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=gwXVCkTp1x2k43YiY27Vgg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6uupsXuZqDBO4JbRyvZuYaEOpBCVYf2K5JcHN-_jDpYWmWY6FU-5Dq3z03YP04eXd0EHjEokUFEZkb0uu4eunyxAN5_Gn6OGwm6rfNkj2-4aINepU39altWwwE&oh=00_AQVbHIUub3XKLjtkVhOpR-M7Myt_AhPF1hJCAVktpeHYEg&oe=6B29B613",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "woman emerging from muddy water pit",
+   "cam": null
+  },
+  {
+   "src": "clients/9c78f31a44fbe5f1f677/donor_oiDAjZPqONaIL_2.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDAjZPqONaIL",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t2/f2/m367/AQP5cLwQUIQJqTIxXJkPzlEBbOSR0xAS_RoxCT8SXn7hxi_oZu8b9arcKhN8_gWNz1N4sAfEihNSs0HJcMiT2L1YDH-p9RB1-bOKYVk.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=X9ZR7Gt8I3cQ7kNvwGj7WN1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzIuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTI2NzIxMzIyNDI2ODUzNywiYXNzZXRfYWdlX2RheXMiOjgwNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8b12ee2c78bd79df&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9EODRDMzVDNTFDNkFDNjA0MzRGRjZGN0UwMUY5MDU5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjgxMTkxODE1NTcyMjIzXzgxNjM1Nzc5OTM1MzAwNTY3MDEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvLLsqHCocAEFQIoAkMyLBdAIDMzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=gwXVCkTp1x2k43YiY27Vgg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6uupsXuZqDBO4JbRyvZuYaEOpBCVYf2K5JcHN-_jDpYWmWY6FU-5Dq3z03YP04eXd0EHjEokUFEZkb0uu4eunyxAN5_Gn6OGwm6rfNkj2-4aINepU39altWwwE&oh=00_AQVbHIUub3XKLjtkVhOpR-M7Myt_AhPF1hJCAVktpeHYEg&oe=6B29B613",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "participants running after obstacle course",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "obstacle race course electroshock wires hanging outdoor mud",
+  "extreme obstacle course muddy water outdoor sunny day",
+  "people climbing high wooden ramp obstacle course daylight"
+ ],
+ "llm_usd": 0.0533,
+ "niche": "obstacle race",
+ "hookscore": 68.8,
+ "ideascore": 95,
+ "ideascore_first": 53,
+ "end_text": [
+  "Пиши СТАРТ в Директ",
+  "Командные забеги с препя"
+ ],
+ "ad_end": true,
+ "end": "Пиши СТАРТ в Директ",
+ "palette": {
+  "key": "e75823",
+  "band": "e75823",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "e75823",
+  "band": "e75823"
+ },
+ "why": "Серия 1 «Анатомия испытания». Взят донор #1 с 14,1 млн просмотров (ролик Tough Mudder с шоковым препятствием Electroshock Therapy): мгновенный визуальный хук с конкретным напряжением 10 000 вольт, передающий адреналин и дух командной трассы, с конверсией в Директ.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "scribble",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 86,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 16,
+   "text": 13,
+   "match": 14,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "повтор одного и того же видеоряда во второй половине ролика"
+  ],
+  "fix": "Добавить больше разнообразных уникальных кадров с других препятствий забега вместо повторного использования сцен из начала ролика.",
+  "attempts": 1,
+  "ladder": [
+   "base:86"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0048
+  }
+ }
+}

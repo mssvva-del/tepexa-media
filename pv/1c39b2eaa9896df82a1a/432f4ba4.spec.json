@@ -1,0 +1,207 @@
+{
+ "id": "1c39b2eaa9896df82a1a",
+ "pv": "viral",
+ "plan_usd": 0.0059,
+ "company": "Beautyland",
+ "lang": "ru",
+ "hook": "Секрет идеального сияния кожи",
+ "lines": [
+  "Профессиональный уход бережно восстанавливает защитный барьер кожи лица.",
+  "Современные аппаратные методики эффективно обновляют и глубоко очищают поры.",
+  "Индивидуальный протокол моментально возвращает коже естественное здоровое сияние.",
+  "Напишите в WhatsApp для подбора удобного времени."
+ ],
+ "say": [
+  "Профессиональный уход бережно восстанавливает защитный барьер кожи лица.",
+  "Современные аппаратные методики эффективно обновляют и глубоко очищают поры.",
+  "Индивидуальный протокол моментально возвращает коже естественное здоровое сияние.",
+  "Напишите в Вотсап для подбора удобного времени."
+ ],
+ "shots": [
+  {
+   "src": "clients/1c39b2eaa9896df82a1a/donor_oiDJ9UgtpuzfZ_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDJ9UgtpuzfZ",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMWyCn_IJre2DdlsWYmHQiYRtmwCMsaVpHINMXL7B-il8ujtoJp1CusxNPWrSBu9oCpBikizbnPIfNEbqUUHRcK93YTdNDIAjy0kFY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=mtGv60I-rQUQ7kNvwHKtPgc&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTAzMjU0MDcyNzc4MjM4LCJhc3NldF9hZ2VfZGF5cyI6NTc0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5f189927764919ff&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8xQ0M4MDA5NTQ4Mjc0NTFFQUM2MTNBOUM5RkMzNDFCNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjMwOTUwNzk3NTYxMjMwXzY2NzEzMDAyNDMxOTg1OTI2NjMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvz36oOf7eQBFQIoAkMzLBdAQXdsi0OVgRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=GSETESvOrb5SQ-lrs1DYkw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7EgrnaNBsqjp4ui5QWjAS0MJfVcpaeuQRUqBIKf8lw-qFM5iKBJf0Q43IrGuIYYPsdeJ1oxnOmOaD7iFvynVB7Zd6BMdxhnY-hYzqgDqBCm4g2Vfw48HlXot-s&oh=00_AQV7rM8S6LEM3ZeEceIWHlaLOvnfU5tEdziZqLgt77IdFw&oe=6B2A4FB8",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "beautician spraying mist near ringlight",
+   "cam": null
+  },
+  {
+   "src": "clients/1c39b2eaa9896df82a1a/donor_oiDUJoMKHkZto_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDUJoMKHkZto",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQM9_WpVsu5SIxg796sXgo5QiorwfO-IOgU69Nh_m403qr2PzlGoXhR6fjx_o1dU_LsO1SXG8DR9UP5j_5rrzFG1GUvkBaCzKAsZoh0.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=xXEPQ7aL8ygQ7kNvwHKZg7L&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MDgxNjk1MDIzMjQwODMsImFzc2V0X2FnZV9kYXlzIjozMjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bbafd238572beb85&_nc_vs=HBkcFQIYQGlnX2VwaGVtZXJhbC82RDZBQzI0MzlFMkE0NDU3QkY0RDIyQThFMTY5MjcwRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm5tWbnNTYzz8VAigCQzMsF0A1AAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=GSETESvOrb5SQ-lrs1DYkw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwREflbTnm1Xb8OsEdHsgp_gZxhAcGKtFiYNOKA3A9ho9FLBm63kFVjd8SISq16JKYXzzcqQFWnXwMnmmvD08P7iKrk-iD4OfKF_s-_8IHpKx9HcG72mqV-6Uj0&oh=00_AQWGO2oxSFpSxNRb-CUHkVZEdslpZ6Fdg9f2_O1JHpXEdA&oe=6B2A461A",
+    "start": 6.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "cosmetologist holding microneedling dermapen device",
+   "cam": null
+  },
+  {
+   "src": "clients/1c39b2eaa9896df82a1a/donor_oiDMitURbuXGE_0.mp4",
+   "ss": 0,
+   "dur": 2.6,
+   "donor": {
+    "id": "oiDMitURbuXGE",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMuqFHI-Df5oqoDvaVLdWLgPW8ZfrgD8yPsTtR1Stz1IWVnqoMJbUQ_4CQ-LbTCEkSujhjvLRGq4wa4cGfG7gJZHuWl5cAXEdP3d9M.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=XYfBp-R81g0Q7kNvwFVC5-G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NjQwMzE1OTI1NzQ2NDkwLCJhc3NldF9hZ2VfZGF5cyI6NTEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=69f48a919fe5187a&_nc_vs=HBkcFQIYQGlnX2VwaGVtZXJhbC9FRUY3MjQ5MzU2MzM0QjcwODYxMTJCRTkzNjIzNUU3Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm9MzitKWXowIVAigCQzMsF0BQrMzMzMzNGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=GSETESvOrb5SQ-lrs1DYkw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7FFUhZB-UooQlXO8rpEGbGMrUOk1MG2GwTsBmVU3174UsYu-MA_HcWmJ2d7fFqvNsEhjDNCgN9GY4_WDkf87vA5wQDESOisxEb8SqtpIaqRy2wBH1CtU7NGLso&oh=00_AQUHYH_vE_xuPpJmyXi2RXCDe0C1PeNYHeUz6aEPIkUBpA&oe=6B2A5B8F",
+    "start": 16.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "cosmetologist mixing facial mask bowl",
+   "cam": null
+  },
+  {
+   "src": "clients/1c39b2eaa9896df82a1a/donor_oiDKLLj1RuOeB_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDKLLj1RuOeB",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQP7XYfr2tsSgJhXSP4t6UKH_f7c6OlITeFN_D0u_Bd7S5m9BPMvWme6_--61dR6O2SNGKBSWy-5t58PXDOmSI2bQTqo3f2kcOhgzAA.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=P1vnXFGHdGwQ7kNvwE4rKTy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgzNDE0MDE2NDEwNDU1NiwiYXNzZXRfYWdlX2RheXMiOjU2OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=830c77cbf781de96&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9CNTZFQjAwRkZCOTY0RDYwODZEODM0NkYyNzlCNzNFOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMjM0OTk4NjQxNzAwNjM5XzYyMzc1ODk2MTY1NzQwODA5NjAubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtiFmY-BicIGFQIoAkMzLBdAGogxJul41RgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=GSETESvOrb5SQ-lrs1DYkw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0DNqqaE6M-aC8VorLnfveqgRqr8garA7ERi7yphSpBOBhGpn3mqE-CgZuGqCOQSUfHMD65a9bRjsAMnE7emT-ejRTLTfug4rcFWa6Ucv-2VxUJvbrC0Hx59sys&oh=00_AQXy2sVEl-WoPL230lsMtOgdQbT3k6pEq2ctDMeMXgAR9A&oe=6B2A373A",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "brushing groomed eyebrow closeup",
+   "cam": null
+  },
+  {
+   "src": "clients/1c39b2eaa9896df82a1a/donor_oiDUJoMKHkZto_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDUJoMKHkZto",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQM9_WpVsu5SIxg796sXgo5QiorwfO-IOgU69Nh_m403qr2PzlGoXhR6fjx_o1dU_LsO1SXG8DR9UP5j_5rrzFG1GUvkBaCzKAsZoh0.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=xXEPQ7aL8ygQ7kNvwHKZg7L&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MDgxNjk1MDIzMjQwODMsImFzc2V0X2FnZV9kYXlzIjozMjEsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bbafd238572beb85&_nc_vs=HBkcFQIYQGlnX2VwaGVtZXJhbC82RDZBQzI0MzlFMkE0NDU3QkY0RDIyQThFMTY5MjcwRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm5tWbnNTYzz8VAigCQzMsF0A1AAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=GSETESvOrb5SQ-lrs1DYkw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwREflbTnm1Xb8OsEdHsgp_gZxhAcGKtFiYNOKA3A9ho9FLBm63kFVjd8SISq16JKYXzzcqQFWnXwMnmmvD08P7iKrk-iD4OfKF_s-_8IHpKx9HcG72mqV-6Uj0&oh=00_AQWGO2oxSFpSxNRb-CUHkVZEdslpZ6Fdg9f2_O1JHpXEdA&oe=6B2A461A",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "bloody skin after microneedling treatment",
+   "cam": null
+  },
+  {
+   "src": "clients/1c39b2eaa9896df82a1a/donor_oiDU_61t4DYb9_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDU_61t4DYb9",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQO2LFH3NuTctghJr5StZ0Exi4Ep5COYQ4KlVjpvvi9RuikHIE1F_HTmka360NJDHHFtKIkEfGu6SZ8xf_f1sqjqcirZ7OuPdjiBBw0.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pDd-ptb4np0Q7kNvwHQb0dW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MTA5NjY0MTQzMjQwODMsImFzc2V0X2FnZV9kYXlzIjoyOTksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3608a5a3de667cea&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEUwMDgwQjkwNzU0OTdDOTI2MkNCMDdDQjNGRjdBRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ1NDQxQzFCMzQ3MDk0OEM3M0Y2MjJBNjY4OEQ3Qzg4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbmxa3ruvvQPxUCKAJDMywXQEbRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=GSETESvOrb5SQ-lrs1DYkw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3mJ-lusL0Sbgkhc_p5aLWexe7kPeEcDMkrv_6nvGIu3TD-uoBfepTNuDSccWi3YcFGO3nfamNgoBqBRrDS81zGQ6E2jn40klcMd-oalfARxqKapKjxBjhLEs1Q&oh=00_AQWvmSjbaVPG6RigJyMbgZLyO2veNVKqnmEb3la-3zZkEQ&oe=6B2A33BE",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "scalp mesotherapy injection procedure",
+   "cam": null
+  },
+  {
+   "src": "clients/1c39b2eaa9896df82a1a/donor_oiDMitURbuXGE_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDMitURbuXGE",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMuqFHI-Df5oqoDvaVLdWLgPW8ZfrgD8yPsTtR1Stz1IWVnqoMJbUQ_4CQ-LbTCEkSujhjvLRGq4wa4cGfG7gJZHuWl5cAXEdP3d9M.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=XYfBp-R81g0Q7kNvwFVC5-G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NjQwMzE1OTI1NzQ2NDkwLCJhc3NldF9hZ2VfZGF5cyI6NTEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=69f48a919fe5187a&_nc_vs=HBkcFQIYQGlnX2VwaGVtZXJhbC9FRUY3MjQ5MzU2MzM0QjcwODYxMTJCRTkzNjIzNUU3Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm9MzitKWXowIVAigCQzMsF0BQrMzMzMzNGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=GSETESvOrb5SQ-lrs1DYkw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7FFUhZB-UooQlXO8rpEGbGMrUOk1MG2GwTsBmVU3174UsYu-MA_HcWmJ2d7fFqvNsEhjDNCgN9GY4_WDkf87vA5wQDESOisxEb8SqtpIaqRy2wBH1CtU7NGLso&oh=00_AQUHYH_vE_xuPpJmyXi2RXCDe0C1PeNYHeUz6aEPIkUBpA&oe=6B2A5B8F",
+    "start": 42.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "hydrafacial vacuum skin cleansing",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "hydrafacial treatment aesthetic clinic close up",
+  "esthetician applying serum skin care daylight",
+  "glowing skin hydration serum close up macro"
+ ],
+ "llm_usd": 0.0815,
+ "niche": "aesthetic clinic",
+ "hookscore": 63.0,
+ "ideascore": 75,
+ "ideascore_first": 69,
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "disc": "Имеются противопоказания. Требуется консультация специалиста.",
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Экспертный уход за кожей"
+ ],
+ "ad_end": true,
+ "end": "Напишите в WhatsApp · @Beautyland_fl",
+ "why": "Серия 1 из стратегии с фокусом на ошибках ухода в климате Майами. Хук использует формулу разбора типичной ошибки (подобные разборы процедур набирают от 92 000 до 2,8 млн просмотров у Dr. Sugai и ASMR-доноров) и плавно переводит к процедуре Hydrafacial с понятным действием в WhatsApp.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 79,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 14,
+   "text": 13,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры с 10-й секунды начинают повторяться из начала ролика",
+   "Кадр на 4-й секунде (с кровянистыми точками после процедуры) выглядит отталкивающе и пугающе"
+  ],
+  "fix": "Замените повторяющиеся фрагменты и кадр с кровью на демонстрацию красивой сияющей кожи после процедур и другие эстетичные этапы ухода.",
+  "attempts": 2,
+  "ladder": [
+   "base:61",
+   "nostock:79"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "match",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.005
+  }
+ }
+}

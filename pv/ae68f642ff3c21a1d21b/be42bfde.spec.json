@@ -1,0 +1,171 @@
+{
+ "id": "ae68f642ff3c21a1d21b",
+ "pv": "viral",
+ "plan_usd": 0.0049,
+ "company": "INNAILS",
+ "lang": "ru",
+ "hook": "Тонкое и чистое покрытие ногтей",
+ "lines": [
+  "Устали от толстого слоя и неровных затеков?",
+  "В Хайфе мы делаем тонкое чистое покрытие.",
+  "Инна бережно обрабатывает кутикулу и создает идеальный блик.",
+  "Напишите в WhatsApp, чтобы выбрать удобное время."
+ ],
+ "say": [
+  "Устали от толстого слоя и неровных затеков?",
+  "В Хайфе мы делаем тонкое чистое покрытие.",
+  "Инна бережно обрабатывает кутикулу и создает идеальный блик.",
+  "Напишите в вотсап, чтобы выбрать удобное время."
+ ],
+ "shots": [
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiBul8PEnD3rJ_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiBul8PEnD3rJ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMui_z7xDaHrKNNS46Beo38hOnYfgchzYxy5ey5bflo28TTD6cjnjOAAS7Q_wcGdEf8ANcD0dp1AP_ZPRB1NyjAuGTnWWDNb4xG98g.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=k9F1fM4d1MUQ7kNvwF2uHJa&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy42NDAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjo4NzA1Njg0MDc5MzIwMjEsImFzc2V0X2FnZV9kYXlzIjoyODQ0LCJ2aV91c2VjYXNlX2lkIjoxMDE0NiwiZHVyYXRpb25fcyI6MjEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3a05d5ccfef2e3e0&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8xRjRFODQyRkNDNjEyQTIxMzA3QTBGRkEyQUE0NDZCMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HTlFQdFJiNW5fckswdjhCQUhUeHBmSFUwYzlVYnBrd0FBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm6vGoi-DxiwMVAigCQzMsF0A1xBiTdLxqGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XEngEA&_nc_gid=uVihHU-U4pw7xL4bVtAxfA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2nnSPKdI7QdIl1BVqvo9ydhnOLS0RXIQyy4YFCKPUb7FzUimMdCNhuGQ70te9_eiOmfVl3bVrda-w2jVsHz3GfiSa_GJP6MmzRzmBSZA7K5Dl9JLV14vwNR4A4&oh=00_AQUdzVDTHvmAsN_8SOuRFm4yT4ZbulHLK5pTvwduzV6WIA&oe=6B2580A0",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "manicurist showing decorated nail tip",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCnH7rb7qSgt_1.mp4",
+   "ss": 0,
+   "dur": 1.65,
+   "donor": {
+    "id": "oiCnH7rb7qSgt",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQM0kIJBxcV4Lx6PoS-TyfavrgridvPnrXCsRJFJvRL-lK3gsEZHUyDKhZqdDJPMFgNdaxc5pD-PtynbwDJfPrRf1A2dLQP_W8qgDs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=x4Uzx6EIia0Q7kNvwEDy4tA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzUyMjIzMzQxNDY3MzczMiwiYXNzZXRfYWdlX2RheXMiOjE0MzksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=820dfd876af38706&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC81QTQ0MDBBQzUwQjM1M0Q3QTU1Qzk2NTg2NTFGN0I5MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSkRfVEJPZ20ya0FiaFVEQUs4Q1gzV1dyS2NpYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmiJX79_vcwQwVAigCQzMsF0ApIcrAgxJvGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=uVihHU-U4pw7xL4bVtAxfA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1PhI05qcwmZokyInT2H3Mp7q8pm8qrjTeTIyLoQUMVEmmFRGDBr0TskNPUnFom5Q-UwpS58M864wfGtWFyJTezvUu3eLiNFEuv3g3FEgCPEArv2e2mLWGvx_Xw&oh=00_AQW-siFAV5bBqcCwT8RK1D-KQweDH2cngxbVaI7oKfrm2w&oe=6B25A257",
+    "start": 11.0,
+    "dur": 1.6984580000000005
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "nail art stickers and decals",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCp-R_jEo0TY_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwGZZ0nw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=uVihHU-U4pw7xL4bVtAxfA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_B_ugfFjSirRISQQVMLuFoIPFHqXMm9JVX2FM3byubq-LvkPitNO0igKQCu9fcYxnC5R_CXn7XnGxp5l9AYAIOD4HRAxzDFHB_PqJye-0U484qivmICgzc3ltI&oh=00_AQWBFWGOX4Nr_ntPK6FSo3foNiy3iNMjjU94F6J2bYkxPg&oe=6B256EFD",
+    "start": 30.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "manicure machine cuticle processing",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiBtocIA0Dpq-_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiBtocIA0Dpq-",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMq614d0qv8_bXqVCRZl5AS-ACzf1VAmQ7fwLZuwMOy_-BWkSzunkdf1XWHlgOANcE8WLhmefMKoLnQkaiBAh-_oMK4e7gBIEHLCxQ.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=wHnDbIPz5ewQ7kNvwHYG1Cz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy42NDAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxMjc4OTc3MzEwMTY0NTg0LCJhc3NldF9hZ2VfZGF5cyI6Mjg2OCwidmlfdXNlY2FzZV9pZCI6MTAxNDYsImR1cmF0aW9uX3MiOjMyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=604a72e701cb4ce0&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9FMTQ4QjczNzI5MjM2MDE2RTFCNURENjUyRkQzREI4NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSUZpSEJkSGJ5WXRqc1FEQUxkUzRUZnhWSElPYnBrd0FBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0Jn8w6POxQQVAigCQzMsF0BAGZmZmZmaGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XEngEA&_nc_gid=uVihHU-U4pw7xL4bVtAxfA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6QtxONOK2YPxE6xxiCB0iNx203EWdnCgpTKVWD4C56O9AtlCoE1xXX3S8vte1ZpgcbUN-o58ux8qr5c5_ziuh4b1f023KcLhQok16HAPSZWlZzJ3K4gR0cChEA&oh=00_AQU8yFZdRlSqgyISIVL5Xg6CEuxf1O405og6-1RSnL5cfA&oe=6B257BFE",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "displaying dark floral nail art",
+   "cam": null
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiBkxsaqtgr6z_0.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiBkxsaqtgr6z",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMvXtWphx-3dAT_2ReUYYkVggUIinXMHJVtHcZxHBL154oR-TC6IYnHWTh2ubEWEcLrlLPXOHllG69NB8lnaKNSB98H-Q2d607wf4Q.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=y5xulm2ireMQ7kNvwGRDiUq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uRkVFRC5DMy42NDAuZGFzaF9iYXNlbGluZV8xX3YxIiwieHB2X2Fzc2V0X2lkIjoxMTc0NDA4NTY2OTY3MzkwLCJhc3NldF9hZ2VfZGF5cyI6MjkyOCwidmlfdXNlY2FzZV9pZCI6MTAxNDYsImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f17751deca5ad1ef&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wMzQ5RDBBREZFNzMwNkE1RjA5QUFBRTNGMUVGRTg5MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HQW9tYUJ2Smk0NFFDZkVHQUR4UmMwajJ2RXhkYnBrd0FBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmvLGk18mHlgQVAigCQzMsF0AkIcrAgxJvGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHXqB2XEngEA&_nc_gid=uVihHU-U4pw7xL4bVtAxfA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-Th_FrQvR_YNiNMNNz-uBWMMLspC4OuI4iX9igMXW-JqcrOhkrfeLjYXiDSW2Mtp4osLfDkXwv7rsoETgiDEgxI825vcSX3AetWQk79W1jei8YeI8TblRCZAlA&oh=00_AQX1vI8nDEuXJcoVOEA8mWq24xu6vO7HW_5WNRCawBG4sg&oe=6B256D28",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 2,
+   "shows": "freshly manicured pink floral nails",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "manicure nail polish macro application",
+  "clean cuticle nail care close up",
+  "glossy gel nails reflection close up"
+ ],
+ "llm_usd": 0.0261,
+ "niche": "nail salon",
+ "hookscore": 63.0,
+ "ideascore": 77,
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "end_text": [
+  "Запись в WhatsApp",
+  "Маникюр в Хайфе"
+ ],
+ "ad_end": true,
+ "end": "Запись в WhatsApp · +972 53-283-7586",
+ "why": "Серия 1 «Идеальный блик». Использован вирусный формат макро-съемки чистого покрытия без фильтров (донор #1, 83M просмотров), чтобы привлечь русскоговорящих клиенток в Хайфе эстетикой и аккуратностью работы.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 78,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 12,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Многократный повтор одних и тех же кадров с типсами (00:00, 00:08, 00:15)",
+   "Кадр с наклейками/слайдерами на 00:05 и 00:12 слабо иллюстрирует фразу про тонкое покрытие и блик",
+   "Когда диктор говорит про обработку кутикулы и блик, на видео показывается аппаратная чистка кожи/ладони и дизайн"
+  ],
+  "fix": "Замените статичные кадры с демонстрацией типс и наклеек на макро-видео реального процесса аппаратного маникюра, снятия кутикулы фрезой и выравнивания базы с идеальным бликом.",
+  "attempts": 1,
+  "ladder": [
+   "base:78"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.049,
+  "calls": 13,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0018,
+   "clean_windows": 0.0039,
+   "own_labels": 0.0003,
+   "fit_check": 0.0156,
+   "express_script": 0.014,
+   "judge_once": 0.0081,
+   "script": 0.0049
+  }
+ }
+}

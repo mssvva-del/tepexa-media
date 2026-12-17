@@ -1,0 +1,153 @@
+{
+ "id": "ae68f642ff3c21a1d21b_x",
+ "plan_usd": 0.0384,
+ "company": "INNAILS",
+ "lang": "ru",
+ "hook": "Нарисованные вручную ногти",
+ "lines": [
+  "Каждый ноготь нарисован вручную, мазок за мазком, тонкой кистью.",
+  "Длинная миндальная форма, зелёные и золотые детали, каждая рука не похожа на другую.",
+  "Ногти с ручной росписью начинаются с твоей идеи, так что приноси её.",
+  "Напиши INNAILS в WhatsApp"
+ ],
+ "say": [
+  "Каждый ноготь нарисован вручную, мазок за мазком, тонкой кистью.",
+  "Длинная миндальная форма, зелёные и золотые детали, каждая рука не похожа на другую.",
+  "Ногти с ручной росписью начинаются с твоей идеи, так что приноси её.",
+  "Напиши Иннейлс в Ватсап"
+ ],
+ "shots": [
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCp-R_jEo0TY_1.mp4",
+   "ss": 0,
+   "dur": 1.8,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwG4nZVy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ISQGDl6GBLda5xH7nAAMqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyVXEddYrPPGZ2CUNAlMTT3OliVJBEUQKMwH9fHC8EnI46CL6ktKP9tTAMgkCqg0taUrZ9X6DYvniGqrwszT1ko_RIkuiv60IgjWpwd49oLX8T_J9eUDfMWA64U&oh=00_AQUbii2FvKg3eqp0aqMbAWSTlqR-RfuzAnBTI093RtlMXw&oe=6B256EFD",
+    "start": 30.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "kind": "process",
+   "fit_ok": true,
+   "wlen": 1.95
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/donor_oiCp-R_jEo0TY_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwG4nZVy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ISQGDl6GBLda5xH7nAAMqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyVXEddYrPPGZ2CUNAlMTT3OliVJBEUQKMwH9fHC8EnI46CL6ktKP9tTAMgkCqg0taUrZ9X6DYvniGqrwszT1ko_RIkuiv60IgjWpwd49oLX8T_J9eUDfMWA64U&oh=00_AQUbii2FvKg3eqp0aqMbAWSTlqR-RfuzAnBTI093RtlMXw&oe=6B256EFD",
+    "start": 36.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "kind": "process",
+   "fit_ok": true,
+   "wlen": 1.95
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/igp_0.jpg",
+   "dur": 2.0,
+   "own": true,
+   "strength": 8,
+   "label": "feet",
+   "kind": "result",
+   "fit_ok": true
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/igp_2.jpg",
+   "dur": 2.0,
+   "own": true,
+   "strength": 8,
+   "label": "feet",
+   "kind": "result",
+   "fit_ok": true
+  },
+  {
+   "src": "clients/ae68f642ff3c21a1d21b/igp_3.jpg",
+   "dur": 2.0,
+   "own": true,
+   "strength": 8,
+   "label": "hands",
+   "kind": "result",
+   "fit_ok": true
+  },
+  {
+   "src": "/Users/sergejmolodan/Projects/tepexa-media/lib/nails/c06.mp4",
+   "ss": 0.2,
+   "shows": "red and white swirl nail art, blue background",
+   "kind": "result",
+   "color": "red",
+   "macro_long": true,
+   "dur": 2.4
+  },
+  {
+   "src": "/Users/sergejmolodan/Projects/tepexa-media/lib/nails/c19.mp4",
+   "ss": 0.2,
+   "shows": "red and white swirl nail art, dark background",
+   "kind": "result",
+   "color": "red",
+   "macro_long": true,
+   "dur": 2.6
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "nails",
+ "express": {
+  "category": "niche",
+  "template": "hand_painted_nails",
+  "type": "handcraft",
+  "source": "own",
+  "niche": "nails",
+  "proof_views": 23167371
+ },
+ "music": "/Users/sergejmolodan/actions-runner/_work/tepexa-preview/tepexa-preview/express/music/m288.mp3",
+ "spare": [
+  {
+   "src": "/Users/sergejmolodan/Projects/tepexa-media/lib/nails/c82.mp4",
+   "ss": 0.2,
+   "shows": "nude manicure, hand with a ring",
+   "kind": "result",
+   "color": "nude",
+   "macro_long": null,
+   "dur": 2.2
+  },
+  {
+   "src": "/Users/sergejmolodan/Projects/tepexa-media/lib/nails/c06.mp4",
+   "ss": 2.2,
+   "shows": "red and white swirl nail art, blue background",
+   "kind": "result",
+   "color": "red",
+   "macro_long": true,
+   "dur": 2.2
+  }
+ ],
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "end_text": [
+  "Напиши в WhatsApp",
+  "Маникюр и педикюр, Хайфа"
+ ],
+ "ad_end": true,
+ "end": "Напиши в WhatsApp · +972 53-283-7586",
+ "cost": {
+  "usd": 0.038,
+  "calls": 14,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0047,
+   "_donor_clips": 0.0034,
+   "own_labels": 0.0002,
+   "niche_keep": 0.0003,
+   "fit_check": 0.0163,
+   "express_script": 0.0133
+  }
+ }
+}

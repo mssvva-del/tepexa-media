@@ -1,0 +1,136 @@
+{
+ "id": "cba5841bbd16a0cae114",
+ "pv": "viral",
+ "plan_usd": 0.0052,
+ "company": "Midnight Runners",
+ "lang": "ru",
+ "hook": "Надоело бегать в одиночку по вечерам?",
+ "lines": [
+  "Одиночные вечерние пробежки часто быстро превращаются в рутину.",
+  "Мы собираемся по вечерам и бежим вместе по городу.",
+  "Каждая тренировка дарит драйв, искренние улыбки и отличное настроение.",
+  "Напишите нам в директ и получите бесплатное участие."
+ ],
+ "say": [
+  "Одиночные вечерние пробежки часто быстро превращаются в рутину.",
+  "Мы собираемся по вечерам и бежим вместе по городу.",
+  "Каждая тренировка дарит драйв, искренние улыбки и отличное настроение.",
+  "Напишите нам в директ и получите бесплатное участие."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_32544547.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "clients/cba5841bbd16a0cae114/igp_2.jpg",
+   "dur": 1.5,
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "large group in red shirts",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7645687.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/cba5841bbd16a0cae114/igp_5_c.jpg",
+   "dur": 1.5,
+   "own": true,
+   "strength": 8,
+   "line": 2,
+   "shows": "smiling woman runner with backpack",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_37697596.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/cba5841bbd16a0cae114/igp_3.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "line": 3,
+   "shows": "large group of runners posing",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "night city street runners crowd legs",
+  "outdoor night bootcamp exercises city lights",
+  "portable speaker glowing outdoors night run"
+ ],
+ "llm_usd": 0.0736,
+ "niche": "running club",
+ "hookscore": 72.0,
+ "ideascore": 68,
+ "end_text": [
+  "Пишите в директ",
+  "Бесплатно для всех"
+ ],
+ "offer": "Бесплатно для всех",
+ "ad_end": true,
+ "end": "Пишите в директ",
+ "why": "Ролик открывает серию #1 «Первый раз на Midnight Runners» с механикой вирального POV-знакомства (донор #8 с 13,7 млн просмотров), вовлекая новичков присоединиться к сообществу через сообщение в Direct.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 63,
+  "parts": {
+   "hook": 12,
+   "relevance": 11,
+   "alive": 11,
+   "text": 10,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Повторяются одни и те же кадры девушки в поле и девушки в очках, создавая ощущение зацикленного слайд-шоу",
+   "Кадр с сидением на парковке со скейтами не соответствует беговому сообществу"
+  ],
+  "fix": "Замените статичную плашку и кадры прогулок в поле на реальные динамичные видео ночных городских забегов сообщества с музыкой и упражнениями.",
+  "attempts": 3,
+  "ladder": [
+   "base:63",
+   "nostock:55",
+   "refill:52"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "foreign_footage",
+   "hook",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.07,
+  "calls": 16,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.006,
+   "_donor_clips": 0.0036,
+   "fit_check": 0.0225,
+   "express_script": 0.0324,
+   "viral": 0.0007,
+   "script": 0.0045
+  }
+ }
+}

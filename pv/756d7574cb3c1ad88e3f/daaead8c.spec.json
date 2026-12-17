@@ -1,0 +1,123 @@
+{
+ "id": "756d7574cb3c1ad88e3f",
+ "pv": "viral",
+ "plan_usd": 0.0051,
+ "company": "Bean There Coffee",
+ "lang": "en",
+ "hook": "Skip stale morning drive-thru coffee",
+ "lines": [
+  "Austin mornings deserve fresh craft espresso brewing every day.",
+  "Specialty pour-over coffee elevates your entire daily routine.",
+  "Carefully poured hot water extracts rich natural bean flavors.",
+  "Call 1 512 555 0142 to check today's bakes."
+ ],
+ "say": [
+  "Austin mornings deserve fresh craft espresso brewing every day.",
+  "Specialty pour-over coffee elevates your entire daily routine.",
+  "Carefully poured hot water extracts rich natural bean flavors.",
+  "Call one five one two five five five zero one four two to check today's bakes."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_6204974.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6204981.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_37857748.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_32698835.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "bottomless portafilter extracting espresso shot",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_32653815.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "espresso machine brewing coffee into cup",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7125320.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "bottomless portafilter espresso extraction daylight closeup",
+  "barista pour over coffee kettle stream morning light",
+  "golden brown fresh croissants bakery display daylight"
+ ],
+ "llm_usd": 0.0678,
+ "niche": "specialty coffee shop",
+ "hookscore": 60.5,
+ "ideascore": 90,
+ "ideascore_first": 68,
+ "end_text": [
+  "Call 512-555-0142",
+  "Fresh bakes daily"
+ ],
+ "ad_end": true,
+ "end": "Call 512-555-0142 · +1 512 555 0142",
+ "why": "Follows Series #1 focusing on morning bakes and dialed-in espresso, adapting the viral 11.3M extraction donor hook into a bold quality comparison for Austin coffee lovers.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [
+   "counter"
+  ],
+  "ending": "logo",
+  "font": "anton-mont",
+  "grade": "warm"
+ },
+ "qa": {
+  "score": 73,
+  "parts": {
+   "hook": 14,
+   "relevance": 14,
+   "alive": 12,
+   "text": 13,
+   "match": 13,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Repetitive visual pacing: the same portafilter extraction angle repeats multiple times (at 0s, 3s, 11s, 15s).",
+   "Missing bakes footage: the voiceover and CTA mention checking today's bakes, but only espresso and pour-over brewing are shown.",
+   "Captions read out the phone number digit by digit awkwardly across several cuts"
+  ],
+  "fix": "Replace the repeating portafilter extractions with shots of freshly baked pastries and warm cafe atmosphere, and shorten the voiceover CTA instead of dictating the full phone number.",
+  "attempts": 2,
+  "ladder": [
+   "base:62",
+   "refill:73"
+  ],
+  "fails": [
+   "alive",
+   "match",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.0042
+  }
+ }
+}

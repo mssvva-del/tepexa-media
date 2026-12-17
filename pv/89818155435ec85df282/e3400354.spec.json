@@ -1,0 +1,169 @@
+{
+ "id": "89818155435ec85df282",
+ "pv": "viral",
+ "plan_usd": 0.0058,
+ "company": "Tiimo",
+ "lang": "ru",
+ "hook": "Списки дел вызывают только ступор?",
+ "lines": [
+  "Бесконечные списки задач часто вызывают тревогу и паралич.",
+  "Приложение Tiimo превращает хаос в мягкое визуальное расписание.",
+  "Цветные таймеры разбивают день на понятные короткие отрезки.",
+  "Напишите нам в директ и протестируйте приложение."
+ ],
+ "say": [
+  "Бесконечные списки задач часто вызывают тревогу и паралич.",
+  "Приложение Тиимо превращает хаос в мягкое визуальное расписание.",
+  "Цветные таймеры разбивают день на понятные короткие отрезки.",
+  "Напишите нам в директ и протестируйте приложение."
+ ],
+ "shots": [
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPvJ1e6E3N2_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDPvJ1e6E3N2",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNljgDz0q3oGwUL1sWaxOrgJoMnHcxIcVqo-agahCp4UcEJcErZdVthoGQqEFg_3VB-kmuj5LNBDXveFEYX1G6pNht5uHjDY-b0SAQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=nZFXsJqHK7UQ7kNvwFSeMhk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUyNTczODc4MTc2NzA0MSwiYXNzZXRfYWdlX2RheXMiOjQzMCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjczLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=70f2c4ab93d1b5a1&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DRTRCRDBBOTA0ODU4MUVFQ0VERDU4QzBFRDM4Nzg4NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTE1NTI1ODE3Mjg0MzA0Xzg2NDE3ODMyMTAxNjM4NTc3NzEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoLW2-HX6bUFFQIoAkMzLBdAUmIcrAgxJxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=xm1OdQephJxVS0Y9z0wytQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9dBD-bUxmBd_VEBgXxeXMU5QONCZnVEE6vbi3awWGf9vUDybNOryJy6D1omeMX5oroBqhBza3K4Yjn0qlNbzoGZ6A2MhxGHJHbRW1unrAeaNRl8Ap82qxAYqk0&oh=00_AQUhnulk3HyPOREI0awUVZDYPKhYFi880JNzOK_kWQZsnQ&oe=6B25979D",
+    "start": 17.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 2,
+   "ui": true,
+   "line": 0,
+   "shows": "man holding phone to camera",
+   "cam": true
+  },
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPvg5YvDDSb_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDPvg5YvDDSb",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m69/AQMzGWQg3cqeT02-dGHREW4auhbPWB9hwCpbd87SpgHq4PI7EOtdGce-CRp7Ovs8OGp8poemiCDWk2s9lCjM45RT.mp4?strext=1&_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=QVZwyPHldDgQ7kNvwG8K3e5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU4NDkwOTgxMjQ5MzI2NSwiYXNzZXRfYWdlX2RheXMiOjQzMCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=113865fee66e4a34&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HRU54aGlIMENpY2p4dmtDQUY2QnpNXy1jU3BtYnNwVEFRQUYVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMzMyODc2ODI1Mjk5NDY4XzIxNjUyMjEyMTA1MTg5NjcyMjgubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJqKv_6Xy3dAFFQIoAkMzLBdARUzMzMzMzRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=xm1OdQephJxVS0Y9z0wytQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-X_FFTPu3pr7Bf-TOLKRHyiUfT9_Jucd9YkyV2lFhUcurDAMoeqzgrVvl9nAhVhwzjaC4eWO0lLjhOrwI4InTuHcMtlG_rmTo9EumFGh5Fg1H7LPIpXvBXnn2A&oh=00_AQW07N3pgUrv6tyYk_rQa61QRQgtQ3brnPViyLssrChIfQ&oe=6B298DEF",
+    "start": 38.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 4,
+   "ui": true,
+   "line": 1,
+   "shows": "screen interface of schedule planner",
+   "cam": null,
+   "screen_demo": true
+  },
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPyjmwVj3XM_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDPyjmwVj3XM",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPL265_wfBRgsecjHI3La0AJE2uq2Zntn149qR0ueegOoquRou6j_wv5mAiJQ34V8PdTiVoiW-4GP935l4bIW0SrLMCSGtw2iqyawg.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=DmJGCaBPFn0Q7kNvwGelyOA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ3OTA2NDQyODcyMTA5NDEsImFzc2V0X2FnZV9kYXlzIjo0MjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=963b4d80e60aa52f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQTREMTI0RTYwNEJBMjcyMzYyNTYyM0Q1OEEzNjNCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjY4MDEyMDkxMjUxMjc0XzY4NjY3MTQxNTk1MTM5MTkzNjEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW8Ke1vYlYFQIoAkMzLBdARtmZmZmZmhgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=xm1OdQephJxVS0Y9z0wytQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U01EJBwoNaTyZ01aotFyDWkbBkKQ-QrdRUlMwIV-gNOUtGBHe5Af9bSueoczP_Knwesx7UzzJmJP4Lgx_t96EZKyA9HsjkdiyktwIEAf_UqlTp4M8dAJwwJGl4w&oh=00_AQU0Ky_55EHxWgCqkPB41Bv7iPQq4gZYjgO3eY8Zf3hT-g&oe=6B25A1D6",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "ui": true,
+   "line": 1,
+   "shows": "phone with app on desk",
+   "cam": null
+  },
+  {
+   "src": "clients/89818155435ec85df282/donor_oiDPyjmwVj3XM_1.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDPyjmwVj3XM",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPL265_wfBRgsecjHI3La0AJE2uq2Zntn149qR0ueegOoquRou6j_wv5mAiJQ34V8PdTiVoiW-4GP935l4bIW0SrLMCSGtw2iqyawg.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=DmJGCaBPFn0Q7kNvwGelyOA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ3OTA2NDQyODcyMTA5NDEsImFzc2V0X2FnZV9kYXlzIjo0MjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=963b4d80e60aa52f&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQTREMTI0RTYwNEJBMjcyMzYyNTYyM0Q1OEEzNjNCOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjY4MDEyMDkxMjUxMjc0XzY4NjY3MTQxNTk1MTM5MTkzNjEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW8Ke1vYlYFQIoAkMzLBdARtmZmZmZmhgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=xm1OdQephJxVS0Y9z0wytQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U01EJBwoNaTyZ01aotFyDWkbBkKQ-QrdRUlMwIV-gNOUtGBHe5Af9bSueoczP_Knwesx7UzzJmJP4Lgx_t96EZKyA9HsjkdiyktwIEAf_UqlTp4M8dAJwwJGl4w&oh=00_AQU0Ky_55EHxWgCqkPB41Bv7iPQq4gZYjgO3eY8Zf3hT-g&oe=6B25A1D6",
+    "start": 25.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "ui": true,
+   "line": 2,
+   "shows": "phone displaying focus timer task",
+   "cam": null
+  },
+  {
+   "src": "clients/89818155435ec85df282/igp_1.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "ui": true,
+   "line": 1,
+   "shows": "hands holding planner app phone",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "smartphone desk colorful planner screen daylight",
+  "hands holding phone using timer app close up",
+  "minimalist desk organized calendar morning sunlight"
+ ],
+ "llm_usd": 0.0261,
+ "niche": "adhd planner app",
+ "hookscore": 63.0,
+ "ideascore": 75,
+ "end_text": [
+  "Напишите в директ",
+  "Визуальный планер дня"
+ ],
+ "offer": "протестировать визуальный формат планирования",
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "why": "Серия 1 («Знакомство с Tiimo») построена на контрасте бумажных списков и ступора — формате из топового видео клиента (53,6 тыс. просмотров). Цель — направить русскоязычную аудиторию с СДВГ в директ за ссылкой на приложение.",
+ "style": {
+  "edit": "product3d",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "cold"
+ },
+ "qa": {
+  "score": 76,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 10,
+   "text": 12,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Монотонный визуальный ряд: чередуются одинаковые два плана мокапа телефона с небольшим зумом"
+  ],
+  "fix": "Добавьте живые кадры взаимодействия человека с приложением и покажите разнообразные функции интерфейса вместо циклического переключения двух анимаций телефона.",
+  "attempts": 1,
+  "ladder": [
+   "base:76"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.058,
+  "calls": 14,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0018,
+   "clean_windows": 0.0042,
+   "fit_check": 0.0234,
+   "express_script": 0.0161,
+   "judge_once": 0.0062,
+   "viral": 0.0009,
+   "script": 0.0049
+  }
+ }
+}

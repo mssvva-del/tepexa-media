@@ -1,0 +1,129 @@
+{
+ "id": "756d7574cb3c1ad88e3f",
+ "pv": "viral",
+ "plan_usd": 0.0041,
+ "company": "Bean There Coffee",
+ "lang": "en",
+ "hook": "Upgrade your dull morning coffee routine",
+ "lines": [
+  "Dull office breakroom coffee drains your morning energy.",
+  "Fresh pastries come out warm every single morning.",
+  "Specialty espresso drinks pair perfectly with cozy tables.",
+  "Call 512 555 0142 for your next visit."
+ ],
+ "say": [
+  "Dull office breakroom coffee drains your morning energy.",
+  "Fresh pastries come out warm every single morning.",
+  "Specialty espresso drinks pair perfectly with cozy tables.",
+  "Call five one two, five five five, zero one four two for your next visit."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_36526564.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8510297.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_32005826.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_63066.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "knife slicing fresh baked loaf",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_191429.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "freshly baked chocolate chip cookies",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_13736703.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "fresh baked golden croissants bakery daylight",
+  "espresso extraction bottomless portafilter stream closeup",
+  "specialty coffee cup on wooden table cafe daylight"
+ ],
+ "llm_usd": 0.0624,
+ "niche": "specialty coffee shop",
+ "hookscore": 62.0,
+ "ideascore": 83,
+ "ideascore_first": 56,
+ "end_text": [
+  "Call 512 555 0142",
+  "Fresh morning bakes"
+ ],
+ "offer": "Fresh pastries baked every morning",
+ "ad_end": true,
+ "end": "Call 512 555 0142 · +1 512 555 0142",
+ "why": "Adopts the sensory extraction and aesthetic cafe framework of donor 0 (8.1M views) paired with Series #1 from the strategy. Addresses previous feedback by using a punchy claim hook, objective sensory product focus without fake first-person claims, and an organic invitation matching the client's phone CTA.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "graphic",
+  "scenes": [
+   "offer",
+   "counter"
+  ],
+  "ending": "comment",
+  "font": "anton-mont",
+  "grade": "warm"
+ },
+ "qa": {
+  "score": 60,
+  "parts": {
+   "hook": 11,
+   "relevance": 12,
+   "alive": 10,
+   "text": 11,
+   "match": 9,
+   "cta": 7
+  },
+  "rule_break": false,
+  "problems": [
+   "Repeated footage: the same red/white latte cup shot appears three separate times (0:01, 0:08, 0:13) as well as duplicate bread and cookie clips",
+   "Pacing feels like a looping slideshow of just 4-5 stock clips",
+   "Visual mismatch with voiceover (cutting dry loaf while saying 'dull office coffee drains energy')"
+  ],
+  "fix": "Replace the repeated coffee cup and bread slicing clips with diverse shots showing cafe seating, barista pour-over brewing, and patrons enjoying coffee.",
+  "attempts": 2,
+  "ladder": [
+   "base:52",
+   "refill:60"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "text",
+   "match",
+   "cta",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 2,
+  "by": {
+   "viral": 0.0003,
+   "script": 0.0037
+  }
+ }
+}

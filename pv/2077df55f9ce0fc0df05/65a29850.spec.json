@@ -1,0 +1,187 @@
+{
+ "id": "2077df55f9ce0fc0df05",
+ "pv": "viral",
+ "plan_usd": 0.0059,
+ "company": "Blue Bottle Coffee",
+ "lang": "ru",
+ "hook": "Кофе на бегу портит всё утро",
+ "lines": [
+  "Кофе на бегу портит всё утро постоянной спешкой.",
+  "Мы аккуратно взбиваем молоко и заботливо подаем напитки.",
+  "Правильная обжарка и экстракция зерна дарят чистый вкус.",
+  "Напишите КОФЕ в директ, пришлем спешелти гид."
+ ],
+ "say": [
+  "Кофе на бегу портит всё утро постоянной спешкой.",
+  "Мы аккуратно взбиваем молоко и заботливо подаем напитки.",
+  "Правильная обжарка и экстракция зерна дарят чистый вкус.",
+  "Напишите КОФЕ в директ, пришлем спешелти гид."
+ ],
+ "shots": [
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDgq8GFrgdnx_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDgq8GFrgdnx",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQN-Ny42S77rvBxEnW_VwCh0QgdyCBPyqfUSHq2Q9q1JLTIEsd0_9a5CV3LyBVWvyO5ySpHLrwmp2zcKgPI_Bu4WZ0SK2I_oF6PINjU.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=iB9yW-Wi-rgQ7kNvwHq6LNG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTAzNjc1Njg5NDcwNjYxLCJhc3NldF9hZ2VfZGF5cyI6OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=18e67d3c069daa2e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMEQ0QjZFNjc1QTM0QUQ3OUNDOTE1ODIzQUVBRkE0N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdGQUIwRDdCMDkyOTQ2RkZCOUU2MTIyMzkwQzU1Q0EyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKq7TH7PiaAxUCKAJDMywXQCgwo9cKPXEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IaD2UegM011ofOhjyj6j2w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-cIERbCGTA_sDmVlhuTeeYnNym4khx9lYfICGGDeLgPLw33NZ-U1mkGxh-fMw26y089VLI7joa7YYqAO9wNXG1x5P-R-wxfU-_oCUEe-_Ibry2-EZoJoDaj7Ug&oh=00_AQXIIKI_j6xJm2NZD99kiTQvAVIcCqopqCemkmMzplu6mg&oe=6B25AA05",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 4,
+   "line": 0,
+   "shows": "friends enjoying coffee at table",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDf-TfBQPlSu_1.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDf-TfBQPlSu",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMYdvBR0YFYyEF1un7gbRQunjQfoIyYzEN91APlN6ZbxggJurft0Js_gCKkeb3McMYOE1IeJxV09JxHardU9xTSBxxbX5ob-gXRp4Y.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=nm4OcEG8kLYQ7kNvwEX6yOq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjg2MDcwMTUyNzg5NzU4NjcsImFzc2V0X2FnZV9kYXlzIjoyNiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3891a62093fc8bdf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82NUNFREZGMzMxNEU0QTc0QkZDQzg5NjMzRUM5QjhFOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzk3MzNDRTY5Q0VCMzQyMUU4N0NBOTQwMkM4NTNBRERFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb27cz8uPvQZRUCKAJDMywXQCRvnbItDlYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IaD2UegM011ofOhjyj6j2w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-haGau8AgEknOPul9v_p4TGBrf0JBGYICWZLvbQuD1Edy5E-XjA8Or1FWgcxNrVTvaj1mcz3z3be6VreXyOcfa49Lr_dcfAqK2wnZimxpxkCH3AN39bicIU5k4&oh=00_AQUKmj3aLCMIkFzd_woJvZCPjfRB7O8C09mUo74gUBuNxw&oe=6B25BF10",
+    "start": 7.5,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "barista pouring latte art foam",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDgq8GFrgdnx_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDgq8GFrgdnx",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQN-Ny42S77rvBxEnW_VwCh0QgdyCBPyqfUSHq2Q9q1JLTIEsd0_9a5CV3LyBVWvyO5ySpHLrwmp2zcKgPI_Bu4WZ0SK2I_oF6PINjU.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=iB9yW-Wi-rgQ7kNvwHq6LNG&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTAzNjc1Njg5NDcwNjYxLCJhc3NldF9hZ2VfZGF5cyI6OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=18e67d3c069daa2e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMEQ0QjZFNjc1QTM0QUQ3OUNDOTE1ODIzQUVBRkE0N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdGQUIwRDdCMDkyOTQ2RkZCOUU2MTIyMzkwQzU1Q0EyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKq7TH7PiaAxUCKAJDMywXQCgwo9cKPXEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IaD2UegM011ofOhjyj6j2w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-cIERbCGTA_sDmVlhuTeeYnNym4khx9lYfICGGDeLgPLw33NZ-U1mkGxh-fMw26y089VLI7joa7YYqAO9wNXG1x5P-R-wxfU-_oCUEe-_Ibry2-EZoJoDaj7Ug&oh=00_AQXIIKI_j6xJm2NZD99kiTQvAVIcCqopqCemkmMzplu6mg&oe=6B25AA05",
+    "start": 2.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "barista serving coffee to guest",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDf-TfBQPlSu_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDf-TfBQPlSu",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMYdvBR0YFYyEF1un7gbRQunjQfoIyYzEN91APlN6ZbxggJurft0Js_gCKkeb3McMYOE1IeJxV09JxHardU9xTSBxxbX5ob-gXRp4Y.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=nm4OcEG8kLYQ7kNvwEX6yOq&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjg2MDcwMTUyNzg5NzU4NjcsImFzc2V0X2FnZV9kYXlzIjoyNiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3891a62093fc8bdf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82NUNFREZGMzMxNEU0QTc0QkZDQzg5NjMzRUM5QjhFOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzk3MzNDRTY5Q0VCMzQyMUU4N0NBOTQwMkM4NTNBRERFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb27cz8uPvQZRUCKAJDMywXQCRvnbItDlYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IaD2UegM011ofOhjyj6j2w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-haGau8AgEknOPul9v_p4TGBrf0JBGYICWZLvbQuD1Edy5E-XjA8Or1FWgcxNrVTvaj1mcz3z3be6VreXyOcfa49Lr_dcfAqK2wnZimxpxkCH3AN39bicIU5k4&oh=00_AQUKmj3aLCMIkFzd_woJvZCPjfRB7O8C09mUo74gUBuNxw&oe=6B25BF10",
+    "start": 4.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "rich espresso shot pouring down",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDd13fqMMiRV_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDd13fqMMiRV",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNDQhA-MV8053u_i2iDfd5s3y9zJTcWvRNyiOU2_BUn8bYfDYL0LcSPj1b94YQi6R7gBabYLbY09M2UD7PMt621IXhb_mPHVChF0Z4.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=KnwPYLvUQGIQ7kNvwFtRuKR&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzkxNzQzNjgzMzU1MTA5ODAsImFzc2V0X2FnZV9kYXlzIjo3OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8c500a1e9555dcc5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzM3NzVFOUJBQTE0NDExQkE5ODA2MDkxQjNGNEQ0OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE3NDVENkI2MTc1RUIwRERFRkMwRkU1RDQ4OTY2Njg1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaI94HPrLiWiwEVAigCQzMsF0AxCn752yLRGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=IaD2UegM011ofOhjyj6j2w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwZoYw_klKHaoIH_-YqfPqtOWmDCt3KaGDxC9Db7ITmSjBqsXKg67nUaVfT1S8YfZz23u8w1o3M1E_ORV9polpxC7X5Tp80-jDDoikLwLnQXsF6gAmC7TMcshbo&oh=00_AQXXYu8tLM3fQlvvnU1O_VLym8yHEKAL7Me98HzkHvTB6w&oe=6B25C06F",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "coffee beans roasting in machine",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/igp_0_c_c.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "line": 3,
+   "shows": "three cappuccino cups with logos",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "barista tamping ground coffee close up daylight",
+  "espresso extraction bottomless portafilter stream cafe",
+  "fresh baked croissant sliced on wooden board"
+ ],
+ "llm_usd": 0.079,
+ "niche": "coffee shop",
+ "hookscore": 56.8,
+ "ideascore": 78,
+ "ideascore_first": 60,
+ "end_text": [
+  "Напишите КОФЕ в директ",
+  "Чистый вкус спешелти"
+ ],
+ "ad_end": true,
+ "end": "Напишите КОФЕ в директ",
+ "palette": {
+  "key": "1cb1e4",
+  "band": "199fcd",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "1cb1e4",
+  "band": "199fcd"
+ },
+ "why": "Серия 1 «Кофе и выпечка: утренний ритуал». Вирусный донор POV бариста с 29,6 млн просмотров задает честный процесс приготовления, а хук-утверждение вовлекает ценителей в диалог через Direct.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "warm"
+ },
+ "qa": {
+  "score": 86,
+  "parts": {
+   "hook": 17,
+   "relevance": 18,
+   "alive": 15,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Повторяющийся статичный кадр с кружкой в конце затянут (0:11-0:15)"
+  ],
+  "fix": "Замените статичный финальный кадр на динамичное видео подачи кофе или процесс латте-арта.",
+  "attempts": 1,
+  "ladder": [
+   "base:86"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.059,
+  "calls": 14,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0038,
+   "_donor_clips": 0.0016,
+   "fit_check": 0.0266,
+   "express_script": 0.0145,
+   "judge_once": 0.0061,
+   "viral": 0.0011,
+   "script": 0.0049
+  }
+ }
+}

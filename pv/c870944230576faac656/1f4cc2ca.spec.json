@@ -1,0 +1,195 @@
+{
+ "id": "c870944230576faac656_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Bellroy",
+ "lang": "ru",
+ "hook": "Хаос из купюр и вещей утомляет",
+ "lines": [
+  "Бесконечный беспорядок в купюрах создает постоянный хаос.",
+  "Продуманные аксессуары Bellroy вмещают купюры и важные вещи.",
+  "Каждая деталь аккуратно раскладывается по своим надежным отделениям.",
+  "Напишите нам в директ для подбора вашей модели."
+ ],
+ "say": [
+  "Бесконечный беспорядок в купюрах создает постоянный хаос.",
+  "Продуманные аксессуары Белрой вмещают купюры и важные вещи.",
+  "Каждая деталь аккуратно раскладывается по своим надежным отделениям.",
+  "Напишите нам в директ для подбора вашей модели."
+ ],
+ "shots": [
+  {
+   "src": "clients/c870944230576faac656/donor_oiDejZkhkN6kn_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDejZkhkN6kn",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMk57fAkTwyCLuFp332bRZJuP5m8UxTAkhLWJwVHr9wOO38wVnkCvKMJgaoZwjtMV_u3GkrJ82WNn8zp_U0xlhKqcZSjyaw1voI2Lo.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=d88VgGlLbbwQ7kNvwE-Saug&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjI3MTY1NDMwMzI2NCwiYXNzZXRfYWdlX2RheXMiOjYyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9af729870afcb0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OURGM0UyNzI4QUI0NzQzOUFFQ0M4NzY0RDMzQ0E3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYxQ0ZCQ0U0RTQ4RTQyRjlBMEFDRDk4RkRGMTI2RTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA2PKbgsqzBhUCKAJDMywXQEG4UeuFHrgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=5zM27UNqU4KxBQd_jMqiXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U96EGGoxJiY9xutG4H7PjBLvmVFtO2UnohtCT_P03T0YRbcKThPjus3HSzqlUpcV13OMdCIi4weKOVYLP30UDt0yWAs96TCQK-RAqEQDyCqM-DDOi5pqk87fcKw&oh=00_AQUOqOwSQSPgvAmW4HLI6xZwp62A-yAWjJKgEeDHk-R1Nw&oe=6B25C0D9",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "Top-down view packing travel bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDejZkhkN6kn_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDejZkhkN6kn",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMk57fAkTwyCLuFp332bRZJuP5m8UxTAkhLWJwVHr9wOO38wVnkCvKMJgaoZwjtMV_u3GkrJ82WNn8zp_U0xlhKqcZSjyaw1voI2Lo.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=d88VgGlLbbwQ7kNvwE-Saug&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjI3MTY1NDMwMzI2NCwiYXNzZXRfYWdlX2RheXMiOjYyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9af729870afcb0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OURGM0UyNzI4QUI0NzQzOUFFQ0M4NzY0RDMzQ0E3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYxQ0ZCQ0U0RTQ4RTQyRjlBMEFDRDk4RkRGMTI2RTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA2PKbgsqzBhUCKAJDMywXQEG4UeuFHrgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=5zM27UNqU4KxBQd_jMqiXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U96EGGoxJiY9xutG4H7PjBLvmVFtO2UnohtCT_P03T0YRbcKThPjus3HSzqlUpcV13OMdCIi4weKOVYLP30UDt0yWAs96TCQK-RAqEQDyCqM-DDOi5pqk87fcKw&oh=00_AQUOqOwSQSPgvAmW4HLI6xZwp62A-yAWjJKgEeDHk-R1Nw&oe=6B25C0D9",
+    "start": 23.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "Packing items into backpack compartments",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDdKzd6jgHik_1.mp4",
+   "ss": 0,
+   "dur": 2.6,
+   "donor": {
+    "id": "oiDdKzd6jgHik",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNDVcWDCwcpR0oemoKN6ywYCTb0wDN913DKgTdoz1ITpDJDYfWkRjHusGxKdxFN6iRBFJPi0IwLF30mlk8BgZuEO3dyKIx-yOvx8g4.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=jXLkRtBBqHEQ7kNvwF20inm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MjY0Nzg0OTYwMTgzMzksImFzc2V0X2FnZV9kYXlzIjo5NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=42fa228c133cc4ca&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQjQ1MUE4QzJBQTAzMzJEOTM3NTNCQjVCRUU1NkQ5RF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc3NDM1OUU5RTY3RjRCMTYzQjA2ODI4Q0NENTc1Mjk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbGvt-i36uWQhUCKAJDMywXQDa7ItDlYEIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=5zM27UNqU4KxBQd_jMqiXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uz4Ano3cL6MpNV6O3PmoZM10K60tyqCEWxgqF9HFPqreD-J4ZtjDMS6iZhOPrQkq2sIGLkbaTFL__7POUdkWsFut3-OrcZyR9sh4GrTtMeuXBV3F16_Jit3CzVs&oh=00_AQUkn05Pgu8IoagEwOEA_BNZMPaj3wBzCxsEqVGugwcGaQ&oe=6B25A87B",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 7,
+   "shows": "Closeups of black phone case",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDdmCCFCtQQ3_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDdmCCFCtQQ3",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMnMewpz9x5YaQr8ps8ou652E1l24E9ExnDaMLpYCu9uX-x2HLfzLsp20jfIzDWymWWKiFRjFsdKOZOQlGBNyjawT0rkNJ6GNGjhtA.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=gXjtNlNtLPUQ7kNvwEm-jHw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjMwMzg0NjgyNzAzMDg0NCwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7695680c51fde4ac&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENjEyODhDQjg3RTI0RTNFQkRBNDdGN0RGOEM2MjU5Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU5NDNGMzUyQThDRDE5QjUwMTY2NzlGMDRCMjZGQjgzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb45O-7xNWXCBUCKAJDMywXQDJwo9cKPXEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=5zM27UNqU4KxBQd_jMqiXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5WmO3XhT863YeC1uwV279hoXvTxmZHNZwLYQQNV2GINqL1kbp_S0RAFUhAhzHkCMwsTUBi472SH331GFvzZJKWIC5UVVk2EtguqgcGuNyOLWoaxwT9vIIJnPAA&oh=00_AQWIRrR87Tmaw5ywBfd2lYm8PvElOL7fiHRzBl3lUEWsjg&oe=6B25B101",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 9,
+   "line": 1,
+   "shows": "hands holding compact accessory pouch",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDfArSV5SZOJ_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDfArSV5SZOJ",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMuXYSPt92nodaj7OAhDF-hudy8rUrwHVG9xbnIksRw4OXVek0ZAraMv2_V-oAqjUrzAH2mMKjwlty9OQTqypgAa-Dl2hu_NEtR7Gw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=oB8wCyvOtFEQ7kNvwGRoleI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU1MTE2OTk3ODY4NDEyMCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4fed630e8d0fa2e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUNDMDQ5RjMwQ0Y0RTFBOTI2NkVCMjlFOUMwMzQwM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOTkzNzE5ODI5QTQ4MTU4MzZCNDM1MURFRDJCOTFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawy7rF0ZGICRUCKAJDMywXQEAPO2RaHKwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=5zM27UNqU4KxBQd_jMqiXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4ApDE_XnflDenJDjTToARIF7u6FpE-HswrmJmoD3iHiDsGRwk3Jo4pWbLnigSlxo6PJrQku03lmI-YAV8Jiu_uFTzrfjEiSW6Hykj0uFHMIgWgeKg2CRIljGYw&oh=00_AQWiS_UdQXGWDUtnX_dwEO1LLSoCbcrnoXqeJnMjeokmwg&oe=6B25A831",
+    "start": 10.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 2,
+   "shows": "packing phone into sling bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDfArSV5SZOJ_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDfArSV5SZOJ",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMuXYSPt92nodaj7OAhDF-hudy8rUrwHVG9xbnIksRw4OXVek0ZAraMv2_V-oAqjUrzAH2mMKjwlty9OQTqypgAa-Dl2hu_NEtR7Gw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=oB8wCyvOtFEQ7kNvwGRoleI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU1MTE2OTk3ODY4NDEyMCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4fed630e8d0fa2e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUNDMDQ5RjMwQ0Y0RTFBOTI2NkVCMjlFOUMwMzQwM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOTkzNzE5ODI5QTQ4MTU4MzZCNDM1MURFRDJCOTFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawy7rF0ZGICRUCKAJDMywXQEAPO2RaHKwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=5zM27UNqU4KxBQd_jMqiXQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4ApDE_XnflDenJDjTToARIF7u6FpE-HswrmJmoD3iHiDsGRwk3Jo4pWbLnigSlxo6PJrQku03lmI-YAV8Jiu_uFTzrfjEiSW6Hykj0uFHMIgWgeKg2CRIljGYw&oh=00_AQWiS_UdQXGWDUtnX_dwEO1LLSoCbcrnoXqeJnMjeokmwg&oe=6B25A831",
+    "start": 21.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "line": 2,
+   "shows": "organizing small items in sling",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "leather wallet slim cards sliding out macro",
+  "minimalist wallet inside pocket trousers daylight",
+  "hands pulling cards from slim leather wallet"
+ ],
+ "llm_usd": 0.0542,
+ "niche": "accessories",
+ "hookscore": 62.0,
+ "ideascore": 86,
+ "ideascore_first": 69,
+ "end_text": [
+  "Напишите в директ",
+  "Подберем тонкий кошелек"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "palette": {
+  "key": "fc5b13",
+  "band": "fc5b13",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "fc5b13",
+  "band": "fc5b13"
+ },
+ "why": "Серия «Было / Стало в карманах». Опирается на популярный в нише контраст «громоздко vs компактно» (ролики с организацией и избавлением от объема набирают свыше 140 тыс. просмотров у конкурентов) с прямой демонстрацией функционала тонкого профиля Bellroy.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "vivid"
+ },
+ "qa": {
+  "score": 78,
+  "parts": {
+   "hook": 13,
+   "relevance": 18,
+   "alive": 13,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры рюкзака и чехла для телефона повторяются или показывают чехол, пока диктор говорит про купюры и отделения"
+  ],
+  "fix": "Замените кадры с чехлами для телефонов и повторы рюкзака на демонстрацию кошельков и картхолдеров Bellroy с купюрами, чтобы видеоряд строго соответствовал тексту о деньгах.",
+  "attempts": 2,
+  "ladder": [
+   "base:59",
+   "nostock:78"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 13,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0018,
+   "clean_windows": 0.0042,
+   "fit_check": 0.0224,
+   "express_script": 0.0443,
+   "viral": 0.0005,
+   "script": 0.005
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "id": "fa48a601531b1c116b19",
+ "pv": "viral",
+ "plan_usd": 0.0055,
+ "company": "parkrun",
+ "lang": "ru",
+ "hook": "Как пробежать 5 км без страха",
+ "lines": [
+  "Многие боятся забегов из-за мысли прибежать самым последним.",
+  "Каждую субботу мы собираемся в парках на дистанцию 5 км.",
+  "У нас нет тайм-лимитов, поэтому можно бежать или просто гулять.",
+  "Напишите нам в директ и приходите на бесплатные забеги."
+ ],
+ "say": [
+  "Многие боятся забегов из-за мысли прибежать самым последним.",
+  "Каждую субботу мы собираемся в парках на дистанцию пять километров.",
+  "У нас нет тайм-лимитов, поэтому можно бежать или просто гулять.",
+  "Напишите нам в директ и приходите на бесплатные забеги."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_31229039.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fa48a601531b1c116b19/donor_oiDS_9lWpFI8r_2_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDS_9lWpFI8r",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOKZ2tHdkFvxIoFXaRkIQbC6ozXAHckO4QvjkL_2P-7JjGQR2_p-kdTwW61eig7O4TZeI-G1iDiBfCxIgaN2JbQugn9p0eIblkIyCE.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=rsCt1kzVAq8Q7kNvwEB7V93&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNDk3NzE2NDQ2NzA1MywiYXNzZXRfYWdlX2RheXMiOjM0OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=815142af78a79715&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wQTQxNzVENUEyNkJENDEwREEyMzFEQzJDMjNCMkE4Nl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDA3Mjg2NjY0MDg4MTc4XzcwMzc3NzAxODA4NTc3ODU5MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtrtgoq3g7oFFQIoAkMzLBdAR3MzMzMzMxgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=zhC7VYvsZHB9DTTZV8B8nw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_temnUDJLDaGEbTpGu3YrTbKx7l2cOA7hdIOo97sb4BOKSP_7FSP18VPQsKMocr57VFn9VcGMlUo3-ETbJv6nvXvvneaihlzURBBTBLVY4Rns1GSv60BI0tpm8&oh=00_AQWHSAomkAYOwXbejaSEA28eN1OnpS0uu9EFFBFXpzJF9g&oe=6B259AF1",
+    "start": 35.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 4,
+   "line": 3,
+   "shows": "Hand holding barcode token outdoors",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_10484596.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8456972.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_34517792.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8380508.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "morning park running path trees daylight",
+  "runner sneakers feet asphalt morning sun",
+  "park path people walking morning autumn sunny"
+ ],
+ "llm_usd": 0.0258,
+ "niche": "running community",
+ "hookscore": 78.8,
+ "ideascore": 70,
+ "end_text": [
+  "Напишите нам в директ",
+  "Суббота в парке"
+ ],
+ "offer": "бесплатные забеги на 5 км",
+ "ad_end": true,
+ "end": "Напишите нам в директ",
+ "palette": {
+  "key": "fca402",
+  "band": "ca8302",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "fca402",
+  "band": "ca8302"
+ },
+ "why": "Первая серия стратегии со знакомством с субботним стартом. Хук по формуле «Как сделать X без боли» снимает страх новичков оказаться последними и ведет в Direct.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 69,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 13,
+   "text": 13,
+   "match": 10,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры со стадионом и легкой атлетикой не соответствуют формату дружеских пробежек в парке",
+   "Фраза «мы собираемся в парках» иллюстрируется разрозненными стоковыми бегунами и спортсменами на стадионе вместо реального комьюнити parkrun",
+   "Частая смена одного и того же стокового плана с бегуньей со спины"
+  ],
+  "fix": "Замените кадры с легкоатлетического стадиона на реальные видео с забегов parkrun в парке, где видны обычные люди, бегущие или идущие пешком.",
+  "attempts": 2,
+  "ladder": [
+   "base:69",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "foreign_footage",
+   "rule_break"
+  ]
+ },
+ "cost": {
+  "usd": 0.032,
+  "calls": 10,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0042,
+   "_donor_clips": 0.0018,
+   "fit_check": 0.02,
+   "viral": 0.0007,
+   "script": 0.0048
+  }
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "id": "2762d7d004e967936ccd_x",
+ "plan_usd": 0.0427,
+ "company": "INNAILS",
+ "lang": "ru",
+ "hook": "POV: один мастер в Хайфе уже много лет",
+ "lines": [
+  "Ты даже не объясняешь, чего хочешь.",
+  "Она смотрит на руки — и уже всё понимает.",
+  "Ещё не нашла своего мастера? Начни отсюда:",
+  "Напиши INNAILS в директ в Instagram"
+ ],
+ "say": [
+  "Ты даже не объясняешь, чего хочешь.",
+  "Она смотрит на руки — и уже всё понимает.",
+  "Ещё не нашла своего мастера? Начни отсюда:",
+  "напиши Иннейлс в директ в Инстаграм."
+ ],
+ "shots": [
+  {
+   "src": "clients/2762d7d004e967936ccd/donor_oiCp-R_jEo0TY_0.mp4",
+   "ss": 0,
+   "dur": 1.8,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-mad2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-mad2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwFR3bt5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=BbV1O4NL6PwfpXU-KtZXJA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8NyetuZmZjU-FovTeFPXaLX4w16jGaIgLXsbYrJgHZZyZPv2mE2RtuDkaky5X7zZYv_vcm56k9JO_rQtvTgP2QpAodn9j1PM5XcRgg0ROAw1ExC2BzvzAGgT_Q&oh=00_AQUrlTOd6fSnQUA_5WE0MmxpwpmNUZX4_tIzlrcC4vYKJA&oe=6B25A73D",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "kind": "process",
+   "fit_ok": true,
+   "seen": "мастер в перчатках наносит крем",
+   "wlen": 1.95
+  },
+  {
+   "src": "clients/2762d7d004e967936ccd/donor_oiCp-R_jEo0TY_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-mad2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-mad2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwFR3bt5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=BbV1O4NL6PwfpXU-KtZXJA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8NyetuZmZjU-FovTeFPXaLX4w16jGaIgLXsbYrJgHZZyZPv2mE2RtuDkaky5X7zZYv_vcm56k9JO_rQtvTgP2QpAodn9j1PM5XcRgg0ROAw1ExC2BzvzAGgT_Q&oh=00_AQUrlTOd6fSnQUA_5WE0MmxpwpmNUZX4_tIzlrcC4vYKJA&oe=6B25A73D",
+    "start": 30.5,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "kind": "process",
+   "fit_ok": true,
+   "seen": "мастер работает с рукой клиентки",
+   "wlen": 1.95
+  },
+  {
+   "src": "clients/2762d7d004e967936ccd/donor_oiCp-R_jEo0TY_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiCp-R_jEo0TY",
+    "media": "https://scontent-mad2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOcxGzBipO4-wQUQuhatLHrJs-IBkDRWUcuI6G9J8XOcSxo7UkSrr1qy3obsFQfkxCKRTwDkeUL7p19nnOXnPa5rfqNhyMb6Fro84o.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-mad2-1.cdninstagram.com&_nc_ohc=0l5zqZ6KVG4Q7kNvwFR3bt5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NTc4OTM0ODMzNDUwNzEyNywiYXNzZXRfYWdlX2RheXMiOjEzNjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=364f976e0c89012a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9CNzQwMDgwQ0VGMzAyQTFCNzA4RkQ4QzkxNEEzNzc4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSlMwR0JSMnhERG1qWlFBQUs4ZzBZR1ZlUGtvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm7tGsr7bYyBQVAigCQzMsF0BIhDlYEGJOGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=BbV1O4NL6PwfpXU-KtZXJA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8NyetuZmZjU-FovTeFPXaLX4w16jGaIgLXsbYrJgHZZyZPv2mE2RtuDkaky5X7zZYv_vcm56k9JO_rQtvTgP2QpAodn9j1PM5XcRgg0ROAw1ExC2BzvzAGgT_Q&oh=00_AQUrlTOd6fSnQUA_5WE0MmxpwpmNUZX4_tIzlrcC4vYKJA&oe=6B25A73D",
+    "start": 36.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "kind": "process",
+   "fit_ok": true,
+   "seen": "масло с пипеткой в руке мастера",
+   "wlen": 1.95
+  },
+  {
+   "src": "clients/2762d7d004e967936ccd/igp_3.jpg",
+   "dur": 2.0,
+   "own": true,
+   "strength": 8,
+   "label": "hands",
+   "kind": "result",
+   "fit_ok": true,
+   "seen": "ноготь с золотым дизайном крупно"
+  },
+  {
+   "src": "/home/circleci/Projects/tepexa-media/lib/nails/c91.mp4",
+   "ss": 0.2,
+   "shows": "cuticle care with a pusher, pink gloves",
+   "kind": "process",
+   "color": null,
+   "macro_long": null,
+   "dur": 2.222222222222222
+  },
+  {
+   "src": "/home/circleci/Projects/tepexa-media/lib/nails/c04.mp4",
+   "ss": 0.2,
+   "shows": "gloved nail tech painting a nail, salon table",
+   "kind": "process",
+   "color": null,
+   "macro_long": null,
+   "dur": 2.0
+  },
+  {
+   "src": "/home/circleci/Projects/tepexa-media/lib/nails/c82.mp4",
+   "ss": 0.2,
+   "shows": "nude manicure, hand with a ring",
+   "kind": "result",
+   "color": "nude",
+   "macro_long": null,
+   "dur": 2.6
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "nails",
+ "express": {
+  "category": "nails",
+  "template": "same_tech",
+  "type": "handcraft",
+  "source": "own",
+  "niche": "nails",
+  "proof_views": 37100000
+ },
+ "music": "/home/circleci/project/express/music/m1147.mp3",
+ "spare": [
+  {
+   "src": "/home/circleci/Projects/tepexa-media/lib/nails/c75.mp4",
+   "ss": 0.2,
+   "shows": "gloved nail tech, nude almond nails up close",
+   "kind": "process",
+   "color": null,
+   "macro_long": null,
+   "dur": 2.2
+  },
+  {
+   "src": "/home/circleci/Projects/tepexa-media/lib/nails/c07.mp4",
+   "ss": 0.2,
+   "shows": "gloved nail tech painting a nail, close",
+   "kind": "process",
+   "color": null,
+   "macro_long": null,
+   "dur": 2.2
+  }
+ ],
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "end_text": [
+  "Напиши в директ",
+  "Маникюр и педикюр в Хайф"
+ ],
+ "ad_end": true,
+ "end": "Напиши в директ",
+ "cost": {
+  "usd": 0.043,
+  "calls": 7,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0009,
+   "clean_windows": 0.003,
+   "own_labels": 0.0002,
+   "fit_check": 0.0238,
+   "express_script": 0.0147
+  }
+ }
+}

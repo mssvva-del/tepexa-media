@@ -1,0 +1,153 @@
+{
+ "id": "cba5841bbd16a0cae114",
+ "pv": "viral",
+ "plan_usd": 0.0045,
+ "company": "Midnight Runners",
+ "lang": "ru",
+ "hook": "Никогда не бегай в одиночестве",
+ "lines": [
+  "Один ты быстро бросишь эту скучную затею.",
+  "Мы собираем сотни людей на пробежки по городу.",
+  "Бежим вместе, делаем упражнения и находим новых друзей.",
+  "Пиши БЕГ в директ, скинем точку старта."
+ ],
+ "say": [
+  "Один ты быстро бросишь эту скучную затею.",
+  "Мы собираем сотни людей на пробежки по городу.",
+  "Бежим вместе, делаем упражнения и находим новых друзей.",
+  "Пиши БЕГ в директ, скинем точку старта."
+ ],
+ "shots": [
+  {
+   "src": "clients/cba5841bbd16a0cae114/donor_oiDflTMGEg-XU_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDflTMGEg-XU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQO_A21mtIQzLvktunahcg1UyP18NAy7N1iWb7vaQYUId9VIPkK_LtONYE6bVah5BSo9pnLgvAMxtpi3hXepMToqZaagK3S9_QrQ63s.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=7ZoipzMmC88Q7kNvwFyd_Z8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQyMTE2ODU4MzUxNjM1NSwiYXNzZXRfYWdlX2RheXMiOjM2LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d0f52e370d13946b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82MTQxQkFGNzgyOUU0Q0FBODFDNjMxNEYyREZGNEU3NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNCNURGREZFRkM5NTQ0Q0ZBNjBGNUQzMDNFOTYyQzE0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGg7GJ86KGBRUCKAJDMywXQFAgAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=EsUzQpZ8Gh0xEc6SJzb3vQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwGdVqAeYSLUkwjAEOBDBwiVuCf8wKH8zqKJ8VupurkU5wA_0FhPjRwE9uA-jG2ds964pO08UlUOyrxWQQDzti-n6Cvi-g1S4CaSToCMmUU6SG6U3SnzU6hl2sQ&oh=00_AQV5f7nyzQKRp-PY4DxegozNM88cfQuVhinbEGGLJUOhXQ&oe=6B25A455",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 4,
+   "line": 1,
+   "shows": "crowd of runners outside building",
+   "cam": null
+  },
+  {
+   "src": "clients/cba5841bbd16a0cae114/donor_oiDfc9t9YKHvO_0_c_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDfc9t9YKHvO",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQN1NoqYBxaunXCwuAW0KPHUyO0Ci40YLPQu0TdB2ozxdOfoK3aoqhyl4_15awP3NudVS2OrVxrUzUnMpzKBiwTNMj4dL57gd0Rlegg.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=cO8lCNmO6OIQ7kNvwEZLcHM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MjQ5NjA3Mzc4MjA1OSwiYXNzZXRfYWdlX2RheXMiOjM5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b8cf8299b4d48f7c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DODIzOTY2NEFFMTY0RDE3QUU2QzU4QUI4NUYxN0VCMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcwRjMyQTNEQkQzRTQzQzE4QjgxQjhCRTYzREFGNzZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbWzKnxjIyMBBUCKAJDMywXQCu7ZFocrAgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=EsUzQpZ8Gh0xEc6SJzb3vQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uy0loOF-lddub5osnezmmLpkZtEBUIHdT7o4z6pRJJovQ1bQSfk-bPYrsq0nSWZPOWrVMFWEdtZhvZ5c4d6_GJCKRTCSZiuL5ig0qTcKdUd_VpqhhTlDoekbymw&oh=00_AQXdu8oYI89wZcGtncCDLubrQAfPuR3zZV6JydaM03RaZw&oe=6B25A032",
+    "start": 2.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 2,
+   "line": 2,
+   "shows": "friends doing partner workout outdoor",
+   "cam": null
+  },
+  {
+   "src": "clients/cba5841bbd16a0cae114/igp_5_c.jpg",
+   "dur": 1.5,
+   "own": true,
+   "strength": 7,
+   "line": 2,
+   "shows": "smiling runner in sunglasses clapping",
+   "cam": null
+  },
+  {
+   "src": "clients/cba5841bbd16a0cae114/donor_oiDfc9t9YKHvO_1_c_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDfc9t9YKHvO",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQN1NoqYBxaunXCwuAW0KPHUyO0Ci40YLPQu0TdB2ozxdOfoK3aoqhyl4_15awP3NudVS2OrVxrUzUnMpzKBiwTNMj4dL57gd0Rlegg.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=cO8lCNmO6OIQ7kNvwEZLcHM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MjQ5NjA3Mzc4MjA1OSwiYXNzZXRfYWdlX2RheXMiOjM5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b8cf8299b4d48f7c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DODIzOTY2NEFFMTY0RDE3QUU2QzU4QUI4NUYxN0VCMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcwRjMyQTNEQkQzRTQzQzE4QjgxQjhCRTYzREFGNzZCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbWzKnxjIyMBBUCKAJDMywXQCu7ZFocrAgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=EsUzQpZ8Gh0xEc6SJzb3vQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uy0loOF-lddub5osnezmmLpkZtEBUIHdT7o4z6pRJJovQ1bQSfk-bPYrsq0nSWZPOWrVMFWEdtZhvZ5c4d6_GJCKRTCSZiuL5ig0qTcKdUd_VpqhhTlDoekbymw&oh=00_AQXdu8oYI89wZcGtncCDLubrQAfPuR3zZV6JydaM03RaZw&oe=6B25A032",
+    "start": 7.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 2,
+   "line": 2,
+   "shows": "couples doing jumping exercise outside",
+   "cam": null
+  },
+  {
+   "src": "clients/cba5841bbd16a0cae114/igp_3.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 7,
+   "line": 1,
+   "shows": "large group posing at night",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "running shoes laced up pavement night city lights",
+  "portable speaker glowing neon city street night run",
+  "runners legs feet asphalt moving crowd night lights"
+ ],
+ "llm_usd": 0.0494,
+ "niche": "run club",
+ "hookscore": 69.2,
+ "ideascore": 92,
+ "ideascore_first": 58,
+ "end_text": [
+  "Пиши БЕГ в директ",
+  "Точка старта забега"
+ ],
+ "ad_end": true,
+ "end": "Пиши БЕГ в директ",
+ "why": "Серия «Первый раз на Midnight Runners». Формула вирусного POV-ролика на базе донора №2 (7,8 млн просмотров), противопоставляющая скучный бег в одиночку драйвовому городскому комьюнити, чтобы вовлечь новичков в Direct.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "scribble",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 79,
+  "parts": {
+   "hook": 14,
+   "relevance": 17,
+   "alive": 12,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Использование статичных фото вместо динамичного бегового видео на 03-05 и 07-10",
+   "Повтор одной и той же фотографии в начале и в конце видео",
+   "Кадр на 5–7 секундах повернут боком (90 градусов)"
+  ],
+  "fix": "Замените статичные фото и перевернутый фрагмент на динамичные вертикальные видео ночных пробежек и тренировок с людьми.",
+  "attempts": 1,
+  "ladder": [
+   "base:79"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.069,
+  "calls": 14,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0066,
+   "_donor_clips": 0.0036,
+   "fit_check": 0.0223,
+   "express_script": 0.0322,
+   "script": 0.0045
+  }
+ }
+}

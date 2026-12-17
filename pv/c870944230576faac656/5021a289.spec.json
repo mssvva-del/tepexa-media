@@ -1,0 +1,183 @@
+{
+ "id": "c870944230576faac656",
+ "pv": "viral",
+ "plan_usd": 0.0058,
+ "company": "Bellroy",
+ "lang": "ru",
+ "hook": "Сколько поместится в сумку Bellroy?",
+ "lines": [
+  "Громоздкие бесформенные рюкзаки постоянно создают хаос в вещах.",
+  "Сумка Bellroy сохраняет тонкий профиль даже с техникой.",
+  "Качественная фурнитура и скрытые отсеки организуют нужные мелочи.",
+  "Напишите нам в директ для подбора вашей модели."
+ ],
+ "say": [
+  "Громоздкие бесформенные рюкзаки постоянно создают хаос в вещах.",
+  "Сумка Белрой сохраняет тонкий профиль даже с техникой.",
+  "Качественная фурнитура и скрытые отсеки организуют нужные мелочи.",
+  "Напишите нам в директ для подбора вашей модели."
+ ],
+ "shots": [
+  {
+   "src": "clients/c870944230576faac656/donor_oiDejZkhkN6kn_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDejZkhkN6kn",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMk57fAkTwyCLuFp332bRZJuP5m8UxTAkhLWJwVHr9wOO38wVnkCvKMJgaoZwjtMV_u3GkrJ82WNn8zp_U0xlhKqcZSjyaw1voI2Lo.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=d88VgGlLbbwQ7kNvwGDwqGI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwMjI3MTY1NDMwMzI2NCwiYXNzZXRfYWdlX2RheXMiOjYyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9af729870afcb0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82OURGM0UyNzI4QUI0NzQzOUFFQ0M4NzY0RDMzQ0E3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYxQ0ZCQ0U0RTQ4RTQyRjlBMEFDRDk4RkRGMTI2RTdDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbA2PKbgsqzBhUCKAJDMywXQEG4UeuFHrgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=jZVrWaeHTr6lM3s0wrfG6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxXMPx1kbQwKddP0Q81cRa8QjONF4ZOzSggjoGUbAtqTEGNKPndD2wivis7dUuurD9O4NM7wIkliSVOC8hLvlVePYq25kCySPSj7IGbfGHCplc7gccrfV3cYKNY&oh=00_AQUQ3K4satn9RMc7tU1-KT31A40rdOxs3tab_MY4TX469A&oe=6B25C0D9",
+    "start": 6.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "flat lay organized backpack items",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDfArSV5SZOJ_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDfArSV5SZOJ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMuXYSPt92nodaj7OAhDF-hudy8rUrwHVG9xbnIksRw4OXVek0ZAraMv2_V-oAqjUrzAH2mMKjwlty9OQTqypgAa-Dl2hu_NEtR7Gw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=oB8wCyvOtFEQ7kNvwHMsg7C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU1MTE2OTk3ODY4NDEyMCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4fed630e8d0fa2e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUNDMDQ5RjMwQ0Y0RTFBOTI2NkVCMjlFOUMwMzQwM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOTkzNzE5ODI5QTQ4MTU4MzZCNDM1MURFRDJCOTFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawy7rF0ZGICRUCKAJDMywXQEAPO2RaHKwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=jZVrWaeHTr6lM3s0wrfG6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5k_FbFwI2pxoX_DbfOLz_-mOqMt8iwsyPL6_zc3YbyIYItdkRXncfi60xFtk4oazLH99SB_oz_J0iEL64dPdP3Tl8bTPK8UpEsGDlRzCS-ZtKOPvhUT3SWgxLk&oh=00_AQWXia4jqv-kNpGD1DYZ8zE_MJp8eSgOL0ELDLW5QA9HPQ&oe=6B25A831",
+    "start": 10.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "packing phone into sling bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDfArSV5SZOJ_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDfArSV5SZOJ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMuXYSPt92nodaj7OAhDF-hudy8rUrwHVG9xbnIksRw4OXVek0ZAraMv2_V-oAqjUrzAH2mMKjwlty9OQTqypgAa-Dl2hu_NEtR7Gw.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=oB8wCyvOtFEQ7kNvwHMsg7C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU1MTE2OTk3ODY4NDEyMCwiYXNzZXRfYWdlX2RheXMiOjUwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4fed630e8d0fa2e0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUNDMDQ5RjMwQ0Y0RTFBOTI2NkVCMjlFOUMwMzQwM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0JGOTkzNzE5ODI5QTQ4MTU4MzZCNDM1MURFRDJCOTFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawy7rF0ZGICRUCKAJDMywXQEAPO2RaHKwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=jZVrWaeHTr6lM3s0wrfG6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5k_FbFwI2pxoX_DbfOLz_-mOqMt8iwsyPL6_zc3YbyIYItdkRXncfi60xFtk4oazLH99SB_oz_J0iEL64dPdP3Tl8bTPK8UpEsGDlRzCS-ZtKOPvhUT3SWgxLk&oh=00_AQWXia4jqv-kNpGD1DYZ8zE_MJp8eSgOL0ELDLW5QA9HPQ&oe=6B25A831",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 2,
+   "shows": "putting small items in bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDgr1vBJIsN4_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDgr1vBJIsN4",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMKrVXec8fHmj5Y0LAhMxM2yqNrXdaLflEf8IU6D6-qpYThRiWG8pWKq3PpcSZcYQ982k0Uddsx4SghiEdoSj3BiL4e6PEMr8UE1GY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=jXmMv2-zF4AQ7kNvwGUGifo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ3MTI0NDQwMTEyOTE0NywiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=44ff6f98776acc93&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNzcyMEZDODcwRUU0NjNFOUEzRjZDOTZCQjdCQTI5OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ1NUUzNDkyRjhDQTQ4NUI5NkJGMUNEQTQxNTMwRUU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb22sH-2IWdBRUCKAJDMywXQDwRqfvnbIsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=jZVrWaeHTr6lM3s0wrfG6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxdxY6V8-sIWef66aJvm7PYnHTAhVpEt0rdgDbPtGZYnlR_kqsRizpuFY04sketEIRtF_ks_ZIfwX5uVbVmGM4fDTFDE5bcDgFKFu8oyT9RF_XKB1HTAQW-RcQk&oh=00_AQVkFzUI-iu3qXXM2JZfjZ8lPO48P0lzowze8JFoUO-b1w&oe=6B25C2A6",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8,
+   "line": 2,
+   "shows": "hands opening black sling bag",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/donor_oiDgW3C0KsbJH_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDgW3C0KsbJH",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM3aN6oywYJBxGeWalw7WcU088pd_lMgX_xlt9_ulGQ1m06K-dx39kxCKX9tuiB925iyOz_SUAjd1rF6q7P08ZG1XtnLMcLOPSAb9M.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=EeVZhqcxKlIQ7kNvwFW33lW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE4MDUyODAxNDMzNTEzNCwiYXNzZXRfYWdlX2RheXMiOjE3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=301ea3fd20e6acdf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ENTU4RjJCQkE5RDk0MTMzQjY4MUIwQjFDMzEwMEVDMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc2ODAzRDJGMzZFODQ0Q0U5OEIxNEFGRjlCNTc5OEVFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa88oiP4-uYBBUCKAJDMywXQDg9cKPXCj0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=jZVrWaeHTr6lM3s0wrfG6A&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-sY6tvPL23Qd61PfO1EjCO5y-VRrrInipY-BYqPoPNFV2iwNOdJNQdLA4AGFKJSGRBC6ou1Wpq_Rk_IdNdldPwwtpCzHmfrkhp790EZthbZWftUboyGaXarM1A&oh=00_AQVHTtm-DMx6STMPpPN2jHXynpPU-CF32kUGly6BC875Ig&oe=6B259A41",
+    "start": 1.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 3,
+   "shows": "man carrying tote bag outside",
+   "cam": null
+  },
+  {
+   "src": "clients/c870944230576faac656/igp_4_c.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 1,
+   "line": 3,
+   "shows": "suitcases and gift boxes setup",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "minimalist sling bag packing tech close up",
+  "man packing modern sling bag flat daylight",
+  "compact tech organizer everyday carry details"
+ ],
+ "llm_usd": 0.027,
+ "niche": "accessories",
+ "hookscore": 64.5,
+ "ideascore": 78,
+ "end_text": [
+  "Напишите в директ",
+  "Тонкий продуманный профи"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "palette": {
+  "key": "fc5b13",
+  "band": "fc5b13",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "fc5b13",
+  "band": "fc5b13"
+ },
+ "why": "Серия «Что внутри»: визуальный тест вместимости компактного слинга по стратегии опирается на вирусную механику слингов EDC с более чем 2.2 млн просмотров (донор 6), доказывая функциональность минималистичного формата Bellroy.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "marker",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "vivid"
+ },
+ "qa": {
+  "score": 84,
+  "parts": {
+   "hook": 15,
+   "relevance": 18,
+   "alive": 16,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадр на 5.5-6.5 секунде с коробками выбивается из общей демонстрации сумок и рюкзаков"
+  ],
+  "fix": "Замените кадр со стопкой коробок на 05-06 сек на детальный план карманов и фурнитуры, и немного сдвиньте плашки субтитров, чтобы не закрывать сумку.",
+  "attempts": 1,
+  "ladder": [
+   "base:84"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.107,
+  "calls": 15,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0037,
+   "_donor_clips": 0.0018,
+   "fit_check": 0.0223,
+   "express_script": 0.0738,
+   "viral": 0.0007,
+   "script": 0.0051
+  }
+ }
+}

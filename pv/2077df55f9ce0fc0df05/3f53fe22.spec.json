@@ -1,0 +1,184 @@
+{
+ "id": "2077df55f9ce0fc0df05",
+ "pv": "viral",
+ "plan_usd": 0.0058,
+ "company": "Blue Bottle Coffee",
+ "lang": "ru",
+ "hook": "Твой утренний кофе испорчен одной ошибкой",
+ "lines": [
+  "Слишком горячая вода пережигает тонкий вкус спешелти зерен.",
+  "Мы подбираем правильную экстракцию напитка для каждого гостя.",
+  "В Blue Bottle Coffee ценим чистый вкус без компромиссов.",
+  "Напишите нам в директ и получите кофейный гид."
+ ],
+ "say": [
+  "Слишком горячая вода пережигает тонкий вкус спешелти зерен.",
+  "Мы подбираем правильную экстракцию напитка для каждого гостя.",
+  "В Блю Ботл Кофе ценим чистый вкус без компромиссов.",
+  "Напишите нам в директ и получите кофейный гид."
+ ],
+ "shots": [
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDf-TfBQPlSu_1.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDf-TfBQPlSu",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMYdvBR0YFYyEF1un7gbRQunjQfoIyYzEN91APlN6ZbxggJurft0Js_gCKkeb3McMYOE1IeJxV09JxHardU9xTSBxxbX5ob-gXRp4Y.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=nm4OcEG8kLYQ7kNvwEXYlIU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjg2MDcwMTUyNzg5NzU4NjcsImFzc2V0X2FnZV9kYXlzIjoyNiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3891a62093fc8bdf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82NUNFREZGMzMxNEU0QTc0QkZDQzg5NjMzRUM5QjhFOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzk3MzNDRTY5Q0VCMzQyMUU4N0NBOTQwMkM4NTNBRERFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb27cz8uPvQZRUCKAJDMywXQCRvnbItDlYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=zG99VMzI0tSmJ_Bg1IR6_g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1hlZHTVmIMZK05mFzxgyU-dSFbwuTmljLEb00cOhi1fApAiX6keBg7kFW9Wr3HFmsl9l3rN2qHQyYR8648vlD7PFZFHHjB0POXulW7wrwREERLYhKxDE3fnHWU&oh=00_AQW6DAarVy3z1exLzyAS6yUs9tSObzZhk891MTTDVidaRw&oe=6B25BF10",
+    "start": 7.5,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "latte art poured into cup",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDd13fqMMiRV_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDd13fqMMiRV",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNDQhA-MV8053u_i2iDfd5s3y9zJTcWvRNyiOU2_BUn8bYfDYL0LcSPj1b94YQi6R7gBabYLbY09M2UD7PMt621IXhb_mPHVChF0Z4.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=KnwPYLvUQGIQ7kNvwHl946G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzkxNzQzNjgzMzU1MTA5ODAsImFzc2V0X2FnZV9kYXlzIjo3OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8c500a1e9555dcc5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzM3NzVFOUJBQTE0NDExQkE5ODA2MDkxQjNGNEQ0OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE3NDVENkI2MTc1RUIwRERFRkMwRkU1RDQ4OTY2Njg1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaI94HPrLiWiwEVAigCQzMsF0AxCn752yLRGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=zG99VMzI0tSmJ_Bg1IR6_g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1fvpaeXRXawfewJNCfhaNtT9rYm8CIYuZEztSaugg9r_xh3ExATo1JHX-kXGDD77KeSON21VgWi3xsBgfYLIndHbKBuhxYjNx6WbE8PSrkX-3jgAOY5HLZgHEk&oh=00_AQUAHvBAwMId2i8QzYsuhbDlqlIgUaJGu4gEfcIBsyX4Qw&oe=6B25882F",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "roasting coffee beans machine processing",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDgq8GFrgdnx_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDgq8GFrgdnx",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQN-Ny42S77rvBxEnW_VwCh0QgdyCBPyqfUSHq2Q9q1JLTIEsd0_9a5CV3LyBVWvyO5ySpHLrwmp2zcKgPI_Bu4WZ0SK2I_oF6PINjU.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=iB9yW-Wi-rgQ7kNvwGo45Y1&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTAzNjc1Njg5NDcwNjYxLCJhc3NldF9hZ2VfZGF5cyI6OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=18e67d3c069daa2e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DMEQ0QjZFNjc1QTM0QUQ3OUNDOTE1ODIzQUVBRkE0N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdGQUIwRDdCMDkyOTQ2RkZCOUU2MTIyMzkwQzU1Q0EyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKq7TH7PiaAxUCKAJDMywXQCgwo9cKPXEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=zG99VMzI0tSmJ_Bg1IR6_g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4cHMivlztdkwPdRJgCI8v1qYc4kMytVE5L2rrZJ-Oylu_0HoQo8LYS72YSyMdVH7b1OdB-8TagbQnIiuYYaMWgyq3aOCOKMcvU9TFT8j5AJvZSNNYMOOl-Wfas&oh=00_AQVVEx0e1M1bU-p51oIxfthSOTCjdQQUbGqqYEfqEvcbtA&oe=6B25AA05",
+    "start": 0.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "strength": 6,
+   "line": 1,
+   "shows": "friends laughing over coffee drinks",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDg8bX3oBhRp_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDg8bX3oBhRp",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOx4q1t2Df_f5yf2jTNCQt9NChN4PCfzHfC-UiQM6q1Dc4gKn9ByKeLxJIMIKm-k2lQlTFbbSo9g-5BKI5EUQKvUXyRPzxKd-w2Yaw.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=-R3sgnErN80Q7kNvwGw0_Xp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU2OTg3NzcxMTcwMzA3OSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=61ea5e037d07769d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81NUI2MDVFNkM3Qzc0NTcwODNERTNGNTI1NENGNUFGOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzhGN0NDRjAzOTNDNDQ3MUI4OEIzRjU4M0EyRUJFOTBGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbOsMa19PLJBRUCKAJDMywXQC4yLQ5WBBkYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=zG99VMzI0tSmJ_Bg1IR6_g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U37-ETLHWochnQZZ6nCJnSNGjyQhNjibttg4tIRs6P2LMDgkjV6krtvl_3nfp21SXz_gqZxBAkkKBBfYJDOcrq0yrWCVl2qbL8Sqyp4Ac_QtFteFtMAo88bU85w&oh=00_AQWCLpHU5TE2qkhwoDKge8rGD-URue3h6CKq8T0_7Dfd5Q&oe=6B25B4AD",
+    "start": 7.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "pouring syrup for matcha drink",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/donor_oiDfIfM-JS4EZ_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDfIfM-JS4EZ",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM0unfH9i0k3qdnRhluNGAbyTdcOCzg384jvVnvKLBX0VAo_rHGiABR1f2RZO4l-9eEURe7DVE9hvI0siwVsK5Jr0vK0-xeEGQWpmU.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=_0c4xwPdXiYQ7kNvwGp2ieg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTExMDY0MDM5NDkwNzUyMCwiYXNzZXRfYWdlX2RheXMiOjQ3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5507f36d63ee66b&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yOTY3MTY4QjE0MDY0NzM1QjFBNzhENzc4RUEyMjBFMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmgL6x4-OH-QMVAigCQzMsF0AQIcrAgxJvGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=zG99VMzI0tSmJ_Bg1IR6_g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2w17KT9_jyTKtw-jkUvv59gd1TTRPQ0EKOrQ8SRHmYkUg34lK75VWrxSnBD55JtVrPz1rxXL_gnE9zUDVCj3Bl3bhUxlVFlkzKS6xIABXeTCXmlSLwhYfcjVws&oh=00_AQVXAzblQ27J1q0uRg7RvL_pqYF1FPXXt0koAMCDM2eorA&oe=6B25983A",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8,
+   "line": 3,
+   "shows": "grid of coffee products merchandise",
+   "cam": null
+  },
+  {
+   "src": "clients/2077df55f9ce0fc0df05/igp_0_c_c.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "line": 2,
+   "shows": "Blue Bottle cups with latte",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "barista brewing espresso close up daylight",
+  "fresh croissant next to specialty coffee cup",
+  "pouring fresh milk into artisan espresso cup"
+ ],
+ "llm_usd": 0.0799,
+ "niche": "coffee shop",
+ "hookscore": 64.5,
+ "ideascore": 69,
+ "ideascore_first": 51,
+ "end_text": [
+  "Напишите нам в директ",
+  "Гид по вкусу"
+ ],
+ "ad_end": true,
+ "end": "Напишите нам в директ",
+ "palette": {
+  "key": "1cb1e4",
+  "band": "199fcd",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "1cb1e4",
+  "band": "199fcd"
+ },
+ "why": "Серия 1 и 2 по стратегии с форматом советов от бариста, взятым из вирусного ролика-донора номер 7 на 16,9 млн просмотров. Ролик цепляет конкретной ошибкой заваривания и приводит русскоязычную аудиторию в директ за гидом.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "warm"
+ },
+ "qa": {
+  "score": 80,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 14,
+   "text": 12,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Замените повторяющиеся кадры с гостями на процесс заваривания кофе нужной температуры и сократите финальный статичный экран до 1.5–2 секунд.",
+  "attempts": 1,
+  "ladder": [
+   "base:80"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.06,
+  "calls": 19,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0035,
+   "clean_windows": 0.0041,
+   "niche_keep": 0.0003,
+   "fit_check": 0.0249,
+   "express_script": 0.0142,
+   "judge_once": 0.0072,
+   "viral": 0.001,
+   "script": 0.0049
+  }
+ }
+}

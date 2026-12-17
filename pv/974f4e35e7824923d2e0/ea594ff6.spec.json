@@ -1,0 +1,134 @@
+{
+ "id": "974f4e35e7824923d2e0",
+ "pv": "viral",
+ "plan_usd": 0.006,
+ "company": "HYROX",
+ "lang": "ru",
+ "hook": "8 км бега и 8 станций",
+ "lines": [
+  "Хайрокс объединяет 8 километров бега и динамичные силовые станции.",
+  "Обычные монотонные тренировки в зале быстро сменяются драйвом соревнований.",
+  "Здесь пробуют свои силы атлеты любого уровня со всего мира.",
+  "Напишите нам в директ и выберите свой первый старт."
+ ],
+ "say": [
+  "Хайрокс объединяет восемь километров бега и динамичные силовые станции.",
+  "Обычные монотонные тренировки в зале быстро сменяются драйвом соревнований.",
+  "Здесь пробуют свои силы атлеты любого уровня со всего мира.",
+  "Напишите нам в директ и выберите свой первый старт."
+ ],
+ "shots": [
+  {
+   "src": "clients/974f4e35e7824923d2e0/donor_oiDgihU_mRs4E_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDgihU_mRs4E",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQN2u-8XGLDDxLIxJENVIlXAwdRzXtUEt7_Mq5RT5atCR4y1v8sQSgyQ45-1Ik07upE7BqfocEF0J2PYBkRgm08plicvX_DtzryW-Js.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=7K6pVjiXWmgQ7kNvwHlxesl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUwOTE5NTkxMTA2NjYwNywiYXNzZXRfYWdlX2RheXMiOjEyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=8c1400ebeb4cb936&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xQ0JBNjU4NEJFOEI0MDU2OTREMjA0RDRGNEZDQThBMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IxODlEODVDQjRGNjRDM0Y5MDc2MzUzM0FCNTQ1QzI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbez-fi4aauBRUCKAJDMywXQCZqfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=OEapMPnuLAcIlXPm9jmdsQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uyq4LfkSV0skYIYBPO2l3qAAJI1iGQehFnvKxJ0gVXJxmy9PUhUJiwkBi_ahRKfYaZ8kEefMWJxV4uKs-yRN7fdt19XjMJUz9GylHtbUYCdJ8M2uu9aJItMEXMA&oh=00_AQUDWzOM7KnSJEVhsb-VlA0rrE_agwpX72N9EG5GNQ0PlQ&oe=6B25A23A",
+    "start": 3.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 2,
+   "line": 1,
+   "shows": "athletes performing burpee broad jumps",
+   "cam": null
+  },
+  {
+   "src": "clients/974f4e35e7824923d2e0/igp_2.jpg",
+   "dur": 1.5,
+   "own": true,
+   "strength": 7,
+   "line": 1,
+   "shows": "feet running in athletic sneakers",
+   "cam": null
+  },
+  {
+   "src": "clients/974f4e35e7824923d2e0/donor_oiDgiilMwR8w5_0_c_still.jpg",
+   "dur": 1.8,
+   "own": true,
+   "strength": 8,
+   "line": 2,
+   "shows": "sweaty athlete smiling after workout",
+   "cam": null
+  },
+  {
+   "src": "clients/974f4e35e7824923d2e0/donor_oiDgijSevxrRM_0_c_still.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 7,
+   "line": 0,
+   "shows": "athletic male torso and legs",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "athletic gym weighted sled push indoor turf",
+  "rowing machine workout intense gym daylight",
+  "wall ball shots functional fitness competition"
+ ],
+ "llm_usd": 0.0272,
+ "niche": "fitness racing",
+ "hookscore": 68.8,
+ "ideascore": 81,
+ "end_text": [
+  "Напишите в директ",
+  "Мировые фитнес-гонки"
+ ],
+ "offer": "Участие в мировых фитнес-гонках",
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "why": "Серия 1 «Знакомство с HYROX» по утвержденной стратегии. В основе механика вирусного разбора формата гонки (донор #9 с 4,6 млн просмотров и донор #6 с 11,2 млн просмотров) для привлечения русскоязычных атлетов в директ.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [
+   "offer",
+   "counter"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "punch"
+ },
+ "qa": {
+  "score": 71,
+  "parts": {
+   "hook": 14,
+   "relevance": 15,
+   "alive": 12,
+   "text": 10,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Многократный повтор одних и тех же коротких кадров создает ощущение зацикленного дерганого слайдшоу",
+   "Статичные синие плашки с текстом (0:03-0:05, 0:09-0:11) сбивают динамику спортивного ролика"
+  ],
+  "fix": "Замените пустые графические плашки на 3.5–5.0 и 9.5–11.5 секундах на реальные динамичные кадры выполнения силовых станций соревнований HYROX.",
+  "attempts": 2,
+  "ladder": [
+   "base:68",
+   "nostock:71"
+  ],
+  "fails": [
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.039,
+  "calls": 19,
+  "by": {
+   "niche_of": 0.0001,
+   "clean_windows": 0.0072,
+   "_donor_clips": 0.0052,
+   "niche_keep": 0.0003,
+   "fit_check": 0.0198,
+   "viral": 0.0009,
+   "script": 0.0051
+  }
+ }
+}

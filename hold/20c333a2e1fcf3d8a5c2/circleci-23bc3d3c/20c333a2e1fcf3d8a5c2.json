@@ -1,0 +1,88 @@
+{
+ "id": "20c333a2e1fcf3d8a5c2",
+ "pv": "viral",
+ "plan_usd": 0.0301,
+ "company": "Diana Sharivker",
+ "lang": "ru",
+ "hook": "Ошибка на дороге стоит тысячи шекелей",
+ "lines": [
+  "Мелкая авария на трассе может стоить тысячи шекелей.",
+  "Правильная страховка автомобиля защитит от огромных непредвиденных расходов.",
+  "Оформлю надежный страховой полис в Израиле на русском языке.",
+  "Напишите в сообщения для расчета стоимости страховки."
+ ],
+ "say": [
+  "Мелкая авария на трассе может стоить тысячи шекелей.",
+  "Правильная страховка автомобиля защитит от огромных непредвиденных расходов.",
+  "Оформлю надежный страховой полис в Израиле на русском языке.",
+  "Напишите в сообщения для расчета стоимости страховки."
+ ],
+ "shots": [
+  {
+   "src": "stock/pixabay_2165.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "cars driving on highway road",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_133698.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "driver steering wheel inside car",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_186171.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_133699.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "person driving car on road",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "modern car driving highway daylight",
+  "driver hands on steering wheel daylight",
+  "signing insurance contract document close up"
+ ],
+ "llm_usd": 0.0367,
+ "niche": "auto insurance",
+ "hookscore": 75.0,
+ "ideascore": 82,
+ "ideascore_first": 64,
+ "engine": "fish",
+ "fish_voice": "d567e990d9ad433892ed15ecfd70ce54",
+ "own_voice": true,
+ "disc": "Информация носит общий характер и не является юридической консультацией.",
+ "end_text": [
+  "Напишите в директ",
+  "Автострахование в Израил"
+ ],
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "why": "Адаптация формата с 3,7 млн просмотров с конкретной суммой в хуке: приводим точный финансовый риск автовладельца в Израиле и предлагаем профессиональный подбор полиса.",
+ "rules": "Запрещено в кадре: ржавые и винтажные старые машины, небоскрёбы и узнаваемые города мира, лица крупным планом. Показывать современные машины, аварии, дороги, страховые документы. Слово «бесплатно» нигде не использовать.",
+ "spare": [],
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ }
+}

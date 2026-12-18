@@ -1,0 +1,109 @@
+{
+ "id": "254b32b2335413a22d8d_s18",
+ "company": "Game Theory",
+ "lang": "ru",
+ "hook": "Твои решения в покере точны? Сохрани",
+ "lines": [
+  "Большинство игроков оценивают лишь силу готовой руки.",
+  "Настоящее преимущество дает точный математический расчет диапазона соперника.",
+  "Я обучаю авторскому алгоритму принятия решений за столом.",
+  "Напишите РАЗБОР в директ для записи на обучение."
+ ],
+ "say": [
+  "Большинство игроков оценивают лишь силу готовой руки.",
+  "Настоящее преимущество дает точный математический расчет диапазона соперника.",
+  "Я обучаю авторскому алгоритму принятия решений за столом.",
+  "Напишите РАЗБОР в директ для записи на обучение."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7608702.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "stock/pixabay_91678.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/254b32b2335413a22d8d/drive/1Owus2HCebeCdvbkk3pbYxjWcUpaCrV-__720.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "own": true,
+   "drive": true,
+   "shows": "Poker analysis screen capture notes",
+   "cam": null,
+   "screen_demo": true
+  },
+  {
+   "src": "stock/pexels_6324570.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "poker player analyzing cards at green table",
+  "hands shuffling poker cards in casino closeup",
+  "poker software analysis on monitor screen"
+ ],
+ "paid": true,
+ "end": "Напишите РАЗБОР в Telegram",
+ "offer": "",
+ "caption": "Хватит играть по интуиции и совершать повторяющиеся ошибки. Изучите алгоритм мышления диапазонами для качественного анализа каждой раздачи. Напишите РАЗБОР в Telegram @pavpoker или директ. #покертренер #покеробучение #покерстратегия #банкролл\n\n👉 reels.tepexa.com/w/254b32b2335413a22d8d",
+ "end_site": "",
+ "series": "Алгоритм решения",
+ "kind": "offer",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "cam_end": true,
+ "why": "Серия 'Алгоритм решения'. Прямой оффер на систему принятия решений и персональную работу по проверенной структуре экспертного разбора.",
+ "rules": "Призыв в конце каждого ролика: «Пишите в Telegram @pavpoker» (запись на индивидуальные занятия) или сайт pokerdecisionsystem.netlify.app. Язык — русский. Не обещать заработок и выигрыш, не придумывать результаты учеников, цены только по согласованию. Лучше всего работают ролики, где Павел сам говорит в камеру (разбор раздачи, мышление диапазонами). 02.12 Павел: в первые секунды — сильный короткий хук и призыв (сохрани/досмотри/напиши); надпись не у верхнего края (её закрывает интерфейс Instagram) — по центру кадра, ниже лица.\n- Never place text overlays at the top edge of the frame where they are obscured by the Reels interface.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #2: «другой вариант» | clip #2: «the client rejected it (rejected)» | comment on clip #3: «Не хватает призыва в начале Слабый хук. Надпись наверху и когда сморишь рилс ее не видно» | comment on clip #3: «другой вариант» | clip #3: «the client rejected it (rejected)» | comment on clip #5: «другой вариант» | clip #5: «the client rejected it (rejected)» | comment on clip #6: «другой вариант» | clip #6: «the client rejected it (rejected)» | comment on clip #8: «Не хватает призыва в начале Слабый хук. Надпись наверху и когда сморишь рилс ее не видно» | comment on clip #9: «другой вариант» | clip #9: «the client rejected it (rejected)» | comment on clip #12: «другой вариант» | clip #12: «the client rejected it (rejected)»",
+ "hookscore": 60.2,
+ "style": {
+  "edit": "product3d",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 11,
+   "relevance": 12,
+   "alive": 12,
+   "text": 8,
+   "match": 11,
+   "cta": 4
+  },
+  "rule_break": true,
+  "problems": [
+   "Нарушено жесткое правило клиента по призыву к действию: требуется «Пишите в Telegram @pavpoker» или ссылка на сайт, а указано «Напишите РАЗБОР в директ»",
+   "Текстовый хук и плашки расположены слишком высоко у верхнего края, где их перекрывает интерфейс соцсетей (клиент прямо требовал опустить надписи ниже лица/в центр)",
+   "Слишком мелкое видео внутри рамки смартфона с пустым синим фоном по краям вместо полноэкранного формата",
+   "Использованы шаблонные стоковые футажи игральных карт вместо живой экспертной речи Павла в кадре"
+  ],
+  "fix": "Разверните видео Павла на полный экран без рамок мокапа, опустите текст хука ниже к центру кадра и замените финальный призыв на «Пишите в Telegram @pavpoker».",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "nostock:44"
+  ],
+  "fails": [
+   "hook",
+   "text",
+   "cta",
+   "rule_break",
+   "foreign_footage",
+   "relevance",
+   "alive",
+   "match"
+  ]
+ },
+ "date": "2026-12-19 10:37 UTC"
+}

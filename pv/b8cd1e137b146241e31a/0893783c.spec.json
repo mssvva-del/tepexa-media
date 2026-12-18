@@ -1,0 +1,110 @@
+{
+ "id": "b8cd1e137b146241e31a_s21",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Difuminado perfecto sin cortes ni parches",
+ "lines": [
+  "Un corte recto deposita pigmento concentrado y mancha la piel.",
+  "Escribe RUTINA en comentarios y te ayudamos a elegir la brocha."
+ ],
+ "say": [
+  "Un corte recto deposita pigmento concentrado y mancha la piel.",
+  "Escribe RUTINA en comentarios y te ayudamos a elegir la brocha."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_5.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "applying eyebrow gel with spoolie",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_6.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "professional makeup eyeshadow palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_7.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "close up of eyeshadow palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7708104455081692449_2_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7708104455081692449",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e/tt7708104455081692449.mp4",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "close up of shaped eyebrow",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "blush makeup brush applying cheek powder macro",
+  "professional makeup artist tapping blush brush",
+  "soft makeup brush blending cheek product smoothly"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "-20% con tu Tarjeta Club",
+ "caption": "Los parches de colorete suelen deberse a cerdas demasiado densas y corte plano. Aprende a elegir la herramienta suave para difuminar al instante. Escribe RUTINA en comentarios. #colorete #brochasdemaquillaje #automaquillaje #maquillajehacks\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "Шпаргалка по кистям",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Шпаргалка по кистям». Формула «проблема нанесения — форма кисти» от Rose Siard (192 тыс. просмотров) для мягкого вовлечения и набора вирусного охвата.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «это прямая реклама , без явной решения проблемы , и призыв к продаже должен быть не навязчивым а как помощь или одолжение»",
+ "hookscore": 63.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 8,
+   "relevance": 11,
+   "alive": 7,
+   "text": 10,
+   "match": 7,
+   "cta": 7
+  },
+  "rule_break": false,
+  "problems": [
+   "Most of the video consists of static product photo slides rather than dynamic demonstration of blending or brush application",
+   "Audio talks about a straight brush cut causing patches on skin, but the visuals show palette photos and random eyebrow brushing instead of illustrating the exact brush mistake and fix"
+  ],
+  "fix": "Replace the static palette photos with dynamic macro video showing the wrong brush creating harsh pigment patches versus the correct brush blending smoothly.",
+  "attempts": 2,
+  "ladder": [
+   "base:47",
+   "refill:50"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match"
+  ]
+ },
+ "date": "2026-12-24 10:37 UTC"
+}

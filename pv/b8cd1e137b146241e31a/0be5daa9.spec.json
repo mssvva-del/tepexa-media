@@ -1,0 +1,120 @@
+{
+ "id": "b8cd1e137b146241e31a_s32",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Las cejas no se rellenan",
+ "lines": [
+  "Un buen maquillaje empieza fijando cada detalle con precisión.",
+  "Escribe RUTINA y te ayudamos a definirlas."
+ ],
+ "say": [
+  "Un buen maquillaje empieza fijando cada detalle con precisión.",
+  "Escribe RUTINA y te ayudamos a definirlas."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_oiDg5jahMBaNX_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDg5jahMBaNX",
+    "media": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m86/AQOkefjAF06pnjEffOTo26EEMcnFTyASp_AlMAa8J8ZRgPYSvRh--f8id5OOgduV9a_-MwHTOaHw3XejwxINFbPjUOYr74fvkeG-X1A.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=Eyx4lwaBpwgQ7kNvwE6inb4&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcyNTQyMjgyMjUyMzA5NywiYXNzZXRfYWdlX2RheXMiOjQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=9883432063c45a15&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DQ0JGMEUwNUYzQzA0QTdFQTdGQTZFNjVFRkNERkJGNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0FFOUJFRDA0OEM2OTRERTRCNzU1QkM4OENCM0NGN0NDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACayg-Tm6dCQBhUCKAJDMywXQDSAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=QhycGo8MK-wR7FDrlZmqIQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UzkIxOdM5Xw95IxmBABYIDRjBydex422YnGFG4pCRwYaPZ08bPM0nnaleIMfbh-Oi7rMmBnQIMC9YPdERa9CpPth5K5KAPcWm5g0H3uZj81MHtvILidwO9qJRxU&oh=00_AQXlqpP_4IhS7KFsfGSZjqM1SbArqfbwrZUcsKqkx8rGEg&oe=6B27133D",
+    "start": 5.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "tweezing and drawing eyebrow line",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718865814119615783_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "ot7718865814119615783",
+    "media": "https://v19.tiktokcdn-eu.com/5c76bbd68b0bcaacd6638da3f8eee370/6b267f1d/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oAHdgCeIDMFescwM6ggdSIyPQJEWfAG9rv6GLD/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=658&ft=ERfCkaZWD0LW12Nva6UclIxRg3QZi3_45SY&mime_type=video_mp4&rc=aDY0ZDNmZGlkNTloNDw1aUBpM2h5amo5cjhoZjQzZjM2NUAxMS42YjBfX2AxYjUtXy41YSNnYF8tMmRza2NhLS1kLTNzcw%3D%3D&vvpl=1&l=202612181256444DFA69F93C494AA907DE&btag=e050b8000",
+    "start": 4.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "drawing precise eyebrow contour",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_1.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "macro eye with makeup look",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_5.jpg",
+   "dur": 1.4,
+   "own": true,
+   "shows": "brushing eyebrow with brow gel",
+   "cam": null,
+   "zoom": 1.45,
+   "z0": 1.0
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_7.jpg",
+   "dur": 1.4,
+   "own": true,
+   "shows": "twelve color eyeshadow palette",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "eyebrow mapping pencil tutorial macro",
+  "eyebrow brush gel application close up",
+  "precise eyebrow grooming cosmetic brush"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club por 2,45 €",
+ "caption": "El secreto de unas cejas limpias es definir la guía antes de rellenar. Escribe RUTINA en comentarios y te asesoramos paso a paso. #cejasperfectas #disenodecejas #automaquillaje #trucosdebelleza\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "Разбор ошибок нанесения",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия разбора ошибок на основе реального рилса клиента про асимметричные брови и формулы Rose Siard.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\n- 18.12 HIT FORMAT of their own accounts (TikTok @encanto_ctr 25-64k views): humor-meme about the club card «tarjeta club» 2,45 € (-95% on the shop) — relatable makeup-fan joke, club card price shown big, end CTA «Escribe RUTINA». Run one such video per batch; use their own TikTok/Instagram footage first, stock only fills gaps.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «это прямая реклама , без явной решения проблемы , и призыв к продаже должен быть не навязчивым а как помощь или одолжение»",
+ "hookscore": 62.7,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 79,
+  "parts": {
+   "hook": 14,
+   "relevance": 17,
+   "alive": 13,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Static photo slideshow in the second half feels like a catalogue rather than dynamic action"
+  ],
+  "fix": "Replace the static brow photos with live video demonstration of shaping eyebrows with brushes to maintain high pacing.",
+  "attempts": 1,
+  "ladder": [
+   "base:79"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-29 10:43 UTC"
+}

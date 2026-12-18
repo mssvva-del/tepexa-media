@@ -1,0 +1,107 @@
+{
+ "id": "20c333a2e1fcf3d8a5c2_s1",
+ "company": "Diana Sharivker",
+ "lang": "ru",
+ "hook": "На парковке или в дождь?",
+ "lines": [
+  "Неприятности на израильских дорогах случаются внезапно даже на тесной парковке.",
+  "Напишите слово ПОЛИС в личные сообщения для консультации."
+ ],
+ "say": [
+  "Неприятности на израильских дорогах случаются внезапно даже на тесной парковке.",
+  "Напишите слово ПОЛИС в личные сообщения для консультации."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_19592702.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "driving through rainy highway dashboard",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_30825550.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "front of dark parked car",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_37359415.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "modern car driving near skyscraper",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_13594317.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "car wipers wiping heavy rain",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_12601918.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "driving through heavy rain view",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_27999945.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "view from car window driving",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_33070316.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "side view mirror traffic movement",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_33070316.mp4",
+   "ss": 2.5,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "side view mirror traffic movement",
+   "cam": null,
+   "wlen": 1.5
+  }
+ ],
+ "stock_queries": [
+  "tight city parking car bumper scratch close up",
+  "car driving heavy rain windshield wipers wet road",
+  "modern car side view highway traffic daytime"
+ ],
+ "paid": true,
+ "end": "Напишите ПОЛИС в WhatsApp",
+ "offer": "",
+ "caption": "Спокойствие за рулем в любой ситуации на дорогах Израиля. Напишите ПОЛИС в директ или WhatsApp, чтобы подобрать защиту для вашего авто. #автоизраиль #страховкаизраиль #машинаизраиль #пддизраиль\n\n👉 reels.tepexa.com/w/20c333a2e1fcf3d8a5c2",
+ "end_site": "",
+ "series": "Дорожные ситуации",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "d567e990d9ad433892ed15ecfd70ce54",
+ "own_voice": true,
+ "why": "Серия Дорожные ситуации. Вирусный хук на базе формата регистратора ДТП (донор #0, 39.9M просмотров), переключающий внимание водителя на необходимость страховки без использования запрещенных цифр и обещаний.",
+ "rules": "Запрещено в кадре: ржавые и винтажные старые машины, праворульные машины, люди, говорящие в камеру. Никаких сумм, цен, процентов и скидок. Слово «бесплатно» нигде не использовать.",
+ "hookscore": 63.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ }
+}

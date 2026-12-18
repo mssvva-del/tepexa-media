@@ -1,0 +1,185 @@
+{
+ "id": "c084248db2717f60a9b0",
+ "pv": "viral",
+ "plan_usd": 0.0337,
+ "company": "Pit Stop For Pets",
+ "lang": "ru",
+ "hook": "Обычное мытье не спасает от линьки",
+ "lines": [
+  "Домашнее купание часто оставляет мертвый подшерсток прямо у кожи.",
+  "Экспресс-мойка и сушка компрессором выдувают лишнюю шерсть без остатка.",
+  "Специальный уход возвращает шерсти чистоту и естественный здоровый блеск.",
+  "Напишите нам в директ и запишитесь на экспресс-уход."
+ ],
+ "say": [
+  "Домашнее купание часто оставляет мертвый подшерсток прямо у кожи.",
+  "Экспресс-мойка и сушка компрессором выдувают лишнюю шерсть без остатка.",
+  "Специальный уход возвращает шерсти чистоту и естественный здоровый блеск.",
+  "Напишите нам в директ и запишитесь на экспресс-уход."
+ ],
+ "shots": [
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDcsY_oGxj4a_0_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDcsY_oGxj4a",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOJE348tzZtcLXp7MLuT4Kgw3vOU4eUI30wfLp2foxQ47DPE4NDBmNHEe9tCXumho86NSiTxpVRVipXLU7S-EZY6cJMvtlSEQdZfDs.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=TWVNFta9ctgQ7kNvwFY9Gd-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjA5MjA0MTIxODA4MzAwNywiYXNzZXRfYWdlX2RheXMiOjEwOSwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjIwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c693fce5fce92697&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82QTQ0NjM1QzJGRERDMjdERERBQjIxODJBMzYxOTVBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzhCNDY0NkJGQzQ4RTJERDE3NkM0QkFBREIzQjBCQjhDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-osba6ay3BxUCKAJDMywXQDTVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=hgynmVYsqRBOADuuu5-Y6Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U9vz60eQ02XhqFYr0lArpJtZ4mENIMkEnWX9cGgXQPaklxDxDSjFJNjmT_gP6Xma9DIFRjWdCgZF1aBR7ppx9GYeXBwWh2Wpw2gZvDeOLoOyJOyupMnI6yGxw3E&oh=00_AQUvYSQMqeEFP8YZCFe72YMMoZ0HGtW52_VDZjd2N3GR7g&oe=6B27A0B5",
+    "start": 7.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.3804166666666667,
+    0.0
+   ],
+   "line": 1,
+   "shows": "washing dog with soap foam",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDbxjGPaRBCC_0_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDbxjGPaRBCC",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPG6UDT6s_m9B9hqtprhG8EB6wHQjloBHKLidlYd8QAPGP4HjLiYq7SXeF878y6PrsDHhJQrOE_hxnFGJHdlrl-qM3uTpfrik8Pyp0.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=VaL8LoPhpbEQ7kNvwFkP8Xo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU3NTU1MzQ1MjkxODQ3MSwiYXNzZXRfYWdlX2RheXMiOjEzMiwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cfc8da2d420f5d5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85RDRCNjJEQjcwNTYzNkUxNkU0MDVCRUM0M0ExMEZCRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ4NDQwN0VCN0RBNENBQkE2ODFFRTlCODk4QkQwRUI4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOm8rK-JyTCRUCKAJDMywXQC6ZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=LOiiVRlwRPla3gfBwm6fCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U039U5WwmIxwzcTGDHriBtQoW65dMUguJPaq6KoxIglAVYPnpQ-QNrnW343quY9jcgUlN5WdUeGTOzEP5aEBIMc0oH-iTSrqI0heObVVsQXlPAZ7xeJ3w49TahY&oh=00_AQUvJ41jYE3ogxNT6KnHgocnSkUypnHxYpsc4LFtA2JtZw&oe=6B27943F",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 9,
+   "crop": [
+    0.17104166666666665,
+    0.0
+   ],
+   "line": 1,
+   "shows": "person bathing dog in tub",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8498484.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDcO-kI6PnOM_0_c.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDcO-kI6PnOM",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOpu3qbcKhaec-gDcQvGthx2e65HTNJcqVEt8Au_kF8s1E_KaRluWmB2V_ARnRPqTjB6sVFovPfOIkQ5CmO0j7lxQLV0PjFHWd0jX0.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=G97aoHNCoQwQ7kNvwFpK3xO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExNzc1NDU0MjUwNTY2NywiYXNzZXRfYWdlX2RheXMiOjEyMSwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=91ed839fa200e722&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xOTQyNzk2QTI1MTI3ODhBRDMzMDBENTQwRUZEREU4RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NEE3MzJGOTgzMUZBRjMzRjEzNjk3OUUwMDA3QThCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG-9HzxIXDBxUCKAJDMywXQCSZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=hgynmVYsqRBOADuuu5-Y6Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U97UozMpK3lYvnMb9f_Bf-H6TUCiljgY7Eep71wGqWe8KcU_pzz0U_p16q8j-XB7LT1nafHEMCntj6hdXiYTJtyZZWRO0HuTrWordpj3bTTNgf-VxkUTMtEZZmA&oh=00_AQXWpJnCSkuCIOGD_fnVHaXw0jLpaGYOP8PKq0zQvol8Ng&oe=6B27A432",
+    "start": 1.5,
+    "dur": 1.5,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "crop": [
+    0.395,
+    0.0
+   ],
+   "line": 2,
+   "shows": "groomer working on dog coat",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_10914655.mp4",
+   "ss": 1,
+   "dur": 2.15,
+   "line": 0,
+   "shows": "wet dog wrapped in towel",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/igp_1_c.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.3564583333333334,
+    0.0
+   ],
+   "line": 0,
+   "shows": "brushed out undercoat fur pile",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "dog bathing in grooming salon professional tub shampoo close up daylight",
+  "groomer high velocity dryer blowing water and loose fur off dog coat",
+  "clean fluffy dog brushed after grooming salon bright daylight close up"
+ ],
+ "llm_usd": 0.0532,
+ "niche": "dog grooming",
+ "hookscore": 63.0,
+ "ideascore": 69,
+ "ideascore_first": 53,
+ "end_text": [
+  ",",
+  " "
+ ],
+ "offer": "Экспресс-мойка и сушка",
+ "ad_end": true,
+ "end": ", · @pitstopforpets",
+ "palette": {
+  "key": "c45c5d",
+  "band": "bd4a4b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "c45c5d",
+  "band": "bd4a4b"
+ },
+ "why": "Серия 1 «Как мы работаем — Экспресс-мойка и сушка». Формула трансформации до/после с визуальным контрастом (донор №2, 26,8 млн просмотров), чтобы наглядно показать пользу сушки компрессором и мотивировать на запись через директ.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "sharp",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "vivid"
+ },
+ "qa": {
+  "score": 71,
+  "parts": {
+   "hook": 14,
+   "relevance": 15,
+   "alive": 12,
+   "text": 10,
+   "match": 13,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "На 03.5–04.9 секунд показана пустая черная графическая плашка вместо демонстрации процесса мойки или сушки",
+   "Текстовые плашки накладываются друг на друга и перекрывают картинку (в начале два слоя текста: заголовок и субтитры)"
+  ],
+  "fix": "Замените темную текстовую заглушку на 4-й секунде и повторяющиеся кадры мытья на реальные кадры сушки собаки компрессором, а также разведите плашки текста, чтобы они не перекрывали друг друга.",
+  "attempts": 1,
+  "ladder": [
+   "base:71"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.038,
+  "calls": 10,
+  "by": {
+   "viral": 0.0006,
+   "place_of": 0.0002,
+   "script": 0.0048,
+   "create": 0.0324
+  }
+ }
+}

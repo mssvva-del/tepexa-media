@@ -1,0 +1,153 @@
+{
+ "id": "602ba44daa5a11097392",
+ "pv": "viral",
+ "plan_usd": 0.0481,
+ "company": "Eli's Walks",
+ "lang": "ru",
+ "hook": "Как увидеть настоящую Филадельфию",
+ "lines": [
+  "Обычные туристы видят город только из шумного центра.",
+  "Мы показываем скрытые переулки старой Филадельфии с живой историей.",
+  "Авторский маршрут на полтора часа без монотонных лекций гида.",
+  "Бронируйте прогулку на сайте eli-walking.tours прямо сейчас."
+ ],
+ "say": [
+  "Обычные туристы видят город только из шумного центра.",
+  "Мы показываем скрытые переулки старой Филадельфии с живой историей.",
+  "Авторский маршрут на полтора часа без монотонных лекций гида.",
+  "Бронируйте прогулку на сайте эли волкинг турс прямо сейчас."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_37258796.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_22.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "Historic brick alley in Philadelphia",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_34191908.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_27.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "line": 2,
+   "shows": "Historic classical landmark building",
+   "cam": null
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_21.jpg",
+   "dur": 1.6,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.15,
+   "fy": 0.5,
+   "line": 1,
+   "shows": "Historic colonial white house",
+   "cam": null
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_25.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "fy": 0.5,
+   "line": 2,
+   "shows": "First Bank of the United States",
+   "cam": null
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_20.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.5,
+   "fy": 0.5,
+   "line": 1,
+   "shows": "Independence Hall in Philadelphia",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "philadelphia elfreths alley historic brick street daylight",
+  "cobblestone street old historic town daylight close up",
+  "independence hall philadelphia exterior sunny day"
+ ],
+ "llm_usd": 0.0538,
+ "niche": "walking tours",
+ "hookscore": 63.0,
+ "ideascore": 69,
+ "ideascore_first": 46,
+ "engine": "fish",
+ "fish_voice": "48ec28a45588422b977a86460c11977f",
+ "end_text": [
+  "Бронируйте на сайте",
+  "Живая история города"
+ ],
+ "ad_end": true,
+ "end": "Бронируйте на сайте · eli-walking.tours",
+ "why": "Серия «Philly Honest Walk». Хук построен на разборе частой туристической ошибки (донор #4 о скрытых улицах Филадельфии, 1.1 млн просмотров), переключая внимание на живой авторский маршрут по Elfreth's Alley.\nЧасть кадров — из вирусного ролика вашей ниши (1.1 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 68,
+  "parts": {
+   "hook": 11,
+   "relevance": 14,
+   "alive": 10,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Хук на 00:00 оформлен как статичная горизонтальная плашка с размытым фоном, не привлекает внимание динамикой",
+   "Много статичных фотографий архитектуры без людей, движения и атмосферы живой авторской экскурсии",
+   "Кадр с ротондой повторяется дважды (0:00 и 0:03), а кадр с белым домом повторяется на 0:04 и 0:11"
+  ],
+  "fix": "Замените статичные фото и повторный кадр на живые видеопроходки от первого лица по старинным улочкам Филадельфии с динамичным движением камеры.",
+  "attempts": 3,
+  "ladder": [
+   "base:68",
+   "refill:62",
+   "nostock:67"
+  ],
+  "fails": [
+   "hook",
+   "alive",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.053,
+  "calls": 11,
+  "by": {
+   "viral": 0.0007,
+   "place_of": 0.0002,
+   "script": 0.0049,
+   "create": 0.0471
+  }
+ }
+}

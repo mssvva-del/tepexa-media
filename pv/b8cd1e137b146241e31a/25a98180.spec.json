@@ -1,0 +1,135 @@
+{
+ "id": "b8cd1e137b146241e31a_s22",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Sombra con cortes y manchas?",
+ "lines": [
+  "Presionar un pincel plano sobre la cuenca crea bordes duros.",
+  "Escribe RUTINA en comentarios y te pasamos el truco exacto."
+ ],
+ "say": [
+  "Presionar un pincel plano sobre la cuenca crea bordes duros.",
+  "Escribe RUTINA en comentarios y te pasamos el truco exacto."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7708104455081692449_1_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "ot7708104455081692449",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e/tt7708104455081692449.mp4",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "blending brush on brow bone",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717987869226323203_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7717987869226323203",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e/tt7717987869226323203.mp4",
+    "start": 3.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "applying eye makeup to model",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717978874012765462_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7717978874012765462",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e/tt7717978874012765462.mp4",
+    "start": 13.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 9,
+   "line": 1,
+   "shows": "fingers swatching eyeshadow palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717978874012765462_0.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7717978874012765462",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e/tt7717978874012765462.mp4",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 5,
+   "line": 1,
+   "shows": "holding eyeshadow palette",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "eyeshadow blending brush buffing crease macro",
+  "makeup artist using soft eye brush on eyelid",
+  "detailed view of makeup brush blending brown eyeshadow"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "-20% con tu Tarjeta Club",
+ "caption": "Una cuenca limpia necesita un pincel cónico de cerda suelta que reparta el pigmento sin esfuerzo. Escribe RUTINA en comentarios para saber cuál usar. #sombrasdeojos #pincelesdeojos #difuminado #trucosdemaquillaje\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "Разбор ошибок нанесения",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Разбор ошибок». Механика «до/после мягкой растушевки» (донор 1, 21.3 тыс. просмотров) с объяснением роли формы кисти.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «это прямая реклама , без явной решения проблемы , и призыв к продаже должен быть не навязчивым а как помощь или одолжение»",
+ "hookscore": 66.1,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 74,
+  "parts": {
+   "hook": 14,
+   "relevance": 15,
+   "alive": 12,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Shots 0:00-0:01 and 0:03-0:05 are nearly identical repetitive footage of opening the palette with fingers",
+   "Voice talks about flat brush and harsh borders, but visuals jump back and forth to an open palette instead of showing blending or the mistake",
+   "Repeated, unappealing close-ups of a damaged/messy eyeshadow palette (0:00, 0:03, 0:07) look low-quality and unhygienic"
+  ],
+  "fix": "Replace the repetitive palette shots with clear video demonstrations of the brush mistake on an eye followed by the correct blending technique.",
+  "attempts": 1,
+  "ladder": [
+   "base:74"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-24 17:37 UTC"
+}

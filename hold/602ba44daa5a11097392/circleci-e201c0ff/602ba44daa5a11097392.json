@@ -1,0 +1,58 @@
+{
+ "id": "602ba44daa5a11097392",
+ "pv": "viral",
+ "plan_usd": 0.0135,
+ "company": "Eli's Walks",
+ "lang": "ru",
+ "hook": "Хватит слушать скучные экскурсии по датам",
+ "lines": [
+  "Устали от унылых гидов и бесконечных сухих дат?",
+  "Мы покажем реальную Филадельфию и места Бенджамина Франклина.",
+  "Прогулка длится полтора часа по комфортным тенистым улицам.",
+  "Бронируйте прогулку на сайте и получайте печатный гид."
+ ],
+ "say": [
+  "Устали от унылых гидов и бесконечных сухих дат?",
+  "Мы покажем реальную Филадельфию и места Бенджамина Франклина.",
+  "Прогулка длится полтора часа по комфортным тенистым улицам.",
+  "Бронируйте прогулку на сайте и получайте печатный гид."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_34802796.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "philadelphia historic old city street brick sidewalk daylight",
+  "pov walking sunny city historic buildings brick alley",
+  "independence hall philadelphia exterior sunny daylight tourists"
+ ],
+ "llm_usd": 0.05,
+ "niche": "walking tours",
+ "hookscore": 64.5,
+ "ideascore": 56,
+ "ideascore_first": 46,
+ "end_text": [
+  "Забронируйте на сайте",
+  "Печатный гид бонусом"
+ ],
+ "offer": "печатный гид по секретным локациям",
+ "ad_end": true,
+ "end": "Забронируйте на сайте · eli-walking.tours",
+ "why": "Серия 1 «Philly Honest Walk» с хуком-противопоставлением скучным лекциям, адаптированная под вирусный формат динамичных прогулок по центру Филадельфии (донор №2, 1,1 млн просмотров).",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [
+   "offer",
+   "card3d"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "neutral"
+ }
+}

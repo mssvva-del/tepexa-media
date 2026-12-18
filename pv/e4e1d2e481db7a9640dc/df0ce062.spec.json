@@ -1,0 +1,110 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s35",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "«Аллилуйя» — это вовсе не песня",
+ "lines": [
+  "Многие считают это просто привычным словом или песней.",
+  "На иврите это призыв славить Всевышнего всем сердцем.",
+  "Псалом 150 стих 1 утверждает: это прямой призыв.",
+  "Напиши ХАЛЕЛУ в комментариях, если хочешь открыть настоящий смысл знакомых слов."
+ ],
+ "say": [
+  "Многие считают это просто привычным словом или песней.",
+  "На иврите это призыв славить Всевышнего всем сердцем.",
+  "Псалом сто пятидесятый стих первый утверждает: это прямой призыв.",
+  "Напиши ХАЛЕЛУ в комментариях, если хочешь открыть настоящий смысл знакомых слов."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_34246585.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "people walking on evening city street",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_186171.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "flag of Israel waving close",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_185092.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "book pages turning in the wind",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_27230.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "close up of coffee cup and book",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_5975317.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_3188.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "young Israeli friends talking street Tel Aviv",
+  "Hebrew letters written on ancient paper",
+  "hands holding open Bible book outdoors Israel"
+ ],
+ "paid": true,
+ "end": "Напиши ХАЛЕЛУ в комментариях",
+ "offer": "",
+ "caption": "Привычное слово «Аллилуйя» скрывает в себе повелительный призыв на иврите. Напиши ХАЛЕЛУ в комментариях, чтобы узнать больше корней Писания. #библиябезмифов #иврит #вера #израиль\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Иврит: что теряется в переводе",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Серия «Иврит: что теряется в переводе». Использует механику разбора культового религиозного слова (донор 0, 14.7 млн просмотров) для русскоязычной молодежи.",
+ "rules": "STRATEGY 06.12 (Sergey): main audience is now YOUTH, 16–25, Russian-speaking in Israel. Every video: bright, fast, alive, viral. Hook in the first 1–2 s (provocative question, myth vs fact, «POV:», «you were told… but», a surprising Hebrew word, a trending format); cuts every 1–2 s; bold motion text; energetic music; 8–20 s; ending CTA every time: comment a word / question, «пиши нам в WhatsApp», «сохрани и отправь другу». Topics youth care about: identity, loneliness, anxiety, meaning, faith vs science, relationships, social media pressure, «is the Bible fake?», Hebrew roots, life in Israel. Language: simple, «ты», modern, light humour; no preaching, no church jargon. Formats: street-style questions, myth-busting, quiz/guess, «3 facts», reaction-style, short dialogues.\nRussian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Big text NEVER over faces. Allowed footage: young people in Israel (city, beach, friends, study), Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters. FORBIDDEN in any frame: Torah scrolls or synagogue objects, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, praying hands on church pews. Say «Иешуа» or «Иисус»; framing is Jewish Christianity, no talit/kippah/menorah. No pressure, no promises, never «бесплатно», no gifts for coming, never address children or school-age kids directly.\n17.12 client: DEEPER + MORE VIRAL. Every video gives one real insight (Hebrew word/root, context, myth vs text with ref), not slogans. Hook 1-2 s (question/myth/POV). End: comment-bait CTA (write a WORD / answer in comments). No phone numbers in voice.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКО",
+ "hookscore": 66.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "scribble",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 75,
+  "parts": {
+   "hook": 14,
+   "relevance": 14,
+   "alive": 13,
+   "text": 13,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Первый кадр с чашкой кофе не цепляет визуально и не соотносится с темой",
+   "Кадр с клавиатурой на 5-6 секунде не связан по смыслу с текстом о Всевышнем и псалме",
+   "Повторение одного и того же уличного футажа размывает динамику"
+  ],
+  "fix": "Замените кадры с флагом и клавиатурой на динамичные съемки молодежи или наглядную разборку ивритского корня слова на экране.",
+  "attempts": 1,
+  "ladder": [
+   "base:75"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-21 09:13 UTC"
+}

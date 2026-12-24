@@ -1,0 +1,124 @@
+{
+ "id": "b8cd1e137b146241e31a_s27",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tus brochas pinchan tu piel?",
+ "lines": [
+  "El corte a máquina deja filos que arañan la piel.",
+  "Nuestras brochas respetan el pelo suave para trazos limpios.",
+  "Escribe RUTINA y te ayudamos a elegir brochas que cuidan tu rostro."
+ ],
+ "say": [
+  "El corte a máquina deja filos que arañan la piel.",
+  "Nuestras brochas respetan el pelo suave para trazos limpios.",
+  "Escribe RUTINA y te ayudamos a elegir brochas que cuidan tu rostro."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7701788191367384352_1_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "ot7701788191367384352",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7701788191367384352.mp4",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "line": 1,
+   "shows": "palette and brush eyeshadow swatches",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718865814119615783_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718865814119615783",
+    "media": "https://v19.tiktokcdn-eu.com/1e2f4e68c60d8290d83931cc9a303c75/6b26680c/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oAHdgCeIDMFescwM6ggdSIyPQJEWfAG9rv6GLD/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=658&ft=ERfCkaZWD0zv12NvJnDclIxR~0gW43_45SY&mime_type=video_mp4&rc=aDY0ZDNmZGlkNTloNDw1aUBpM2h5amo5cjhoZjQzZjM2NUAxMS42YjBfX2AxYjUtXy41YSNnYF8tMmRza2NhLS1kLTNzcw%3D%3D&vvpl=1&l=2026121811181839992762D6D6779F41C0&btag=e050b8000",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "tweezing brow hairs close up",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_oiDgnhzxJI9an_1_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDgnhzxJI9an",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOfDm-DVE6zs3K_OzqJrfYlf5ocaTE5I0cSgIkQBtvKoarRCZWycS9ytKQyiulv4v-B3P2nRobcZbjdmaRA8eKjk5uXBFCUjV9r97g.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=y_BlOo6GLGkQ7kNvwE7mQuu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzMDQzODYyOTYxMjc5MCwiYXNzZXRfYWdlX2RheXMiOjExLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9356290ef9d5c373&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRjM4N0E4NTAxMkY0QTlEOTUwMTZFQThEQjVDMDlFQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM2NjVCNUYyMzY1RTRFOTZBNjcyQUZFNTJGRThFOEFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbs86qPmIiCBBUCKAJDMywXQDNVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pQ0UquAijDCOrEpJfPDR1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4uxO2kwp718xAPUqWxzRn8meh9Yri4fVidzdxNdzacX8cp17_zgLUaqdqVeSiRxfX7iAM9lVRIwzTYjRRmN2RMhJWkpmFtU4FRoTTawifYwpKxeNSpG_a70hec&oh=00_AQXAPsliZDod5RXsE5Cm2c3x1xbBHkItAWDIQlduFSRkbQ&oe=6B26E43E",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "shows": "woman drawing fine brow hairs",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_9.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "rose gold trio makeup compact",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "macro makeup brush soft bristles fingertips",
+  "professional makeup artist holding handmade brush",
+  "makeup brush applying powder to cheek slow motion"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "-20% con Tarjeta Club 2,45 €",
+ "caption": "La diferencia entre una brocha que araña y una que acaricia está en el corte manual. Escribe RUTINA en comentarios. #brochasprofesionales #cuidadodelapiel #trucosmaquillaje #pinceles\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "Анатомия инструмента",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Анатомия инструмента» по формуле сравнения ворса из стратегии и Rose Siard для удержания экспертностью.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\n- 18.12 HIT FORMAT of their own accounts (TikTok @encanto_ctr 25-64k views): humor-meme about the club card «tarjeta club» 2,45 € (-95% on the shop) — relatable makeup-fan joke, club card price shown big, end CTA «Escribe RUTINA». Run one such video per batch; use their own TikTok/Instagram footage first, stock only fills gaps.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «это прямая реклама , без явной решения проблемы , и призыв к продаже должен быть не навязчивым а как помощь или одолжение»",
+ "hookscore": 74.5,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 76,
+  "parts": {
+   "hook": 14,
+   "relevance": 15,
+   "alive": 13,
+   "text": 13,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "At 00:00 the video talks about prickly machine-cut brushes, but shows a static makeup palette instead of demonstrating scratchy bristles vs soft brush tips",
+   "Shots switch back and forth repeatedly between the same palette and eye macro, making the editing feel repetitive and disjointed"
+  ],
+  "fix": "Replace repetitive static palette shots with dynamic close-ups showing brush bristles and brush application directly on the skin.",
+  "attempts": 1,
+  "ladder": [
+   "base:76"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-26 17:37 UTC"
+}

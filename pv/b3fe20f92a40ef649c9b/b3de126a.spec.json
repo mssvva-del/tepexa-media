@@ -1,0 +1,26 @@
+{
+ "id": "jvk_v9b",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "CSDD un tavs maks",
+ "hook": "Kvēpu filtrs ir vietā, bet mērījums rāda 4 miljonus",
+ "lines": [
+  "Ļoti bieži atbrauc pie mums autiņi, kuriem ar esošo kvēpu filtru tik un tā rāda pāri tam miljonam.",
+  "Šodien bija burtiski divas mašīnas, kurām rādīja 4 miljonus.",
+  "Un neatkarīgi no gada un no nobraukuma — varbūt tur kaut kāda sistēma nepareizi strādā, viņš rādīs vairāk, nekā vajag."
+ ],
+ "end_text": [
+  "Izmēri daļiņas pirms tehniskās apskates — JVK PRO, Rīga",
+  "Pieraksts: +371 22 11 11 16"
+ ],
+ "caption": "Kvēpu filtrs ir vietā, bet mērījums rāda 4 miljonus? 🚗💨\n\nTā gadās biežāk, nekā šķiet — neatkarīgi no auto gada un nobraukuma.\nUzraksti komentāros sava auto gadu un motoru 👇\n\n📍 JVK PRO, Rīga · Pieraksts uz mērījumu: +371 22 11 11 16\n\n#jvkpro #csdd #tehniskaapskate #dizelis #dpf #riga",
+ "why": "Нарезка его радиоэфира про сажевые фильтры и CSDD (YouTube ahNX-XKjfhk, 23:55–24:12) + перебивки из его же съёмок замера. Рубрика 1 стратегии 22.12.",
+ "qa": {
+  "pass": true,
+  "score": 85,
+  "note": "gate 23.12 --talk; the same clip as #10 without the 2.2 s silent frozen end"
+ },
+ "date": "2026-12-23 16:00"
+}

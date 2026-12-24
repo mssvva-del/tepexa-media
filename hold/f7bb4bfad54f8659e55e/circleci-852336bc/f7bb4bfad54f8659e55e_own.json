@@ -1,0 +1,126 @@
+{
+ "id": "f7bb4bfad54f8659e55e_own",
+ "pv": "own",
+ "plan_usd": 0.0003,
+ "company": "IN999Art",
+ "lang": "ru",
+ "hook": "Как оживить интерьер авторским декором",
+ "lines": [
+  "Витражные элементы ручной работы оживляют пространство сказочными красками.",
+  "Теплая подсветка наполняет дом особым уютом и настроением.",
+  "Необычные зеркала в ветвях преображают привычные стены комнат.",
+  "Загляните в магазин IN999Art по ссылке в профиле."
+ ],
+ "say": [
+  "Витражные элементы ручной работы оживляют пространство сказочными красками.",
+  "Теплая подсветка наполняет дом особым уютом и настроением.",
+  "Необычные зеркала в ветвях преображают привычные стены комнат.",
+  "Загляните в магазин И Н девятьсот девяносто девять Арт по ссылке в профиле."
+ ],
+ "shots": [
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/own_0.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "own": true,
+   "shows": "zoom on stained-glass house details",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/photo_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "illuminated decorative wooden stained-glass wall display",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/own_1.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "shows": "close view of branch-framed mirror",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/photo_2.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "oval branch mirror hanging on wall",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/photo_3.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "handmade branch mirror against white wall",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/photo_1.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "wooden jewelry organizer with stained glass",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "stained glass suncatcher sunlight refraction window",
+  "artisan soldering copper foil stained glass closeup",
+  "tiffany glass suncatcher colorful light shadows room"
+ ],
+ "llm_usd": 0.0555,
+ "niche": "stained glass",
+ "hookscore": 56.8,
+ "ideascore": 73,
+ "ideascore_first": 41,
+ "engine": "fish",
+ "fish_voice": "d567e990d9ad433892ed15ecfd70ce54",
+ "own_voice": true,
+ "end_text": [
+  "Магазин на Etsy",
+  "Ссылка в профиле"
+ ],
+ "ad_end": true,
+ "end": "Магазин на Etsy · etsy.com",
+ "why": "Использован донор с 3,5M просмотров на скептическом вопросе и контрастном преображении. Ролик показывает реальную игру света авторских витражей и направляет в магазин IN999Art на Etsy.",
+ "rules": "Use only her own work from her Etsy shop IN999Art (listing videos and photos): no stock, no donors. Stained-glass lamps, houses, wall panels, mirrors lit by light. Never the word «бесплатно». CTA: магазин IN999Art на Etsy, ссылка в профиле.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "scribble",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "film"
+ },
+ "qa": {
+  "score": 80,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 12,
+   "text": 13,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [
+   "Мало разнообразия изделий: показано только зеркало в ветвях и панно-домик, не хватает света сквозь цветное стекло и других витражей"
+  ],
+  "fix": "Добавьте больше разных работ мастера (лампы, витражные домики на просвет), снимите зеркало под углом без отражения телефона и ускорьте смену ракурсов.",
+  "attempts": 1,
+  "ladder": [
+   "base:80"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.022,
+  "calls": 9,
+  "by": {
+   "script": 0.0035,
+   "create": 0.0184
+  }
+ }
+}

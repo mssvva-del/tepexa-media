@@ -1,0 +1,148 @@
+{
+ "id": "cf2f919639fa85b75a61_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Oumua",
+ "lang": "en",
+ "hook": "Lungs quit before your muscles do",
+ "lines": [
+  "Respiratory fatigue drains your stamina before muscles give out.",
+  "Oumua trains breathing resistance with 6 dual airflow levels.",
+  "Smart AI tracking measures your real-time lung capacity daily.",
+  "Order Oumua Pro on sale for 69 dollars."
+ ],
+ "say": [
+  "Respiratory fatigue drains your stamina before muscles give out.",
+  "Ohm-oo-ah trains breathing resistance with six dual airflow levels.",
+  "Smart AI tracking measures your real-time lung capacity daily.",
+  "Order Ohm-oo-ah Pro on sale for sixty-nine dollars."
+ ],
+ "shots": [
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7584751994506611998_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "ot7584751994506611998",
+    "media": "https://v45.tiktokcdn-eu.com/f4dbd28d0668b1ca0b6f72502688531f/6b1995ae/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oQAJAc6oyidC1CTQI0iBx9fAErk3AnDKiqChmI/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=717&ft=efu~KomwKPCTuNvjVZmpSAzfuxyNFB4kaYlc&mime_type=video_mp4&rc=PDc3aWQ5PDdmM2k7Zjg6aEBpM3RobGs5cmo6ODMzaTczNEBjMS5jYV9iNmIxYzBhX141YSMtYWRuMmRzNC5hLS1kMTJzcw%3D%3D&vvpl=1&l=20261208175319BBEDA6F468F409A8F464&btag=e0008d000&sp_exp=hash_v0",
+    "start": 1.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "woman holding blue breathing trainer",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7568479858368482591_0_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "woman inhaling using Oumua device",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7584751994506611998_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7584751994506611998",
+    "media": "https://v45.tiktokcdn-eu.com/f4dbd28d0668b1ca0b6f72502688531f/6b1995ae/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oQAJAc6oyidC1CTQI0iBx9fAErk3AnDKiqChmI/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=717&ft=efu~KomwKPCTuNvjVZmpSAzfuxyNFB4kaYlc&mime_type=video_mp4&rc=PDc3aWQ5PDdmM2k7Zjg6aEBpM3RobGs5cmo6ODMzaTczNEBjMS5jYV9iNmIxYzBhX141YSMtYWRuMmRzNC5hLS1kMTJzcw%3D%3D&vvpl=1&l=20261208175319BBEDA6F468F409A8F464&btag=e0008d000&sp_exp=hash_v0",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "person training with app interface",
+   "cam": null,
+   "screen_demo": true
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/prod_1.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "Oumua device with mobile app",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7568339438686850334_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7568339438686850334",
+    "media": "https://v45.tiktokcdn-eu.com/c9a822c4d27d7b7a343d9f5579c3d329/6b1995a2/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oMApIBBJhsBfJCuCIaWXq6QiQI1iIC09iEAALW/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=878&ft=efu~KomwKPCTuNvjVZmpSAzfuxyNFB4kaYlc&mime_type=video_mp4&rc=NTU4NDMzaTQ6ODk8aWhkNEBpM3BlOG85cjs1NzMzaTczNEBgYl8wMWAxNTUxYV8xXy80YSMxbmxhMmRjNjFhLS1kMTJzcw%3D%3D&vvpl=1&l=20261208175319BBEDA6F468F409A8F464&btag=e000bd000&sp_exp=hash_v0",
+    "start": 16.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "hand rotating blue breathing trainer",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Oumua device accessories and smartphone",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "athlete exhaling resistance trainer device close up",
+  "smartphone fitness app data metrics screen daylight",
+  "runner hands holding modern athletic gadget daylight"
+ ],
+ "llm_usd": 0.0671,
+ "niche": "fitness technology",
+ "hookscore": 60.5,
+ "ideascore_first": 64,
+ "end_text": [
+  "Order on our site",
+  "Oumua Pro $69"
+ ],
+ "ad_end": true,
+ "end": "Order on our site · www.oumua.me",
+ "why": "Adheres to Series 1 with the client's focus on athletic training in action. It utilizes the proven exercise breakdown format (1,958,173 views) highlighting physical strain and anatomical airway resistance, driving orders for the Oumua Pro.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "pov",
+  "captions": "scribble",
+  "transitions": "sharp",
+  "scenes": [
+   "card3d",
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 82,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 16,
+   "text": 12,
+   "match": 13,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Hook text overlaps with animated captions in the first 2 seconds, creating visual clutter",
+   "Repeated footage of the woman on the treadmill at 00:09 reduces dynamism"
+  ],
+  "fix": "Clean up the opening text layering so the hook is immediately readable, and replace duplicate treadmill and unboxing clips with fresh exercise or app demo footage.",
+  "attempts": 1,
+  "ladder": [
+   "base:82"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0007,
+   "script": 0.0039
+  }
+ }
+}

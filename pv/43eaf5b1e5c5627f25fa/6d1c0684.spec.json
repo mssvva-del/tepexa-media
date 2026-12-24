@@ -1,0 +1,145 @@
+{
+ "id": "lawn_v2",
+ "company": "Lawn Livin",
+ "lang": "en",
+ "engine": "fish",
+ "niche": "lawn care and landscaping",
+ "hook": "What Would You Charge to Clean This?",
+ "lines": [
+  "What would you charge to clean this up?",
+  "Last winter's storm dropped trees all over Nashville. Lawn Livin cut it, loaded it and hauled it off.",
+  "Same driveway. Same yard.",
+  "And when spring comes, they stripe it. You approve the price before any work starts.",
+  "Call or text Lawn Livin."
+ ],
+ "say": [
+  "What would you charge to clean this up?",
+  "Last winter's storm dropped trees all over Nashville. Lawn Living cut it, loaded it and hauled it off.",
+  "Same driveway. Same yard.",
+  "And when spring comes, they stripe it. You approve the price before any work starts.",
+  "Call or text Lawn Living."
+ ],
+ "shots": [
+  {
+   "src": "clients/lawn_livin/tree.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "driveway",
+   "shows": "tree down across a driveway after the winter storm",
+   "strength": 10
+  },
+  {
+   "src": "clients/lawn_livin/pile.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "branches",
+   "shows": "broken branches all over a backyard"
+  },
+  {
+   "src": "clients/lawn_livin/fence.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "fence",
+   "shows": "branches hanging over the backyard fence"
+  },
+  {
+   "src": "clients/lawn_livin/truck.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "branches2",
+   "shows": "storm branches piled on the lawn, crew truck behind"
+  },
+  {
+   "src": "clients/lawn_livin/logs.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "logs",
+   "shows": "cut logs in the trailer"
+  },
+  {
+   "src": "clients/lawn_livin/load.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "trailer",
+   "shows": "trailer loaded with branches"
+  },
+  {
+   "src": "clients/lawn_livin/after.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "after",
+   "shows": "the same driveway and the same yard, clean"
+  },
+  {
+   "src": "clients/lawn_livin/stripe1.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "stripes",
+   "shows": "fresh stripes on a lawn"
+  },
+  {
+   "src": "clients/lawn_livin/stripe2.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "front lawn",
+   "shows": "striped front lawn"
+  },
+  {
+   "src": "clients/lawn_livin/house.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "house front",
+   "shows": "tidy front of a brick house, edged driveway"
+  },
+  {
+   "src": "clients/lawn_livin/stripe3.mp4",
+   "ss": 0.05,
+   "dur": 1.35,
+   "own": true,
+   "look": "stripes2",
+   "shows": "striped backyard"
+  },
+  {
+   "src": "clients/lawn_livin/owner.jpg",
+   "dur": 1.35,
+   "own": true,
+   "zoom": 1.3,
+   "z0": 1.0,
+   "look": "owner",
+   "shows": "Dionte, the owner, smiling on site"
+  }
+ ],
+ "end": "Call or text: 615-933-1282",
+ "end_text": [
+  "What would you charge?",
+  "Comment your price"
+ ],
+ "ad_end": true,
+ "style": {
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "caption": "What would you charge to clean this up? Drop your number in the comments.\n\nLast winter's storm put trees on driveways and backyards all over Nashville. We cut it, loaded it and hauled it off. In spring we're back for the stripes.\n\nYou approve the work and the price before we start.\nDonelson, Hermitage, Mt. Juliet, Lebanon, Nashville, Brentwood, Franklin.\nCall or text 615-933-1282 · lawnlivin.com\n\n#nashville #lawncare #stormcleanup #beforeandafter #donelson",
+ "why": "Формат «сколько бы вы взяли за такую уборку» набрал 11,4 млн просмотров у ландшафтной компании: люди спорят о цене в комментариях. В кадре только ваши съёмки: шторм в Нэшвилле, тот же подъезд чистым и полосы на газоне.",
+ "no_talk": true,
+ "qa": {
+  "pass": true,
+  "score": 91,
+  "note": "v2 manual build 23.12, own Instagram footage"
+ }
+}

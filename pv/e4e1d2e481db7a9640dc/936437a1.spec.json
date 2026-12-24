@@ -1,0 +1,105 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s37",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Семь смертных грехов есть в Библии?",
+ "lines": [
+  "Многие уверены, что семь смертных грехов записаны в Библии.",
+  "На деле этого списка там нет: его придумали монахи.",
+  "В Притчах 6:16 описаны шесть вещей, ненавистных Богу.",
+  "Напиши СПИСОК в комментариях, пришлём разбор других популярных церковных мифов."
+ ],
+ "say": [
+  "Многие уверены, что семь смертных грехов записаны в Библии.",
+  "На деле этого списка там нет: его придумали монахи.",
+  "В Притчах шесть: шестнадцать описаны шесть вещей, ненавистных Богу.",
+  "Напиши СПИСОК в комментариях, пришлём разбор других популярных церковных мифов."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_5975317.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_5537033.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "students studying books outside together",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_159029.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "students taking notes in class",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_39341008.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_9569668.mp4",
+   "ss": 1,
+   "dur": 3,
+   "line": 1,
+   "shows": "students reading in library hall",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "young man reading study table jerusalem library",
+  "close up hands opening vintage printed bible book",
+  "young students outdoors israel university campus"
+ ],
+ "paid": true,
+ "end": "Напиши СПИСОК в комментариях",
+ "offer": "",
+ "caption": "Проверяем популярные стереотипы текстом первоисточника. Напиши СПИСОК в комментариях, чтобы проверить другие известные мифы. #факты #библиябезмифов #израиль #исследование\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Миф или текст",
+ "kind": "offer",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Серия «Миф или текст». Прямой разбор мифа по механике топового ролика клиента о батюшке и фактах (79 тыс. просмотров), стимулирующий комментарии.",
+ "rules": "STRATEGY 06.12 (Sergey): main audience is now YOUTH, 16–25, Russian-speaking in Israel. Every video: bright, fast, alive, viral. Hook in the first 1–2 s (provocative question, myth vs fact, «POV:», «you were told… but», a surprising Hebrew word, a trending format); cuts every 1–2 s; bold motion text; energetic music; 8–20 s; ending CTA every time: comment a word / question, «пиши нам в WhatsApp», «сохрани и отправь другу». Topics youth care about: identity, loneliness, anxiety, meaning, faith vs science, relationships, social media pressure, «is the Bible fake?», Hebrew roots, life in Israel. Language: simple, «ты», modern, light humour; no preaching, no church jargon. Formats: street-style questions, myth-busting, quiz/guess, «3 facts», reaction-style, short dialogues.\nRussian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Big text NEVER over faces. Allowed footage: young people in Israel (city, beach, friends, study), Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters. FORBIDDEN in any frame: Torah scrolls or synagogue objects, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, praying hands on church pews. Say «Иешуа» or «Иисус»; framing is Jewish Christianity, no talit/kippah/menorah. No pressure, no promises, never «бесплатно», no gifts for coming, never address children or school-age kids directly.\n17.12 client: DEEPER + MORE VIRAL. Every video gives one real insight (Hebrew word/root, context, myth vs text with ref), not slogans. Hook 1-2 s (question/myth/POV). End: comment-bait CTA (write a WORD / answer in comments). No phone numbers in voice.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.",
+ "hookscore": 63.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "scribble",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 81,
+  "parts": {
+   "hook": 16,
+   "relevance": 14,
+   "alive": 15,
+   "text": 14,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Повторяющиеся футажи: кадры с книгой и студентами циклично дублируются во второй половине ролика",
+   "Слишком обобщенный стоковый видеоряд библиотек и студентов вместо израильских локаций"
+  ],
+  "fix": "Замени повторы кадров во второй половине ролика на динамичные съемки молодежи на улицах Израиля или разбор текста Писания крупным планом.",
+  "attempts": 1,
+  "ladder": [
+   "base:81"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-25 09:07 UTC"
+}

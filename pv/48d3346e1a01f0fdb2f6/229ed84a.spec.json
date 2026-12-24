@@ -1,0 +1,112 @@
+{
+ "id": "48d3346e1a01f0fdb2f6_r",
+ "pv": "viral",
+ "plan_usd": 0.0,
+ "company": "Студия Лана",
+ "lang": "ru",
+ "hook": "Трендовый дизайн со стразами без сколов",
+ "lines": [
+  "Когда время уходит сквозь пальцы в салоне,",
+  "выбирайте трендовый дизайн со стразами и блеском.",
+  "Точная чистая техника и эстетика в каждом блике.",
+  "Напишите в WhatsApp, на первый визит скидка 15%."
+ ],
+ "say": [
+  "Когда время уходит сквозь пальцы в салоне,",
+  "выбирайте трендовый дизайн со стразами и блеском.",
+  "Точная чистая техника и эстетика в каждом блике.",
+  "Напишите в вотсап, на первый визит скидка пятнадцать процентов."
+ ],
+ "shots": [
+  {
+   "src": "stock/pixabay_73847.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "clients/48d3346e1a01f0fdb2f6/donor_igC6TBpNxsvXW_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igC6TBpNxsvXW",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQPXT_tixbVgWdBq5V1iIqtIszTRm15FSnSI0r-hSRefgfEfyv5OsDhgaSHgnJVtlJy8rqYfX6iDb56nP_wBGQ-4ybdzci52cg5a42s.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=x-fH7M155_YQ7kNvwHjXtCd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTExMzU3MTQyOTg5OTI5OSwiYXNzZXRfYWdlX2RheXMiOjk2MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a5b3c4987375a50c&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9FMzRBQjNGQ0QwNkFCNzRBOEYzRTM1RUVDQkVEMEE4Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84ODI1OTU4MzAyOTE3MTNfODg3Mjg3NTAxMDUxMjM2NjU3Mi5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmxvCW2LGy-gMVAigCQzMsF0AXAAAAAAAAGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=4p5QTdcGeYqlPxQfqLPl8Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8ZKLwuau3m2ulUZc_-yngG4VtTrFgSzn73RXrl7P7K-YueAxGirhbTtNmnaB2HXIeHSC_bJh5EuboORuSwS53AzZDX5jbadrVbDHLRrn70qmrUldzWsLoHbZUE&oh=00_AQVF7iqg-iFDPV66QBgfr5m4yLAGmHvmm3ZySG2NRC1MFA&oe=6B24788B",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 1,
+   "shows": "pink manicure with subtle glitter",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_4572.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "tiny beads or rhinestones scattered",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_35050097.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "manicure applying rhinestone nail design close up",
+  "manicurist applying shiny top coat macro nails",
+  "aesthetic manicure with crystals daylight hands close up"
+ ],
+ "llm_usd": 0.0241,
+ "niche": "nail studio",
+ "hookscore": 63.0,
+ "ideascore": 72,
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Скидка 15% на визит"
+ ],
+ "offer": "Первый визит −15%",
+ "ad_end": true,
+ "end": "Напишите в WhatsApp",
+ "why": "Серия «Трендовый дизайн» с акцентом на пожелание клиента о стразах и боли занятых мам. Использована вирусная макро-эстетика блеска и фиксации страз (донор #3 с 39,6 млн просмотров) для привлечения записей в WhatsApp.\nЧасть кадров — из вирусного ролика вашей ниши (39.6 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 5,
+   "alive": 12,
+   "text": 12,
+   "match": 7,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Использованы чужие вирусные кадры маникюра и стоки, выдаваемые за работу студии",
+   "Зацикливание одних и тех же кадров по кругу на протяжении ролика",
+   "Случайный визуальный ряд (падающий песок, рассыпающийся горох) не имеет отношения к качественному маникюру"
+  ],
+  "fix": "Замените все стоковые кадры и чужие ролики на реальные макро-съемки процесса и готовых дизайнов со стразами из вашей студии.",
+  "attempts": 1,
+  "ladder": [
+   "base:50"
+  ],
+  "fails": [
+   "relevance",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ }
+}

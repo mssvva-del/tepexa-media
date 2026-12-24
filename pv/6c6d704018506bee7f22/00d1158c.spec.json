@@ -1,0 +1,134 @@
+{
+ "id": "6c6d704018506bee7f22",
+ "pv": "viral",
+ "plan_usd": 0.0334,
+ "company": "Buba",
+ "lang": "uk",
+ "hook": "Зйомки з акторами зливають бюджети",
+ "lines": [
+  "Класичний продакшн потребує студій і забирає зайві кошти.",
+  "Сучасні нейромережі генерують деталізованих персонажів без жодних зйомок.",
+  "Ви отримуєте креативну анімацію для масштабування вашого бізнесу.",
+  "Напишіть нам у повідомлення для прорахунку концепту."
+ ],
+ "say": [
+  "Класичний продакшн потребує студій і забирає зайві кошти.",
+  "Сучасні нейромережі генерують деталізованих персонажів без жодних зйомок.",
+  "Ви отримуєте креативну анімацію для масштабування вашого бізнесу.",
+  "Напишіть нам у повідомлення для прорахунку концепту."
+ ],
+ "shots": [
+  {
+   "src": "clients/6c6d704018506bee7f22/donor_tt7501619485217033518_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "tt7501619485217033518",
+    "media": "https://v16m.tiktokcdn-us.com/f67303b4f71b6815065a3a7cdd0a3feb/6b29e241/video/tos/useast5/tos-useast5-pve-0068-tx/owwbPsqiGB1UJQaIAPmJYElaPGiBExRpgVBm4/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1817&ft=gKfIn8s6ogVP12Nvl6xllIxRBLBO63_45SY&mime_type=video_mp4&rc=NGk7ZTtmaTo0ZWQ8aTQ3N0BpamQzbWs5cjxrMzMzZzczNEBjYTE0YF8vNWMxYzAyMi4yYSNmZ28xMmQ0aWFhLS1kMS9zcw%3D%3D&vvpl=1&l=20261221203541C0E7488BE3323A47B904&btag=e07090000",
+    "start": 1.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "top",
+   "line": 1,
+   "shows": "AI cat covering duck with wok",
+   "cam": null
+  },
+  {
+   "src": "clients/6c6d704018506bee7f22/donor_igDfCJKMnRKGN_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "igDfCJKMnRKGN",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQN04PvKbGGRQThQjuLg7Cjc-nHVbrxvw6Wxp2sOutwTBakFX0nyZse3rwbJ8ceIrHBwKaIK9BSVlL1330Gft1dnXNzyPGoXcF0xh3w.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=E9Nl51vCr7AQ7kNvwG-Yi5D&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTI4MC5kYXNoX2Jhc2VsaW5lXzFfdjEiLCJ4cHZfYXNzZXRfaWQiOjMzMzI5MDU4MTY5MDcyMjUsImFzc2V0X2FnZV9kYXlzIjo1NCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjU5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=82397edf3013d8f7&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zRDgwRTM5MjY5RkI0MjY0OEU2NEY0N0Q0OTUwNDNGNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwNjM0MENBMUVCQTRFREJCMUNGQzRGNTc5N0M4QjUzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACay98q009DrCxUCKAJDMywXQE2AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=WliwlpR1SwsDICBC2MHT9g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2rd_zzIB2uDwGCGu3HNyz8JdY0Y4oX0z1YBW9uDTLmU0wzQNDPnWrnfUcurm6GnToaeDua9b6Hevx5Uafnb6dE1M2FiAz9bGUwnpwin205apNDbGoWBsfAQYr8&oh=00_AQXptjFi6OEbgTQAqI32yw_T4_32PXOLBvzfRMnssalo3w&oe=6B2B6B88",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 2,
+   "shows": "2D animated character with umbrella",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_37446281.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "video editing software timeline monitor",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_18069863.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "abstract 3D fluid motion graphics",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_19972051.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "3d animated character movement screen close up",
+  "digital artist interface animation software screen",
+  "motion design animated futuristic character rendering"
+ ],
+ "llm_usd": 0.0756,
+ "niche": "ai video animation",
+ "hookscore": 60.5,
+ "ideascore": 79,
+ "ideascore_first": 65,
+ "end_text": [
+  "Пишіть у повідомлення",
+  "ШІ-анімація та персонажі"
+ ],
+ "ad_end": true,
+ "end": "Пишіть у повідомлення",
+ "why": "Ролик з першої серії стратегії про ШІ-анімацію та створення персонажів, заснований на вірусній механіці створення 3D-героїв (донор #1, 86M переглядів). Мета — продемонструвати можливості нейромережевої анімації без потреби у дорогому продакшні та залучити лідів у директ.\nЧастина кадрів — з вірусного ролика вашої ніші (138.4 млн переглядів), щоб розігнати охоплення; ваш продукт і заклик — на початку й у кінці.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "cold"
+ },
+ "qa": {
+  "score": 72,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 15,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Перші кадри з котом та абстрактними 3D фігурами виглядають випадково і слабко пов'язані з болем класичного продакшну"
+  ],
+  "fix": "Replace generic viral memes and abstract stock 3D renders with high-quality, original AI-generated commercials and detailed digital characters produced specifically by the agency.",
+  "attempts": 1,
+  "ladder": [
+   "base:72"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.051,
+  "calls": 13,
+  "by": {
+   "viral": 0.0011,
+   "place_of": 0.0002,
+   "script": 0.0045,
+   "create": 0.0447
+  }
+ }
+}

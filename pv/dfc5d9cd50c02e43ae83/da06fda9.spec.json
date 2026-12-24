@@ -1,0 +1,131 @@
+{
+ "id": "mark_v2",
+ "company": "Global Travel Club 55+",
+ "lang": "en",
+ "engine": "fish",
+ "niche": "travel club",
+ "hook": "“Act Your Age,” They Said",
+ "lines": [
+  "They said: act your age. Perfect.",
+  "There's finally time for Santorini at sunset, Paris in the morning and a lagoon in Bora Bora.",
+  "Global Travel Club is for people 55 and over. They plan, you enjoy the view.",
+  "Your next chapter has a passport. Call Mark."
+ ],
+ "say": [
+  "They said: act your age. Perfect.",
+  "There's finally time for Santorini at sunset, Paris in the morning, and a lagoon in Bora Bora.",
+  "Global Travel Club is for people fifty-five and over. They plan, you enjoy the view.",
+  "Your next chapter has a passport. Call Mark."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7222192_s.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "swim",
+   "shows": "grey-haired woman in a red swimsuit walks into a bright blue pool",
+   "strength": 10
+  },
+  {
+   "src": "stock/pexels_7583290.mp4",
+   "ss": 2,
+   "dur": 1.25,
+   "look": "friends",
+   "shows": "older women friends raise their glasses"
+  },
+  {
+   "src": "stock/pexels_10748208.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "sea",
+   "shows": "blue dome church above the sea in Santorini"
+  },
+  {
+   "src": "stock/pexels_28156168.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "sunset",
+   "shows": "infinity pool and sunset over the ocean"
+  },
+  {
+   "src": "stock/pexels_19197245.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "paris",
+   "shows": "Eiffel Tower and the Seine"
+  },
+  {
+   "src": "clients/mark_gtc/bora_bora.jpg",
+   "dur": 1.25,
+   "own": true,
+   "zoom": 1.4,
+   "z0": 1.0,
+   "look": "lagoon",
+   "shows": "Bora Bora lagoon and overwater bungalows, photo from the club's site"
+  },
+  {
+   "src": "stock/pexels_34732421.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "lagoon",
+   "shows": "boat on a turquoise lagoon"
+  },
+  {
+   "src": "stock/pexels_8156467.mp4",
+   "ss": 0,
+   "dur": 1.25,
+   "look": "couple",
+   "shows": "older couple dancing together"
+  },
+  {
+   "src": "stock/pexels_8155849.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "friends2",
+   "shows": "older friends laughing together at a cafe table"
+  },
+  {
+   "src": "stock/pexels_18740101.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "ship",
+   "shows": "older man enjoys the sea view from a ship deck"
+  },
+  {
+   "src": "stock/pexels_8813049.mp4",
+   "ss": 2,
+   "dur": 1.25,
+   "look": "hammock",
+   "shows": "older couple laughing in a hammock"
+  },
+  {
+   "src": "stock/pexels_8416646.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "laugh",
+   "shows": "older woman in blue sunglasses laughing at a picnic"
+  }
+ ],
+ "end": "Call Mark: 424-202-0085",
+ "end_text": [
+  "Your next chapter",
+  "has a passport"
+ ],
+ "ad_end": true,
+ "style": {
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "caption": "“Act your age,” they said. So here's the plan: Santorini at sunset, Paris in the morning, a lagoon in Bora Bora.\n\nGlobal Travel Club is a travel club for people 55 and over. Choose up to three of 12 club chapters, from cruises to food and culture, and travel at a comfortable pace with good company.\n\nWho would you send this to? Tag your travel friend.\nCall Mark: 424-202-0085 · globaltravelclub55.com\n\n#over55 #travelover60 #retirementtravel #seniortravel #bayarea",
+ "why": "Приём из ролика, который набрал 1,24 млн просмотров: «вам скажут, что вы слишком стары, чтобы…». Люди 55+ узнают себя и пересылают друзьям. В кадре направления вашего клуба: Санторини, Париж, Бора-Бора.",
+ "qa": {
+  "pass": true,
+  "score": 86,
+  "note": "v2 manual build 23.12, right site globaltravelclub55.com"
+ }
+}

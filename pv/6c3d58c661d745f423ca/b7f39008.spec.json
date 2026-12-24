@@ -1,0 +1,179 @@
+{
+ "id": "6c3d58c661d745f423ca",
+ "pv": "viral",
+ "plan_usd": 0.0052,
+ "company": "וילונות ריטה",
+ "lang": "he",
+ "hook": "הטעות שעולה ביוקר בהזמנת וילונות",
+ "lines": [
+  "ברוב המקומות ההתקנה והמדידה מנפחות את המחיר בסוף",
+  "אצלנו מקבלים וילונות מבד צרפתי ושטיחים יוקרתיים",
+  "המחיר כולל מדידה בבית התקנה ואחריות מלאה",
+  "שלחו לנו הודעה בוואטסאפ לתיאום מדידה לבית"
+ ],
+ "say": [
+  "ברוב המקומות ההתקנה והמדידה מנפחות את המחיר בסוף",
+  "אצלנו מקבלים וילונות מבד צרפתי ושטיחים יוקרתיים",
+  "המחיר כולל מדידה בבית התקנה ואחריות מלאה",
+  "שלחו לנו הודעה בוואטסאפ לתיאום מדידה לבית"
+ ],
+ "shots": [
+  {
+   "src": "clients/6c3d58c661d745f423ca/donor_oiDe2Qrs9ty6U_1_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDe2Qrs9ty6U",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMWeQU6HWt5VbUQG_BD8L6hMSDyJ1qbmRRCPE7HLzLiIw38hsG1jXDDG2Co5uoxHYdkNqY5hjB4k-E8VgNYoxAW6o63LsKlw9tzC6g.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=8GgIZtA7cf0Q7kNvwFwDfTP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE3MDYyNTQwNzEzNzk0OCwiYXNzZXRfYWdlX2RheXMiOjU0LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ac8c0f181ecd00b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GODMzNEFENTIzRDc0OUMyOTdFOUJCQzNCRjYzRjE4RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA1NjlDNUZBQTkxNjRENkI5RjUwREI2MTFCQkEzMTNDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa44qnFg4vbBxUCKAJDMywXQCN3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=f0T96eCByC4Djp86tN_7ag&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U02XtLEHjnN7DJW6hdG3DtjK6onCqS0RHWWvph5FZ-44wStp8hrF57Rvp7_W_i9p2KqWQtAjOAJZMUOM-Ar4wmuZsH9lt5ewzd6hNuVX0IUceh5nknaMPamFzgE&oh=00_AQU-oJHe3KX3oGg4ub4Vn7kFPhEBw85mT6ca2xDD0f9BNQ&oe=6B25650F",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "apartment living room with curtains",
+   "cam": null
+  },
+  {
+   "src": "clients/6c3d58c661d745f423ca/donor_oiDesvbZWouWW_0_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDesvbZWouWW",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m84/AQN9Na4mdtFXuGPl80ltpQVxFLspBV205XYa6ChD3zuhS0t4hJ_sEVD-rX79Aggvl-5fy75VEKrGH0ni6k3EMihuG-gWB1vUZDRLg5s.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Vraca3ekqz8Q7kNvwG2KACr&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTYyNzU5NTQwMjQ4MTIwNiwiYXNzZXRfYWdlX2RheXMiOjU4LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c398ad9e98af5675&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC81QzA3MjExRTc3NEE0NEI4OUEwMUQ0ODJBRDVDNzNGNV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzBFRTIyQTg4NTg4ODQ4RDhCQjM5OTA1QzdENUVDQ0I4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbsuOzcwpLkBRUCKAJDMywXQDMZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=f0T96eCByC4Djp86tN_7ag&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6n6Nhqpoomj0aWHlKRzeQq7gRmnJPRhaaQldNVD9SZFguWAQleovKXUXHrj3l7YobSQE_6dGXJPAzwMuCcYD9x0z1fq1QOBFWHyFuT9inS5-44ErI0PKtz_M1Y&oh=00_AQVV2bNl8bubcefRrQF00z1M7vwHIGCS6c4XRrXwo1Vfgg&oe=6B256485",
+    "start": 4.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "pink sofa carpet and curtains",
+   "cam": null
+  },
+  {
+   "src": "clients/6c3d58c661d745f423ca/donor_oiDgTvI1StUgL_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDgTvI1StUgL",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPpUllTwL7TCVZuSV4GMSkzox9d_ihOWvr77F4EqEABiggRJfYIb_ra2ut5DDTQFrabP42sGM37-yjig1Mv1ZE90wys-xHzqUtQlgs.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=2rZXkyQ_pmQQ7kNvwGpBsyZ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTkxNTE0MzI3OTkwNjU0NiwiYXNzZXRfYWdlX2RheXMiOjE4LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=bd97dd0c41e3ff1e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GODVEQjM2MzA3NzA0N0YzQTRCRTdFMDBFRTM1NkJEMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzY1MzA4RTcxREIwNjQwOTVCMzE5MUU5RTlFOTNGMzVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbku6SugfTmBhUCKAJDMywXQC3U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=f0T96eCByC4Djp86tN_7ag&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8ugBMjL1iP-1jZzUiaEKAx2tXx-ERIiY3iK5UwTzdyBDE9keIOnCkXjCBFbWy5uH09W2c9ft4Z014l-LK5dHYzTn_s56bTpWzR_75RqpFDXwRBhAN-a6dODmgM&oh=00_AQXojhKgGvL9x9gz_CcAVmdm9sXDR_zylkjxTAFixgAV4g&oe=6B257FCB",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "brown curtains and sofa pillow",
+   "cam": null
+  },
+  {
+   "src": "clients/6c3d58c661d745f423ca/donor_oiDePaaTcNFAN_0_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDePaaTcNFAN",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m84/AQPRw7b-N9PkT-BmjZLTCVCOzPWQvuJ1RRgtE1M55ohaUhx4U01MoWTfpRON7yTTklN8W1wcbIfVMcldbhYMpfun2hPTw7g5V-DNmwA.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=JqYYYWV_bmIQ7kNvwEYGsa6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU1MTg4NzMxMzQwNTg3NCwiYXNzZXRfYWdlX2RheXMiOjY5LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5ebdc1dd68696122&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC82MjAyMUUxRTkwODE0QTk3QUQ1QzQ2MDQ5N0YzM0U4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA0MzkyNDMwMjYwNDQ2MThBOUEzQzcwQTVBNzlCMkVDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbknuDA3dvBBRUCKAJDMywXQCohysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=f0T96eCByC4Djp86tN_7ag&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7gJejAsG-LEUAm7TD25TbK4WhCBnaSKFo95ui_FTBsHrJkb-GkMj73EPna15nIj7uptnnQQ-fCpqX4qJKvjnCYDu2DhHzK7XbLtGEZpevmuKvjG7STZD6nJ0OQ&oh=00_AQWYD-w8M1Us7SuWGvGHJGNE8MVwNAVOA4EtdhB925XyOw&oe=6B255E4B",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 2,
+   "shows": "opening white curtains at window",
+   "cam": null
+  },
+  {
+   "src": "clients/6c3d58c661d745f423ca/donor_oiDe2Qrs9ty6U_0_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDe2Qrs9ty6U",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMWeQU6HWt5VbUQG_BD8L6hMSDyJ1qbmRRCPE7HLzLiIw38hsG1jXDDG2Co5uoxHYdkNqY5hjB4k-E8VgNYoxAW6o63LsKlw9tzC6g.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=8GgIZtA7cf0Q7kNvwFwDfTP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE3MDYyNTQwNzEzNzk0OCwiYXNzZXRfYWdlX2RheXMiOjU0LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5ac8c0f181ecd00b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GODMzNEFENTIzRDc0OUMyOTdFOUJCQzNCRjYzRjE4RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA1NjlDNUZBQTkxNjRENkI5RjUwREI2MTFCQkEzMTNDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa44qnFg4vbBxUCKAJDMywXQCN3S8an754YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=f0T96eCByC4Djp86tN_7ag&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U02XtLEHjnN7DJW6hdG3DtjK6onCqS0RHWWvph5FZ-44wStp8hrF57Rvp7_W_i9p2KqWQtAjOAJZMUOM-Ar4wmuZsH9lt5ewzd6hNuVX0IUceh5nknaMPamFzgE&oh=00_AQU-oJHe3KX3oGg4ub4Vn7kFPhEBw85mT6ca2xDD0f9BNQ&oe=6B25650F",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "dining table by sheer curtains",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "french linen curtains hanging living room daylight",
+  "luxury living room rug and sheer curtains sunlight",
+  "curtain fabric drape folds close up texture"
+ ],
+ "llm_usd": 0.0855,
+ "niche": "curtains and rugs",
+ "hookscore": 56.8,
+ "ideascore": 71,
+ "ideascore_first": 60,
+ "end_text": [
+  "תיאום מדידה בוואטסאפ",
+  "הכל כלול במחיר"
+ ],
+ "offer": "מדידה התקנה ואחריות כלולות במחיר",
+ "ad_end": true,
+ "end": "תיאום מדידה בוואטסאפ",
+ "palette": {
+  "key": "9e7c4f",
+  "band": "936d3b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "9e7c4f",
+  "band": "936d3b"
+ },
+ "why": "Серия #1 (шторы под ключ). Донор №2 (трансформация интерьера до/после и разоблачение частой ошибки с неожиданными наценками). Цель: направить на замер через WhatsApp без скрытых доплат.",
+ "rules": "- Video language: HEBREW (he) — voice and captions in Hebrew, right-to-left. Never Russian.\n- Use only her own work from Instagram rita_vilonot (installed curtains in real homes).\n- Key message: only French fabric; price includes measurement, installation and long warranty.\n- CTA: book a measurement via WhatsApp.\n- NO inserted dark graphic cards mid-video, continuous real footage only (no offer / monogram / text cards). The final CTA over her darkened real footage is fine.\n- Own footage only (her Instagram): no stock, no other accounts' clips.\n- 16.12 Rita asked: also show CARPETS / RUGS (שטיחים) — she sells them too. Next videos include carpets alongside curtains.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "offer",
+   "card3d"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 72,
+  "parts": {
+   "hook": 11,
+   "relevance": 14,
+   "alive": 12,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Looping repetitive footage: the video recycles the exact same 5 clips twice back-to-back",
+   "The hook starts on an unappealing bare window before curtains are shown",
+   "Blurry transitions and repeated shots make it look low effort",
+   "The opening shot (0-1.6s) is an empty bare window with very low visual appeal and poor lighting, making for a weak thumb-stopping hook."
+  ],
+  "fix": "Replace the bare window opening shot with a dynamic, high-quality reveal of luxury curtains and carpets to create a strong hook, and remove the glitched transition frames.",
+  "attempts": 1,
+  "ladder": [
+   "base:72"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 1,
+  "by": {
+   "script": 0.0052
+  }
+ }
+}

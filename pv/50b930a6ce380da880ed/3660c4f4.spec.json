@@ -1,0 +1,188 @@
+{
+ "id": "50b930a6ce380da880ed",
+ "pv": "viral",
+ "plan_usd": 0.0351,
+ "company": "Скакалка",
+ "lang": "ru",
+ "hook": "Как начать прыгать на скакалке",
+ "lines": [
+  "Тяжело начать кардио тренировки без привычки и дисциплины.",
+  "Мы учим прыгать на скакалке регулярно и безопасно.",
+  "Каждый день разбираем технику и ведем личный прогресс.",
+  "Напишите в WhatsApp и получите план первых тренировок."
+ ],
+ "say": [
+  "Тяжело начать кардио тренировки без привычки и дисциплины.",
+  "Мы учим прыгать на скакалке регулярно и безопасно.",
+  "Каждый день разбираем технику и ведем личный прогресс.",
+  "Напишите в вотсап и получите план первых тренировок."
+ ],
+ "shots": [
+  {
+   "src": "clients/50b930a6ce380da880ed/donor_oiDYxl1Mjtio1_1_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDYxl1Mjtio1",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t2/f2/m367/AQO3QDmCd-W7p_ukf3e6S7fJuD2Lk010vGhrCVmotdP5eOUMartIHfY0A2kIhLjEXGDdqsrx-mixHVWzjcmvARFbsiNSLXi7hMKbkFo.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=D7WFGoXiIm4Q7kNvwHpPZhC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjIwODE3NjY2MzM3MDEwNiwiYXNzZXRfYWdlX2RheXMiOjIwOSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c8c8774551128301&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9EMzRGRTY1RDQzRUJDNTkxNUI5RDEzNkMwRkY2NEQ5Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NGNDIwQUJENTRGQjJBNjZEMzFCM0M2QkM1Qjg0NUJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb05fiZ5pTsBxUCKAJDMywXQEJd0vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nzBM6wIaTmY6yKI4REzTqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8bck38bKo1of2anPFOHwroWE0VCOnqSpf6RQpaFd9fbNVSSlygTUmUaxc1ybWFPR932mJh30MneP3iKg6xlBGCftw-6_WYaWID2Co2SANlFKlzkZix0G6USXl8&oh=00_AQX9f382OwvVFmXqUYYkIdXcEAri7nJodzMfVe1dPnULtQ&oe=6B2F52A4",
+    "start": 5.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "crop": [
+    0.291875,
+    0.0
+   ],
+   "line": 1,
+   "shows": "man jumping rope under canopy",
+   "cam": null
+  },
+  {
+   "src": "clients/50b930a6ce380da880ed/donor_oiDhH2Zp5qO0A_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhH2Zp5qO0A",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPQS8tqN7gXFyvyLMuwY_UN-h9AlOTfxLjCNaCv_YJoeMuvX_tX76cih88pSyfycjpiCzJTMPwNEgcMvvSXKroMquOODkltZwYXm2w.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=eaU63U1bsm4Q7kNvwFLDPAd&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjY5MTIzMTU1Nzk2NjMxMSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=b2dcfb286fc35132&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQjZEMEJDODZFNzQ0RERFOTY3OTk5NDhCNEYyNUM5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU2RTcxODc4OEJCNjQ5NkE5RTEyNjg0MTI2NkY5RDFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO56rQperHCRUCKAJDMywXQEVRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nzBM6wIaTmY6yKI4REzTqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2dcg-6WN84KPObbuf9sxXBY2qeAmYQXyeoL_06Pnx7CalE2hhZshF91qmun2bLxOJTOrUFsYSt-ChOV8UTsmfA7I7yGR-OLaV0xtaaWkiTZRCGuzDP9hvXQPK8&oh=00_AQUQJ7iqJ7HlepneDHM7ZFp-XEFeOBMNXY1gBbMXKN2Khw&oe=6B2B651E",
+    "start": 2.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.228125,
+    0.0
+   ],
+   "line": 2,
+   "shows": "man jumping rope in park",
+   "cam": null
+  },
+  {
+   "src": "clients/50b930a6ce380da880ed/donor_oiDhMAQ0roIne_1_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhMAQ0roIne",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t2/f2/m86/AQONx5MyLA6I9auWz9HDkjlEaLYj2ZXGcRecL0MEAYlVnRYLNCtC4H7c2yPNDPglDDpwdGq5nHDGl76e5bCU36bOR8K35uKOfmXqnX8.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=2FmL63bi-6QQ7kNvwGKa4ZK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTkwNDEyNTE3Mzk0MjEyNSwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=6c591b2d2ae68cc&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMURGMUM0RjJCQUE0M0JBOEEyRERGREY4Q0Q5NkMwQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwRTE2NkIwQzhGQjQ0Q0E4QTg4QjE1OUQ0NDgzQTNFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbanc6J1vLhBhUCKAJDMywXQEaVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nzBM6wIaTmY6yKI4REzTqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8kxMe-NfM2So5zWqnlo-CkQppJx6kA4S5dTvO0_EnbMBNajv1rNrtzqoGyxHXPAO-5zmh2jqUjHaqkVQHS1qjkmiAyPy0yrnSa_HcWpluC4ib3sQ-QIm-veXM0&oh=00_AQUoU4M-aj33NCmjwULbTRWsEgHEKYPJfA7HdtSEHn8jWQ&oe=6B2B698B",
+    "start": 32.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "crop": [
+    0.240625,
+    0.0
+   ],
+   "line": 1,
+   "shows": "man jumping rope at night",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_21782.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "people walking in sneakers on pavement",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_200657.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "jump rope rotating in brick gym",
+   "cam": null
+  },
+  {
+   "src": "clients/50b930a6ce380da880ed/donor_oiDhIEPE4S8PM_1_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDhIEPE4S8PM",
+    "media": "https://scontent-hel3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNsDxa0gREBOQehsOwIkDKpAl2AOr0zF7bVjUf1flgig1l6sMFkafmiTO4Gjnn-i-7FLFzBzOSG39mBhPgmUDxFcpTnLwTmL1FnTi4.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-hel3-1.cdninstagram.com&_nc_ohc=BVlUBLRDUTEQ7kNvwGuf9j6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUyNzA3MzU4NjA5Njc1OCwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3c78b39c2d8a91c9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNjQxRjUzQjYzQTk0MDFBODhDM0VEQjFGM0M0QjI1Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q0ODE2NDEyOUJEQTRCMTY5QjY2MERENTlDNjVCNUFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbsqanqsLe2BRUCKAJDMywXQEbqn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=nzBM6wIaTmY6yKI4REzTqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9kiIifCMaRKBMQRyCSmEseUZ2T8Wy4nYYI_0UUT5Rqqu1PyWSp1xG5FRfAXzvXRaQvxAkTjzXkROWcXNDPsmX0EBqtkW8panOPiJH3LBMtxZZEyvfG8cnPYx0o&oh=00_AQUvygYVc8I-yj45DIk1laBgx1gmzSwqGufcil7uY2IHyg&oe=6B2B49F2",
+    "start": 41.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 6,
+   "crop": [
+    0.20520833333333333,
+    0.0
+   ],
+   "line": 3,
+   "shows": "man jumping towards camera outdoors",
+   "cam": true
+  }
+ ],
+ "stock_queries": [
+  "jump rope athletic shoes pavement close up sunlight",
+  "speed jump rope spinning blur detail outdoor workout",
+  "fitness smart watch counter jump rope training outdoors"
+ ],
+ "llm_usd": 0.0275,
+ "niche": "jump rope fitness",
+ "hookscore": 74.0,
+ "ideascore": 72,
+ "end_text": [
+  "Напишите в WhatsApp",
+  "План тренировок со скака"
+ ],
+ "ad_end": true,
+ "end": "Напишите в WhatsApp · @zapuskedu",
+ "palette": {
+  "key": "d87c46",
+  "band": "d87c46",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "d87c46",
+  "band": "d87c46"
+ },
+ "why": "Серия «30 дней с нуля». Хук опирается на тренд челленджей со скакалкой с фиксированным числом прыжков (донор №9, 3,1 млн просмотров) и реальный контент основателя о ежедневных тысячных рекордах, вовлекая новичка в регулярную практику.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "punch"
+ },
+ "qa": {
+  "score": 84,
+  "parts": {
+   "hook": 16,
+   "relevance": 17,
+   "alive": 15,
+   "text": 13,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Замените стоковые кадры с брусчаткой и повторный кадр с большим пальцем на разные примеры упражнений со скакалкой и разбора техники.",
+  "attempts": 1,
+  "ladder": [
+   "base:84"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.06,
+  "calls": 14,
+  "by": {
+   "viral": 0.0012,
+   "place_of": 0.0002,
+   "script": 0.0052,
+   "create": 0.0535
+  }
+ }
+}

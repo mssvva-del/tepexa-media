@@ -1,0 +1,135 @@
+{
+ "id": "cd457d1d9e473f1dfc22",
+ "pv": "viral",
+ "plan_usd": 0.0247,
+ "company": "OSNOVATEL",
+ "lang": "ru",
+ "hook": "Как сохранить капитал в Тель-Авиве?",
+ "lines": [
+  "Устные договоренности часто рушат семейный капитал через поколения.",
+  "Платформа собирает 10 пространств активов в единый кабинет.",
+  "Методология помогает подготовить преемников и защитить созданный бизнес.",
+  "Пройдите интерактивную диагностику капитала на сайте osnovatel.co.il."
+ ],
+ "say": [
+  "Устные договоренности часто рушат семейный капитал через поколения.",
+  "Платформа собирает десять пространств активов в единый кабинет.",
+  "Методология помогает подготовить преемников и защитить созданный бизнес.",
+  "Пройдите интерактивную диагностику капитала на сайте основатель точка си оу точка ай эл."
+ ],
+ "shots": [
+  {
+   "src": "stock/pixabay_198901.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6332902.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_38500066.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "city skyline across river promenade",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_41352475.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "luxury balcony with private pool",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_40549107.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "modern luxury apartment building exterior",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_32259627.mp4",
+   "ss": 1,
+   "dur": 3,
+   "line": 3,
+   "shows": "Hand using stylus on tablet",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "tel aviv skyline high angle daylight",
+  "modern penthouse terrace glass view sunny",
+  "hands working digital tablet office desk"
+ ],
+ "llm_usd": 0.0767,
+ "niche": "wealth management",
+ "hookscore": 63.0,
+ "ideascore": 90,
+ "ideascore_first": 66,
+ "disc": "Образовательная платформа, не является инвестиционной рекомендацией.",
+ "end_text": [
+  "[",
+  "\""
+ ],
+ "offer": "Интерактивная диагностика за 7 минут",
+ "ad_end": true,
+ "end": "[ · osnovatel.co.il",
+ "why": "Серия 1: маршрут построения семейного офиса. Адаптирована механика донора 0 (1,6 млн просмотров про активы и недвижимость в Тель-Авиве) с хуком о скрытой ошибке капитала для привлечения основателей бизнеса к 7-минутной диагностике на платформе.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [
+   "counter",
+   "card3d"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 67,
+  "parts": {
+   "hook": 13,
+   "relevance": 8,
+   "alive": 14,
+   "text": 12,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Слишком много абстрактных стоковых кадров (бассейн, блокнот, отель Pedro de Valdivia вместо Тель-Авива)",
+   "Повторяющийся несколько раз кадр с балконом и бассейном",
+   "Отсутствует демонстрация реального интерфейса или платформы"
+  ],
+  "fix": "Замените случайные стоковые видео на демонстрацию личного кабинета платформы и аутентичные виды делового Тель-Авива.",
+  "attempts": 2,
+  "ladder": [
+   "base:67",
+   "refill:55"
+  ],
+  "fails": [
+   "relevance",
+   "foreign_footage",
+   "alive",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.039,
+  "calls": 11,
+  "by": {
+   "viral": 0.0008,
+   "place_of": 0.0001,
+   "script": 0.0047,
+   "create": 0.0337
+  }
+ }
+}

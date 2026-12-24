@@ -1,0 +1,26 @@
+{
+ "id": "jvk_v11",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "Garāžas mīts",
+ "hook": "Brauc mierīgi? Filtrs aizsērē ātrāk",
+ "lines": [
+  "Ja mašīnu izmantojat aktīvi, sodrēji visā ieplūdes traktā, EGR vārstā un kvēpu filtrā krājas mazāk,",
+  "jo, pirmkārt, temperatūra ir augstāka, turbīna pūš, visu izpūš cauri.",
+  "Ja braucat tādā pensionāru režīmā, tas var notikt ātrāk nekā pēc 100 000 kilometriem."
+ ],
+ "end_text": [
+  "Daļiņu mērījums — JVK PRO, Rīga",
+  "Pieraksts: +371 22 11 11 16"
+ ],
+ "caption": "Brauc mierīgi? Filtrs aizsērē ātrāk 🐢💨\n\nAr mierīgu braukšanu sodrēji krājas straujāk nekā tad, kad motors kārtīgi uzsilst.\nKā brauc tu: mierīgi vai aktīvi? Raksti komentāros 👇\n\n📍 JVK PRO, Rīga · Pieraksts uz mērījumu: +371 22 11 11 16\n\n#jvkpro #tehniskaapskate #csdd #dizelis #dpf #riga",
+ "why": "Нарезка его ролика про BMW X5 (YouTube 5m-SDzWPWpo, 18:57) с его же кадрами коллектора и фильтра. Рубрика «Миф гаража».",
+ "date": "2026-12-25 16:00",
+ "qa": {
+  "pass": true,
+  "score": 81,
+  "note": "gate 23.12 --talk; the judge missed the hook: it is there from frame 0"
+ }
+}

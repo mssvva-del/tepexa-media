@@ -1,0 +1,164 @@
+{
+ "id": "b7fd353332314450f16f_s1_v2",
+ "pv": "own",
+ "plan_usd": 0.0067,
+ "company": "Alena Body Lounge",
+ "lang": "en",
+ "hook": "Relieve heavy legs and stubborn swelling",
+ "lines": [
+  "Stubborn swelling and heavy limbs need active targeted care.",
+  "Real results show visible improvement in your body curves.",
+  "Hardware roller massage deeply stimulates your sluggish lymphatic flow.",
+  "Book your session online at alenabodylounge.com."
+ ],
+ "say": [
+  "Stubborn swelling and heavy limbs need active targeted care.",
+  "Real results show visible improvement in your body curves.",
+  "Hardware roller massage deeply stimulates your sluggish lymphatic flow.",
+  "Book your session online at alena body lounge dot com."
+ ],
+ "shots": [
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 0.4,
+   "dur": 1.4,
+   "own": true,
+   "part": 0,
+   "shows": "hardware roller massage on leg",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/gal_0.jpg",
+   "dur": 1.4,
+   "fit": "pad",
+   "own": true,
+   "shows": "before and after body results",
+   "cam": null,
+   "zoom": 1.45,
+   "z0": 1.0
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 1.9,
+   "dur": 1.4,
+   "own": true,
+   "part": 1,
+   "shows": "hardware massage treatment on leg",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/gal_1.jpg",
+   "dur": 1.4,
+   "fit": "pad",
+   "own": true,
+   "shows": "visible body contouring results comparison",
+   "cam": null,
+   "zoom": 1.45,
+   "z0": 1.0
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 3.4,
+   "dur": 1.0,
+   "own": true,
+   "part": 2,
+   "shows": "specialist performing body roller massage",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 4.9,
+   "dur": 1.4,
+   "own": true,
+   "part": 3,
+   "shows": "roller device working on thigh",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_1.mp4",
+   "ss": 0.4,
+   "dur": 1.4,
+   "own": true,
+   "part": 0,
+   "shows": "body contouring treatment with device",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_1.mp4",
+   "ss": 1.9,
+   "dur": 3,
+   "own": true,
+   "part": 1,
+   "shows": "hardware roller sliding on thigh",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "roller massage hardware treatment on thighs close up",
+  "lymphatic drainage body sculpting device operating smooth daylight",
+  "aesthetic modern spa treatment room massage table"
+ ],
+ "llm_usd": 0.0767,
+ "niche": "body contouring",
+ "ideascore": 70,
+ "ideascore_first": 52,
+ "end_text": [
+  "Book your session",
+  "Hardware body massage"
+ ],
+ "ad_end": true,
+ "end": "Book your session · alenabodylounge.com",
+ "palette": {
+  "key": "a17759",
+  "band": "976847",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "a17759",
+  "band": "976847"
+ },
+ "why": "Series 1 focuses on hardware body sculpting with real studio results. The hook adapts the viral anatomy-of-swelling myth-busting concept (1.6M views) to direct viewers to book a session via Instagram DM.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "film"
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 6,
+  "by": {
+   "script": 0.0049,
+   "create": 0.0323
+  }
+ },
+ "version": 2,
+ "no_cards": true,
+ "rules": "The client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «RESPEC: line4=Book your session online at alenabodylounge.com.;;say4=Book your session online at alena body lounge dot com.»",
+ "qa": {
+  "score": 84,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 14,
+   "text": 13,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [
+   "Repeated static before/after photo used multiple times (at 0:04, 0:10, and 0:15) creates visual monotony"
+  ],
+  "fix": "Replace the repetitive before-and-after still photo with different result cases or additional dynamic footage of the hardware massage procedure.",
+  "attempts": 1,
+  "ladder": [
+   "base:84"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-21 11:49 ET"
+}

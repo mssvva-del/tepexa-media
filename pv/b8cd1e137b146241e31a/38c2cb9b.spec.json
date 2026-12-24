@@ -1,0 +1,125 @@
+{
+ "id": "b8cd1e137b146241e31a_s29_v2",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "El secreto de sombras sin parches",
+ "lines": [
+  "Para tu maquillaje diario necesitas tonos y texturas precisas.",
+  "Una brocha suave deposita el pigmento sin parches.",
+  "Aplica cada sombra logrando un difuminado uniforme y rápido.",
+  "¿equipo A o B?"
+ ],
+ "say": [
+  "Para tu maquillaje diario necesitas tonos y texturas precisas.",
+  "Una brocha suave deposita el pigmento sin parches.",
+  "Aplica cada sombra logrando un difuminado uniforme y rápido.",
+  "¿equipo A o B?"
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7703643302737808673_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "ot7703643302737808673",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7703643302737808673.mp4",
+    "start": 3.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.36010416666666667,
+    0.0
+   ],
+   "line": 0,
+   "shows": "close up of eyeshadow palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/drive/1VNYH76FPBPex2dm2aXMFxIvrN0OFICQ3_720.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "own": true,
+   "drive": true,
+   "shows": "arm swatches of eyeshadows",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/drive/1ii6BzSh0ExPN9lgVwISUrj6Ex5PR5_aA_720.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "own": true,
+   "drive": true,
+   "shows": "applying eyeshadow with brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/drive/12n68pihI3Ndjdgzu2VFMg0KQOrjtePFu_720.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "own": true,
+   "drive": true,
+   "shows": "woman applying makeup outdoors",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/drive/1WrGdqd4LRcjAD1eJpQ9zWKiAyV9nbkPU_720.mp4",
+   "ss": 1,
+   "dur": 3,
+   "own": true,
+   "drive": true,
+   "shows": "eyeshadow palette outdoors nature",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "makeup brush picking eyeshadow palette",
+  "soft makeup brush applying powder face",
+  "professional makeup brushes on table"
+ ],
+ "paid": true,
+ "end": "¿equipo A o B?",
+ "offer": "-20% con Tarjeta Club",
+ "caption": "Cómo elegir las brochas esenciales para tu rutina diaria en casa sin complicarte. Escribe RUTINA en comentarios y te ayudamos a elegir tu set. Con Tarjeta Club, -20 %. #brochasdemaquillaje #setdebrochas #automaquillaje #rutinafacial #encantoshop\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "Шпаргалка по кистям",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Serie Шпаргалка по кистям. Responde al vision2 del cliente con foco en brochas esenciales para casa, respetando estrictamente el descuento de -20% con Tarjeta Club sin mencionar precios prohibidos ni clips con texto antiguo.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\n- 18.12 CLUB CARD FACTS (client rejected a video for wrong card info): Tarjeta Club = 49 €, 20 % off ALL ENCANTO products incl. sets, valid to 30.11.2027, digital, one per client, not combinable with coupons. NEVER «2,45 €» or «-95 %» (expired Black Friday promo, also baked into old TikTok @encanto_ctr clips — do not reuse those clips/frames). Meme format of their TikTok is ok with these facts only.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «это прямая реклама , без явной решения проблемы , и призыв к продаже должен быть не навязчивым а как помощь или одолжение» | comment on clip #26: «другой вариант» | clip #26: «the client rejected it (rejected)» | comment on clip #29: «TEAM: SILENT. Rebuild this video with the same topic and idea. The club card appears only as -20 % con Tarjeta Club (end card and voice), never with a price. Facts only: Tarjeta Club costs 49 EUR, 20 % off everything incl. sets, valid until 30.11.2027. No other price or percent anywhere. Drop any footage with a price or old promo text burned in (2,45 EUR, -95 %).»",
+ "hookscore": 69.2,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 85,
+  "parts": {
+   "hook": 15,
+   "relevance": 18,
+   "alive": 16,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Video aligns well with product demonstration, brand guidelines, and soft comment-bait engagement.",
+  "attempts": 1,
+  "ladder": [
+   "base:85"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-29 10:19 UTC"
+}

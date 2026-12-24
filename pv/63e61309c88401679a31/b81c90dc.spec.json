@@ -1,0 +1,118 @@
+{
+ "id": "63e61309c88401679a31",
+ "pv": "viral",
+ "plan_usd": 0.0062,
+ "company": "Upstretch",
+ "lang": "ru",
+ "hook": "4 тренировки за 1500 ₽",
+ "lines": [
+  "Чувствуете постоянную скованность в теле после рабочего дня?",
+  "Приходите бережно разгрузить мышцы на занятиях в студии.",
+  "В группах до десяти человек тренер контролирует каждое движение.",
+  "Напишите в WhatsApp и заберите 4 тренировки за 1500 рублей."
+ ],
+ "say": [
+  "Чувствуете постоянную скованность в теле после рабочего дня?",
+  "Приходите бережно разгрузить мышцы на занятиях в студии.",
+  "В группах до десяти человек тренер контролирует каждое движение.",
+  "Напишите в вотсап и заберите четыре тренировки за тысячу пятьсот рублей."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_6583006.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "woman stretching with aerial hammock",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7278402.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6326792.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pixabay_40910.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_4324566.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "person resting in aerial hammock",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "bright yoga studio stretching hammock daylight",
+  "gentle spine stretching exercise mat daylight",
+  "cozy wellness studio tea area interior daylight"
+ ],
+ "llm_usd": 0.0548,
+ "niche": "stretching studio",
+ "hookscore": 74.0,
+ "ideascore": 67,
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Группы до 10 человек"
+ ],
+ "offer": "4 тренировки за 1500 ₽",
+ "ad_end": true,
+ "end": "Напишите в WhatsApp · upstretch.ru",
+ "why": "Ролик серии №1 по брифу и вижну клиента с прямым оффером на пробный абонемент. Механика вдохновлена вирусным разбором мобильности (198 млн просмотров) для конверсии новой аудитории в запись через WhatsApp.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "cut",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "punch"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 9,
+   "relevance": 5,
+   "alive": 11,
+   "text": 10,
+   "match": 8,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "Чужие стоковые залы и тренеры выдаются за реальные тренировки студии Upstretch"
+  ],
+  "fix": "Замените стоковые видео на реальные кадры интерьера студии Upstretch в Сочи, тренеров и тренировок с клиентами.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:44"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "text"
+  ]
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.0012,
+   "script": 0.0051
+  }
+ }
+}

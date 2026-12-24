@@ -1,0 +1,155 @@
+{
+ "id": "4aa1877cb217c4589cf6",
+ "pv": "viral",
+ "plan_usd": 0.0052,
+ "company": "Posies Cafe",
+ "lang": "en",
+ "hook": "Tired of dry factory morning pastries?",
+ "lines": [
+  "Most breakfast pastries are mass produced and arrive frozen.",
+  "At Posies Cafe, we bake fresh from scratch daily.",
+  "Every morning our ovens roll out warm golden treats.",
+  "Send us a direct message to reserve your morning bake."
+ ],
+ "say": [
+  "Most breakfast pastries are mass produced and arrive frozen.",
+  "At Poh zeez Cafe, we bake fresh from scratch daily.",
+  "Every morning our ovens roll out warm golden treats.",
+  "Send us a direct message to reserve your morning bake."
+ ],
+ "shots": [
+  {
+   "src": "clients/4aa1877cb217c4589cf6/donor_oiDdPWOTzhMpe_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDdPWOTzhMpe",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMjNTdkyH8KLO6-2rE3LkU_1VoCwiGexYGkEkHm7jOmgUVYWn4PPUTDx3wb-rRwBX_54gQWaiwaewNHj3jeM0inbvbJZUvGsZdP8-s.mp4?_nc_cat=100&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=9bvvCVMMK9sQ7kNvwE2CB7U&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNDE0ODE0NTMwNzQ2NDA3LCJhc3NldF9hZ2VfZGF5cyI6OTMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOSwiYml0cmF0ZSI6MTUxODc1MSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=2CeRjGdCkdLCwfTpOcgZ3w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uw6SAWrCQvkE3hwH81tFXwuuDyU_UWA95C0LnEIkBGw6miFOHswdVMGeM25Vy5RIclHkRLO29Dyd4P1WPUinLSUedym3zf4FMLpXBRQ9F0dAv9Pd5MocFjI8DS8&oh=00_AQXSUlpvjancjABzfza8CxK1HivCI-NB_qOArAMDIzPNDQ&oe=6B286419",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "cafe counter with pastries and customer",
+   "cam": null
+  },
+  {
+   "src": "clients/4aa1877cb217c4589cf6/donor_oiDfVTRoNyHcQ_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDfVTRoNyHcQ",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPgmL7H74_Pf9iqkeQT_8WRQZA2-Akq2xGALveH72HXBpcsy5qKSh5ZdS1fpJF9oDLBLPmvIz9MqdMP4KtTeIsYchfAr56jc3lfhmLr8s-Cig.mp4?_nc_cat=101&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=TVzSEq438pEQ7kNvwHDmo_U&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfdnA5LWJhc2ljLWdlbjJfMTA4MHAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjU2NzA2NzM0MzM1MjQyNywiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6Mjk0NTM0NDQwODQyNjI4ODgsImFzc2V0X2FnZV9kYXlzIjo0MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEyLCJiaXRyYXRlIjoxODU4MDcwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=2CeRjGdCkdLCwfTpOcgZ3w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3Y2YFcBVbWMZd3k-9sgK1mpiFC5UAC57_FnoE8oHx1N0Mq5GL-9WoQcgYFEL_RUJzziWstxdeJ1sIo7tceg_tlhQwsPvlVbbiIWzPHu0QthP8n7l2wkb5SMaGI&oh=00_AQUo9dvvJVZgktWS8cNT4tW7xsxQ9JBDt_P-VNYzJT_7ug&oe=6B286B43",
+    "start": 0.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "muffin and drinks with whipped cream",
+   "cam": null
+  },
+  {
+   "src": "clients/4aa1877cb217c4589cf6/donor_oiDgseDH1A_uQ_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDgseDH1A_uQ",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNTHlvjaBVbMDx_LvlCGML-4mWilQ91pAgiEPAuhTjpw6-nqX1AYXXbOk6609kn-umrsG88J_0t3bRJpmkXmWIWN7F38EnKQ8eOhHE.mp4?_nc_cat=101&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=fiqZVJifAwgQ7kNvwH5n5cb&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfYmFzZWxpbmVfMV92MSIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoyNjczNzIwOTMzMDU3MjA4LCJhc3NldF9hZ2VfZGF5cyI6NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjc5LCJiaXRyYXRlIjoyNDU1MDQzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=2CeRjGdCkdLCwfTpOcgZ3w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6O2AEOdAO6qRLfDmiOpvtm1_JbVASCiL1UKm2SAX-SYbatmhF0UBjhWYR4DbBw785GobRnocAvsEsMVE0QeVAQkQ9fud6c_qMyFozic1jaO4ZC6CoTlHMDU370&oh=00_AQUGXWogbCG8EHP-OjcIhm94tVLyesIBHILDmse65tfcbg&oe=6B246F7A",
+    "start": 25.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "matcha latte with tree latte art",
+   "cam": null
+  },
+  {
+   "src": "clients/4aa1877cb217c4589cf6/gal_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "close up of fresh chocolate cookies",
+   "cam": null
+  },
+  {
+   "src": "clients/4aa1877cb217c4589cf6/prod_0.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "line": 3,
+   "shows": "Posies Bakery and Cafe logo card",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "fresh baked golden croissants cooling rack daylight",
+  "baker scoring sourdough pastry dough kitchen close up",
+  "warm pastries coming out of bakery oven rack"
+ ],
+ "llm_usd": 0.0696,
+ "niche": "bakery cafe",
+ "hookscore": 70.8,
+ "ideascore": 67,
+ "end_text": [
+  "DM us today",
+  "Baked fresh daily"
+ ],
+ "ad_end": true,
+ "end": "DM us today · posiescafe.com",
+ "why": "Following Series 1 and the client's explicit vision to show baking fresh pastries, leveraging sensory flaky pastry footage modeled after high-performing morning bakery content (such as donor #3 with 26.9M views) to convert local morning customers via DM.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "cut",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "warm"
+ },
+ "qa": {
+  "score": 65,
+  "parts": {
+   "hook": 13,
+   "relevance": 14,
+   "alive": 11,
+   "text": 11,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Repeated footage of matcha latte and cookies recycled multiple times",
+   "Static mock text message graphics at 0:04 breaks the video flow",
+   "Text watermark overlay 'FAV COFFEE SHOP' visible at 0:06"
+  ],
+  "fix": "Replace the reused matcha shots and artificial text-bubble graphic with authentic video clips of bakers preparing and pulling fresh pastries out of the oven.",
+  "attempts": 3,
+  "ladder": [
+   "base:65",
+   "refill:50",
+   "nostock:58"
+  ],
+  "fails": [
+   "alive",
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "hook",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0043
+  }
+ }
+}

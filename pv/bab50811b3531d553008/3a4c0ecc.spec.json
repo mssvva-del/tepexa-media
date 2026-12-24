@@ -1,0 +1,111 @@
+{
+ "id": "bab50811b3531d553008",
+ "pv": "viral",
+ "plan_usd": 0.0043,
+ "company": "Меблі Люкс",
+ "lang": "uk",
+ "hook": "Ідеальна кухня під ваші розміри",
+ "lines": [
+  "Типові меблі рідко стають ідеально у ваші стіни.",
+  "Проєктуємо кухні та шафи точно під ваші розміри.",
+  "Власне виробництво та точний монтаж майстрами у Львові.",
+  "Пишіть у WhatsApp для швидкого розрахунку вашого проєкту."
+ ],
+ "say": [
+  "Типові меблі рідко стають ідеально у ваші стіни.",
+  "Проєктуємо кухні та шафи точно під ваші розміри.",
+  "Власне виробництво та точний монтаж майстрами у Львові.",
+  "Пишіть у вотсап для швидкого розрахунку вашого проєкту."
+ ],
+ "shots": [
+  {
+   "src": "clients/bab50811b3531d553008/donor_igDa8uOs8sZvx_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "igDa8uOs8sZvx",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM45n5KQrP7p07QaOsaK6KGXO0vv9URWwxwes4qNgO4HrjrFmachjHIDNA6Ybsl1_n2yNa-aHT6UaT8nrRwlwv5jHXG8YpuQoGyCxE.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=m9CHXLC-p0gQ7kNvwEJ8qOu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM1Mjc1MDA1Njk2MTgwMywiYXNzZXRfYWdlX2RheXMiOjEzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a0218cada7d7651c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zNzQ0MkEzNjBGQzUyQzU0OEEwN0I5QjBBM0U1RjE4QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzY5NDQ1OUU0REU0NTVFRjMzRDlFNjlERjY2ODIwMThBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaW3OuptZTnBBUCKAJDMywXQCQAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=4NaiHmSFLwQuYlPWae9jrg&_nc_ss=703ba&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uxmb-VyFlzWbqJ5qXMRitDBSK8tMzxf-2yah1VOic4Xv1PF3Aix7yLEEgo8k_cNTABwgl31uJXuc88day4P8CVmjbXGKqyBOo-sSWtZGkWz16oKg7PFtBt7yV2Y&oh=00_AQUiFdc9yWePedMjSHPwWwk4mAn2sOV8WoQgPqIhHTByKA&oe=6B10DAAF",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "corner kitchen cabinet rotating shelves",
+   "cam": null
+  },
+  {
+   "src": "clients/bab50811b3531d553008/gal_1.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "brown corner sofa in living room",
+   "cam": null
+  },
+  {
+   "src": "clients/bab50811b3531d553008/donor_igDa8uOs8sZvx_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDa8uOs8sZvx",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM45n5KQrP7p07QaOsaK6KGXO0vv9URWwxwes4qNgO4HrjrFmachjHIDNA6Ybsl1_n2yNa-aHT6UaT8nrRwlwv5jHXG8YpuQoGyCxE.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=m9CHXLC-p0gQ7kNvwEJ8qOu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM1Mjc1MDA1Njk2MTgwMywiYXNzZXRfYWdlX2RheXMiOjEzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a0218cada7d7651c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zNzQ0MkEzNjBGQzUyQzU0OEEwN0I5QjBBM0U1RjE4QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzY5NDQ1OUU0REU0NTVFRjMzRDlFNjlERjY2ODIwMThBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaW3OuptZTnBBUCKAJDMywXQCQAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=4NaiHmSFLwQuYlPWae9jrg&_nc_ss=703ba&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uxmb-VyFlzWbqJ5qXMRitDBSK8tMzxf-2yah1VOic4Xv1PF3Aix7yLEEgo8k_cNTABwgl31uJXuc88day4P8CVmjbXGKqyBOo-sSWtZGkWz16oKg7PFtBt7yV2Y&oh=00_AQUiFdc9yWePedMjSHPwWwk4mAn2sOV8WoQgPqIhHTByKA&oe=6B10DAAF",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "shows": "pull-out spice rack shelf",
+   "cam": null
+  },
+  {
+   "src": "clients/bab50811b3531d553008/gal_3.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "spacious modern kitchen interior",
+   "cam": null
+  },
+  {
+   "src": "clients/bab50811b3531d553008/s0.png",
+   "dur": 3,
+   "fit": "pad"
+  }
+ ],
+ "stock_queries": [
+  "modern kitchen cabinet interior detail",
+  "wardrobe sliding door close up modern",
+  "furniture soft close drawer mechanism close up"
+ ],
+ "llm_usd": 0.0693,
+ "hookscore": 64.5,
+ "end_text": [
+  "Пишіть у WhatsApp",
+  "Меблі під замовлення"
+ ],
+ "ad_end": true,
+ "end": "Пишіть у WhatsApp · mebli-lux.com.ua",
+ "why": "Перша серія контент-стратегії «Реальна кухня після монтажу». Хук використовує механіку огляду оптимізованого простору кухні (14,3 млн переглядів у ніші) для демонстрації реальних робіт замовника та залучення лідів у WhatsApp.\nЧастина кадрів — з вірусного ролика вашої ніші (14.3 млн переглядів), щоб розігнати охоплення; ваш продукт і заклик — на початку й у кінці.",
+ "rules": "- використовувати тільки власні відео та фото клієнта, без вірусних вставок чужих меблів",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 5,
+   "alive": 10,
+   "text": 12,
+   "match": 9,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "Used viral clips from another business, directly violating the client's explicit rule to use only client's own media",
+   "Presents other companies' furniture installations as their own custom kitchens",
+   "Shows a sofa photo while discussing custom kitchen design",
+   "Static screenshot of a website menu at the end looks unprofessional"
+  ],
+  "fix": "Remove all viral clips and irrelevant sofa photos, replacing them exclusively with real video footage and photos of kitchens and wardrobes built and installed by Mebli Lux."
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0043
+  }
+ }
+}

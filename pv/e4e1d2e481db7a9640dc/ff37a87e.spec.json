@@ -1,0 +1,98 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s48",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Почему слово святой многих пугает?",
+ "lines": [
+  "Слово «святой» часто кажется пугающим идеалом для монахов.",
+  "На иврите «кадош» значит выделенный для особой цели.",
+  "В Левит 19:2 сказано жить иначе, принадлежа Ему.",
+  "Если хочешь жить отделённым для Бога, напиши КАДОШ в комментариях прямо сейчас."
+ ],
+ "say": [
+  "Слово «святой» часто кажется пугающим идеалом для монахов.",
+  "На иврите «кадош» значит выделенный для особой цели.",
+  "В Левит девятнадцать два сказано жить иначе, принадлежа Ему.",
+  "Если хочешь жить отделённым для Бога, напиши КАДОШ в комментариях прямо сейчас."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_5975317.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_39686968.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "girls sitting on seaside pier",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_35350050.mp4",
+   "ss": 1,
+   "dur": 3,
+   "line": 2,
+   "shows": "close up of open Bible page",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "young people walking tel aviv street daylight",
+  "hands holding open paper bible highlighting text",
+  "modern hebrew typography text graphics motion"
+ ],
+ "paid": true,
+ "end": "Напиши КАДОШ в комментариях",
+ "offer": "",
+ "caption": "Что на самом деле значит слово «святой» в первоисточнике? Разбираем древний ивритский корень без мистификации. Напиши КАДОШ в комментариях! Сайт: mdbaisrael.com #библиябезмифов #иврит #израиль #кадош\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Иврит: что теряется в переводе",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "caption_style": {
+  "key": "bb6d4d",
+  "band": "b35d39"
+ },
+ "why": "Серия «Иврит: что теряется в переводе». Провокационный хук о значении библейского термина опирается на вирусный формат разборов еврейских понятий (2,4 млн просмотров у донора 1).\nЧасть кадров — из вирусного ролика вашей ниши (1.2 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "Russian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Audience: YOUTH 16–25, Russian-speaking in Israel. Hook 1–2 s (question, myth vs fact, «POV», a surprising Hebrew word); a cut every ≤1.5 s; 15–20 s; language simple, «ты», light humour, no preaching, no church jargon. Big text NEVER over faces.\nDEEPER + MORE VIRAL: every video = one real insight (Hebrew word / root → example → verse reference), not slogans. End: comment-bait CTA (write a WORD in the comments, own word per video). No phone numbers, no WhatsApp, no meeting ads in the voice.\nFootage: the community's OWN videos (services, youth, people) first; allowed: young people in Israel, Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters.\nFORBIDDEN in any frame: Torah scrolls or synagogue objects, Torah case or mantle, talit, menorah, tefillin, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, damaged / torn / cracked / burning Bibles or holy books, close-up faces of children, Christmas tree or New Year / winter holiday decorations, praying hands on church pews.\nSay «Иешуа» or «Иисус»; Jewish Christianity framing. No pressure, no promises, never «бесплатно», no gifts for coming, never address children directly.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКОЙ, ПРАВДА, СПИСОК, ХЕТ, КОРНИ, АМИНЬ, ШАЛОМ, НЕФЕШ, РУАХ, ХЕСЕД, ПАВЕЛ",
+ "hookscore": 66.7,
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 70,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 12,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "На кадрах 00:00, 00:03, 00:07, 00:11 показаны случайные люди на набережной, занимающиеся йогой/гимнастикой на ковриках, что совершенно не связано с темой библейского термина 'кадош'",
+   "Несколько одинаковых проходов по книге на иврите создают ощущение затянутости и отсутствия динамики"
+  ],
+  "fix": "Замените случайные кадры с йогой на набережной и повторяющиеся кадры книги на живые съемки молодежи общины в Израиле, иллюстрирующие осмысленную и отделенную для Бога жизнь.",
+  "attempts": 1,
+  "ladder": [
+   "base:70"
+  ],
+  "fails": []
+ },
+ "date": "2027-01-02 09:49 UTC"
+}

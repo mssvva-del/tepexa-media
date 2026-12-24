@@ -1,0 +1,108 @@
+{
+ "id": "b8cd1e137b146241e31a_s3",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Tu rutina diaria con 3 brochas",
+ "lines": [
+  "Para tu rutina diaria necesitas solo tres brochas básicas.",
+  "Aplica tu base fluida con un corte totalmente uniforme.",
+  "Sella tus polvos favoritos con cerdas suaves y precisas.",
+  "Escribe RUTINA y llévate tu tarjeta Club con veinte por ciento de descuento."
+ ],
+ "say": [
+  "Para tu rutina diaria necesitas solo tres brochas básicas.",
+  "Aplica tu base fluida con un corte totalmente uniforme.",
+  "Sella tus polvos favoritos con cerdas suaves y precisas.",
+  "Escribe RUTINA y llévate tu tarjeta Club con veinte por ciento de descuento."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7291757.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_33.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true
+  },
+  {
+   "src": "stock/pexels_8479189.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "dipping makeup brush in loose powder",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_25.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_6.jpg",
+   "dur": 3,
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "woman applying powder with soft fluffy brush",
+  "close up beauty blender and makeup brushes",
+  "professional makeup artist applying blush gently"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "No necesitas decenas de pinceles para maquillarte bien cada mañana. Con solo 3 herramientas clave consigues un acabado limpio y natural. Escribe RUTINA en comentarios y consigue tu Tarjeta Club con 20% de descuento. #cuidadofacial #brochasprofesionales #rutinadiaria #makeuptutorial #automaquillaje\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Ответ на частый вопрос",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Ответ на частый вопрос» по прямому брифу клиента (vision2: «Как подобрать домашний уход»). Формат обучающей шпаргалки «Cheat Sheet» из стратегии конвертирует интерес в лиды через оффер клубной карты.\nЧасть кадров — из вирусного ролика вашей ниши (2.6 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.",
+ "hookscore": 73.7,
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "offer",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 59,
+  "parts": {
+   "hook": 11,
+   "relevance": 11,
+   "alive": 9,
+   "text": 11,
+   "match": 10,
+   "cta": 7
+  },
+  "rule_break": false,
+  "problems": [
+   "Static stock-like photo slideshow with artificial zooming creates a low-energy feel",
+   "No actual demonstration of makeup application with the brushes mentioned",
+   "At 00:03 an artificial chat screen appears, interrupting the product presentation"
+  ],
+  "fix": "Show a real makeup artist demonstrating the 3 specific CTR brushes in action on a face rather than static catalogue photos, and frame the call to action as an invitation to get routine guidance instead of a direct discount pitch.",
+  "attempts": 2,
+  "ladder": [
+   "base:59",
+   "nostock:58"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "foreign_footage"
+  ]
+ },
+ "date": "2026-12-16 17:37 UTC"
+}

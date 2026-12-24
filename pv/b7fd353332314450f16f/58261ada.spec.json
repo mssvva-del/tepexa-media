@@ -1,0 +1,186 @@
+{
+ "id": "b7fd353332314450f16f_s1_v5",
+ "pv": "own",
+ "plan_usd": 0.0067,
+ "company": "Alena Body Lounge",
+ "lang": "en",
+ "hook": "Relieve heavy legs and stubborn swelling",
+ "lines": [
+  "Stubborn swelling and heavy limbs need active targeted care.",
+  "Real results show visible improvement in your body curves.",
+  "Hardware roller massage deeply stimulates your sluggish lymphatic flow.",
+  "Book your session online at alenabodylounge.com."
+ ],
+ "say": [
+  "Stubborn swelling and heavy limbs need active targeted care.",
+  "Real results show visible improvement in your body curves.",
+  "Hardware roller massage deeply stimulates your sluggish lymphatic flow.",
+  "Book your session online at alena body lounge dot com."
+ ],
+ "shots": [
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 0.4,
+   "dur": 1.4,
+   "own": true,
+   "part": 0,
+   "shows": "hardware massage on thigh area",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_1.mp4",
+   "ss": 0.4,
+   "dur": 1.4,
+   "own": true,
+   "part": 0,
+   "shows": "roller apparatus massaging thigh",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/gal_0.jpg",
+   "dur": 1.4,
+   "fit": "pad",
+   "own": true,
+   "shows": "body shaping before after results",
+   "cam": null,
+   "zoom": 1.5,
+   "z0": 1.12,
+   "fx": 0.2,
+   "fy": 0.5
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 1.9,
+   "dur": 1.4,
+   "own": true,
+   "part": 1,
+   "shows": "lymphatic roller massage on leg",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_1.mp4",
+   "ss": 1.9,
+   "dur": 1.4,
+   "own": true,
+   "part": 1,
+   "shows": "body sculpting roller therapy",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 3.4,
+   "dur": 1.4,
+   "own": true,
+   "part": 2,
+   "shows": "body contouring roller massage",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_1.mp4",
+   "ss": 3.4,
+   "dur": 1.4,
+   "own": true,
+   "part": 2,
+   "shows": "apparatus massaging upper leg",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 4.9,
+   "dur": 1.0,
+   "own": true,
+   "part": 3,
+   "shows": "specialist performing body massage",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_1.mp4",
+   "ss": 4.9,
+   "dur": 1.4,
+   "own": true,
+   "part": 3,
+   "shows": "roller massage on client thigh",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/gal_1.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "before and after body contours",
+   "cam": null,
+   "zoom": 1.5,
+   "z0": 1.12,
+   "fx": 0.8,
+   "fy": 0.5
+  }
+ ],
+ "stock_queries": [
+  "roller massage hardware treatment on thighs close up",
+  "lymphatic drainage body sculpting device operating smooth daylight",
+  "aesthetic modern spa treatment room massage table"
+ ],
+ "llm_usd": 0.0767,
+ "niche": "body contouring",
+ "ideascore": 70,
+ "ideascore_first": 52,
+ "end_text": [
+  "Book your session",
+  "Hardware body massage"
+ ],
+ "ad_end": true,
+ "end": "Book your session · alenabodylounge.com",
+ "palette": {
+  "key": "a17759",
+  "band": "976847",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "a17759",
+  "band": "976847"
+ },
+ "why": "Series 1 focuses on hardware body sculpting with real studio results. The hook adapts the viral anatomy-of-swelling myth-busting concept (1.6M views) to direct viewers to book a session via Instagram DM.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "film"
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 6,
+  "by": {
+   "script": 0.0049,
+   "create": 0.0323
+  }
+ },
+ "version": 5,
+ "no_cards": true,
+ "rules": "The client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «RESPEC: line4=Book your session online at alenabodylounge.com.;;say4=Book your session online at alena body lounge dot com.»",
+ "qa": {
+  "score": 80,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 12,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "The same static before-after photo is repeated multiple times (at 0:00, 0:03, 0:05, 0:09, 0:11) alternating with the exact same roller massage clip, making the video feel repetitive and monotonous"
+  ],
+  "fix": "Replace the recurring identical before/after still photos with different client results or diverse angles of the treatment in progress.",
+  "attempts": 1,
+  "ladder": [
+   "base:80"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-21 11:49 ET"
+}

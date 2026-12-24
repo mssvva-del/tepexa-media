@@ -1,0 +1,148 @@
+{
+ "id": "602ba44daa5a11097392",
+ "pv": "viral",
+ "plan_usd": 0.0337,
+ "company": "Eli's Walks",
+ "lang": "ru",
+ "hook": "Надоели скучные даты на экскурсиях?",
+ "lines": [
+  "Скучные экскурсии перегружают датами и портретами отцов основателей.",
+  "Мы показываем реальные истории на маршруте в 90 минут.",
+  "Каждый участник получает печатный гид с секретными локациями.",
+  "Бронируйте прогулку на сайте эли волкинг турс."
+ ],
+ "say": [
+  "Скучные экскурсии перегружают датами и портретами отцов основателей.",
+  "Мы показываем реальные истории на маршруте в девяносто минут.",
+  "Каждый участник получает печатный гид с секретными локациями.",
+  "Бронируйте прогулку на сайте эли волкинг турс."
+ ],
+ "shots": [
+  {
+   "src": "clients/602ba44daa5a11097392/donor_igChfAsqmKyld_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "igChfAsqmKyld",
+    "media": "https://scontent-fra9-1.cdninstagram.com/o1/v/t16/f2/m69/AQPJzE4KHycj1noZ9xXPX1Zp4tl49jnwrAsEmD6jrrBt6xXuDgRPWWrSviPZ-1C0UySxWnlSzErPAcZxy8YCRk3J.mp4?strext=1&_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=wlGt06BMdHgQ7kNvwHCe4vU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDMyLmRhc2hfYmFzZWxpbmVfMl92MSIsInhwdl9hc3NldF9pZCI6Nzk3NjE4MzM0NTgzNDgxLCJhc3NldF9hZ2VfZGF5cyI6MTU4MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=87853c83580d9d5b&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HRzZQN1JHQjJ2TFREVXNCQVBXMVN0TG8wdWgzYnFfRUFBQUYVAALIARIAFQIYQGlnX2VwaGVtZXJhbC81NTQ4Nzk4MzNENEY1NDY2MzBCOEE2QkJGQjc2OTJBRV9hdWRpb19kYXNoaW5pdC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm8qr-17_b6gIVAigCQzMsF0AtzMzMzMzNGBJkYXNoX2Jhc2VsaW5lXzJfdjERAHX-B2XmnQEA&_nc_gid=lAUCyG10Ag_NyaEXLFLIYQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_Uj_v6aeySMgyi8ceQjQbEJag7nYP1r9-zTmspCrty5BSIK10flaeLWxpQ1M2SZcnti98LgYaownV9PnsHQuo0Cv8FBSV7t5rBtc70a40uQcqpzcGgPYUppHfQ&oh=00_AQW5CrfmkVd73Kt3W_IXB0sANdIw5olTGMrlqjYnsIWgxg&oe=6B2B24BD",
+    "start": 2.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "bottom",
+   "line": 1,
+   "shows": "Walking past outdoor street cafe",
+   "cam": null
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_20.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "line": 0,
+   "shows": "Independence Hall with statue view",
+   "cam": null
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/donor_igChfAsqmKyld_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igChfAsqmKyld",
+    "media": "https://scontent-fra9-1.cdninstagram.com/o1/v/t16/f2/m69/AQPJzE4KHycj1noZ9xXPX1Zp4tl49jnwrAsEmD6jrrBt6xXuDgRPWWrSviPZ-1C0UySxWnlSzErPAcZxy8YCRk3J.mp4?strext=1&_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=wlGt06BMdHgQ7kNvwHCe4vU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDMyLmRhc2hfYmFzZWxpbmVfMl92MSIsInhwdl9hc3NldF9pZCI6Nzk3NjE4MzM0NTgzNDgxLCJhc3NldF9hZ2VfZGF5cyI6MTU4MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=87853c83580d9d5b&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HRzZQN1JHQjJ2TFREVXNCQVBXMVN0TG8wdWgzYnFfRUFBQUYVAALIARIAFQIYQGlnX2VwaGVtZXJhbC81NTQ4Nzk4MzNENEY1NDY2MzBCOEE2QkJGQjc2OTJBRV9hdWRpb19kYXNoaW5pdC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm8qr-17_b6gIVAigCQzMsF0AtzMzMzMzNGBJkYXNoX2Jhc2VsaW5lXzJfdjERAHX-B2XmnQEA&_nc_gid=lAUCyG10Ag_NyaEXLFLIYQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U_Uj_v6aeySMgyi8ceQjQbEJag7nYP1r9-zTmspCrty5BSIK10flaeLWxpQ1M2SZcnti98LgYaownV9PnsHQuo0Cv8FBSV7t5rBtc70a40uQcqpzcGgPYUppHfQ&oh=00_AQW5CrfmkVd73Kt3W_IXB0sANdIw5olTGMrlqjYnsIWgxg&oe=6B2B24BD",
+    "start": 8.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "bottom",
+   "line": 1,
+   "shows": "Street view along boutique shopfronts",
+   "cam": null
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_22.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "line": 1,
+   "shows": "Elfreth's Alley historic brick houses",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_6566208.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_27.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 0,
+   "shows": "Historic Philadelphia exchange building exterior",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "Philadelphia Old City cobblestone street daylight",
+  "historic brick wall daylight Philadelphia",
+  "walking along historic city street sunny"
+ ],
+ "llm_usd": 0.0523,
+ "niche": "walking tours",
+ "hookscore": 56.8,
+ "ideascore": 68,
+ "ideascore_first": 48,
+ "end_text": [
+  "Бронируйте на сайте",
+  "Маршрут 90 минут"
+ ],
+ "offer": "печатный гид в подарок",
+ "ad_end": true,
+ "end": "Бронируйте на сайте · eli-walking.tours",
+ "why": "Серия 1 из стратегии (Philly Honest Walk) по вирусному формату честного разоблачения (донор 0, 1.3 млн просмотров). Ролик разрушает стереотип о скучных турах и мотивирует забронировать место на сайте.\nЧасть кадров — из вирусного ролика вашей ниши (1.1 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "scribble",
+  "transitions": "sharp",
+  "scenes": [
+   "card3d",
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 70,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 11,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Several photos appear letterboxed with heavy blurred bars (0:04, 0:08, 0:13), breaking the full-screen vertical immersion",
+   "Repeated static photo of Independence Hall shown multiple times (0:08, 0:13)"
+  ],
+  "fix": "Replace the horizontal letterboxed photos with full-screen vertical video footage of Philadelphia walking tours and lively street scenes.",
+  "attempts": 1,
+  "ladder": [
+   "base:70"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.039,
+  "calls": 8,
+  "by": {
+   "viral": 0.0006,
+   "place_of": 0.0002,
+   "script": 0.0048,
+   "create": 0.0339
+  }
+ }
+}

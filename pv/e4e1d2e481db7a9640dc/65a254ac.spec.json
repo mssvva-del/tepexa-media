@@ -1,0 +1,103 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s33",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Слово «грех» означает совсем другое",
+ "lines": [
+  "На иврите «грех» — термин лучников, означающий промах мимо цели.",
+  "Напиши ХЕТ в комментариях, чтобы узнать больше скрытых смыслов текста."
+ ],
+ "say": [
+  "На иврите «грех» — термин лучников, означающий промах мимо цели.",
+  "Напиши ХЕТ в комментариях, чтобы узнать больше скрытых смыслов текста."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_6603386.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "stock/pexels_6603046.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6603190.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_3188.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/e4e1d2e481db7a9640dc/donor_tt7701008391480577294_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "tt7701008391480577294",
+    "media": "https://v45.tiktokcdn-us.com/2573afdff1f6f1344c7a9c2d2d1b6726/6b24a633/video/tos/useast5/tos-useast5-v-85c255-tx/oEzea9sdtggRAx4AeUetQdLgReYABVMffB4ln1/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1193&ft=aEKfuqT0mI2PD12TdcYS3wU0NmLnaeF~O5&mime_type=video_mp4&rc=NzU6PDY5PDQ0PDRoN2dnO0BpanZ5NG45cnFxZTQzZzM2NEBfMTJiLTUzXzMxNF42MTYwYSNxY24tMmRzaGNhLS1kLS9zcw%3D%3D&vvpl=1&l=202612172118441F1648AD35EA2F1EF4B4&btag=e0708d000",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "line": 1,
+   "shows": "mirrored smartphone screen recording notes",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "young people walking tel aviv street sun",
+  "hands holding open bible book reading",
+  "hebrew letters calligraphy ancient parchment writing"
+ ],
+ "paid": true,
+ "end": "Напиши ХЕТ в комментариях",
+ "offer": "",
+ "caption": "Что на самом деле значит слово «грех» в оригинале Писания? Напиши ХЕТ в комментариях, разберём древний корень вместе. #иврит #библиябезмифов #израиль #смысл\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Иврит: что теряется в переводе",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Серия «Иврит: что теряется в переводе». Использует механику вирусного вовлечения через комментарий конкретного слова (донор 6, 10.8 млн просмотров).\nЧасть кадров — из вирусного ролика вашей ниши (10.8 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "STRATEGY 06.12 (Sergey): main audience is now YOUTH, 16–25, Russian-speaking in Israel. Every video: bright, fast, alive, viral. Hook in the first 1–2 s (provocative question, myth vs fact, «POV:», «you were told… but», a surprising Hebrew word, a trending format); cuts every 1–2 s; bold motion text; energetic music; 8–20 s; ending CTA every time: comment a word / question, «пиши нам в WhatsApp», «сохрани и отправь другу». Topics youth care about: identity, loneliness, anxiety, meaning, faith vs science, relationships, social media pressure, «is the Bible fake?», Hebrew roots, life in Israel. Language: simple, «ты», modern, light humour; no preaching, no church jargon. Formats: street-style questions, myth-busting, quiz/guess, «3 facts», reaction-style, short dialogues.\nRussian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Big text NEVER over faces. Allowed footage: young people in Israel (city, beach, friends, study), Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters. FORBIDDEN in any frame: Torah scrolls or synagogue objects, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, praying hands on church pews. Say «Иешуа» or «Иисус»; framing is Jewish Christianity, no talit/kippah/menorah. No pressure, no promises, never «бесплатно», no gifts for coming, never address children or school-age kids directly.\n17.12 client: DEEPER + MORE VIRAL. Every video gives one real insight (Hebrew word/root, context, myth vs text with ref), not slogans. Hook 1-2 s (question/myth/POV). End: comment-bait CTA (write a WORD / answer in comments). No phone numbers in voice.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.",
+ "hookscore": 59.8,
+ "style_veto": "The ending style matches a very recent video which violates the uniqueness rule for last looks.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "scribble",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 80,
+  "parts": {
+   "hook": 16,
+   "relevance": 12,
+   "alive": 15,
+   "text": 13,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [
+   "На 0:03-0:05 экран телефона перевернут вверх ногами, что сбивает с толку",
+   "Слишком много стокового абстрактного видеоряда (лучники, клавиатура, телефон)"
+  ],
+  "fix": "Замените перевернутый кадр со смартфоном на нормальный скриншот или покажите человека, читающего текст, чтобы видео выглядело профессионально и нативно.",
+  "attempts": 1,
+  "ladder": [
+   "base:80"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-21 09:07 UTC"
+}

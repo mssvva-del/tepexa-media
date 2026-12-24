@@ -1,0 +1,87 @@
+{
+ "id": "20c333a2e1fcf3d8a5c2",
+ "pv": "viral",
+ "plan_usd": 0.0228,
+ "company": "Diana Sharivker",
+ "lang": "ru",
+ "hook": "Одно ДТП — минус 20 000 ₪",
+ "lines": [
+  "Бампер современной машины стоит больше годовой страховки.",
+  "В Израиле авария на трассе приносит огромные судебные счета.",
+  "Поэтому важно заранее защитить себя от лишних крупных выплат.",
+  "Напишите мне в личные сообщения для точного расчета."
+ ],
+ "say": [
+  "Бампер современной машины стоит больше годовой страховки.",
+  "В Израиле авария на трассе приносит огромные судебные счета.",
+  "Поэтому важно заранее защитить себя от лишних крупных выплат.",
+  "Напишите мне в личные сообщения для точного расчета."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_40057140.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "car headlight with water drops",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_16668187.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35599207.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_32853898.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "car driving on highway",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_130438.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "desert rock formations under sky",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "damaged car bumper close up roadside daylight",
+  "highway traffic sunny daylight Israel road",
+  "signing vehicle insurance policy contract table daylight"
+ ],
+ "llm_usd": 0.0354,
+ "niche": "auto insurance",
+ "hookscore": 68.8,
+ "ideascore": 90,
+ "ideascore_first": 54,
+ "engine": "fish",
+ "fish_voice": "d567e990d9ad433892ed15ecfd70ce54",
+ "own_voice": true,
+ "disc": "Информация не является индивидуальной юридической консультацией.",
+ "end_text": [
+  "[",
+  "\""
+ ],
+ "ad_end": true,
+ "end": "[",
+ "why": "Использован донор с хуком о конкретной финансовой сумме и цене ошибки (3,7 млн просмотров). Ролик наглядно показывает масштаб непредвиденных трат при аварии и привлекает водителей написать в личные сообщения.",
+ "spare": [],
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [
+   "counter"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ }
+}

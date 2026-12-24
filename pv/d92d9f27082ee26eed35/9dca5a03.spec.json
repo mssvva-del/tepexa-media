@@ -1,0 +1,114 @@
+{
+ "id": "d92d9f27082ee26eed35",
+ "pv": "viral",
+ "plan_usd": 0.0054,
+ "company": "Korean Kiosk",
+ "lang": "ru",
+ "hook": "Как найти уход среди 100 брендов?",
+ "lines": [
+  "Сотни баночек ухода часто только перегружают кожу.",
+  "В Кореан Киоск подбирают понятную систему ухода.",
+  "Более 100 проверенных корейских брендов со 100% оригинальностью.",
+  "Переходите на сайт и получайте доставку от 5000 рублей."
+ ],
+ "say": [
+  "Сотни баночек ухода часто только перегружают кожу.",
+  "В Кореан Киоск подбирают понятную систему ухода.",
+  "Более ста проверенных корейских брендов со сто процентной оригинальностью.",
+  "Переходите на сайт и получайте доставку от пяти тысяч рублей."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7754395.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/d92d9f27082ee26eed35/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "line": 1,
+   "shows": "woman talking to camera in store",
+   "cam": true
+  },
+  {
+   "src": "stock/pexels_7011327.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7614398.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7316101.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "korean skincare bottles shelves aesthetic shop",
+  "skincare serum dropper texture close up macro",
+  "korean beauty cosmetic shop display daylight"
+ ],
+ "llm_usd": 0.0242,
+ "niche": "korean skincare",
+ "hookscore": 80.2,
+ "ideascore": 74,
+ "end_text": [
+  "Заказывайте на сайте",
+  "Доставка от 5000 рублей"
+ ],
+ "ad_end": true,
+ "end": "Заказывайте на сайте · koreankiosk.ru",
+ "why": "Серия «Знакомство с Korean Kiosk» по формуле вирусного ролика о перегруженности рутиной (28,4 млн просмотров у донора №3). Ролик снимает боль сложного выбора баночек и ведет целевую аудиторию в каталог на сайте koreankiosk.ru.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "scribble",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 10,
+   "alive": 12,
+   "text": 13,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": true,
+  "problems": [
+   "Voiceover talks over a girl who is talking on camera (fake testimonial / mismatched speech) at 00:06-00:08",
+   "Generic stock footage is heavily reused across shots (same still bottles repeated multiple times)"
+  ],
+  "fix": "Remove the shot with the girl speaking under voiceover and replace repetitive generic stock clips with real dynamic footage of Korean cosmetics from the store.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "alive",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0045
+  }
+ }
+}

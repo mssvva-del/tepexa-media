@@ -1,0 +1,21 @@
+{
+ "id": "enc_b3_adivina",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Adivina el look de estos colores",
+ "lines": [
+  "Rosa con el dedo…",
+  "Brocha fina al final",
+  "¡Así queda!",
+  "¿Lo llevarías? Sí o no"
+ ],
+ "caption": "Adivina el look de estos colores 🎨 ¿Acertaste?\n¿Lo llevarías? Escribe SÍ o NO.\n\n#paletadesombras #maquillajedeojos #sombrasdeojos #maquillaje #encanto",
+ "kind": "quiz",
+ "style": "new format batch3",
+ "qa": {
+  "pass": true,
+  "score": 82,
+  "note": "gate 23.12"
+ }
+}

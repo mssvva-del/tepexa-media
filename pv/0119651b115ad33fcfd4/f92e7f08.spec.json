@@ -1,0 +1,122 @@
+{
+ "id": "0119651b115ad33fcfd4_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Bossa Nova Apartments",
+ "lang": "uk",
+ "hook": "Замість тісного готелю в Одесі",
+ "lines": [
+  "Обирайте приватний відпочинок біля басейну замість готелю.",
+  "Купайтеся в чистій воді та засмагайте щодня.",
+  "Смажте смачне барбекю у власному затишному дворику.",
+  "Напишіть нам у Дірект для бронювання відпочинку."
+ ],
+ "say": [
+  "Обирайте приватний відпочинок біля басейну замість готелю.",
+  "Купайтеся в чистій воді та засмагайте щодня.",
+  "Смажте смачне барбекю у власному затишному дворику.",
+  "Напишіть нам у Дірект для бронювання відпочинку."
+ ],
+ "shots": [
+  {
+   "src": "clients/0119651b115ad33fcfd4/own_1.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "own": true,
+   "shows": "outdoor swimming pool and sky",
+   "cam": null
+  },
+  {
+   "src": "clients/0119651b115ad33fcfd4/igp_3.jpg",
+   "dur": 1.5,
+   "own": true,
+   "strength": 7,
+   "shows": "woman smiling in swimming pool",
+   "cam": null
+  },
+  {
+   "src": "clients/0119651b115ad33fcfd4/own_0.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "own": true,
+   "shows": "fire burning in outdoor grill",
+   "cam": null
+  },
+  {
+   "src": "clients/0119651b115ad33fcfd4/igp_5.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 5,
+   "shows": "woman sunbathing on poolside lounger",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "sunlit townhouse exterior with patio garden",
+  "clear outdoor pool surface sunny day",
+  "wooden veranda table morning light flowers"
+ ],
+ "llm_usd": 0.0827,
+ "niche": "short term rentals",
+ "hookscore": 56.8,
+ "ideascore": 73,
+ "ideascore_first": 61,
+ "end_text": [
+  "Напишіть у Дірект",
+  "Таунхауси біля моря"
+ ],
+ "ad_end": true,
+ "end": "Напишіть у Дірект · @bossanova.apartments",
+ "palette": {
+  "key": "37bbaa",
+  "band": "2c9688",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "37bbaa",
+  "band": "2c9688"
+ },
+ "why": "Серія 1: огляд найкращих таунхаусів за форматом вірусного туру (18,4 млн переглядів). Відео демонструє реальні переваги комплексу — прямий вихід на терасу та басейн — і веде глядача в Direct.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 76,
+  "parts": {
+   "hook": 14,
+   "relevance": 17,
+   "alive": 10,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Misses showing the interiors of the townhouses as requested ('Огляд кількох найкращих апартаментів')",
+   "Відеоряд повторюється: один і той самий кадр із дівчатами на шезлонгах показується двічі (на 0:00, 0:03, 0:07, 0:11)",
+   "Не показано самі апартаменти/таунхауси зсередини, хоча це головна послуга подобової оренди",
+   "Багато статичних планів та повторів дівчини в басейні"
+  ],
+  "fix": "Replace the repeated clips of sunbathing and the pool with video tours of the interior apartments and bedrooms to showcase the townhouses.",
+  "attempts": 1,
+  "ladder": [
+   "base:76"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 4,
+  "by": {
+   "script": 0.0051,
+   "create": 0.0152
+  }
+ }
+}

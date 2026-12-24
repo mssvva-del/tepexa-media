@@ -1,0 +1,95 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s37",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Почему еврей не может верить в Иисуса?",
+ "lines": [
+  "Миф: вера в Иешуа делает тебя совсем чужим.",
+  "Но слово еврей всегда означало человека перешедшего.",
+  "Шаул прямо писал: «еврей от евреев», Филиппийцам 3:5.",
+  "Напиши ЕВРЕЙ в комментариях, чтобы узнать правду о своих корнях из первоисточника."
+ ],
+ "say": [
+  "Миф: вера в Иешуа делает тебя совсем чужим.",
+  "Но слово еврей всегда означало человека перешедшего.",
+  "Шаул прямо писал: «еврей от евреев», Филиппийцам три, пять.",
+  "Напиши ЕВРЕЙ в комментариях, чтобы узнать правду о своих корнях из первоисточника."
+ ],
+ "shots": [
+  {
+   "src": "stock/pixabay_186171.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "waving flag of Israel",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_39686968.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "girl sitting on wooden pier",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_197974.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "flipping pages of calendar",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_5975317.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "finger pointing to Hebrew text",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_32332684.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "person reading book in cafe",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_32332684.mp4",
+   "ss": 2.5,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "person reading book in cafe",
+   "cam": null,
+   "wlen": 1.5
+  }
+ ],
+ "stock_queries": [
+  "young Israeli man speaking outdoor Tel Aviv",
+  "Hebrew Bible open on table hands flipping pages",
+  "young people walking Jerusalem street daylight"
+ ],
+ "paid": true,
+ "end": "Напиши ЕВРЕЙ в комментариях",
+ "offer": "",
+ "caption": "Разбираем древние корни веры без стереотипов и давления. Напиши ЕВРЕЙ в комментариях! Сайт: mdbaisrael.com #библиябезмифов #израиль #иешуа #евреи\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Еврей и вера в Иешуа: корни",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Серия «Еврей и вера в Иешуа: корни». Хук на основе вирусного видео донора 1 (2,4 млн просмотров) с острым вопросом идентичности русскоязычных израильтян.",
+ "rules": "Russian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Audience: YOUTH 16–25, Russian-speaking in Israel. Hook 1–2 s (question, myth vs fact, «POV», a surprising Hebrew word); a cut every ≤1.5 s; 15–20 s; language simple, «ты», light humour, no preaching, no church jargon. Big text NEVER over faces.\nDEEPER + MORE VIRAL: every video = one real insight (Hebrew word / root → example → verse reference), not slogans. End: comment-bait CTA (write a WORD in the comments, own word per video). No phone numbers, no WhatsApp, no meeting ads in the voice.\nFootage: the community's OWN videos (services, youth, people) first; allowed: young people in Israel, Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters.\nFORBIDDEN in any frame: Torah scrolls or synagogue objects, Torah case or mantle, talit, menorah, tefillin, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, damaged / torn / cracked / burning Bibles or holy books, close-up faces of children, Christmas tree or New Year / winter holiday decorations, praying hands on church pews.\nSay «Иешуа» or «Иисус»; Jewish Christianity framing. No pressure, no promises, never «бесплатно», no gifts for coming, never address children directly.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКОЙ, ПРАВДА, СПИСОК, ХЕТ, КОРНИ, АМИНЬ, ШАЛОМ, НЕФЕШ, РУАХ, ХЕСЕД, ПАВЕЛ",
+ "hookscore": 69.2,
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "scribble",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ }
+}

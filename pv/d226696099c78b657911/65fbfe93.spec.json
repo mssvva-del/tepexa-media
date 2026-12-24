@@ -1,0 +1,150 @@
+{
+ "src": "/Users/sergejmolodan/tpx-quality/out/d226696099c78b657911_h1_src.mp4",
+ "ss": 0,
+ "to": 11.4,
+ "out": "/Users/sergejmolodan/tpx-quality/out/d226696099c78b657911_h1_clean.mp4",
+ "crops": [
+  [
+   0,
+   0.95,
+   0.5,
+   1.0
+  ],
+  [
+   0.95,
+   1.7,
+   0.5,
+   1.12
+  ],
+  [
+   1.7,
+   2.4,
+   0.5,
+   1.28
+  ],
+  [
+   2.4,
+   3.6,
+   0.5,
+   1.0
+  ],
+  [
+   3.6,
+   5.2,
+   0.5,
+   1.0,
+   "/Users/sergejmolodan/tpx-quality/clients/d226696099c78b657911/raw/art_no.mp4",
+   0
+  ],
+  [
+   5.2,
+   6.2,
+   0.5,
+   1.22
+  ],
+  [
+   6.2,
+   7.4,
+   0.5,
+   1.0,
+   "/Users/sergejmolodan/tpx-quality/clients/d226696099c78b657911/raw/yt_GdyOa4dWabQ.mp4",
+   0
+  ],
+  [
+   7.4,
+   8.6,
+   0.5,
+   1.08
+  ],
+  [
+   8.6,
+   10.1,
+   0.5,
+   1.0,
+   "/Users/sergejmolodan/tpx-quality/clients/d226696099c78b657911/raw/art_yes.mp4",
+   0
+  ],
+  [
+   10.1,
+   11.4,
+   0.5,
+   1.2
+  ]
+ ],
+ "phrases": [
+  [
+   0.0,
+   2.46,
+   "я хочу помочь клиенту,"
+  ],
+  [
+   2.58,
+   3.8,
+   "то для меня это сразу проигрышная"
+  ],
+  [
+   3.8,
+   4.12,
+   "позиция."
+  ],
+  [
+   4.24,
+   5.2,
+   "То есть я сразу проиграл."
+  ],
+  [
+   5.38,
+   8.88,
+   "В позиции самогипноза она звучит «я"
+  ],
+  [
+   8.88,
+   11.4,
+   "уже помог этому клиенту»."
+  ]
+ ],
+ "hook": "Фраза, которая проваливает твою сессию",
+ "label": "Досмотри до конца",
+ "end": [
+  "Ссылка в профиле: 11 методов гипнотерапии",
+  "kulchytskyy.com.ua/hypnotools"
+ ],
+ "hook_top": 270,
+ "hook_dur": 2.8,
+ "sub_y": 1560,
+ "plates": [
+  [
+   2.6,
+   3.6,
+   "Позиция проигрыша"
+  ]
+ ],
+ "plate_y": 280,
+ "qa": {
+  "score": 81,
+  "pass": true,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 14,
+   "text": 14,
+   "match": 14,
+   "cta": 8
+  },
+  "problems": [
+   "Talking head framed with low-quality webcam lighting and repetitive close-up framing",
+   "Graphics slides interrupt the dynamic pacing with plain static text",
+   "CTA at the end lacks verbal reinforcement from the speaker"
+  ],
+  "fix": "Improve webcam lighting and audio energy, replace flat graphic text cards with dynamic kinetic typography overlays directly over B-roll or expressive speaking, and voice over the final call to action.",
+  "by": "hand 11.12, worker.py gate"
+ },
+ "id": "d226696099c78b657911_h1",
+ "company": "Артём Кульчицкий · hypnotools",
+ "lang": "ru",
+ "kind": "own_voice_talkclip",
+ "end_text": "Ссылка в профиле: 11 методов гипнотерапии · kulchytskyy.com.ua/hypnotools",
+ "say": "я хочу помочь клиенту, то для меня это сразу проигрышная позиция. То есть я сразу проиграл. В позиции самогипноза она звучит «я уже помог этому клиенту».",
+ "paid": true,
+ "caption": "Фраза, которая проваливает твою сессию.\n\n«Я хочу помочь клиенту» — это уже позиция проигрыша. Сильная позиция: «я уже помог этому клиенту».\n\nСсылка в профиле: 11 методов гипнотерапии — kulchytskyy.com.ua/hypnotools"
+}

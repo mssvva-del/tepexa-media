@@ -1,0 +1,110 @@
+{
+ "id": "b70654c078a347407e90",
+ "pv": "viral",
+ "plan_usd": 0.004,
+ "company": "Indoor Weather Pros",
+ "lang": "en",
+ "hook": "AC dead in Austin heat?",
+ "lines": [
+  "When your air conditioner remote fails to cool down,",
+  "skilled cooling technicians arrive quickly to restore cold air.",
+  "Expert hands diagnose problems honestly without pushing replacements.",
+  "Call 512-528-8288 for immediate emergency cooling service right now."
+ ],
+ "say": [
+  "When your air conditioner remote fails to cool down,",
+  "skilled cooling technicians arrive quickly to restore cold air.",
+  "Expert hands diagnose problems honestly without pushing replacements.",
+  "Call five one two, five two eight, eighty-two eighty-eight for immediate emergency cooling service right now."
+ ],
+ "shots": [
+  {
+   "src": "clients/b70654c078a347407e90/s0.png",
+   "dur": 1.5,
+   "fit": "pad"
+  },
+  {
+   "src": "clients/b70654c078a347407e90/s1.png",
+   "dur": 1.5,
+   "fit": "pad"
+  },
+  {
+   "src": "clients/b70654c078a347407e90/gal_0.jpg",
+   "dur": 1.8,
+   "fit": "pad",
+   "own": true,
+   "shows": "Austin skyline over river bridge",
+   "cam": null
+  },
+  {
+   "src": "clients/b70654c078a347407e90/gal_3.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "smiling technician near equipment trailer",
+   "cam": true
+  }
+ ],
+ "stock_queries": [
+  "digital thermostat high temperature indoor heat",
+  "hvac technician checking outdoor condenser unit pressure gauges",
+  "cold airflow vents blowing air conditioner daylight"
+ ],
+ "llm_usd": 0.0427,
+ "niche": "hvac",
+ "hookscore": 75.2,
+ "end_text": [
+  "Call 512-528-8288",
+  "Same day Austin dispatch"
+ ],
+ "ad_end": true,
+ "end": "Call 512-528-8288 · indoorweatherpros.com",
+ "palette": {
+  "key": "9d7432",
+  "band": "9d7432",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "9d7432",
+  "band": "9d7432"
+ },
+ "why": "Series 1 emergency response adapting the viral heat-crisis hook format (28M views on midsummer AC failures) to prompt immediate phone calls for same-day repair in Austin.\nSome shots come from a viral video in your niche (12.0M views) to boost reach; your product and call to action open and close the video.",
+ "qa": {
+  "score": 58,
+  "parts": {
+   "hook": 8,
+   "relevance": 12,
+   "alive": 7,
+   "text": 13,
+   "match": 9,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "The video opens with a static, boring website screenshot instead of dynamic footage of an AC unit or technician working.",
+   "The final technician shot drags on for nearly 9 seconds with almost no motion or cut, killing pacing.",
+   "Repetitive cuts back to the website screenshot and the static Austin bridge photo make the ad feel like a cheap slideshow."
+  ],
+  "fix": "Replace the website screenshots and static stock photo with real video clips of technicians servicing outdoor AC units and restoring cool air.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "nodonor:58"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "rule_break",
+   "foreign_footage",
+   "hook"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.004
+  }
+ }
+}

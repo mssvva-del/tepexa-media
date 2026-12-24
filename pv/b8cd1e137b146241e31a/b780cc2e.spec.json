@@ -1,0 +1,22 @@
+{
+ "id": "enc_b3_quelook",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Qué look eres hoy?",
+ "lines": [
+  "Natural",
+  "Glam",
+  "Atrevida",
+  "Romántica",
+  "¿Cuál eres tú? Escríbelo abajo"
+ ],
+ "caption": "¿Qué look eres hoy: natural, glam, atrevida o romántica? 💄\nEscríbelo abajo y etiqueta a tu amiga.\n\n#maquillaje #looks #maquillajedeojos #quiz #encanto",
+ "kind": "quiz",
+ "style": "new format batch3",
+ "qa": {
+  "pass": true,
+  "score": 76,
+  "note": "gate 23.12"
+ }
+}

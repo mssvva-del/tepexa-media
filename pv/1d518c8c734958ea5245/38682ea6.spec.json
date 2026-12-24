@@ -1,0 +1,119 @@
+{
+ "id": "1d518c8c734958ea5245",
+ "pv": "viral",
+ "plan_usd": 0.0055,
+ "company": "Assaia",
+ "lang": "en",
+ "hook": "Stop Calling This Cheese Boat",
+ "lines": [
+  "Stop calling this classic dish just cheese boat.",
+  "Experience rich culinary traditions with savory roasted meats.",
+  "Enjoy elegant banquet setups and warm hospitality tonight.",
+  "Book your evening table on our official website."
+ ],
+ "say": [
+  "Stop calling this classic dish just cheese boat.",
+  "Experience rich culinary traditions with savory roasted meats.",
+  "Enjoy elegant banquet setups and warm hospitality tonight.",
+  "Book your evening table on our official website."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38236559.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_36833283.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_20416788.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35379569.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_19008579.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Website header for Assaia restaurant",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "mixing egg yolk into steaming khachapuri cheese boat",
+  "elegant restaurant garden lounge dining table candles night",
+  "georgian food spread khinkali meat grill dinner luxury"
+ ],
+ "llm_usd": 0.0464,
+ "niche": "georgian restaurant",
+ "hookscore": 64.5,
+ "ideascore_first": 68,
+ "end_text": [
+  "Book your table",
+  "Georgian Fine Dining"
+ ],
+ "ad_end": true,
+ "end": "Book your table · Assaia.us",
+ "why": "Использована вирусная механика донора #1 (дебаты вокруг аутентичности хачапури с 49 млн просмотров) и серия 'The Right Way' из стратегии, чтобы привлечь гурманов Нью-Йорка к бронированию столов.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 10,
+   "relevance": 7,
+   "alive": 10,
+   "text": 9,
+   "match": 7,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Stock footage used to showcase restaurant services, dishes, and banquets as the venue's own",
+   "Voiceover and visuals are completely mismatched (e.g. mentions savory roasted meats while showing chat UI and website screenshot)"
+  ],
+  "fix": "Replace generic stock clips and static screenshots with authentic, mouthwatering video footage of Assaia's real Georgian dishes, banquet hall, and dining atmosphere.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0011,
+   "script": 0.0043
+  }
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "id": "cf2f919639fa85b75a61",
+ "pv": "viral",
+ "plan_usd": 0.0047,
+ "company": "Oumua",
+ "lang": "en",
+ "hook": "Gasping for air after five minutes?",
+ "lines": [
+  "Respiratory fatigue limits endurance before muscles actually fail.",
+  "Oumua trains breathing resistance with 6 dual levels.",
+  "Smart AI tracking measures your real lung capacity.",
+  "Get Oumua Pro for $69 online today."
+ ],
+ "say": [
+  "Respiratory fatigue limits endurance before muscles actually fail.",
+  "Oomua trains breathing resistance with six dual levels.",
+  "Smart A I tracking measures your real lung capacity.",
+  "Get Oomua Pro for sixty-nine dollars online today."
+ ],
+ "shots": [
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7571477099173661983_1.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "ot7571477099173661983",
+    "media": "https://v45.tiktokcdn-eu.com/0e3000f78124488ec69cbe147aec719b/6b1995c3/video/tos/alisg/tos-alisg-ve-37c799-sg/oYDTopbfERL0AF4kyQVIlAESA4EEBjD1EEpfRZ/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=728&ft=efu~KomwKPCTuNvjVZmpSAzfuxyNFB4kaYlc&mime_type=video_mp4&rc=Omk4O2g4ZGZoOGc6O2Q2OEBpanNpcHQ5cmhuNzMzaTczNEBjX2A1Y14xNTIxY2M2Li4yYSNlMWxzMmQ0aDZhLS1kMTJzcw%3D%3D&vvpl=1&l=20261208175319BBEDA6F468F409A8F464&btag=e0008d000&sp_exp=hash_v0",
+    "start": 44.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "shows": "holding device at basketball court",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7568479858368482591_1_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "woman using breathing trainer device",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7568339438686850334_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7568339438686850334",
+    "media": "https://v45.tiktokcdn-eu.com/c9a822c4d27d7b7a343d9f5579c3d329/6b1995a2/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oMApIBBJhsBfJCuCIaWXq6QiQI1iIC09iEAALW/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=878&ft=efu~KomwKPCTuNvjVZmpSAzfuxyNFB4kaYlc&mime_type=video_mp4&rc=NTU4NDMzaTQ6ODk8aWhkNEBpM3BlOG85cjs1NzMzaTczNEBgYl8wMWAxNTUxYV8xXy80YSMxbmxhMmRjNjFhLS1kMTJzcw%3D%3D&vvpl=1&l=20261208175319BBEDA6F468F409A8F464&btag=e000bd000&sp_exp=hash_v0",
+    "start": 1.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "unboxing breathing trainer product package",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/donor_ot7584751994506611998_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7584751994506611998",
+    "media": "https://v45.tiktokcdn-eu.com/f4dbd28d0668b1ca0b6f72502688531f/6b1995ae/video/tos/useast8/tos-useast8-ve-0068c004-tx2/oQAJAc6oyidC1CTQI0iBx9fAErk3AnDKiqChmI/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=717&ft=efu~KomwKPCTuNvjVZmpSAzfuxyNFB4kaYlc&mime_type=video_mp4&rc=PDc3aWQ5PDdmM2k7Zjg6aEBpM3RobGs5cmo6ODMzaTczNEBjMS5jYV9iNmIxYzBhX141YSMtYWRuMmRzNC5hLS1kMTJzcw%3D%3D&vvpl=1&l=20261208175319BBEDA6F468F409A8F464&btag=e0008d000&sp_exp=hash_v0",
+    "start": 28.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "hand holding breathing trainer device",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/prod_1.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "breathing trainer device with app",
+   "cam": null
+  },
+  {
+   "src": "clients/cf2f919639fa85b75a61/prod_0.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "product set layout against black",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "athlete running track exhausted daylight close up",
+  "sportsman hands holding breathing resistance trainer device",
+  "smartphone screen displaying athletic performance metrics interface"
+ ],
+ "llm_usd": 0.0432,
+ "niche": "fitness technology",
+ "hookscore": 80.2,
+ "ideascore": 78,
+ "end_text": [
+  "Visit oumua.me",
+  "Oumua Pro $69"
+ ],
+ "ad_end": true,
+ "end": "Visit oumua.me · www.oumua.me",
+ "why": "Following Series 1 and the client's direct brief to showcase athletic training in action, this video tackles the concrete athletic pain of early breathing exhaustion. The hook adapts the viral structure of high-endurance performance challenges (inspired by donor 1 with 11M views) to drive immediate conversions to the Oumua Pro special price.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 84,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 15,
+   "text": 12,
+   "match": 14,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Repeated footage: unboxing shot repeats at 0:01 and 0:10, and phone/device shot repeats at 0:00, 0:09, 0:11, and 0:13",
+   "Captions overlay heavily across device and interface details in multiple frames"
+  ],
+  "fix": "Reposition captions away from screen graphics and use varied demonstration footage instead of repeating the same clips.",
+  "attempts": 1,
+  "ladder": [
+   "base:84"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 3,
+  "by": {
+   "viral": 0.0007,
+   "script": 0.0039
+  }
+ }
+}

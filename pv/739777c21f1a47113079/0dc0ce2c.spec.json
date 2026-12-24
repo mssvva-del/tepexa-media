@@ -1,0 +1,135 @@
+{
+ "id": "739777c21f1a47113079_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Lak Perfect",
+ "lang": "he",
+ "hook": "מריחה לא מדויקת הורסת הכל",
+ "lines": [
+  "מריחה לא מדויקת מסביב לקוטיקולה הורסת את כל המראה.",
+  "אצלנו בשינקין מקפידים על דיוק מקסימלי בכל שכבה.",
+  "מבנה אנטומי נקי ומדויק שמחזיק מעמד לאורך זמן.",
+  "היכנסי לאתר לאק פרפקט לקביעת תור בשינקין 15."
+ ],
+ "say": [
+  "מריחה לא מדויקת מסביב לקוטיקולה הורסת את כל המראה.",
+  "אצלנו בשינקין מקפידים על דיוק מקסימלי בכל שכבה.",
+  "מבנה אנטומי נקי ומדויק שמחזיק מעמד לאורך זמן.",
+  "היכנסי לאתר לאק פרפקט לקביעת תור בשינקין חמש עשרה."
+ ],
+ "shots": [
+  {
+   "src": "clients/739777c21f1a47113079/donor_oiDfSZi28tAu-_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDfSZi28tAu-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m366/AQMQnWdk0AZiPSkXq-FKb4nYbIBKHiH8P_vN0vgdaz7NWRxuX7FZHZcUrV1-skxEUJSUmVCVNF92vq9nwWNYJWxvgiK_OnKAnzeCxDU.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=lQTaxPvTk6EQ7kNvwEo93dD&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmFkLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LWFkc19xOTAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjU2NzA2NzM0MzM1MjQyNywiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MjUwODQyNzA1NjM1Mjc1MiwiYXNzZXRfYWdlX2RheXMiOjQyLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjUsImJpdHJhdGUiOjczMDMzNjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=UFOG7YBv5vYC2mR_1OXWNg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxRnigCW3aUhLqOaPMAZsJmppvZr8nfW8o1txfcK95aZlVMZxzbm7H_FObNC8rnJVMc-z4rjMScJiWikgftYRXtTVz4mlzfW1wfcMEa9j6dtm-w5IB9o_ELziKU&oh=00_AQVOd8N6-n4FT-vv9KKenYoJfnhrI94qQT63Vjrncy4AUA&oe=6B287DA3",
+    "start": 13.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "Nail artist painting client nails",
+   "cam": null
+  },
+  {
+   "src": "clients/739777c21f1a47113079/donor_oiDfSZi28tAu-_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDfSZi28tAu-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m366/AQMQnWdk0AZiPSkXq-FKb4nYbIBKHiH8P_vN0vgdaz7NWRxuX7FZHZcUrV1-skxEUJSUmVCVNF92vq9nwWNYJWxvgiK_OnKAnzeCxDU.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=lQTaxPvTk6EQ7kNvwEo93dD&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmFkLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LWFkc19xOTAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjU2NzA2NzM0MzM1MjQyNywiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MjUwODQyNzA1NjM1Mjc1MiwiYXNzZXRfYWdlX2RheXMiOjQyLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjUsImJpdHJhdGUiOjczMDMzNjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=UFOG7YBv5vYC2mR_1OXWNg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxRnigCW3aUhLqOaPMAZsJmppvZr8nfW8o1txfcK95aZlVMZxzbm7H_FObNC8rnJVMc-z4rjMScJiWikgftYRXtTVz4mlzfW1wfcMEa9j6dtm-w5IB9o_ELziKU&oh=00_AQVOd8N6-n4FT-vv9KKenYoJfnhrI94qQT63Vjrncy4AUA&oe=6B287DA3",
+    "start": 6.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Manicurist filing client nails with drill",
+   "cam": null
+  },
+  {
+   "src": "clients/739777c21f1a47113079/donor_oiDfSZi28tAu-_2.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDfSZi28tAu-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m366/AQMQnWdk0AZiPSkXq-FKb4nYbIBKHiH8P_vN0vgdaz7NWRxuX7FZHZcUrV1-skxEUJSUmVCVNF92vq9nwWNYJWxvgiK_OnKAnzeCxDU.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=lQTaxPvTk6EQ7kNvwEo93dD&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmFkLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LWFkc19xOTAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjU2NzA2NzM0MzM1MjQyNywiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MjUwODQyNzA1NjM1Mjc1MiwiYXNzZXRfYWdlX2RheXMiOjQyLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjUsImJpdHJhdGUiOjczMDMzNjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=UFOG7YBv5vYC2mR_1OXWNg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxRnigCW3aUhLqOaPMAZsJmppvZr8nfW8o1txfcK95aZlVMZxzbm7H_FObNC8rnJVMc-z4rjMScJiWikgftYRXtTVz4mlzfW1wfcMEa9j6dtm-w5IB9o_ELziKU&oh=00_AQVOd8N6-n4FT-vv9KKenYoJfnhrI94qQT63Vjrncy4AUA&oe=6B287DA3",
+    "start": 17.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Pedicurist treating client foot soles",
+   "cam": null
+  },
+  {
+   "src": "clients/739777c21f1a47113079/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Close-up of manicured fingernails",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "macro nail polish application cuticle close up",
+  "clean manicure shiny gel polish reflection daylight",
+  "manicure cuticle work precision tool macro"
+ ],
+ "llm_usd": 0.0844,
+ "niche": "nail salon",
+ "hookscore": 63.0,
+ "ideascore": 69,
+ "ideascore_first": 57,
+ "end_text": [
+  "הזמיני תור באתר",
+  "שינקין 15 תל אביב"
+ ],
+ "ad_end": true,
+ "end": "הזמיני תור באתר · lak-perfect.co.il",
+ "why": "Серия 1 по брифу («Показать мои работы») с опорой на вирусный формат макро-деталей и чистой работы без кликбейта. Ролик акцентирует внимание на безупречной эстетике покрытия и направляет на запись через сайт lak-perfect.co.il.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 68,
+  "parts": {
+   "hook": 11,
+   "relevance": 14,
+   "alive": 10,
+   "text": 13,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Repeated footage loops throughout the short video (same manicurist clip used multiple times)",
+   "Generic stock photo inserts dilute authentic salon footage",
+   "Voiceover pronunciation sounds robotic/AI-generated in Hebrew"
+  ],
+  "fix": "Replace the repeated footage loops and generic stock images with continuous, varied real close-up videos of precise cuticle work and finished manicures.",
+  "attempts": 1,
+  "ladder": [
+   "base:68"
+  ],
+  "fails": [
+   "hook",
+   "alive"
+  ]
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.005
+  }
+ }
+}

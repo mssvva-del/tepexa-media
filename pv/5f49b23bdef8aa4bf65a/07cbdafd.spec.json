@@ -1,0 +1,110 @@
+{
+ "id": "5f49b23bdef8aa4bf65a",
+ "pv": "viral",
+ "plan_usd": 0.0042,
+ "company": "Find My Next Trip",
+ "lang": "en",
+ "hook": "Stop opening 20 travel tabs",
+ "lines": [
+  "Endless laptop searching makes planning your vacation stressful.",
+  "Forget mapping destinations before you set your budget.",
+  "Pack your bags for places matching your wallet.",
+  "Join our early access list at the profile link."
+ ],
+ "say": [
+  "Endless laptop searching makes planning your vacation stressful.",
+  "Forget mapping destinations before you set your budget.",
+  "Pack your bags for places matching your wallet.",
+  "Join our early access list at the profile link."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7679837.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8828855.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "world map with colorful travel pins",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8828772.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "hand pinning Japan destination card",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8828858.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "laptop keyboard hands typing browser tabs close up",
+  "smartphone travel planning app map pins daylight",
+  "traveler backpack looking at horizon daylight scenic"
+ ],
+ "llm_usd": 0.0687,
+ "niche": "travel tech",
+ "hookscore": 75.0,
+ "ideascore_first": 63,
+ "engine": "fish",
+ "fish_voice": "536d3a5e000945adb7038665781a4aca",
+ "end_text": [
+  "Join early access",
+  "Anywhere Radar"
+ ],
+ "offer": "Early access",
+ "ad_end": true,
+ "end": "Join early access · findmynexttrip.app",
+ "palette": {
+  "key": "0fe1d2",
+  "band": "0a9e93",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "0fe1d2",
+  "band": "0a9e93"
+ },
+ "why": "Серия 1 «Stop Searching Cities» с механикой вирусного тревел-хака донора 5 (17,7 млн просмотров): резкий запретительный хук ломает привычный хаос поиска и конвертирует в список раннего доступа.\nЧасть кадров — из вирусного ролика вашей ниши (68.9 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "qa": {
+  "score": 58,
+  "parts": {
+   "hook": 13,
+   "relevance": 8,
+   "alive": 11,
+   "text": 11,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Core product is never shown: it is an AI travel web app, but only generic stock maps and messenger animations are visible",
+   "Repetitive static-feeling stock b-roll of paper maps and notes",
+   "Repeated close-up shots of hands on a map reduce visual variety"
+  ],
+  "fix": "Replace the generic messaging animations and repeated typing b-roll with real screen recordings or interactive UI mockups demonstrating how Find My Next Trip solves travel planning.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:58"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "alive"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0042
+  }
+ }
+}

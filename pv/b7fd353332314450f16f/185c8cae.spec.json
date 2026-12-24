@@ -1,0 +1,144 @@
+{
+ "id": "b7fd353332314450f16f_own",
+ "pv": "own",
+ "plan_usd": 0.0067,
+ "company": "Alena Body Lounge",
+ "lang": "en",
+ "hook": "Relieve heavy legs and stubborn swelling",
+ "lines": [
+  "Stubborn swelling and heavy limbs need active targeted care.",
+  "Real results show visible improvement in your body curves.",
+  "Hardware roller massage deeply stimulates your sluggish lymphatic flow.",
+  "Send us a direct message to book your personal session."
+ ],
+ "say": [
+  "Stubborn swelling and heavy limbs need active targeted care.",
+  "Real results show visible improvement in your body curves.",
+  "Hardware roller massage deeply stimulates your sluggish lymphatic flow.",
+  "Send us a direct message to book your personal session."
+ ],
+ "shots": [
+  {
+   "src": "clients/b7fd353332314450f16f/own_0.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "own": true,
+   "shows": "hardware massage on client leg",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/gal_0.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "before and after body results",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/own_1.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "shows": "slimming hardware procedure on leg",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/gal_1.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "before and after body shaping",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/prod_0.jpg",
+   "dur": 1.8,
+   "own": true,
+   "shows": "wall lamp in salon interior",
+   "cam": null
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/gal_5.jpg",
+   "dur": 1.6,
+   "fit": "pad",
+   "own": true,
+   "shows": "specialist sitting in salon chair",
+   "cam": true
+  },
+  {
+   "src": "clients/b7fd353332314450f16f/gal_7.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "treatment room with body equipment",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "roller massage hardware treatment on thighs close up",
+  "lymphatic drainage body sculpting device operating smooth daylight",
+  "aesthetic modern spa treatment room massage table"
+ ],
+ "llm_usd": 0.0767,
+ "niche": "body contouring",
+ "hookscore": 64.5,
+ "ideascore": 70,
+ "ideascore_first": 52,
+ "end_text": [
+  "Book your session",
+  "Hardware body massage"
+ ],
+ "ad_end": true,
+ "end": "Book your session · alenabodylounge.com",
+ "palette": {
+  "key": "a17759",
+  "band": "976847",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "a17759",
+  "band": "976847"
+ },
+ "why": "Series 1 focuses on hardware body sculpting with real studio results. The hook adapts the viral anatomy-of-swelling myth-busting concept (1.6M views) to direct viewers to book a session via Instagram DM.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "film"
+ },
+ "qa": {
+  "score": 80,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 12,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Several static photo shots with minimal dynamic motion make sections feel like a slideshow"
+  ],
+  "fix": "Replace the static message graphic and repetitive photo frames with active video clips showing the roller massage treatment in action, and group captions into concise phrases.",
+  "attempts": 1,
+  "ladder": [
+   "base:80"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 6,
+  "by": {
+   "script": 0.0049,
+   "create": 0.0323
+  }
+ }
+}

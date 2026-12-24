@@ -1,0 +1,129 @@
+{
+ "id": "d49d94dca9f10babad51",
+ "pv": "viral",
+ "plan_usd": 0.0255,
+ "company": "Beseder-WT",
+ "lang": "en",
+ "hook": "Commercial Kitchen Grease Trap Mistake",
+ "lines": [
+  "Skipping regular grease trap maintenance causes severe kitchen backups.",
+  "Pouring heavy cooking oils quickly clogs unprotected kitchen drainage.",
+  "Certified stainless equipment captures hot fats before pipes clog.",
+  "Explore our complete kitchen wastewater equipment on our website."
+ ],
+ "say": [
+  "Skipping regular grease trap maintenance causes severe kitchen backups.",
+  "Pouring heavy cooking oils quickly clogs unprotected kitchen drainage.",
+  "Certified stainless equipment captures hot fats before pipes clog.",
+  "Explore our complete kitchen wastewater equipment on our website."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_8084880.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_40753156.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "hot oil boiling in deep pan",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_208477.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "pouring thick batter or cream",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_36928186.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 3,
+   "shows": "water pouring from stone pipes",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_9462947.mp4",
+   "ss": 1,
+   "dur": 3,
+   "line": 0,
+   "shows": "sink drain with soapy water",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "commercial kitchen grease trap stainless steel plumbing",
+  "cooking oil poured from pan restaurant kitchen",
+  "industrial stainless steel wastewater pipes drainage system"
+ ],
+ "llm_usd": 0.0756,
+ "niche": "wastewater equipment",
+ "hookscore": 66.8,
+ "ideascore": 74,
+ "ideascore_first": 63,
+ "engine": "fish",
+ "fish_voice": "536d3a5e000945adb7038665781a4aca",
+ "end_text": [
+  "Explore our equipment",
+  "Commercial grease traps"
+ ],
+ "ad_end": true,
+ "end": "Explore our equipment · beseder-wt.com",
+ "why": "Follows the viral problem-solution format of professional cleaning/maintenance breakdowns (6.6M views) and series #1/#3 from strategy, highlighting practical kitchen wastewater management without unverified figures or forbidden foods.",
+ "rules": "The client's request for this video (must be visible on screen): SILENT: previous version repeated the same 2 sink shots (gate 56). Use 8+ DIFFERENT shots, no repeats; show commercial kitchen grease traps, grease in a pan, industrial pipes and wastewater equipment, not only a home sink. No pork / bacon / non-kosher food.\nno pork / bacon / non-kosher food\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «SILENT: previous version repeated the same 2 sink shots (gate 56). Use 8+ DIFFERENT shots, no repeats; show commercial kitchen grease traps, grease in a pan, industrial pipes and wastewater equipment, not only a home sink. No pork / bacon / non-kosher food.»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "anton-mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 46,
+  "parts": {
+   "hook": 8,
+   "relevance": 5,
+   "alive": 6,
+   "text": 12,
+   "match": 7,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Client specifically required 8+ DIFFERENT shots with NO repeats, but the same outdoor drainage pipe and home sink shots are repeated throughout the video",
+   "No commercial kitchen grease traps or stainless wastewater equipment are actually shown despite the explicit client instruction"
+  ],
+  "fix": "Replace repeated shots with at least 8 unique, varied clips showing actual commercial kitchen grease traps, industrial kitchen wastewater equipment, and greasy kitchen drains without repeating footage.",
+  "attempts": 2,
+  "ladder": [
+   "base:43",
+   "refill:46"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.044,
+  "calls": 10,
+  "by": {
+   "viral": 0.0005,
+   "place_of": 0.0001,
+   "script": 0.0046,
+   "create": 0.0389
+  }
+ }
+}

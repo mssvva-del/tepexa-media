@@ -1,0 +1,180 @@
+{
+ "id": "c084248db2717f60a9b0",
+ "pv": "viral",
+ "plan_usd": 0.037,
+ "company": "Pit Stop For Pets",
+ "lang": "ru",
+ "hook": "Мокрый подшерсток вредит шерсти собаки",
+ "lines": [
+  "Домашнее мытье оставляет мокрый подшерсток у кожи.",
+  "Экспресс-мойка и сушка компрессором убирают всю лишнюю линьку.",
+  "Профессиональный уход надежно защищает чистую шерсть от колтунов.",
+  "Запишитесь через ссылку в профиле на экспресс-уход."
+ ],
+ "say": [
+  "Домашнее мытье оставляет мокрый подшерсток у кожи.",
+  "Экспресс-мойка и сушка компрессором убирают всю лишнюю линьку.",
+  "Профессиональный уход надежно защищает чистую шерсть от колтунов.",
+  "Запишитесь через ссылку в профиле на экспресс-уход."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_10914655.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "wet brown poodle in blue towel",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDbxjGPaRBCC_0_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDbxjGPaRBCC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPG6UDT6s_m9B9hqtprhG8EB6wHQjloBHKLidlYd8QAPGP4HjLiYq7SXeF878y6PrsDHhJQrOE_hxnFGJHdlrl-qM3uTpfrik8Pyp0.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=VaL8LoPhpbEQ7kNvwE5jEAL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU3NTU1MzQ1MjkxODQ3MSwiYXNzZXRfYWdlX2RheXMiOjEzMiwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cfc8da2d420f5d5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85RDRCNjJEQjcwNTYzNkUxNkU0MDVCRUM0M0ExMEZCRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ4NDQwN0VCN0RBNENBQkE2ODFFRTlCODk4QkQwRUI4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOm8rK-JyTCRUCKAJDMywXQC6ZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=l-3XRgZLApwjK-yPSN7W5w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U0aclIAMh4ogTBg90NavLA0abp-uHpzumJB8Lg5n1vre40uXBzBydmpC4C-bVR6mYVpWWqQJixfkQqqUXya423cvtnNltcrQTYvkzTTbDWukBRGhHJRutfUIx54&oh=00_AQWLNirGmUtje6ISCB2i6Iyu2JvqAib7NK6PVdXQJluaBQ&oe=6B27943F",
+    "start": 0.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.16895833333333332,
+    0.0
+   ],
+   "line": 1,
+   "shows": "person washing dog in tub",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8498486.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "blow drying fluffy white dog",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDcO-kI6PnOM_0_c.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDcO-kI6PnOM",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQOpu3qbcKhaec-gDcQvGthx2e65HTNJcqVEt8Au_kF8s1E_KaRluWmB2V_ARnRPqTjB6sVFovPfOIkQ5CmO0j7lxQLV0PjFHWd0jX0.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=G97aoHNCoQwQ7kNvwGT38jA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExNzc1NDU0MjUwNTY2NywiYXNzZXRfYWdlX2RheXMiOjEyMSwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9zIl19&ccb=17-1&vs=91ed839fa200e722&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xOTQyNzk2QTI1MTI3ODhBRDMzMDBENTQwRUZEREU4RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NEE3MzJGOTgzMUZBRjMzRjEzNjk3OUUwMDA3QThCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG-9HzxIXDBxUCKAJDMywXQCSZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=fKlX0WOm6OaiKymoNe7EdA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=UyvGvlzkZhUveC7VB9IPsbtnNlB3s_rira4TIANcjpj_gs8IlWpfF55u_b8HXbldYJM2AD0kjKyoM7BzlIdDebFkOzFDIfdDIJQdl12VJqCIVdYupv0Ikfc9-eE&oh=00_AQXnbYdix0rH5gzbTgUYm_83kgXQWiA3mV8FQn1l3hzEHg&oe=6B27A432",
+    "start": 3.0,
+    "dur": 2.2,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.23822916666666666,
+    0.0
+   ],
+   "line": 2,
+   "shows": "groomer trimming dog on table",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDbfUD-hsjj-_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDbfUD-hsjj-",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQOvxYJZjak-fcSArpj8HkaoLbzahfAKlmgnoWnZRwjM30Q11fjBfcHPRCxfIlx3dWY4e3glRUTnanO7d917RQ905cTJT-5Db9U8j_8.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=-o--yaSpZ5IQ7kNvwEve6w8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTE4MjU0NTkwNjM5MDIwLCJhc3NldF9hZ2VfZGF5cyI6MTM5LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiXX0%3D&ccb=17-1&vs=2e2b46503529b5ad&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wRTRDNjhCOEE0N0U3RTU0QjNENTNBOUNFQ0Q5QjA5Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ0NEExNkYwQTQxOTFCOTI4NkQwN0QyNURDQjVCQjkzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY7oHrucmhAxUCKAJDMywXQDFdsi0OVgQYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=fKlX0WOm6OaiKymoNe7EdA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U6Hbnv90IpHArCx9NuWNVyOVnWcb2ZyKnDnV-mW1Ssdv4DbcWwmLat0noOQDi2Z_d2ZhLgpxWbtOedoY69WWVd5mSbgitnDZzIMv4MQ-y8kZGYSkh7eONd39gjY&oh=00_AQW3tWDG822A5w_IuiBC6EQKWn2hOMOZDpny55zFZhBl-w&oe=6B27807A",
+    "start": 5.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 3,
+   "shows": "woman holding small dressed dog",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/igp_1_c.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.3564583333333334,
+    0.0
+   ],
+   "line": 1,
+   "shows": "deshedding brushed fur pile",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "dog getting washed professional grooming tub",
+  "high velocity dog blow dryer wet fur slow motion",
+  "fluffy clean dog brushed grooming salon"
+ ],
+ "llm_usd": 0.0523,
+ "niche": "dog grooming",
+ "hookscore": 62.2,
+ "ideascore": 70,
+ "ideascore_first": 44,
+ "end_text": [
+  "Запись по ссылке",
+  "Экспресс-мойка и сушка"
+ ],
+ "offer": "Экспресс-мойка и сушка",
+ "ad_end": true,
+ "end": "Запись по ссылке · @pitstopforpets",
+ "palette": {
+  "key": "c45c5d",
+  "band": "bd4a4b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "c45c5d",
+  "band": "bd4a4b"
+ },
+ "why": "Серия 1: 'Как мы работаем — Экспресс-мойка и сушка'. Взят донор трансформации №2 (26,8 млн просмотров), где контраст состояния шерсти 'до и после' компрессора демонстрирует ценность правильной сушки и ведет к записи.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "vivid"
+ },
+ "qa": {
+  "score": 75,
+  "parts": {
+   "hook": 14,
+   "relevance": 14,
+   "alive": 12,
+   "text": 13,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "На 00:04 и 00:06 крайне низкое качество и пикселизация видеоматериалов",
+   "Статичное фото шерсти на столе с 00:08 до 00:10 и повторение кадров сбивают динамику"
+  ],
+  "fix": "Замените низкокачественные пиксельные фрагменты и статичное фото шерсти на четкие динамичные видео процесса сушки компрессором и вычесывания собаки в салоне.",
+  "attempts": 1,
+  "ladder": [
+   "base:75"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.049,
+  "calls": 13,
+  "by": {
+   "viral": 0.0006,
+   "place_of": 0.0002,
+   "script": 0.0046,
+   "create": 0.0434
+  }
+ }
+}

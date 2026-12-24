@@ -1,0 +1,135 @@
+{
+ "id": "1d518c8c734958ea5245",
+ "pv": "viral",
+ "plan_usd": 0.0045,
+ "company": "Assaia",
+ "lang": "en",
+ "hook": "Brooklyn's grandest secret celebration venue",
+ "lines": [
+  "Planning an unforgettable celebration in Brooklyn requires an extraordinary setting.",
+  "Assaia offers a magnificent grand hall and golden ballroom.",
+  "Our garden patio stage creates the ultimate festive atmosphere.",
+  "Visit Assaia.us to book your private event today."
+ ],
+ "say": [
+  "Planning an unforgettable celebration in Brooklyn requires an extraordinary setting.",
+  "Uh-sigh-uh offers a magnificent grand hall and golden ballroom.",
+  "Our garden patio stage creates the ultimate festive atmosphere.",
+  "Visit Uh-sigh-uh dot U S to book your private event today."
+ ],
+ "shots": [
+  {
+   "src": "clients/1d518c8c734958ea5245/own_1.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "own": true,
+   "line": 0,
+   "shows": "Georgian flag and indoor party lights",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_3.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 0,
+   "shows": "served banquet dishes and dining room",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "elegant restaurant dining hall interior",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_1.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "decorated banquet tables with golden sparkles",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/photo_2.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 2,
+   "shows": "microphone on vibrant event stage",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/gal_17.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "line": 2,
+   "shows": "outdoor garden patio event area",
+   "cam": null
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/own_0.mp4",
+   "ss": 1,
+   "dur": 3,
+   "own": true,
+   "line": 3,
+   "shows": "building exterior and banquet hall entrance",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "luxury grand banquet hall crystal chandelier",
+  "elegant ballroom dinner tables setting gold",
+  "garden event patio string lights evening"
+ ],
+ "llm_usd": 0.0242,
+ "niche": "event venue",
+ "hookscore": 61.8,
+ "ideascore": 70,
+ "end_text": [
+  "Book your event",
+  "Grand Brooklyn venue"
+ ],
+ "ad_end": true,
+ "end": "Book your event · Assaia.us",
+ "why": "Серия #1 (Brooklyn Celebrations / презентация пространства) с адаптацией вирусного формата визуального тура локации (донор #3, 5.6M просмотров). Фокусируемся строго на залах и бронировании площадки по прямому брифу клиента.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 78,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 13,
+   "text": 10,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Text overlays clash heavily at 0:00-0:02 with multiple overlapping text boxes and captions covering each other.",
+   "At 0:03-0:04 a fake chat animation interrupts real venue showcase"
+  ],
+  "fix": "Replace the fake chat graphic at 00:03 with real footage of the grand hall, and separate the static hook title from the animated subtitle track to avoid visual overlap.",
+  "attempts": 1,
+  "ladder": [
+   "base:78"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 1,
+  "by": {
+   "script": 0.0045
+  }
+ }
+}

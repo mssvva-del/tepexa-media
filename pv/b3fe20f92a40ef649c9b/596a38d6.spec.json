@@ -1,0 +1,220 @@
+{
+ "id": "b3fe20f92a40ef649c9b_s12",
+ "company": "JVK PRO",
+ "lang": "ru",
+ "hook": "Toyota LC150 3.0d jaudas tests",
+ "lines": [
+  "Lielais auto uz ruļļiem atklāj reālo rūpnīcas jaudu.",
+  "Pārbaudi pilnpiedziņas jaudas un griezes momenta atdevi — raksti vārdu СТЕНД."
+ ],
+ "say": [
+  "Lielais auto uz ruļļiem atklāj reālo rūpnīcas jaudu.",
+  "Проверь отдачу мощности и крутящего момента своего авто — напиши слово СТЕНД."
+ ],
+ "shots": [
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/donor_ot7382940648707771680_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "ot7382940648707771680",
+    "media": "https://v45.tiktokcdn-eu.com/3e720c8af3470ce933560d5059e708c2/6b2cc8d3/video/tos/no1a/tos-no1a-ve-68c710-no/osvtQqFujgP2cEoqDgDAIZdkRPmQ8BrEXXELff/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=1879&ft=tyFEr8buoTfR12NvtRLllIxRkoPhZQ_45SY&mime_type=video_mp4&rc=Ojc0NGVkaTw1O2U0O2czaUBpajVxdmw5cndxczMzZjczM0AwNGMzMjNgNjAxMjMwMi4tYSNeYS0wMmRrYG5gLS1kMWNzcw%3D%3D&vvpl=1&l=202612230724160261329A496A9AD3E2F4&btag=e0708d000",
+    "start": 27.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "shows": "close-up hands working on car engine",
+   "cam": null,
+   "look": "engine repair",
+   "end": false
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/photo_2.jpg",
+   "dur": 1.8,
+   "own": true,
+   "shows": "man talking to another outside",
+   "cam": null,
+   "look": "outdoors",
+   "end": true,
+   "zoom": 1.45,
+   "z0": 1.0
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/donor_ot7382940648707771680_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7382940648707771680",
+    "media": "https://v45.tiktokcdn-eu.com/3e720c8af3470ce933560d5059e708c2/6b2cc8d3/video/tos/no1a/tos-no1a-ve-68c710-no/osvtQqFujgP2cEoqDgDAIZdkRPmQ8BrEXXELff/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=1879&ft=tyFEr8buoTfR12NvtRLllIxRkoPhZQ_45SY&mime_type=video_mp4&rc=Ojc0NGVkaTw1O2U0O2czaUBpajVxdmw5cndxczMzZjczM0AwNGMzMjNgNjAxMjMwMi4tYSNeYS0wMmRrYG5gLS1kMWNzcw%3D%3D&vvpl=1&l=202612230724160261329A496A9AD3E2F4&btag=e0708d000",
+    "start": 27.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "hands inspecting car engine bay",
+   "cam": null,
+   "look": "engine bay",
+   "end": false
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/donor_oiDOvPxDlDXxQ_2_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDOvPxDlDXxQ",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPNGcycFmGYHt_40b3FGkGXWng9W1iXQe3lECYWAmrE7FNTizzPgJ8Q9gmMv9B0q7wqytrMoUJAAGPy57vFhcrTY27zoE9ZylsCInk.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=tcY2AaV6od0Q7kNvwFn6MPl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODI5MjU0MDQ5NTMzNjEzLCJhc3NldF9hZ2VfZGF5cyI6NDYwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=b17a2fec027b8dda&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8xMjA4MDMzQzNEQTE0OEZEOEIyRTFGNjEwQTYxNzE2Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xODUzMjcwOTY4NTk0OTA4XzM5NDU5MTAzMzM5MjY3NzU5MzAubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtq66JD4jPkCFQIoAkMzLBdASIQ5WBBiThgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=oCSe1O6rvGysKYmuA79D9w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=UyhSqaDnJvH1-d2_5MLVdH-xEG1a79IN-h4Tixe_5jOjjC_Bxz9bSMJlG9mDfg96qeTUsrma-pxCr4HgeFz5V36Lzd7T4fDGZddFA8gi1sxT2wONdngjDHFuxsg&oh=00_AQULzizk7ybF3ZYCq4aIECvMFZUm5jpg84dhYwj8A6PJOA&oe=6B315AC5",
+    "start": 16.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.0,
+    0.23562499999999995
+   ],
+   "shows": "man sitting in car smiling",
+   "cam": true,
+   "look": "driver",
+   "end": true
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/photo_1.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "character turnarounds for 3D model",
+   "cam": null,
+   "look": "avatar sheet",
+   "end": false
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/gal_1.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 1,
+   "shows": "close-up digital speedometer accelerating on dashboard",
+   "cam": null,
+   "look": "dashboard",
+   "end": true
+  }
+ ],
+ "stock_queries": [
+  "suv vehicle strapped on dyno roller running",
+  "technician monitoring dyno run diagnostic software",
+  "diesel suv exhaust smoke test workshop"
+ ],
+ "paid": true,
+ "end": "Raksti STEND WhatsApp vai zvani",
+ "offer": "Bezmaksas jaudas un diagnostikas konsultācija",
+ "caption": "Toyota Land Cruiser 150 3.0d ar rūpnīcas 190 ZS un 420 Nm uz mūsu Dynomax stenda. Mēs neminam — mēs mēram faktus! Raksti STEND WhatsApp vai zvani +371 22 11 11 16. #toyotariga #jvkpro #chiptuningriga #landcruiserlatvia #dynomax\n\n👉 reels.tepexa.com/w/b3fe20f92a40ef649c9b",
+ "end_site": "",
+ "series": "Реальные кейсы с диностенда",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Sērija 'Reālie кейсы'. Izmantojam populāru apvidus auto modeli un intrigu par reālajiem parametriem pret rūpnīcas datiem (pārbaudīts virāls formāts ar 1.5M skatījumiem).\nЧасть кадров — из вирусного ролика вашей ниши (9.6 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "When a video states power or torque, the numbers must be real JVK PRO dyno numbers (stock → after); never invent horsepower, torque or fuel economy. Not every video needs dyno numbers: the pilot mixes (1) dyno results, (2) expert answers by owner Vitaliy cut from JVK PRO's own YouTube (tools, fuel, inspection), (3) workshop humor sketches from JVK PRO's own Instagram @jvk.pro (e.g. the mechanic under a Mercedes, the client at the workshop door) — all of this is JVK PRO's own footage. Never guarantee passing technical inspection. Big on-screen numbers — most viewers watch without sound. Hook in the first 1.5 s. No other workshops' branding. CTA: book the dyno / call +371 22 11 11 16. LANGUAGE (26.11 client: «субтитры нужны на латышском»): every on-screen text — subtitles, hook, plates, end card — and the post caption in LATVIAN, even when the speech is Russian. His own Instagram videos have Russian captions burned in — blur/cover them, never show Russian text.",
+ "hookscore": 68.4,
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "cold"
+ },
+ "cut": [
+  {
+   "src": "/home/runner/work/tpx-runner/tpx-runner/clients/b3fe20f92a40ef649c9b/donor_oiDOvPxDlDXxQ_2_c_still9.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.25,
+   "look": "driver",
+   "end": true,
+   "shows": "man sitting in car smiling"
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/donor_ot7382940648707771680_1.mp4",
+   "dur": 1.7,
+   "own": true,
+   "donor": {
+    "id": "ot7382940648707771680",
+    "media": "https://v45.tiktokcdn-eu.com/3e720c8af3470ce933560d5059e708c2/6b2cc8d3/video/tos/no1a/tos-no1a-ve-68c710-no/osvtQqFujgP2cEoqDgDAIZdkRPmQ8BrEXXELff/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=1879&ft=tyFEr8buoTfR12NvtRLllIxRkoPhZQ_45SY&mime_type=video_mp4&rc=Ojc0NGVkaTw1O2U0O2czaUBpajVxdmw5cndxczMzZjczM0AwNGMzMjNgNjAxMjMwMi4tYSNeYS0wMmRrYG5gLS1kMWNzcw%3D%3D&vvpl=1&l=202612230724160261329A496A9AD3E2F4&btag=e0708d000",
+    "start": 27.0,
+    "dur": 2.0
+   },
+   "look": "engine repair",
+   "shows": "close-up hands working on car engine"
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/photo_2.jpg",
+   "dur": 1.7,
+   "own": true,
+   "zoom": 1.45,
+   "z0": 1.0,
+   "look": "outdoors",
+   "end": true,
+   "shows": "man talking to another outside"
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/photo_1.jpg",
+   "dur": 1.7,
+   "own": true,
+   "zoom": 1.25,
+   "look": "avatar sheet",
+   "shows": "character turnarounds for 3D model"
+  },
+  {
+   "src": "clients/b3fe20f92a40ef649c9b/gal_1.jpg",
+   "dur": 1.9,
+   "own": true,
+   "zoom": 1.3,
+   "look": "dashboard",
+   "end": true,
+   "shows": "close-up digital speedometer accelerating on dashboard"
+  }
+ ],
+ "qa": {
+  "score": 55,
+  "parts": {
+   "hook": 11,
+   "relevance": 10,
+   "alive": 7,
+   "text": 10,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Random lifestyle photos of a man standing outdoors (3.2-6.6s) completely unrelated to dyno testing or car workshop",
+   "Video consists mostly of static photos rather than actual dyno footage",
+   "Audio track switches between Latvian and Russian speech abruptly"
+  ],
+  "fix": "Aizstāt vīrieša bildes pagalmā ar reāliem Toyota LC150 jaudas stenda ruļļu mērījumu un diagnostikas kadriem.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:45",
+   "nodonor:55"
+  ],
+  "fails": [
+   "relevance",
+   "text",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "hook",
+   "alive"
+  ],
+  "hard": []
+ },
+ "date": "2026-12-25 09:23 UTC"
+}

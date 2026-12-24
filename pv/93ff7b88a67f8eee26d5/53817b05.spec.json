@@ -1,0 +1,248 @@
+{
+ "id": "93ff7b88a67f8eee26d5",
+ "pv": "viral",
+ "plan_usd": 0.0319,
+ "company": "E-Z Sell Realty",
+ "lang": "en",
+ "hook": "Why Queens Co-op Boards Reject Buyers",
+ "lines": [
+  "Most buyers fail Queens co-op boards over debt.",
+  "E-Z Sell Realty vets your financials before applying.",
+  "Browse vetted Queens listings today on ezsellrealty.com."
+ ],
+ "say": [
+  "Most buyers fail Queens co op boards over debt.",
+  "Easy Sell Realty vets your financials before applying.",
+  "Browse vetted Queens listings today on ez sell realty dot com."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_36086576.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "building",
+   "end": false,
+   "shows": "urban neighborhood apartment complex street"
+  },
+  {
+   "line": 2,
+   "shows": "brick apartment highrise exterior",
+   "cam": null,
+   "look": "building",
+   "end": true,
+   "src": "clients/93ff7b88a67f8eee26d5/gal_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.15,
+   "fy": 0.5
+  },
+  {
+   "src": "stock/pexels_7247861.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "interior",
+   "end": true,
+   "shows": "hands calculating on financial papers"
+  },
+  {
+   "src": "stock/pexels_8061064.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "interior",
+   "end": true,
+   "shows": "family consulting with financial agent"
+  },
+  {
+   "line": 3,
+   "shows": "rooftop pool under sunny sky",
+   "cam": null,
+   "look": "patio",
+   "end": true,
+   "src": "clients/93ff7b88a67f8eee26d5/donor_igCnMwXDOIxVP_4.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "igCnMwXDOIxVP",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m82/AQMF1QQhDq24M6u3ZI_vLQoBUgMWIFLIPjchU7sInJ47ASmVfZVNnPhvoCSb4z1KcPe8n-qTh6H63GxxnwmwCOs1oMrWozAjCJ7NRMU.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=DThxkdzCERUQ7kNvwEOaTmg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NzExNzYyOTgwNTY1NjM3LCJhc3NldF9hZ2VfZGF5cyI6MTQ0MywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=880490ee8c4c316a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC82NjQ0RkE3MThGMzg4OEM1NDE2OTY4MjYzQTlCMkU5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81MTMwNTQ3NTQyNTc3ODZfNTQ0Mjg5MDI3NzQ3MzQyNzM4NC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmisr3uYfWwwIVAigCQzMsF0BDkQYk3S8bGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=3hJ60jZ709v08Fn-IZWe3w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UxJKrzOkst0KzsoxAjsE5RNmeQ-Eeg9sngNomXhDA63z69W5XbdQOqQXQiumlGIa0MvZBM3U_4_3am5dlcyuf7AXF0596c01hEuqcr6EKB50dewgKNeuB6Wq-lY&oh=00_AQUfk3s-ppdPxKKfYRWH-uwvxOX_TR1VIGgAmaxa6aEXVA&oe=6B2DA983",
+    "start": 34.0,
+    "dur": 2.0
+   },
+   "free": "top"
+  },
+  {
+   "src": "stock/pexels_7647332.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "interior",
+   "end": true,
+   "shows": "agent guiding clients inside building"
+  },
+  {
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.0,
+   "shows": "close-up hand signing paper application",
+   "cam": null,
+   "look": "signing",
+   "end": true,
+   "line": 1
+  },
+  {
+   "line": 2,
+   "shows": "brick residential building entrances",
+   "cam": null,
+   "look": "building",
+   "end": true,
+   "src": "clients/93ff7b88a67f8eee26d5/gal_6.jpg",
+   "dur": 3,
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "architectural blueprints and documents on desk close up",
+  "signing real estate purchase contract pen hand close up",
+  "calculator and paperwork on bright office table daylight"
+ ],
+ "llm_usd": 0.0558,
+ "niche": "real estate",
+ "hookscore": 67.5,
+ "ideascore": 88,
+ "ideascore_first": 63,
+ "disc": "General educational information, not financial or legal advice.",
+ "end_text": [
+  "Browse Queens listings",
+  "Local co-op experts"
+ ],
+ "ad_end": true,
+ "end": "Browse Queens listings · ezsellrealty.com",
+ "why": "Follows Series 2 focusing on Queens Co-op board hurdles, leveraging viral breakdown mechanics (donor #2 with 1.78M views) to educate first-time buyers on qualification rules.\nЧасть кадров — из вирусного ролика вашей ниши (7.5 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "stock/pexels_36086576.mp4",
+   "ss": 1,
+   "dur": 1.3,
+   "look": "building",
+   "shows": "urban neighborhood apartment complex street"
+  },
+  {
+   "src": "clients/93ff7b88a67f8eee26d5/gal_0.jpg",
+   "dur": 1.3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.15,
+   "look": "building",
+   "end": true,
+   "shows": "brick apartment highrise exterior"
+  },
+  {
+   "src": "stock/pexels_7247861.mp4",
+   "ss": 1,
+   "dur": 1.3,
+   "look": "interior",
+   "end": true,
+   "shows": "hands calculating on financial papers"
+  },
+  {
+   "src": "stock/pexels_8061064.mp4",
+   "ss": 1,
+   "dur": 1.3,
+   "look": "interior",
+   "end": true,
+   "shows": "family consulting with financial agent"
+  },
+  {
+   "src": "clients/93ff7b88a67f8eee26d5/donor_igCnMwXDOIxVP_4.mp4",
+   "dur": 1.3,
+   "donor": {
+    "id": "igCnMwXDOIxVP",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m82/AQMF1QQhDq24M6u3ZI_vLQoBUgMWIFLIPjchU7sInJ47ASmVfZVNnPhvoCSb4z1KcPe8n-qTh6H63GxxnwmwCOs1oMrWozAjCJ7NRMU.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=DThxkdzCERUQ7kNvwEOaTmg&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NzExNzYyOTgwNTY1NjM3LCJhc3NldF9hZ2VfZGF5cyI6MTQ0MywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=880490ee8c4c316a&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC82NjQ0RkE3MThGMzg4OEM1NDE2OTY4MjYzQTlCMkU5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81MTMwNTQ3NTQyNTc3ODZfNTQ0Mjg5MDI3NzQ3MzQyNzM4NC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmisr3uYfWwwIVAigCQzMsF0BDkQYk3S8bGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=3hJ60jZ709v08Fn-IZWe3w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UxJKrzOkst0KzsoxAjsE5RNmeQ-Eeg9sngNomXhDA63z69W5XbdQOqQXQiumlGIa0MvZBM3U_4_3am5dlcyuf7AXF0596c01hEuqcr6EKB50dewgKNeuB6Wq-lY&oh=00_AQUfk3s-ppdPxKKfYRWH-uwvxOX_TR1VIGgAmaxa6aEXVA&oe=6B2DA983",
+    "start": 34.0,
+    "dur": 2.0
+   },
+   "look": "patio",
+   "end": true,
+   "shows": "rooftop pool under sunny sky"
+  },
+  {
+   "src": "stock/pexels_7647332.mp4",
+   "ss": 1,
+   "dur": 1.3,
+   "look": "interior",
+   "end": true,
+   "shows": "agent guiding clients inside building"
+  },
+  {
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.3,
+   "look": "signing",
+   "end": true,
+   "shows": "close-up hand signing paper application"
+  },
+  {
+   "src": "clients/93ff7b88a67f8eee26d5/gal_6.jpg",
+   "dur": 1.53,
+   "own": true,
+   "zoom": 1.3,
+   "look": "building",
+   "end": true,
+   "shows": "brick residential building entrances"
+  }
+ ],
+ "qa": {
+  "score": 74,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 13,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "The opening shot shows a street tram/train that does not clearly represent Queens co-op real estate",
+   "A pool footage clip at 0:05 feels out of place for standard Queens co-op apartments"
+  ],
+  "fix": "Replace the opening tram shot and the pool clip with authentic video tours of Queens co-op buildings and interior living spaces.",
+  "attempts": 1,
+  "ladder": [
+   "base:74"
+  ],
+  "fails": [],
+  "hard": []
+ },
+ "cost": {
+  "usd": 0.0544,
+  "calls": 19,
+  "parts": {
+   "storyboard_check": 0.0139,
+   "fit_filter": 0.0112,
+   "script": 0.0105,
+   "forbidden_drop": 0.0057,
+   "idea_judge": 0.0039,
+   "edit_pass": 0.0027,
+   "judge_once": 0.0024,
+   "_donor_clips": 0.0021,
+   "viral": 0.0008,
+   "clean_windows": 0.0004,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002,
+   "_detect_lang": 0.0001
+  }
+ }
+}

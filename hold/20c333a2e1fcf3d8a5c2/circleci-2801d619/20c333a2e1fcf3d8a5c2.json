@@ -1,0 +1,120 @@
+{
+ "id": "20c333a2e1fcf3d8a5c2",
+ "pv": "viral",
+ "plan_usd": 0.0285,
+ "company": "Diana Sharivker",
+ "lang": "ru",
+ "hook": "Ваша страховка защитит при ДТП?",
+ "lines": [
+  "Плотный городской поток каждый день несет реальные риски.",
+  "Каждый водитель за рулем хочет чувствовать безопасность.",
+  "На открытой трассе легко оказаться в сложной ситуации.",
+  "Оформляем надежный договор страхования с полной защитой автомобиля."
+ ],
+ "say": [
+  "Плотный городской поток каждый день несет реальные риски.",
+  "Каждый водитель за рулем хочет чувствовать безопасность.",
+  "На открытой трассе легко оказаться в сложной ситуации.",
+  "Оформляем надежный договор страхования с полной защитой автомобиля."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_35595804.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_13091620.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "hands on steering wheel driving",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_26822591.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 2,
+   "shows": "driving on open highway road",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_35049269.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "person driving car holding steering wheel",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "pov driver hands on steering wheel modern car daytime road",
+  "modern cars in city traffic daylight sunny road",
+  "hands holding modern car keys close up"
+ ],
+ "llm_usd": 0.056,
+ "niche": "auto insurance",
+ "hookscore": 66.8,
+ "ideascore": 60,
+ "ideascore_first": 48,
+ "engine": "fish",
+ "fish_voice": "d567e990d9ad433892ed15ecfd70ce54",
+ "own_voice": true,
+ "disc": "Информация носит ознакомительный характер.",
+ "end_text": [
+  "Напишите мне",
+  "Автострахование в Израил"
+ ],
+ "ad_end": true,
+ "end": "Напишите мне",
+ "why": "Использован проверенный формат с демонстрацией процесса защиты и перехода к результату. Хук фокусирует внимание водителей на уверенности на дороге без использования запрещенных цифр и скидок.",
+ "rules": "Запрещено в кадре: ржавые и винтажные старые машины. Никаких сумм, цен, процентов и скидок в тексте и титрах — только без цифр. Слово «бесплатно» нигде не использовать.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 61,
+  "parts": {
+   "hook": 13,
+   "relevance": 10,
+   "alive": 10,
+   "text": 13,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Однообразный видеоряд: видео циклично чередует одни и те же POV-кадры из салона авто и виды трассы",
+   "Не выполнен бриф: нет кадров подписания договора, полиса, документов, рукопожатия или ключей"
+  ],
+  "fix": "Замените вторую половину ролика с повторяющимися кадрами вождения на сцены передачи ключей, подписание страхового полиса и рукопожатие с клиентом согласно брифу.",
+  "attempts": 2,
+  "ladder": [
+   "base:58",
+   "refill:61"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "match",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.035,
+  "calls": 11,
+  "by": {
+   "viral": 0.0005,
+   "place_of": 0.0001,
+   "script": 0.0034,
+   "create": 0.0312
+  }
+ }
+}

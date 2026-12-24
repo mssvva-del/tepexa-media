@@ -1,0 +1,105 @@
+{
+ "id": "f7bb4bfad54f8659e55e",
+ "pv": "viral",
+ "plan_usd": 0.0216,
+ "company": "IN999Art",
+ "lang": "ru",
+ "hook": "Интерьер выглядит серым без этого",
+ "lines": [
+  "Обычным комнатам часто не хватает живого цвета и тепла.",
+  "Витражи ручной работы наполняют пространство волшебным светом.",
+  "Каждую деталь из цветного стекла я бережно создаю вручную.",
+  "Выбирайте работы в магазине IN999Art по ссылке в профиле."
+ ],
+ "say": [
+  "Обычным комнатам часто не хватает живого цвета и тепла.",
+  "Витражи ручной работы наполняют пространство волшебным светом.",
+  "Каждую деталь из цветного стекла я бережно создаю вручную.",
+  "Выбирайте работы в магазине И Н девятьсот девяносто девять Арт по ссылке в профиле."
+ ],
+ "shots": [
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/own_1.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "own": true,
+   "line": 1,
+   "shows": "round wooden branch mirror with crystals",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/photo_1.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "illuminated stained glass wall hanging decor",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "line": 2,
+   "shows": "closeup of stained glass decor elements",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/photo_2.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 1,
+   "shows": "oval branch mirror decor with crystals",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "stained glass window sunbeam light reflection close up",
+  "artisan hands cutting colored glass workshop daylight",
+  "soldering tiffany stained glass copper foil craft close up"
+ ],
+ "llm_usd": 0.0382,
+ "niche": "stained glass",
+ "hookscore": 63.0,
+ "ideascore": 70,
+ "ideascore_first": 47,
+ "engine": "fish",
+ "fish_voice": "d567e990d9ad433892ed15ecfd70ce54",
+ "own_voice": true,
+ "end_text": [
+  "Магазин на Etsy",
+  "Ссылка в профиле"
+ ],
+ "ad_end": true,
+ "end": "Магазин на Etsy · etsy.com",
+ "why": "Использована формула вирусного преображения пространства (донор на 3,5 млн просмотров): смелый хук о сером интерьере сменяется демонстрацией игры света сквозь авторские витражи ручной работы, ведя зрителя в магазин на Etsy.",
+ "rules": "Use only her own work from her Etsy shop IN999Art (listing videos and photos): no stock, no donors. Stained-glass lamps, houses, wall panels, mirrors lit by light. Never the word «бесплатно». CTA: магазин IN999Art на Etsy, ссылка в профиле.",
+ "spare": [
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/photo_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "handmade stained glass decorative wall panel",
+   "cam": null
+  },
+  {
+   "src": "clients/f7bb4bfad54f8659e55e/photo_3.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 3,
+   "shows": "handmade decorative mirror framed with twigs",
+   "cam": null
+  }
+ ],
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "film"
+ }
+}

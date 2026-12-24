@@ -1,0 +1,116 @@
+{
+ "id": "e8e6150731fc07383a00",
+ "pv": "viral",
+ "plan_usd": 0.0051,
+ "company": "by_nadia.beauty",
+ "lang": "pl",
+ "hook": "Dlaczego Twój podkład tworzy maskę?",
+ "lines": [
+  "Ciężki podkład i plamy niszczą Twój makijaż.",
+  "Odpowiednia aplikacja pędzlem podkreśla Twoje naturalne piękno.",
+  "Dzięki technice konturowania zyskujesz nieskazitelny wygląd bez filtrów.",
+  "Napisz wiadomość prywatną i zarezerwuj swój termin."
+ ],
+ "say": [
+  "Ciężki podkład i plamy niszczą Twój makijaż.",
+  "Odpowiednia aplikacja pędzlem podkreśla Twoje naturalne piękno.",
+  "Dzięki technice konturowania zyskujesz nieskazitelny wygląd bez filtrów.",
+  "Napisz wiadomość prywatną i zarezerwuj swój termin."
+ ],
+ "shots": [
+  {
+   "src": "clients/e8e6150731fc07383a00/donor_tt7670512128402656534_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "tt7670512128402656534",
+    "media": "https://v16m.tiktokcdn-us.com/f1c604212afd599ff5870ea78bd7ba65/6b119b53/video/tos/useast2a/tos-useast2a-ve-68c810-euttp/ooTIURTJQ4IIIe5D5mYGeLejQlALgFkAQ8QUIW/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=804&ft=gKfIn8buoTfR12Nvut0AlIxRBmPhZQ_45SY&mime_type=video_mp4&rc=ODdnZWQ7ZzhpOjdoaGc6ZkBpanhuNGw5cjdsPDMzbzczNUA1LTIvYl8xXjUxYDAuXi01YSNjNmA0MmRrMW1hLS1kMTFzcw%3D%3D&vvpl=1&l=202612031038250544EDAFFB9AAB026987&btag=e00090000",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "shows": "woman applying makeup comedic expressions",
+   "cam": true
+  },
+  {
+   "src": "stock/pexels_8999074.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/e8e6150731fc07383a00/donor_igDZQt49_RxIE_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDZQt49_RxIE",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOdzGED7zZ4y9xxYwWgprN0j0me96DbNJ5XNWAzlR9igTdXypFCPUKN4F0UI6gAC-frOjfHBbbyvPbNmKTRsgGzS0GkpT_t7eNl0iw.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Qx4aRxSJD_MQ7kNvwEX0h6r&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU3NTgxMjU2NDEyMTg3OCwiYXNzZXRfYWdlX2RheXMiOjE3OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=64010cab2887e3af&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DRDQ4Rjk0QzE3QjQ4Nzc0MjE0MTJFNDU0MDFENEY5RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZBNDVDMkMwRTc2MzU0N0IxN0M1MjY5OEUzMkM1OTg1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACas5O_BrszMBRUCKAJDMywXQCPMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=kR_bdsm36zSAXC3vQ217gQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0FVTDNlrpwWVlubHw1GZUfiUfOQIeHeq7Vqeq29IrroPd7LfYUT0WBsUKln-PVdkaZBHeAwV9bdKcsBvzT0LFmb1N44khvrb8_9cjJ-ZlRSGQjCmTuBsRb-NnM&oh=00_AQXBo868Ft4wR6Bvw3xIEKAVb6z91yQL0m2PGXPbFUQ6AQ&oe=6B13399B",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "woman holding blush compact makeup",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8479190.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8510098.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "makeup artist applying foundation with brush macro",
+  "eyeshadow blending palette detailed close up",
+  "setting powder application skin detail daylight"
+ ],
+ "llm_usd": 0.0446,
+ "niche": "makeup artist",
+ "hookscore": 63.0,
+ "end_text": [
+  "Napisz wiadomość",
+  "Naturalny efekt"
+ ],
+ "ad_end": true,
+ "end": "Napisz wiadomość",
+ "why": "Series #1 focusing on client makeup transformations, utilizing the viral instant reveal mechanic from donor #0 (87M views) to showcase natural skin results and convert viewers into appointment bookings.\nSome shots come from a viral video in your niche (87.3M views) to boost reach; your product and call to action open and close the video.",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 7,
+   "alive": 13,
+   "text": 10,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "The video dubs narration over a woman talking directly to the camera at 0:03-0:05, creating an unnatural lip-sync/fake clip effect",
+   "Random viral clips and generic stock footage are used instead of real makeup work by Nadia",
+   "TTS voice has unnatural English-accented pronunciation of Polish words"
+  ],
+  "fix": "Replace the borrowed viral clips and stock videos with real footage of Nadia applying makeup, and record a natural Polish voiceover.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0041
+  }
+ }
+}

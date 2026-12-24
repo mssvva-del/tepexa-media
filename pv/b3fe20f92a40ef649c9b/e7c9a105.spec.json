@@ -1,0 +1,26 @@
+{
+ "id": "jvk_v10",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "CSDD un tavs maks",
+ "hook": "Izslēdz šo pirms daļiņu mērījuma",
+ "lines": [
+  "Izslēdziet kondicionieri pirms daļiņu mērījuma tehniskajā apskatē!",
+  "Maksimāli noņemiet motoram slodzi: izslēdziet elektriskos patērētājus, kondicionieri, visu, kas noslogo motoru, atslēdziet —",
+  "un rādījums kļūst mazāks."
+ ],
+ "end_text": [
+  "Daļiņu mērījums — JVK PRO, Rīga",
+  "Pieraksts: +371 22 11 11 16"
+ ],
+ "caption": "Izslēdz šo pirms daļiņu mērījuma ❄️🚗\n\nKondicionieris un citi elektriskie patērētāji noslogo motoru, un tas ietekmē mērījumu.\nSaglabā pirms tehniskās apskates un nosūti draugam ar dīzeli 👇\n\n📍 JVK PRO, Rīga · Pieraksts uz mērījumu: +371 22 11 11 16\n\n#jvkpro #tehniskaapskate #csdd #dizelis #dpf #riga",
+ "why": "Нарезка его ролика про BMW X5 (YouTube 5m-SDzWPWpo, 2:03): совет перед замером частиц. Рубрика «Техосмотр и твой кошелёк».",
+ "date": "2026-12-24 16:00",
+ "qa": {
+  "pass": true,
+  "score": 83,
+  "note": "gate 23.12 --talk; the judge named a glitch at 11-14 s: decoded clean, frames checked"
+ }
+}

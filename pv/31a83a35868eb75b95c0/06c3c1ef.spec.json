@@ -1,0 +1,152 @@
+{
+ "id": "31a83a35868eb75b95c0_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Epile",
+ "lang": "ru",
+ "hook": "Гладкая кожа без раздражения и бритья",
+ "lines": [
+  "Надоело постоянное раздражение и колючая щетина после бритья?",
+  "Мы открыли студию лазерной эпиляции прямо в Дондюшанах.",
+  "Процедуры проходят на аппарате Lumenis золотого стандарта индустрии.",
+  "Пишите в Директ и забирайте скидку 50% на первую процедуру."
+ ],
+ "say": [
+  "Надоело постоянное раздражение и колючая щетина после бритья?",
+  "Мы открыли студию лазерной эпиляции прямо в Дондюшанах.",
+  "Процедуры проходят на аппарате Люменис золотого стандарта индустрии.",
+  "Пишите в директ и забирайте скидку пятьдесят процентов на первую процедуру."
+ ],
+ "shots": [
+  {
+   "src": "clients/31a83a35868eb75b95c0/donor_oiDXmcwD_sF2t_2.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDXmcwD_sF2t",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQOSz83KUmemYT4dDHTSrpN5rMfE7JKd-7-87t4ImDym9HUEN4jv7EovgpwiS_PJl6I2rfj6MmUgTn-ybmbPZKTlkTm8gGXFNwTJu4w.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=O-iPCgi6TWEQ7kNvwHNKXvz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTk4MDc0MjM2MjU3OTc3MywiYXNzZXRfYWdlX2RheXMiOjIyMywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5d7008a26e1eaa83&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8xQjRBRDYzOUM2NThDRUQ0NEVEOTYwRERGRTA3QTZCRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVGNDJDNEI5QjIzMDY5OTQ5NThFODkyQkY0QUU2OUFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6jM7OsN6EBxUCKAJDMywXQDoiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=0GUtNjqBNLaHuXhRq0folQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzAXWzcK38_GaacqYtzvQCjYY0YEYMletcwDewmHQ7uaTs1Ezf1a2WjnokigSXGITHpoIoKCg1hGB2EMRqXg0OFE72QaoTAZiFctZ3Raqlquig_gINtMoZEABNg&oh=00_AQVc0Np5KBGJJhcZo_2RGo8uJ5c3Zf83uwSgH6Auw_jRWQ&oe=6B1A7F6C",
+    "start": 21.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "shows": "close up laser epilation flash",
+   "cam": null
+  },
+  {
+   "src": "clients/31a83a35868eb75b95c0/donor_oiDXml3b5ik5P_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDXml3b5ik5P",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPZJdHezsWBorMIPB_JlmHSXFRCIzSEvqI1yNFrL-L5IrNdgKYzzsE-GvIaRnvOKXRY1M7R2pVtpyCD5GyjY1d38WwFyqAwnFx-oP0.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=ub4gH6GSRkMQ7kNvwF49PS8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MzczMzU5MTYyMTgxMzAsImFzc2V0X2FnZV9kYXlzIjoyMjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo3NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d530108ae9fda624&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9EQUZFMTY3NUQyNkI0QUIzQTVERkYyNkU0ODc4MDcwQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EzNEMyM0REQ0Y1RjlBNkY3RDU3OTk3NzVDNjFBMzhEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaknIb4rvrcPxUCKAJDMywXQFN7tkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=0GUtNjqBNLaHuXhRq0folQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6BkZtJLW1Wq3FtsdllQGrQ687WezVXBtJnW21dhTsmwurU6BVWBJVMwTh6qn9loFmSCIPAyZmaXjn47Q8ZcNJQJxbdiuUn4WPxoaQOMVSpbVRD-Hs5GxewD11c&oh=00_AQUyM2Q-XRJgVDH_QOB2gHoLhrP0TJyGwDOT99NyfISydw&oe=6B1A7C79",
+    "start": 11.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "specialist talking with client",
+   "cam": null
+  },
+  {
+   "src": "clients/31a83a35868eb75b95c0/donor_oiDXmcwD_sF2t_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDXmcwD_sF2t",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQOSz83KUmemYT4dDHTSrpN5rMfE7JKd-7-87t4ImDym9HUEN4jv7EovgpwiS_PJl6I2rfj6MmUgTn-ybmbPZKTlkTm8gGXFNwTJu4w.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=O-iPCgi6TWEQ7kNvwHNKXvz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTk4MDc0MjM2MjU3OTc3MywiYXNzZXRfYWdlX2RheXMiOjIyMywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5d7008a26e1eaa83&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8xQjRBRDYzOUM2NThDRUQ0NEVEOTYwRERGRTA3QTZCRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVGNDJDNEI5QjIzMDY5OTQ5NThFODkyQkY0QUU2OUFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6jM7OsN6EBxUCKAJDMywXQDoiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=0GUtNjqBNLaHuXhRq0folQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzAXWzcK38_GaacqYtzvQCjYY0YEYMletcwDewmHQ7uaTs1Ezf1a2WjnokigSXGITHpoIoKCg1hGB2EMRqXg0OFE72QaoTAZiFctZ3Raqlquig_gINtMoZEABNg&oh=00_AQVc0Np5KBGJJhcZo_2RGo8uJ5c3Zf83uwSgH6Auw_jRWQ&oe=6B1A7F6C",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "specialist and client signing documents",
+   "cam": null
+  },
+  {
+   "src": "clients/31a83a35868eb75b95c0/donor_oiDXmcwD_sF2t_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDXmcwD_sF2t",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQOSz83KUmemYT4dDHTSrpN5rMfE7JKd-7-87t4ImDym9HUEN4jv7EovgpwiS_PJl6I2rfj6MmUgTn-ybmbPZKTlkTm8gGXFNwTJu4w.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=O-iPCgi6TWEQ7kNvwHNKXvz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTk4MDc0MjM2MjU3OTc3MywiYXNzZXRfYWdlX2RheXMiOjIyMywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5d7008a26e1eaa83&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8xQjRBRDYzOUM2NThDRUQ0NEVEOTYwRERGRTA3QTZCRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVGNDJDNEI5QjIzMDY5OTQ5NThFODkyQkY0QUU2OUFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6jM7OsN6EBxUCKAJDMywXQDoiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=0GUtNjqBNLaHuXhRq0folQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UzAXWzcK38_GaacqYtzvQCjYY0YEYMletcwDewmHQ7uaTs1Ezf1a2WjnokigSXGITHpoIoKCg1hGB2EMRqXg0OFE72QaoTAZiFctZ3Raqlquig_gINtMoZEABNg&oh=00_AQVc0Np5KBGJJhcZo_2RGo8uJ5c3Zf83uwSgH6Auw_jRWQ&oe=6B1A7F6C",
+    "start": 14.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "beautician covering client with towel",
+   "cam": null
+  },
+  {
+   "src": "clients/31a83a35868eb75b95c0/donor_oiDXml3b5ik5P_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDXml3b5ik5P",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPZJdHezsWBorMIPB_JlmHSXFRCIzSEvqI1yNFrL-L5IrNdgKYzzsE-GvIaRnvOKXRY1M7R2pVtpyCD5GyjY1d38WwFyqAwnFx-oP0.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=ub4gH6GSRkMQ7kNvwF49PS8&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MzczMzU5MTYyMTgxMzAsImFzc2V0X2FnZV9kYXlzIjoyMjMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo3NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=d530108ae9fda624&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9EQUZFMTY3NUQyNkI0QUIzQTVERkYyNkU0ODc4MDcwQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EzNEMyM0REQ0Y1RjlBNkY3RDU3OTk3NzVDNjFBMzhEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaknIb4rvrcPxUCKAJDMywXQFN7tkWhysEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=0GUtNjqBNLaHuXhRq0folQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6BkZtJLW1Wq3FtsdllQGrQ687WezVXBtJnW21dhTsmwurU6BVWBJVMwTh6qn9loFmSCIPAyZmaXjn47Q8ZcNJQJxbdiuUn4WPxoaQOMVSpbVRD-Hs5GxewD11c&oh=00_AQUyM2Q-XRJgVDH_QOB2gHoLhrP0TJyGwDOT99NyfISydw&oe=6B1A7C79",
+    "start": 33.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "specialist performing underarm laser epilation",
+   "cam": null
+  },
+  {
+   "src": "clients/31a83a35868eb75b95c0/igp_1.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "gloved hand holding laser handpiece",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "laser hair removal handpiece skin close up",
+  "cooling gel application skin aesthetics macro",
+  "laser cosmetology aesthetic clinic equipment daylight"
+ ],
+ "llm_usd": 0.0255,
+ "niche": "laser hair removal",
+ "hookscore": 68.8,
+ "disc": "Имеются противопоказания. Проконсультируйтесь со специалистом.",
+ "end_text": [
+  "Напишите нам в Директ",
+  "Скидка 50% на сеанс"
+ ],
+ "offer": "Скидка 50% на первую процедуру",
+ "ad_end": true,
+ "end": "Напишите нам в Директ",
+ "why": "Серия №1 по брифу и стратегии: запуск студии в Дондюшанах на оригинальном Lumenis со скидкой 50% к открытию. Хук опирается на успешный ролик студии о доступности лазера в городе (донор #2) и конвертирует просмотры в заявки в Директ.",
+ "qa": {
+  "score": 81,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 12,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадры зациклены и повторяются дважды во второй половине видео (с 00:11 снова идут те же кадры манипулы, заполнения карты и подготовки к процедуре)",
+   "Голос за кадром звучит как монотонный робот-диктор",
+   "Плашка хука занимает слишком много места по центру в начале ролика"
+  ],
+  "fix": "Замените повторы видеоряда на новые кадры интерьера студии, приветствия администратора или другие ракурсы работы, чтобы избежать эффекта зацикливания.",
+  "attempts": 1,
+  "ladder": [
+   "base:81"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0047
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "255bb16344e5c784b4f4",
+ "pv": "viral",
+ "plan_usd": 0.0053,
+ "company": "BOXROOM",
+ "lang": "ru",
+ "hook": "Куда деть гору коробок с балкона?",
+ "lines": [
+  "Смотрите, как легко освободить балкон от множества коробок.",
+  "Сюда поместятся велосипеды и любые ваши сезонные вещи.",
+  "Все коробки стоят в идеальном порядке и сухости.",
+  "Бронируйте бокс от 5 000 тенге на сайте boxroom.kz."
+ ],
+ "say": [
+  "Смотрите, как легко освободить балкон от множества коробок.",
+  "Сюда поместятся велосипеды и любые ваши сезонные вещи.",
+  "Все коробки стоят в идеальном порядке и сухости.",
+  "Бронируйте бокс от пяти тысяч тенге на сайте боксрум точка кз."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7205543.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_40288600.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "stock/pexels_6169102.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "labeled cardboard boxes on shelves",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_4553195.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "cardboard boxes stacked on floor",
+   "cam": null
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "storage units hallway with orange doors",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "cardboard moving boxes stacked modern storage unit",
+  "bicycle and tires stored inside modern storage room",
+  "bright clean storage facility corridor daytime"
+ ],
+ "llm_usd": 0.0463,
+ "niche": "self storage",
+ "hookscore": 68.8,
+ "ideascore_first": 63,
+ "end_text": [
+  "Забронируйте на сайте",
+  "Боксы от 5 000 тг"
+ ],
+ "offer": "Аренда от 5 000 тг",
+ "ad_end": true,
+ "end": "Забронируйте на сайте · boxroom.kz",
+ "why": "Серия сайз-гид по стратегии. Используем механику наглядного теста вместимости из донора #1 (86M просмотров) и ролика Modern Storage (1.6M просмотров), чтобы показать практическую ценность 3 кв. метров и перевести зрителя на сайт.",
+ "qa": {
+  "score": 61,
+  "parts": {
+   "hook": 13,
+   "relevance": 9,
+   "alive": 10,
+   "text": 11,
+   "match": 9,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Слишком много стоковых бессмысленных кадров (велопарковка под навесом, абстрактные коробки) вместо реальных боксов компании"
+  ],
+  "fix": "Замените стоковую велопарковку и экраны чата на реальные видеоматериалы боксов Boxroom, показав аккуратно размещенные внутри велосипеды и коробки.",
+  "attempts": 2,
+  "ladder": [
+   "base:61",
+   "refill:61"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.0043
+  }
+ }
+}

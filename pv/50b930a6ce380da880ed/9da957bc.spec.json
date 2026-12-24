@@ -1,0 +1,144 @@
+{
+ "id": "50b930a6ce380da880ed",
+ "pv": "viral",
+ "plan_usd": 0.0296,
+ "company": "JumpSerUp",
+ "lang": "ru",
+ "hook": "Скакалка вместо скучных обычных тренировок",
+ "lines": [
+  "Обычные домашние тренировки часто быстро надоедают.",
+  "Прыжки на скакалке развивают выносливость и координацию.",
+  "Мы начинаем с базовой техники без перегрузок.",
+  "Напишите нам в WhatsApp для старта тренировок."
+ ],
+ "say": [
+  "Обычные домашние тренировки часто быстро надоедают.",
+  "Прыжки на скакалке развивают выносливость и координацию.",
+  "Мы начинаем с базовой техники без перегрузок.",
+  "Напишите нам в вотсап для старта тренировок."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_37234163.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/50b930a6ce380da880ed/donor_oiDhIEPE4S8PM_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhIEPE4S8PM",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQNsDxa0gREBOQehsOwIkDKpAl2AOr0zF7bVjUf1flgig1l6sMFkafmiTO4Gjnn-i-7FLFzBzOSG39mBhPgmUDxFcpTnLwTmL1FnTi4.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=BVlUBLRDUTEQ7kNvwHeP5aE&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUyNzA3MzU4NjA5Njc1OCwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3c78b39c2d8a91c9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNjQxRjUzQjYzQTk0MDFBODhDM0VEQjFGM0M0QjI1Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q0ODE2NDEyOUJEQTRCMTY5QjY2MERENTlDNjVCNUFBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbsqanqsLe2BRUCKAJDMywXQEbqn752yLQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=UisYumgOKYioqaAfvObuiQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U9f4tdAGpbDzTE3kTk5XbNal-2VuzAiYysqAnKCquhjNEx4jiFE2akzAnSOYaogQJrA2fQrp_xMGOTg-pu6VSQpdGF9mai3ld6OnHr64C1K_xKf37YQsE1FUPmc&oh=00_AQXfp5iNzvZYME8wu1idjR5y3NuxITNeEVH4NXpgq_xrXg&oe=6B2B8232",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.21041666666666667,
+    0.0
+   ],
+   "line": 2,
+   "shows": "man picking up jump ropes",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8027965.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "jump ropes and fitness gear",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_191124.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "man jumping rope outdoor evening",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_200657.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "rope swinging near brick wall",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_736.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "jump rope skipping athlete feet close up outdoors",
+  "speed jump rope spinning fast daylight low angle",
+  "person legs jumping rope workout concrete floor"
+ ],
+ "llm_usd": 0.0551,
+ "niche": "jump rope fitness",
+ "hookscore": 75.0,
+ "ideascore": 63,
+ "end_text": [
+  "[",
+  "\""
+ ],
+ "ad_end": true,
+ "end": "[ · @zapuskedu",
+ "palette": {
+  "key": "d87c46",
+  "band": "d87c46",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "d87c46",
+  "band": "d87c46"
+ },
+ "why": "Серия «30 дней с нуля». Хук основан на механике челленджа с цифрой из вирусного видео на 3,1 млн просмотров (донор 9: «1000 прыжков каждый день»), цель — показать доступность тренировок и привлечь новичков на консультацию в WhatsApp.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "punch"
+ },
+ "qa": {
+  "score": 70,
+  "parts": {
+   "hook": 12,
+   "relevance": 14,
+   "alive": 15,
+   "text": 11,
+   "match": 11,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Первый кадр слишком темный и невнятный для захвата внимания",
+   "Наложение двух текстовых плашек друг на друга в начале (дублирование текста)",
+   "На 0:04-0:06 показан непонятный макро-план (телефон/боксерская груша), не связанный со скакалкой"
+  ],
+  "fix": "Замените темный первый кадр и нерелевантные врезки на яркие динамичные фрагменты реальных тренировок со скакалкой и уберите дублирующиеся надписи в начале.",
+  "attempts": 1,
+  "ladder": [
+   "base:70"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.05,
+  "calls": 14,
+  "by": {
+   "viral": 0.0014,
+   "place_of": 0.0002,
+   "script": 0.0052,
+   "create": 0.0434
+  }
+ }
+}

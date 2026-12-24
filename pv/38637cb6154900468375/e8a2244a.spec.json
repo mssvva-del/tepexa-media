@@ -1,0 +1,121 @@
+{
+ "id": "38637cb6154900468375_r",
+ "pv": "viral",
+ "plan_usd": 0.0,
+ "company": "Ganzza",
+ "lang": "en",
+ "hook": "Urgent freight deadlines cannot wait",
+ "lines": [
+  "Urgent freight deadlines cannot wait for slow broker replies.",
+  "Ganzza dispatches straight trucks across 48 states rapidly.",
+  "Your dedicated driver rolls within 1 hour with live tracking.",
+  "Visit ganzza.com now to get your instant route quote."
+ ],
+ "say": [
+  "Urgent freight deadlines cannot wait for slow broker replies.",
+  "Ganzza dispatches straight trucks across forty-eight states rapidly.",
+  "Your dedicated driver rolls within one hour with live tracking.",
+  "Visit ganzza dot com now to get your instant route quote."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_37651090.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "truck yard with forklift and scooter",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_37805320.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "forklift unloading pallet from container",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_38060571.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "close up of semi truck driving",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_32731604.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "semi truck driving along rural highway",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "commercial box truck highway sunny daylight",
+  "warehouse loading dock forklift pallet cargo daylight",
+  "semi truck driving open interstate highway daylight"
+ ],
+ "llm_usd": 0.022,
+ "niche": "expedite freight",
+ "hookscore": 70.2,
+ "ideascore": 75,
+ "end_text": [
+  "Get your quote",
+  "Rolling within 1 hour"
+ ],
+ "offer": "Direct point-to-point expedite delivery",
+ "ad_end": true,
+ "end": "Get your quote · ganzza.com",
+ "palette": {
+  "key": "dd3594",
+  "band": "d50379",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "dd3594",
+  "band": "d50379"
+ },
+ "why": "Серия 1 «Expedite Standard» по формуле «[Result] in [N hours], not [the usual long wait]» с опорой на механику регламентов подачи транспорта (243 тыс. просмотров у The Site Coach). Цель: привлечь логистических брокеров и склады для заказа срочного рейса.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "d3",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "counter",
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 65,
+  "parts": {
+   "hook": 14,
+   "relevance": 11,
+   "alive": 12,
+   "text": 10,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Forklift footage is recycled multiple times across the short edit (cuts back and forth to the exact same clip).",
+   "Repeated snow highway truck shot appears twice (around 0:08 and 0:13).",
+   "Voiceover talks about straight trucks and expedite delivery, but visual shows standard semi-trucks and international shipping containers."
+  ],
+  "fix": "Replace the repeated forklift and snow highway shots with actual straight trucks or sprinter vans to diversify the edit and accurately reflect expedite freight services.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "refill:65"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "text",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "alive"
+  ]
+ }
+}

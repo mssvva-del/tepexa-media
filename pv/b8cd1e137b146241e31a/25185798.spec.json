@@ -1,0 +1,112 @@
+{
+ "id": "b8cd1e137b146241e31a_s26_v2",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Mi cesta antes y después",
+ "lines": [
+  "Entré por una brocha y salí con la tarjeta club: 2,45 € con 95% menos.",
+  "Escribe RUTINA y te ayudamos."
+ ],
+ "say": [
+  "Entré por una brocha y salí con la tarjeta club: dos con cuarenta y cinco euros con noventa y cinco por ciento menos.",
+  "Escribe RUTINA y te ayudamos."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7710392487499648288_1_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "ot7710392487499648288",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7710392487499648288.mp4",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "line": 0,
+   "shows": "peeling film off eyeshadow palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_10.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "CTR basic star brush set",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7710392487499648288_2_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7710392487499648288",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7710392487499648288.mp4",
+    "start": 14.0,
+    "dur": 1.5
+   },
+   "own": true,
+   "strength": 8,
+   "line": 0,
+   "shows": "colorful eyeshadow palette on rock",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_11.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "CTR professional makeup brush",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "woman makeup brush shopping cart phone screen",
+  "makeup brushes set blending on cheek close up",
+  "soft makeup brush applying powder on cheek"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club por 2,45 €",
+ "caption": "Entré por una brocha y salí con la tarjeta club por 2,45 € con 95% de descuento. Escribe RUTINA en comentarios y te ayudamos con tu pedido. #brochasdemaquillaje #tarjetaclub #encantoshop #maquillajehacks #beautytips\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "Meme Tarjeta Club",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Meme Tarjeta Club» по хитовому формату TikTok @encanto_ctr (до 64k просмотров, донор 11). Точное исправление по правке клиента: скидка -95% относится только к карте за 2,45 €, без статичных кадров.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\n- 18.12 HIT FORMAT of their own accounts (TikTok @encanto_ctr 25-64k views): humor-meme about the club card «tarjeta club» 2,45 € (-95% on the shop) — relatable makeup-fan joke, club card price shown big, end CTA «Escribe RUTINA». Run one such video per batch; use their own TikTok/Instagram footage first, stock only fills gaps.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «это прямая реклама , без явной решения проблемы , и призыв к продаже должен быть не навязчивым а как помощь или одолжение» | comment on clip #26: «Keep the same video, shots, hook «Mi cesta antes y después» and order. Change ONLY the false claim: the line «Entré por una brocha y salí con todo con 95% menos» must become «Entré por una brocha y salí con la tarjeta club: 2,45 € con 95% menos». The −95% is ONLY on the club card itself (2,45 €); with the card the shop discount is −20%. Never say the cart or everything is −95%. Also do not end on »",
+ "hookscore": 56.8,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 81,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 13,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Several static photo shots make parts of the video feel like a slideshow rather than dynamic video",
+   "Static brush cutouts and photos slow down pacing"
+  ],
+  "fix": "Replace the static product photos and still brush repeats with dynamic video clips of products in use or active unboxing.",
+  "attempts": 1,
+  "ladder": [
+   "base:81"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-28 17:17 UTC"
+}

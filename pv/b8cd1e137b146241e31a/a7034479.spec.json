@@ -1,0 +1,21 @@
+{
+ "id": "enc_b3_contorno",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu contorno parece una raya?",
+ "lines": [
+  "Error: arrastrar la brocha",
+  "Carga poco producto",
+  "Toques cortos hacia arriba",
+  "¿Te pasa? Escribe sí o no"
+ ],
+ "caption": "¿Tu contorno parece una raya? 👀 Poco producto y toques cortos hacia arriba.\n¿Te pasa? Escribe SÍ o NO en comentarios.\n\n#contorno #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch3",
+ "qa": {
+  "pass": true,
+  "score": 82,
+  "note": "gate 23.12"
+ }
+}

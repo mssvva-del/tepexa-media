@@ -1,0 +1,162 @@
+{
+ "id": "3633d3569e5742e6ac7a",
+ "pv": "viral",
+ "plan_usd": 0.0055,
+ "company": "Анна Луманн",
+ "lang": "ru",
+ "hook": "Как понять состав добавки за 10 секунд",
+ "lines": [
+  "Сложные этикетки добавок часто скрывают неэффективные формы веществ.",
+  "Я проверяю биодоступность компонентов и безопасность формул для организма.",
+  "Вы получите четкий разбор без лишних трат и пустых обещаний.",
+  "Напишите мне в директ для персонального разбора ваших нутрицевтиков."
+ ],
+ "say": [
+  "Сложные этикетки добавок часто скрывают неэффективные формы веществ.",
+  "Я проверяю биодоступность компонентов и безопасность формул для организма.",
+  "Вы получите четкий разбор без лишних трат и пустых обещаний.",
+  "Напишите мне в директ для персонального разбора ваших нутрицевтиков."
+ ],
+ "shots": [
+  {
+   "src": "clients/3633d3569e5742e6ac7a/donor_oiDQO0EwaDWWh_0_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Woman with glasses speaking to camera",
+   "cam": true
+  },
+  {
+   "src": "clients/3633d3569e5742e6ac7a/donor_oiDgp5M0VMMk-_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDgp5M0VMMk-",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPuMlD8gSjHwhJu6m1y7z_hWoI5Zycgc-EGy1zNgrbNgkb-SoPy1q21b4loZe3TW9MXwMvD1SZBeOAaZTqDIcmypc1wljy1bGEtTMo.mp4?_nc_cat=110&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=kZjDZpwZW-sQ7kNvwG7qg5T&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmNsaXBzLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5X3E5MCIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNzgzMjIyNzA5NDE5MzIyLCJhc3NldF9hZ2VfZGF5cyI6NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjExLCJiaXRyYXRlIjoxNzA4NTY2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=yczNs0kzBUShefgyY-Ijcw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uyq79J9KCyvUSdpDKtXilYLSd0zVeWD-VfK9W8XfHyjrqtCcIa9zQMEkeVX43BYI24XcZwGvFGJ_OEBiluNib8zR0gmj8Xr5ynlAlyspv8vkOvqavZNLqMsuZcg&oh=00_AQXxa7-0E63wlEP8WZHbRQzAKzbXlNwWaMZhNPMPzMn4LA&oe=6B2745AB",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Woman organizing bottles in room",
+   "cam": null
+  },
+  {
+   "src": "clients/3633d3569e5742e6ac7a/donor_oiDcu0BM9IsTN_0_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Woman speaking directly to camera",
+   "cam": true
+  },
+  {
+   "src": "clients/3633d3569e5742e6ac7a/donor_oiDPWikuLCIv7_1.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDPWikuLCIv7",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQO7t0C-f7FOhmAnxobeg_19REHPTQbdj6eOeTojqIi7EDupWu-Was2De53mGuV1EMchHpZALWY23_26-3GgVdl7WaT4uiS2MtSkNuk.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=zmfjBJhW39cQ7kNvwELx4t6&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmFkLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LWFkcy1tMV9xOTAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjU2NzA2NzM0MzM1MjQyNywiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTUxNjYwMzQwMjg1MjAxMCwiYXNzZXRfYWdlX2RheXMiOjQzNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjUzLCJiaXRyYXRlIjoxMDI4MjAxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=yczNs0kzBUShefgyY-Ijcw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6t6-Jul9VuUQ0x-gF_UHSIj6pYcrn-QCc1IonEIoZaPco9Mtiv1gnJTBnPROm8QNsb8j1Vv0du2Knpi8fkYFM_Jp5uXoGV-8dVufiBpeaggPcpueK5PhGrNkTw&oh=00_AQVe1-4KZqTsNI2RvhM6j6aUPgAJzpSZYX0MCIVwI9E2gQ&oe=6B27438B",
+    "start": 41.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Woman gesturing while talking to camera",
+   "cam": true
+  },
+  {
+   "src": "stock/pexels_4859497.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "sliced citrus on cutting board",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8085632.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "liquid pouring into blender",
+   "cam": null
+  },
+  {
+   "src": "clients/3633d3569e5742e6ac7a/donor_oiDcu0BM9IsTN_1_still.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Woman smiling and speaking to camera",
+   "cam": true
+  }
+ ],
+ "stock_queries": [
+  "hands holding supplement bottle reading label close up",
+  "vitamins and clean ingredients on bright kitchen counter daylight",
+  "woman pouring water glass with dietary supplement daylight"
+ ],
+ "llm_usd": 0.0247,
+ "niche": "supplements",
+ "hookscore": 75.2,
+ "ideascore": 72,
+ "disc": "Не является медицинским диагнозом или назначением лечения.",
+ "end_text": [
+  "Напишите в директ",
+  "Безопасный разбор добаво"
+ ],
+ "offer": "разбор вашего набора нутрицевтиков",
+ "ad_end": true,
+ "end": "Напишите в директ",
+ "palette": {
+  "key": "ad6e49",
+  "band": "ad6e49",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "ad6e49",
+  "band": "ad6e49"
+ },
+ "why": "Ролик серии «Ответ на частый вопрос: состав и безопасность» использует проверенную формулу фактчекинга и оценки эффективности по этикетке (донор №7 с 1.39 млн просмотров). Цель — конвертировать сомневающегося зрителя в обращение в директ для аудита добавок.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 63,
+  "parts": {
+   "hook": 11,
+   "relevance": 12,
+   "alive": 11,
+   "text": 10,
+   "match": 10,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Озвучка наложена поверх говорящего в кадре человека с несовпадающей артикуляцией (fake lipsync / переозвучка эксперта)",
+   "Статичные фото и стоп-кадры вместо живого динамичного видео",
+   "Видеоряд состоит из хаотичной нарезки стоковых фруктов, фейковой переписки и говорящей головы без демонстрации этикеток или банок добавок",
+   "Стоковые кадры с апельсинами и блендером выглядят инородно и слабо связаны с разбором состава нутрицевтиков"
+  ],
+  "fix": "Замените нарезку случайных фото и стоковых фуд-видео на реальный видеоряд с экспертом и крупными планами реальных банок добавок и их составов, убрав рассинхрон говорящей головы.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:63"
+  ],
+  "fails": [
+   "hook",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.0,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0046
+  }
+ }
+}

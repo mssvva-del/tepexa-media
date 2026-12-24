@@ -1,0 +1,135 @@
+{
+ "id": "d92d9f27082ee26eed35",
+ "pv": "viral",
+ "plan_usd": 0.0058,
+ "company": "Korean Kiosk",
+ "lang": "ru",
+ "hook": "Почему корейский уход не работает?",
+ "lines": [
+  "Очищение и крем не работают при неправильном нанесении.",
+  "В Korean Kiosk подбирают индивидуальную рутину без лишнего.",
+  "Мы тестируем текстуры и проверяем оригинальность каждого состава.",
+  "Закажите уход на koreankiosk.ru с доставкой от 5 000 ₽."
+ ],
+ "say": [
+  "Очищение и крем не работают при неправильном нанесении.",
+  "В Кориан Киоск подбирают индивидуальную рутину без лишнего.",
+  "Мы тестируем текстуры и проверяем оригинальность каждого состава.",
+  "Закажите уход на кориан киоск точка ру с доставкой от пяти тысяч рублей."
+ ],
+ "shots": [
+  {
+   "src": "clients/d92d9f27082ee26eed35/donor_tt7524796819600100663_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "tt7524796819600100663",
+    "media": "https://v16m.tiktokcdn-us.com/3833a4d4acf0d00127f2a004411c0bd3/6b22d73e/video/tos/useast5/tos-useast5-ve-0068c001-tx/oAwE9fXtdglRDAJEQtfEAvBScDbFIa2JoIKMSZ/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=902&ft=aEKfuqT0mmjPD12~OzrS3wUENcLxaeF~O5&mime_type=video_mp4&rc=N2g4OTc1ZGc8aTY3aDdoNkBpajtvNXk5cmVxNDMzZzczNEA1LTQxNDYuX2IxMGM2NGJhYSNybmEzMmRzMmphLS1kMS9zcw%3D%3D&vvpl=1&l=2026121612223316BEBD9D6C03D73A28EE&btag=e07090000",
+    "start": 39.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 0,
+   "shows": "woman washing face with cleanser",
+   "cam": true
+  },
+  {
+   "src": "clients/d92d9f27082ee26eed35/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "line": 1,
+   "shows": "woman presenting skincare consultation",
+   "cam": true
+  },
+  {
+   "src": "stock/pexels_7316385.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "line": 1,
+   "shows": "white skincare bottles and jars",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8131887.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7011327.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7754395.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "korean skincare cleansing foam texture macro",
+  "applying serum droplet aesthetic skin close up",
+  "skincare bottles cosmetic shelf modern clean"
+ ],
+ "llm_usd": 0.0509,
+ "niche": "korean cosmetics",
+ "hookscore": 68.8,
+ "ideascore": 69,
+ "ideascore_first": 57,
+ "end_text": [
+  "Закажите на сайте",
+  "Доставка от 5000 ₽"
+ ],
+ "offer": "Доставка от 5 000 ₽",
+ "ad_end": true,
+ "end": "Закажите на сайте · koreankiosk.ru",
+ "why": "Серия «Диагностика и ошибки». Использована вирусная механика текстурного теста (донор #0, 21.7M просмотров) и хук с конкретной распространенной ошибкой для удержания внимания и перехода в каталог.\nЧасть кадров — из вирусного ролика вашей ниши (21.7 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "scribble",
+  "transitions": "cut",
+  "scenes": [
+   "card3d"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 12,
+   "text": 10,
+   "match": 11,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Кадр на 0:07 показывает говорящую девушку в кадре (шевелит губами), пока поверх звучит закадровый голос диктора (fake testimonial/speaking head)",
+   "Многократные повторы одного и того же вирусного ролика девушки с маской"
+  ],
+  "fix": "Уберите фрагмент с говорящей девушкой под чужую озвучку и чужие вирусные кадры, заменив их съемкой реального магазина Korean Kiosk, баночек и процесса подбора ухода.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.0047
+  }
+ }
+}

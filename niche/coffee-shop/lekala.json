@@ -1,0 +1,114 @@
+[
+ {
+  "id": "perfect_end_week",
+  "hook": "{drink} ☕✨",
+  "lines": [
+   "The perfect way to end a busy week.",
+   "Creamy, sweet, and exactly what you need.",
+   "Ask for {drink} and see for yourself why it is perfect.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "{drink} ☕✨",
+   "lines": [
+    "Идеальный способ закончить напряжённую неделю.",
+    "Сливочный, сладкий и именно то, что тебе нужно.",
+    "Попроси {drink} и убедись сам, почему он идеален.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "result",
+   "result",
+   "any"
+  ],
+  "source_text": "The perfect way to end a busy week. Creamy, sweet, and exactly what I nee",
+  "src": "tt7653149441393708320",
+  "proof_views": 21565068,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "purse_latte_jam",
+  "hook": "Purse lattes are my jam",
+  "lines": [
+   "Let's make iced {drink} to go.",
+   "Love these because you can literally just take them and throw them in your purse.",
+   "Perfect when you're in a rush.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Латте с собой — моя любовь",
+   "lines": [
+    "Давай сделаем холодный {drink} с собой.",
+    "Обожаю такое, ведь можно просто взять и закинуть в сумку.",
+    "Идеально, когда ты спешишь.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "process",
+   "result",
+   "any"
+  ],
+  "source_text": "Purse lattes are my jam. Let's make two iced cookie butter lattes to go. Love these because I can literally just take them and throw them in my purse. Absolutely love this stuff, especially when I'm in a rush",
+  "src": "tt7669167051088334111",
+  "proof_views": 5428075,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "latte_of_the_day",
+  "hook": "{drink} of the day",
+  "lines": [
+   "And yes… I did hand-pick the {topping} for this latte.",
+   "Cold brew ice cubes first, then {sauce}.",
+   "Latte of the day, made just for you.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "{drink} дня",
+   "lines": [
+    "И да… я лично выбрал {topping} для этого латте.",
+    "Сначала кубики из колд брю, потом {sauce}.",
+    "Латте дня, сделанный именно для тебя.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "process",
+   "result"
+  ],
+  "source_text": "and yes… i did hand-pick the sprinkles off a box of cosmic brownies for this latte; nurse latte of the day; cold brew ice cubes",
+  "src": "tt7659566621505244447",
+  "proof_views": 4183467,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "iced_to_go",
+  "hook": "Iced {drink} to go",
+  "lines": [
+   "Going out to brunch this morning?",
+   "There's usually a long wait, so grab {drink} to go.",
+   "Absolutely love this stuff, especially when you're in a rush.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Холодный {drink} с собой",
+   "lines": [
+    "Идёшь сегодня утром на бранч?",
+    "Обычно там долгая очередь, так что бери {drink} с собой.",
+    "Обожаю такое, особенно когда ты спешишь.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "any"
+  ],
+  "source_text": "TWO ICED COOKIE BUTTER PURSE LATTES TO GO. We're going out to brunch this morning and there's usually a long wait. Absolutely love this stuff, especially when I'm in a rush",
+  "src": "tt7669167051088334111",
+  "proof_views": 5428075,
+  "copy": "niche research 17.12"
+ }
+]

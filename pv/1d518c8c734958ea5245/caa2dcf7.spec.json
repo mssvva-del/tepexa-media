@@ -1,0 +1,114 @@
+{
+ "id": "1d518c8c734958ea5245_r",
+ "pv": "viral",
+ "plan_usd": 0.0,
+ "company": "Assaia",
+ "lang": "en",
+ "hook": "Craving authentic Georgian fine dining?",
+ "lines": [
+  "Craving authentic Georgian flavors crafted with real passion?",
+  "Every dish elevates heritage recipes into pure culinary art.",
+  "Enjoy artisanal delicacies in an elegant banquet hall setting.",
+  "Reserve your evening table online today at Assaia us."
+ ],
+ "say": [
+  "Craving authentic Georgian flavors crafted with real passion?",
+  "Every dish elevates heritage recipes into pure culinary art.",
+  "Enjoy artisanal delicacies in an elegant banquet hall setting.",
+  "Reserve your evening table online today at Ah-sigh-ah dot U S."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38236560.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_42040.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_36087227.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_32589417.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35379569.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_34615187.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Assaia restaurant website homepage",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "fine dining restaurant plating luxury dishes",
+  "baking khachapuri cheese bread close up",
+  "elegant restaurant interior candlelit table setting"
+ ],
+ "llm_usd": 0.0228,
+ "niche": "georgian restaurant",
+ "hookscore": 69.0,
+ "ideascore": 71,
+ "end_text": [
+  "Reserve your table",
+  "Georgian Fine Dining"
+ ],
+ "ad_end": true,
+ "end": "Reserve your table · Assaia.us",
+ "why": "Серия №1 «Знакомство с Assaia». Хук опирается на формулу гастрономического открытия (донор с 49M+ и 1.7M просмотров на эстетике грузинской кухни) с целью познакомить фуди Нью-Йорка с премиальным пространством и стимулировать бронирование столиков через сайт.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "slam",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 11,
+   "relevance": 5,
+   "alive": 12,
+   "text": 10,
+   "match": 9,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "Uses stock footage representing the restaurant's dishes, dining room, and staff as its own",
+   "Repeated static website screenshot takes up a large portion of the video"
+  ],
+  "fix": "Fix the voiceover pronunciation of Assaia.us and replace the messaging graphic and website screenshots with authentic video clips of the restaurant's dishes and banquet interior.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "alive",
+   "text"
+  ]
+ }
+}

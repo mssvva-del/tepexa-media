@@ -1,0 +1,243 @@
+{
+ "id": "e563e0d74f1c82072482_x",
+ "plan_usd": 0.0481,
+ "company": "Tartine Bakery",
+ "lang": "en",
+ "hook": "Craving real bread?",
+ "lines": [
+  "Not the rushed kind you grab on the go.",
+  "At Tartine Bakery we make it fresh, the right way.",
+  "Come hungry, leave happy.",
+  "Book on the Tartine Bakery website"
+ ],
+ "say": [
+  "Not the rushed kind you grab on the go.",
+  "At Tartine Bakery we make it fresh, the right way.",
+  "Come hungry, leave happy.",
+  ""
+ ],
+ "shots": [
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 3.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 1,
+   "kind": "process",
+   "fit_ok": true,
+   "seen": "stretchy dough in mixer bowl",
+   "wlen": 1.95
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/20.mp4",
+   "ss": 0.2,
+   "shows": "table spread with fruits pastries",
+   "kind": "result",
+   "dur": 1.5
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/04.mp4",
+   "ss": 0.2,
+   "shows": "fresh baked bread loaves lined up",
+   "kind": "product",
+   "color": null,
+   "macro_long": null,
+   "dur": 1.5
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_2_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 16.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.13041666666666665,
+    0.0
+   ],
+   "kind": "process",
+   "fit_ok": true,
+   "seen": "baker lifting bulk dough",
+   "wlen": 1.95
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/21.mp4",
+   "ss": 0.2,
+   "shows": "pizza and ingredients on table",
+   "kind": "result",
+   "dur": 1.5
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDXm9Mrjkosn_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDXm9Mrjkosn",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPFviBZDD1JZvlJapLxgko7PWXXCxbYEyIyKVfpUyq0B133n4H8OL4qdHUqa6UUQiFAQwNO9XUaEivuo05RmD5FPupleZs-3mFJAA8.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=hCUzKSulI_gQ7kNvwHNzJpw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg1NzczODY5MDEwMDA4MzcsImFzc2V0X2FnZV9kYXlzIjoyMzksInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=68734724cec4c36c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84QjQ4RDg1QTVCQzlCNTcwOTlBRkM3NTIzRjAxRUNBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBNEZEMkM2QjBDNTFCRTdEN0YxNjY0N0Y5ODc3MTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKyraxnoKAQhUCKAJDMywXQCoQ5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=Uel67eGD6LRpF7Tqm4_Uqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U1cyYjmJiTjKG4c6jMTo76D4wE_iy_4zrFHh04VpbS6vkUcXLZ4WwgGRM1M2HQ0LHF3AQLIoiAPWXawC_gSI-GenGn3OIetPudBResEVOaSd-YK37pI1ynRS5pA&oh=00_AQXdRmwKjrueokrajO4DvGf_qiFyH63fw_3n2Ado77vwXQ&oe=6B2C89E7",
+    "start": 2.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "kind": "dish",
+   "fit_ok": true,
+   "seen": "omelette brunch plate, pan eggs"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/32.mp4",
+   "ss": 0.2,
+   "shows": "pastries inside bakery display case",
+   "kind": "place",
+   "color": null,
+   "macro_long": null,
+   "dur": 1.5
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/32.mp4",
+   "ss": 1.7,
+   "shows": "pastries inside bakery display case",
+   "kind": "place",
+   "color": null,
+   "macro_long": null,
+   "dur": 1.1,
+   "wlen": 1.1
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "food",
+ "express": {
+  "category": "food",
+  "template": "pain",
+  "type": "venue",
+  "source": "own",
+  "niche": "food",
+  "proof_views": null
+ },
+ "music": "/home/runner/work/tpx-runner/tpx-runner/express/music/m51.mp3",
+ "spare": [
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDXm9Mrjkosn_1.mp4",
+   "ss": 0,
+   "dur": 2.2,
+   "donor": {
+    "id": "oiDXm9Mrjkosn",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPFviBZDD1JZvlJapLxgko7PWXXCxbYEyIyKVfpUyq0B133n4H8OL4qdHUqa6UUQiFAQwNO9XUaEivuo05RmD5FPupleZs-3mFJAA8.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=hCUzKSulI_gQ7kNvwHNzJpw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg1NzczODY5MDEwMDA4MzcsImFzc2V0X2FnZV9kYXlzIjoyMzksInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=68734724cec4c36c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84QjQ4RDg1QTVCQzlCNTcwOTlBRkM3NTIzRjAxRUNBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBNEZEMkM2QjBDNTFCRTdEN0YxNjY0N0Y5ODc3MTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKyraxnoKAQhUCKAJDMywXQCoQ5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=Uel67eGD6LRpF7Tqm4_Uqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U1cyYjmJiTjKG4c6jMTo76D4wE_iy_4zrFHh04VpbS6vkUcXLZ4WwgGRM1M2HQ0LHF3AQLIoiAPWXawC_gSI-GenGn3OIetPudBResEVOaSd-YK37pI1ynRS5pA&oh=00_AQXdRmwKjrueokrajO4DvGf_qiFyH63fw_3n2Ado77vwXQ&oe=6B2C89E7",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "kind": "dish",
+   "fit_ok": true,
+   "seen": "omelette plated with toast, salad"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_3.mp4",
+   "ss": 0,
+   "dur": 2.2,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "kind": "process",
+   "fit_ok": true,
+   "seen": "baker folding dough in tub"
+  }
+ ],
+ "end_text": [
+  "Book on website",
+  "Craft bread, San Francis"
+ ],
+ "ad_end": true,
+ "end": "Book on website · tartinebakery.com",
+ "cut": [
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_0.mp4",
+   "dur": 1.25,
+   "own": true,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 3.0,
+    "dur": 2.0
+   }
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/20.mp4",
+   "ss": 0.2,
+   "dur": 1.25,
+   "shows": "table spread with fruits pastries"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/04.mp4",
+   "ss": 0.2,
+   "dur": 1.25,
+   "shows": "fresh baked bread loaves lined up"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_2_c.mp4",
+   "dur": 1.25,
+   "own": true,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 16.0,
+    "dur": 2.0
+   }
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/21.mp4",
+   "ss": 0.2,
+   "dur": 1.25,
+   "shows": "pizza and ingredients on table"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDXm9Mrjkosn_0.mp4",
+   "dur": 1.25,
+   "own": true,
+   "donor": {
+    "id": "oiDXm9Mrjkosn",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPFviBZDD1JZvlJapLxgko7PWXXCxbYEyIyKVfpUyq0B133n4H8OL4qdHUqa6UUQiFAQwNO9XUaEivuo05RmD5FPupleZs-3mFJAA8.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=hCUzKSulI_gQ7kNvwHNzJpw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg1NzczODY5MDEwMDA4MzcsImFzc2V0X2FnZV9kYXlzIjoyMzksInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=68734724cec4c36c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84QjQ4RDg1QTVCQzlCNTcwOTlBRkM3NTIzRjAxRUNBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBNEZEMkM2QjBDNTFCRTdEN0YxNjY0N0Y5ODc3MTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKyraxnoKAQhUCKAJDMywXQCoQ5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=Uel67eGD6LRpF7Tqm4_Uqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U1cyYjmJiTjKG4c6jMTo76D4wE_iy_4zrFHh04VpbS6vkUcXLZ4WwgGRM1M2HQ0LHF3AQLIoiAPWXawC_gSI-GenGn3OIetPudBResEVOaSd-YK37pI1ynRS5pA&oh=00_AQXdRmwKjrueokrajO4DvGf_qiFyH63fw_3n2Ado77vwXQ&oe=6B2C89E7",
+    "start": 2.0,
+    "dur": 2.2
+   }
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/32.mp4",
+   "ss": 0.2,
+   "dur": 1.59,
+   "shows": "pastries inside bakery display case"
+  }
+ ],
+ "cost": {
+  "usd": 0.0481,
+  "calls": 11,
+  "parts": {
+   "fit_check": 0.0262,
+   "express_script": 0.0133,
+   "clean_windows": 0.0047,
+   "_donor_clips": 0.0039,
+   "niche_of": 0.0001
+  }
+ }
+}

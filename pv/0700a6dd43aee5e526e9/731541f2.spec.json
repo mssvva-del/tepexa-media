@@ -1,0 +1,114 @@
+{
+ "id": "0700a6dd43aee5e526e9",
+ "pv": "viral",
+ "plan_usd": 0.0049,
+ "company": "Bexum Private",
+ "lang": "ru",
+ "hook": "Зачем бизнесу ВНЖ в Испании?",
+ "lines": [
+  "Европейские города открывают огромные финансовые возможности для международного бизнеса.",
+  "Туристическая виза ограничивает работу с европейскими банками и контрагентами.",
+  "Официальные документы и контракты дают надежную защиту налоговых процессов.",
+  "Запишитесь на аудит ситуации прямо сейчас в WhatsApp."
+ ],
+ "say": [
+  "Европейские города открывают огромные финансовые возможности для международного бизнеса.",
+  "Туристическая виза ограничивает работу с европейскими банками и контрагентами.",
+  "Официальные документы и контракты дают надежную защиту налоговых процессов.",
+  "Запишитесь на аудит ситуации прямо сейчас в вотсап."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_35259470.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_37699278.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7841594.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_38382960.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "city walkway with modern office buildings",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7679396.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "person working on laptop with charts",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_6931109.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "barcelona modern office financial district sunny daylight",
+  "signing legal contract pen on desk close up daylight",
+  "laptop showing financial charts corporate table daylight"
+ ],
+ "llm_usd": 0.0219,
+ "niche": "immigration law",
+ "hookscore": 63.0,
+ "disc": "Не является индивидуальной налоговой консультацией.",
+ "end_text": [
+  "Напишите нам в WhatsApp",
+  "ВНЖ и налоги Испании"
+ ],
+ "offer": "Аудит оснований для ВНЖ",
+ "ad_end": true,
+ "end": "Напишите нам в WhatsApp",
+ "why": "Серия 1 из стратегии по прямому запросу клиента «Зачем делать внж». Формат экспертного ответа на практическую проблему предпринимателей при релокации бизнеса в Испанию.",
+ "qa": {
+  "score": 66,
+  "parts": {
+   "hook": 12,
+   "relevance": 9,
+   "alive": 14,
+   "text": 12,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Generic stock footage without showing Spain or real expert practice",
+   "Repetitive city views and generic office stock",
+   "Static text banner in hook looks like a generic ad flyer"
+  ],
+  "fix": "Replace generic stock footage of generic buildings with recognizable Spanish landmarks, authentic business contexts in Spain, and real documentation or consultations.",
+  "attempts": 2,
+  "ladder": [
+   "base:63",
+   "refill:66"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0008,
+   "script": 0.0041
+  }
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "be8baaa8041d7c7ccd69",
+ "pv": "viral",
+ "plan_usd": 0.0038,
+ "company": "Holy Simchas",
+ "lang": "en",
+ "hook": "Keep your simcha dance floor packed",
+ "lines": [
+  "Worried awkward pauses will empty your simcha floor?",
+  "Every celebration deserves lively music and nonstop energy.",
+  "Our interactive religious DJ experience keeps guests celebrating.",
+  "Message us on WhatsApp to check your date."
+ ],
+ "say": [
+  "Worried awkward pauses will empty your simcha floor?",
+  "Every celebration deserves lively music and nonstop energy.",
+  "Our interactive religious DJ experience keeps guests celebrating.",
+  "Message us on WhatsApp to check your date."
+ ],
+ "shots": [
+  {
+   "src": "clients/be8baaa8041d7c7ccd69/donor_igDc4rp9WP0Wi_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "igDc4rp9WP0Wi",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMNVd2hOtVr9WUDODF_KZ3WS1U7x3AOMlMQ4n4iNIk8JyTW89WTE9LneYFWTnXm5lNh3QVR2JbYhV62AmC8dKa6Igr8mgPMNKrRvkw.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=2s23mn4-abYQ7kNvwHvrMGD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MDY4MjY0NTM0MDYxNywiYXNzZXRfYWdlX2RheXMiOjk4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=970c0aac173ffff0&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DRjQyM0M1NzBGNzZDQjc0NUYzNjE2MjVDNzhEMTdCQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0RENDVBRDZCOTJERDMyQkU5OUQ4ODJGRDQyNjA2M0JBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSh-yB_pHOBhUCKAJDMywXQDy7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=5-rM0t1oax9qbUTE6ZKn9w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8QBtB1I8oXfLMC7x4R_-tXK22xfKAuuNjvgsUB6nGqs0UVNQEg91QLyhrSgeosRhx3libHsZq-dWlAQKkVj1KowX0os4n8TQLGfA_PKYHoMLFbRLRxoixC1BUs&oh=00_AQVp0_L2rb1ODZNMrAUoTuBaplhFyRA2JSyobZ5YC68oZA&oe=6B1EE4BD",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "man playing trombone at party",
+   "cam": null
+  },
+  {
+   "src": "clients/be8baaa8041d7c7ccd69/donor_tt7637908272996977941_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "tt7637908272996977941",
+    "media": "https://v16m.tiktokcdn-us.com/3126162c1ec0975fd7aaf5be0c162960/6b1d6d7a/video/tos/alisg/tos-alisg-ve-0068c800-sg/osfjQI0dY0XonGqfH1CaIZATAgFTDTA0f9DoSE/?a=1233&bti=NTY6QGo0QHM6OjZANDQuYCMucCMxNDNg&&bt=994&ft=74~WHDTdNvjB5Xdlc_Y8sdH4R6JqYlNDEh4ThWLrK&mime_type=video_mp4&rc=aWc2NGhoNjszZmhmNGQ6N0BpMzY0Z3Q5cjhuOjMzODczNEAwXjBeMDZjXzYxYV5fY2MuYSNqcTU0MmRzbnNhLS1kMTFzcw%3D%3D&vvpl=1&l=20261212095056437174B188ECF349B6A7&btag=e000b8000",
+    "start": 1.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "guests dancing in wedding hall",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_3403529.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/be8baaa8041d7c7ccd69/prod_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "boys posing with toy guitars",
+   "cam": null
+  },
+  {
+   "src": "clients/be8baaa8041d7c7ccd69/gal_0.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "Holy Simchas company logo text",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "dj hands mixing console party close up",
+  "event dance floor festive lighting night",
+  "sound mixer dj decks illuminated venue"
+ ],
+ "llm_usd": 0.0202,
+ "niche": "religious event dj",
+ "hookscore": 62.0,
+ "ideascore": 74,
+ "end_text": [
+  "Message on WhatsApp",
+  "Holy Interactive DJ"
+ ],
+ "ad_end": true,
+ "end": "Message on WhatsApp · holysimchas.org",
+ "why": "Series #1 adapted from the strategy. Modeled after viral party entrance and energy hooks (donor #2 with 14.9M views) to target English-speaking families planning a simcha in Jerusalem and drive direct inquiries via WhatsApp.\nSome shots come from a viral video in your niche (24.8M views) to boost reach; your product and call to action open and close the video.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "graphic",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "comment",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 12,
+   "text": 10,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": true,
+  "problems": [
+   "Uses footage/clips of another business as its own work to present the DJ service",
+   "Repeated static graphic animation screens and low-energy text bubbles instead of live event atmosphere",
+   "Subtitles and hook text overlap heavily in the opening seconds making text cluttered"
+  ],
+  "fix": "Replace competitor and stock footage with real high-energy video clips from Holy Simchas events showing Eliyahu DJing and the crowd dancing.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "alive"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0038
+  }
+ }
+}

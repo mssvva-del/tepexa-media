@@ -1,0 +1,182 @@
+{
+ "id": "b8cd1e137b146241e31a_s9",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu base se cuartea al aplicarla?",
+ "lines": [
+  "El problema suele ser el corte de la brocha.",
+  "Escribe RUTINA en comentarios y te enviamos la guía con 20% de descuento en tu Tarjeta Club."
+ ],
+ "say": [
+  "El problema suele ser el corte de la brocha.",
+  "Escribe RUTINA en comentarios y te enviamos la guía con veinte por ciento de descuento en tu Tarjeta Club."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igDX9jAwhIkQ1_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDX9jAwhIkQ1",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPM3joy-S6oCKPrQI7HqQp27wIIWNXf4xi1JDqSxQnCPqjA5oPFZXo-LeTQeeAysLMon1oHewCbEGh6BT_Aw1WPglZRn449rrYu-3c.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=BE7NpCBT2f0Q7kNvwGBA5VI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU0NDM4NzU0MDgwMzE5NSwiYXNzZXRfYWdlX2RheXMiOjIyNCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjMzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=259d73c021f5d291&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8xRjRGN0YzNTZBQzAwRENDRDQzOEUzNTU4M0EzQTlBRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdDNEU1MTAwOUFBRDU2N0UxNjcxMEVFOUYxNjM3OEExX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2-Z7sl6e-BRUCKAJDMywXQECIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=ptB0VZMbhrjnYLvWoTMVbA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4QDZhMr022jsxwGzImLpywkYe-xtIq_BZotAuoQlkemhgR4NOskvnrmXn7ER27RX-TtI74IceBGy2MOKMO92X7IONdIDrY3N04sHLd5ys_vEPikkXrle3m_9Bs&oh=00_AQWqMIxdlgAhINBylHgjZ2dGvaSDLlveX8KFfLYIzplj6g&oe=6B27921A",
+    "start": 22.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "woman applying cream showing cosmetic tube",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igDX9jAwhIkQ1_1.mp4",
+   "ss": 0,
+   "dur": 2.6,
+   "donor": {
+    "id": "igDX9jAwhIkQ1",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPM3joy-S6oCKPrQI7HqQp27wIIWNXf4xi1JDqSxQnCPqjA5oPFZXo-LeTQeeAysLMon1oHewCbEGh6BT_Aw1WPglZRn449rrYu-3c.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=BE7NpCBT2f0Q7kNvwGBA5VI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU0NDM4NzU0MDgwMzE5NSwiYXNzZXRfYWdlX2RheXMiOjIyNCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjMzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=259d73c021f5d291&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8xRjRGN0YzNTZBQzAwRENDRDQzOEUzNTU4M0EzQTlBRV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzdDNEU1MTAwOUFBRDU2N0UxNjcxMEVFOUYxNjM3OEExX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb2-Z7sl6e-BRUCKAJDMywXQECIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=ptB0VZMbhrjnYLvWoTMVbA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4QDZhMr022jsxwGzImLpywkYe-xtIq_BZotAuoQlkemhgR4NOskvnrmXn7ER27RX-TtI74IceBGy2MOKMO92X7IONdIDrY3N04sHLd5ys_vEPikkXrle3m_9Bs&oh=00_AQWqMIxdlgAhINBylHgjZ2dGvaSDLlveX8KFfLYIzplj6g&oe=6B27921A",
+    "start": 12.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "shows": "woman demonstrating cosmetic beauty device",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7715897987607678247_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7715897987607678247",
+    "media": "https://v45.tiktokcdn-eu.com/3f44ce5c8cdf8f3c8896c942c8eb7466/6b230248/video/tos/useast2a/tos-useast2a-ve-4864-euttp/o05w4kFFVIDnXeQEBuPQfVE4rUEbBwyDmBGGYB/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=518&ft=td_Lr8QLodzR12NvWjOJlIxRzLobiq_45SY&mime_type=video_mp4&rc=NGQzN2Y8aWQ0NDo4Zmk5aUBpM29lOHg5cm85ZjQzZjM2NUAxMjI1Yl9gXl8xMjViMDA2YSNrZGJwMmRzLV5hLS1kLTNzcw%3D%3D&vvpl=1&l=20261215212717E327DF939CFD7C7B58A7&btag=e000bd000",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "brushing eyebrow with spoolie",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718343446209039649_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718343446209039649",
+    "media": "https://v45.tiktokcdn-eu.com/95805887973c69109ea6e89253b62070/6b230248/video/tos/useast2a/tos-useast2a-ve-4864-euttp/okTIJlILDDEHBmedaIFsQCEEBElCQICfwBBrtR/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=719&ft=td_Lr8QLodzR12NvWjOJlIxRzLobiq_45SY&mime_type=video_mp4&rc=ODVlODVlNTdnO2g1NThoOUBpMzs2c2w5cjNrZjQzZjM2NUAxLzQ2NDFiXi4xLmJjYDAvYSMxcGBoMmRrLmJhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215212717E327DF939CFD7C7B58A7&btag=e000bd000",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "applying foundation with makeup brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718343446209039649_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718343446209039649",
+    "media": "https://v45.tiktokcdn-eu.com/95805887973c69109ea6e89253b62070/6b230248/video/tos/useast2a/tos-useast2a-ve-4864-euttp/okTIJlILDDEHBmedaIFsQCEEBElCQICfwBBrtR/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=719&ft=td_Lr8QLodzR12NvWjOJlIxRzLobiq_45SY&mime_type=video_mp4&rc=ODVlODVlNTdnO2g1NThoOUBpMzs2c2w5cjNrZjQzZjM2NUAxLzQ2NDFiXi4xLmJjYDAvYSMxcGBoMmRrLmJhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215212717E327DF939CFD7C7B58A7&btag=e000bd000",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "blending makeup with large brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717382461302377767_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7717382461302377767",
+    "media": "https://v45.tiktokcdn-eu.com/ed828f610891cf655474e27aace5cb90/6b23024a/video/tos/useast2a/tos-useast2a-ve-4864-euttp/ogBZXzseEAYjSIiToPApYp7BsMuvNotoQCCCi1/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=905&ft=td_Lr8QLodzR12NvWjOJlIxRzLobiq_45SY&mime_type=video_mp4&rc=NzU4MzpnZmY1Njk2Zjs1PEBpamc8ZHU5cnh0ZjQzZjM2NUAvNTEtMF9iXzUxYjAwXzEuYSNrZS8uMmQ0YGBhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215212717E327DF939CFD7C7B58A7&btag=e000bd000",
+    "start": 13.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "eyelash extension trays in box",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7716268370768809249_0_still.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 0,
+   "shows": "applying brow gel with brush",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "woman applying liquid foundation macro soft brush",
+  "liquid makeup foundation blending on skin",
+  "clean makeup brushes set soft hair"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "¿Tu base no queda uniforme? Muchas veces la clave está en la densidad del pelo de tu brocha. Escribe RUTINA en comentarios y te enviamos la guía personalizada. #rutinademaquillaje #brochasprofesionales #pielperfecta #automaquillaje\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Шпаргалка по кистям",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Шпаргалка по кистям». Хук построен на механике вирусного ролика-шпаргалки (donor 4, 3,6 млн просмотров) о простой утренней рутине, цель — привлечь органический охват и конвертировать в лиды через кодовое слово.\nЧасть кадров — из вирусного ролика вашей ниши (9.9 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.",
+ "hookscore": 71.3,
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "palette": {
+  "key": "aa7961",
+  "band": "955739",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "aa7961",
+  "band": "955739"
+ },
+ "qa": {
+  "score": 60,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 12,
+   "text": 8,
+   "match": 9,
+   "cta": 7
+  },
+  "rule_break": false,
+  "problems": [
+   "Foreign graphics and badges ('2/3 TOQUES', 'VERDAD') are visible from source viral clips"
+  ],
+  "fix": "Use clean footage without baked-in foreign UI overlays and demonstrate proper makeup brush cuts instead of unrelated brow and skincare clips.",
+  "attempts": 3,
+  "ladder": [
+   "base:58",
+   "nostock:60",
+   "nodonor:57"
+  ],
+  "fails": [
+   "relevance",
+   "match",
+   "foreign_footage",
+   "text"
+  ]
+ },
+ "date": "2026-12-19 17:11 UTC"
+}

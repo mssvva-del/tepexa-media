@@ -1,0 +1,179 @@
+{
+ "id": "lana_v2",
+ "company": "LumiMuse",
+ "lang": "en",
+ "engine": "fish",
+ "voice_gender": "female",
+ "fish_voice": "b545c585f631496c914815291da4e893",
+ "niche": "facials and skin care, licensed esthetician",
+ "hook": "This or That? Facial Edition",
+ "lines": [
+  "This or that, facial edition.",
+  "Foam or steam?",
+  "White mask or golden mask?",
+  "Glow serum or deep clean?",
+  "Can't pick? At LumiMuse in Davie, your facial is built around your skin.",
+  "Comment your picks."
+ ],
+ "say": [
+  "This or that, facial edition.",
+  "Foam or steam?",
+  "White mask or golden mask?",
+  "Glow serum or deep clean?",
+  "Can't pick? At Loomy Muse in Davey, your facial is built around your skin.",
+  "Comment your picks."
+ ],
+ "shots": [
+  {
+   "src": "clients/lumimuse/goldpour.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "golden mask",
+   "shows": "esthetician spreading a golden mask on a client face",
+   "w": 0,
+   "strength": 10
+  },
+  {
+   "src": "clients/lumimuse/work.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "treatment",
+   "shows": "esthetician applying a product with a brush",
+   "w": 3
+  },
+  {
+   "src": "clients/lumimuse/foam.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "foam bowl",
+   "shows": "bowl of thick white foam",
+   "w": 5
+  },
+  {
+   "src": "clients/lumimuse/steam.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "steam",
+   "shows": "facial steamer blowing over the client",
+   "w": 7
+  },
+  {
+   "src": "clients/lumimuse/white.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "white mask",
+   "shows": "client face covered in a white mask, close",
+   "w": 8
+  },
+  {
+   "src": "clients/lumimuse/gold.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "golden mask top",
+   "shows": "glossy golden mask seen from above",
+   "w": 10
+  },
+  {
+   "src": "clients/lumimuse/serum.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "serum",
+   "shows": "glass dropper putting serum on the skin",
+   "w": 13
+  },
+  {
+   "src": "clients/lumimuse/hydra.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "device",
+   "shows": "deep cleaning tip gliding over the skin",
+   "w": 15
+  },
+  {
+   "src": "clients/lumimuse/glow.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "result",
+   "shows": "client looking around, fresh skin",
+   "w": 18
+  },
+  {
+   "src": "clients/lumimuse/lobby.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "lobby",
+   "shows": "LumiMuse reception",
+   "w": 20
+  },
+  {
+   "src": "clients/lumimuse/bed.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "bed",
+   "shows": "treatment bed under the lamp at LumiMuse",
+   "w": 22
+  },
+  {
+   "src": "clients/lumimuse/bowl.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "bowl",
+   "shows": "esthetician mixing a mask in a glass bowl",
+   "w": 25
+  },
+  {
+   "src": "clients/lumimuse/foamface.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "foam face",
+   "shows": "foam cleanse on the client face",
+   "w": 28
+  },
+  {
+   "src": "clients/lumimuse/cloud.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "steam wide",
+   "shows": "cloud of steam over the client",
+   "w": 31
+  }
+ ],
+ "end": "DM us to book · Davie, FL",
+ "end_text": [
+  "Which one are you?",
+  "Comment your picks"
+ ],
+ "ad_end": true,
+ "style": {
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "caption": "This or that, facial edition. Comment your three picks.\n\n1. Foam or steam?\n2. White mask or golden mask?\n3. Glow serum or deep clean?\n\nCan't pick? Every facial at LumiMuse is built around your skin: HydraFacial, BioRePeel, microneedling, peels.\n\n7750 Nova Drive, Davie, FL 33324. DM us to book.\n\n#daviefl #esthetician #facial #hydrafacial #thisorthat",
+ "why": "Формат «This or That» у медспа из Техаса набрал 32,7 млн просмотров и 4,8 тыс. комментариев: зритель выбирает между двумя вариантами и пишет свой выбор. В кадре только ваши съёмки и ваш кабинет в Davie.",
+ "no_talk": true,
+ "hook_fix_y": 400,
+ "qa": {
+  "pass": true,
+  "score": 94,
+  "note": "v2 manual build 23.12, own Instagram footage"
+ }
+}

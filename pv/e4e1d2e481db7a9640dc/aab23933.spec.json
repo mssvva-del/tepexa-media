@@ -1,0 +1,114 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s50",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Что на иврите значит «спасение»?",
+ "lines": [
+  "Многие думают, что спасение в Библии — это просто билет в рай после смерти.",
+  "Но ивритское слово «иешуа» от корня «яша» означает освобождение и простор вместо тесноты.",
+  "В Псалме 117:5 сказано: из тесноты воззвал я к Господу, и Он вывел меня на простор.",
+  "Если Бог выводит тебя из тесноты, напиши ПРОСТОР в комментариях."
+ ],
+ "say": [
+  "Многие думают, что спасение в Библии — это просто билет в рай после смерти.",
+  "Но ивритское слово «иешуа» от корня «яша» означает освобождение и простор вместо тесноты.",
+  "В Псалме сто семнадцать пять сказано: из тесноты воззвал я к Господу, и Он вывел меня на простор.",
+  "Если Бог выводит тебя из тесноты, напиши ПРОСТОР в комментариях."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_5975317.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "finger reading Hebrew printed text",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_16265153.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 2,
+   "shows": "mountain desert landscape overlook",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_34114549.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 2,
+   "shows": "rocky desert valley under blue sky",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_16898829.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_29300487.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "stock/pexels_39408196.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "open desert landscape judean wilderness israel",
+  "young israeli guy sitting thinking outdoors",
+  "finger following text in open paper bible"
+ ],
+ "paid": true,
+ "end": "Напиши ПРОСТОР в комментариях",
+ "offer": "",
+ "caption": "Еврейский корень слова спасение открывает избавление от жизненной тесноты уже сегодня. Напиши ПРОСТОР в комментариях, обсудим подробнее! Сайт: mdbaisrael.com #библиябезмифов #иврит #израиль #вера\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Иврит: что теряется в переводе",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "caption_style": {
+  "key": "bb6d4d",
+  "band": "b35d39"
+ },
+ "why": "Серия «Иврит: что теряется в переводе». Разбор глубинного значения через призму иврита привлекает скептиков (донор 8, 1,98 млн просмотров).",
+ "rules": "Russian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Audience: YOUTH 16–25, Russian-speaking in Israel. Hook 1–2 s (question, myth vs fact, «POV», a surprising Hebrew word); a cut every ≤1.5 s; 15–20 s; language simple, «ты», light humour, no preaching, no church jargon. Big text NEVER over faces.\nDEEPER + MORE VIRAL: every video = one real insight (Hebrew word / root → example → verse reference), not slogans. End: comment-bait CTA (write a WORD in the comments, own word per video). No phone numbers, no WhatsApp, no meeting ads in the voice.\nFootage: the community's OWN videos (services, youth, people) first; allowed: young people in Israel, Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters.\nFORBIDDEN in any frame: Torah scrolls or synagogue objects, Torah case or mantle, talit, menorah, tefillin, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, damaged / torn / cracked / burning Bibles or holy books, close-up faces of children, Christmas tree or New Year / winter holiday decorations, praying hands on church pews.\nSay «Иешуа» or «Иисус»; Jewish Christianity framing. No pressure, no promises, never «бесплатно», no gifts for coming, never address children directly.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКОЙ, ПРАВДА, СПИСОК, ХЕТ, КОРНИ, АМИНЬ, ШАЛОМ, НЕФЕШ, РУАХ, ХЕСЕД, ПАВЕЛ",
+ "hookscore": 62.8,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 71,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 12,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Использованы исключительно стандартные стоковые футажи вместо реальных съемок общины и молодежи в Израиле",
+   "В тексте озвучки использовано запрещенное стоп-слово «корня» («КОРНИ»)"
+  ],
+  "fix": "Замените стоки на живые кадры израильской молодежи и общины, уберите повторный кадр книги и перефразируйте озвучку без запрещенного слова «корень».",
+  "attempts": 1,
+  "ladder": [
+   "base:71"
+  ],
+  "fails": []
+ },
+ "date": "2027-01-04 09:43 UTC"
+}

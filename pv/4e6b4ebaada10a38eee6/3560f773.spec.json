@@ -1,0 +1,98 @@
+{
+ "id": "4e6b4ebaada10a38eee6",
+ "pv": "viral",
+ "plan_usd": 0.0052,
+ "company": "EuroPraca",
+ "lang": "uk",
+ "hook": "Робота пакувальником на складі TEMU",
+ "lines": [
+  "Складно знайти чесну роботу на пакуванні без передоплат.",
+  "Ми пропонуємо офіційні вакансії зі ставкою 31 злотий.",
+  "Довозимо фірмовим автобусом просто до місця без зайвих витрат.",
+  "Обирайте вакансію на europraca.com.ua та бронюйте свій виїзд."
+ ],
+ "say": [
+  "Складно знайти чесну роботу на пакуванні без передоплат.",
+  "Ми пропонуємо офіційні вакансії зі ставкою тридцять один злотий.",
+  "Довозимо фірмовим автобусом просто до місця без зайвих витрат.",
+  "Обирайте вакансію на європраця крапка ком крапка юей та бронюйте свій виїзд."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_6169986.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "empty warehouse shelving with cardboard boxes",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_6169414.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "warehouse workers sorting parcel packages",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_4012937.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "bus driver interior driving along road",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "modern automated logistics warehouse packages sorting daylight",
+  "warehouse worker scanning barcode parcels close up",
+  "tourist passenger bus on highway daylight"
+ ],
+ "llm_usd": 0.0234,
+ "niche": "recruitment agency",
+ "hookscore": 79.5,
+ "end_text": [
+  "Обирайте вакансію на сай",
+  "31 zł за годину"
+ ],
+ "offer": "Ставка 31,0 zł/год чистими",
+ "ad_end": true,
+ "end": "Обирайте вакансію на сайті · europraca.com.ua",
+ "why": "Серия 1 из стратегии с хуком по формуле «Is X worth price? Here is the math», опирающимся на прозрачный расчет ставки на складе TEMU. Ролик закрывает страх переплат за трудоустройство и ведет соискателей на сайт europraca.com.ua.",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 11,
+   "relevance": 5,
+   "alive": 7,
+   "text": 12,
+   "match": 8,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "Flickering alternating cut between two static stock shots ruins pacing and looks glitchy",
+   "Bus footage shows a tropical/Asian bus with Asian decor and driving on the left/tropical road, totally mismatched with transport to Poland",
+   "Generic fake stock warehouse staged setting used instead of real TEMU/Poland logistics footage"
+  ],
+  "fix": "Remove the strobe-like alternating cuts and replace the tropical Asian bus footage with real video of company buses and authentic European warehouse packing facilities.",
+  "attempts": 2,
+  "ladder": [
+   "base:47",
+   "refill:50"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0008,
+   "script": 0.0044
+  }
+ }
+}

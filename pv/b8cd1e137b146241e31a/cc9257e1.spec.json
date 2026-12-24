@@ -1,0 +1,173 @@
+{
+ "id": "b8cd1e137b146241e31a_s10",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Rutina diaria fácil para tu piel",
+ "lines": [
+  "Organiza tu maquillaje diario con las herramientas adecuadas.",
+  "Consigue un acabado impecable aplicando productos de calidad.",
+  "Nuestra brocha profesional distribuye la base sin esfuerzo.",
+  "Escribe RUTINA en comentarios y consigue tu Tarjeta Club con 20% de descuento."
+ ],
+ "say": [
+  "Organiza tu maquillaje diario con las herramientas adecuadas.",
+  "Consigue un acabado impecable aplicando productos de calidad.",
+  "Nuestra brocha profesional distribuye la base sin esfuerzo.",
+  "Escribe RUTINA en comentarios y consigue tu Tarjeta Club con veinte por ciento de descuento."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_34.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_6.jpg",
+   "dur": 1.8,
+   "own": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7715897987607678247_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7715897987607678247",
+    "media": "https://v45.tiktokcdn-eu.com/3f44ce5c8cdf8f3c8896c942c8eb7466/6b230248/video/tos/useast2a/tos-useast2a-ve-4864-euttp/o05w4kFFVIDnXeQEBuPQfVE4rUEbBwyDmBGGYB/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=518&ft=td_Lr8QLodzR12NvWjOJlIxRzLobiq_45SY&mime_type=video_mp4&rc=NGQzN2Y8aWQ0NDo4Zmk5aUBpM29lOHg5cm85ZjQzZjM2NUAxMjI1Yl9gXl8xMjViMDA2YSNrZGJwMmRzLV5hLS1kLTNzcw%3D%3D&vvpl=1&l=20261215212717E327DF939CFD7C7B58A7&btag=e000bd000",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "brushing eyebrow with spoolie",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718343446209039649_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718343446209039649",
+    "media": "https://v45.tiktokcdn-eu.com/95805887973c69109ea6e89253b62070/6b230248/video/tos/useast2a/tos-useast2a-ve-4864-euttp/okTIJlILDDEHBmedaIFsQCEEBElCQICfwBBrtR/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=719&ft=td_Lr8QLodzR12NvWjOJlIxRzLobiq_45SY&mime_type=video_mp4&rc=ODVlODVlNTdnO2g1NThoOUBpMzs2c2w5cjNrZjQzZjM2NUAxLzQ2NDFiXi4xLmJjYDAvYSMxcGBoMmRrLmJhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215212717E327DF939CFD7C7B58A7&btag=e000bd000",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "applying foundation with makeup brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718343446209039649_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718343446209039649",
+    "media": "https://v45.tiktokcdn-eu.com/95805887973c69109ea6e89253b62070/6b230248/video/tos/useast2a/tos-useast2a-ve-4864-euttp/okTIJlILDDEHBmedaIFsQCEEBElCQICfwBBrtR/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=719&ft=td_Lr8QLodzR12NvWjOJlIxRzLobiq_45SY&mime_type=video_mp4&rc=ODVlODVlNTdnO2g1NThoOUBpMzs2c2w5cjNrZjQzZjM2NUAxLzQ2NDFiXi4xLmJjYDAvYSMxcGBoMmRrLmJhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215212717E327DF939CFD7C7B58A7&btag=e000bd000",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "blending makeup with large brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717382461302377767_1.mp4",
+   "ss": 0,
+   "dur": 2.6,
+   "donor": {
+    "id": "ot7717382461302377767",
+    "media": "https://v45.tiktokcdn-eu.com/ed828f610891cf655474e27aace5cb90/6b23024a/video/tos/useast2a/tos-useast2a-ve-4864-euttp/ogBZXzseEAYjSIiToPApYp7BsMuvNotoQCCCi1/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=905&ft=td_Lr8QLodzR12NvWjOJlIxRzLobiq_45SY&mime_type=video_mp4&rc=NzU4MzpnZmY1Njk2Zjs1PEBpamc8ZHU5cnh0ZjQzZjM2NUAvNTEtMF9iXzUxYjAwXzEuYSNrZS8uMmQ0YGBhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215212717E327DF939CFD7C7B58A7&btag=e000bd000",
+    "start": 13.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "eyelash extension trays in box",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7716268370768809249_0_still.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 0,
+   "shows": "applying brow gel with brush",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "woman morning skincare routine makeup table",
+  "powder brush soft goat hair makeup application",
+  "natural flawless skin face close up"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "Responder a cómo estructurar tu kit diario en casa es fácil: simplifica tus herramientas. Escribe RUTINA en comentarios y accede al 20% con tu Tarjeta Club. #cuidadofacial #brochasdemaquillaje #rutinafacial #encantoshop\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Ответ на частый вопрос",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Ответ на частый вопрос» по прямому запросу клиента из брифа (vision / vision2). Разбирает пошаговый подбор базовых инструментов для ухода и макияжа, переводя интерес в заявку.\nЧасть кадров — из вирусного ролика вашей ниши (5.1 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.",
+ "hookscore": 65.4,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "comment",
+  "font": "anton-mont"
+ },
+ "palette": {
+  "key": "aa7961",
+  "band": "955739",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "aa7961",
+  "band": "955739"
+ },
+ "qa": {
+  "score": 58,
+  "parts": {
+   "hook": 11,
+   "relevance": 12,
+   "alive": 10,
+   "text": 8,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Cluttered pre-existing text stickers on footage (VERDAD, 2/3 TOQUES, BANDEJA, PRIMERO GEL) clash with captions and make it look like reused random clips",
+   "Repeated shots (shots at 0:01, 0:05, and 0:11 reuse the exact same makeup application footage)",
+   "Chat graphic cutout at 0:03 disrupts visual continuity and looks amateurish",
+   "Awkward fake messenger screen with blank loading dots at 0:03 disrupts flow"
+  ],
+  "fix": "Remove recycled footage and messenger mockups, replacing them with clean unique clips of CTR brushes being used without conflicting pre-baked text stickers.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "nodonor:58"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "text"
+  ]
+ },
+ "date": "2026-12-20 10:37 UTC"
+}

@@ -1,0 +1,135 @@
+{
+ "id": "osn_v3",
+ "pv": "viral",
+ "plan_usd": 0.032,
+ "company": "OSNOVATEL",
+ "lang": "ru",
+ "hook": "Капитал исчезает на третьем поколении",
+ "lines": [
+  "Большинство семейных состояний полностью теряются к третьему поколению.",
+  "Платформа Основатель помогает выстроить долгосрочную систему управления активами.",
+  "Здесь объединяются ваш капитал и надежные правила рода.",
+  "Пройдите диагностику капитала за 7 минут на сайте."
+ ],
+ "say": [
+  "Большинство семейных состояний полностью теряются к третьему поколению.",
+  "Платформа Основатель помогает выстроить долгосрочную систему управления активами.",
+  "Здесь объединяются ваш капитал и надежные правила рода.",
+  "Пройдите диагностику капитала за семь минут на сайте."
+ ],
+ "shots": [
+  {
+   "src": "clients/cd457/w/t1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/home.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/t2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/diag.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/t3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/book.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/t4.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/law.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/t5.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/course.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/t2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/cd457/w/diagend.mp4",
+   "ss": 0,
+   "dur": 3,
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "Rothschild Boulevard Tel Aviv walk daylight",
+  "Sarona Tel Aviv modern architecture daylight",
+  "Tel Aviv business towers skyline daylight"
+ ],
+ "llm_usd": 0.0251,
+ "niche": "family office",
+ "engine": "fish",
+ "fish_voice": "2270bb203a424d1881678ba5e4b82b54",
+ "disc": "Не является инвестиционной рекомендацией.",
+ "end_text": [
+  "Диагностика капитала за 7 минут",
+  "osnovatel.co.il"
+ ],
+ "offer": "Диагностика капитала за 7 минут",
+ "ad_end": true,
+ "end": "Пройдите диагностику капитала за 7 минут · osnovatel.co.il",
+ "why": "Серия 1 с опорой на корректировку клиента: хук про потерю капитала к 3 поколению и понятный переход к интерактивной диагностике за 7 минут на сайте osnovatel.co.il.",
+ "rules": "The client's request for this video (must be visible on screen): SILENT TEAM: пересборка, без стоков отелей/бассейнов/балконов, без пустых карточек с цифрами. Кадры: скрины и скролл сайта osnovatel.co.il крупно (Диагностика 40 вопросов, Книга КЛАН, кабинет платформы), без мелкого текста + живые 4K кадры Тель-Авива. Хук-боль: семья теряет капитал на 3-м поколении.\n\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «SILENT TEAM: пересборка, без стоков отелей/бассейнов/балконов, без пустых карточек с цифрами. Кадры: скрины и скролл сайта osnovatel.co.il крупно (Диагностика 40 вопросов, Книга КЛАН, кабинет платформы), без мелкого текста + живые 4K кадры Тель-Авива. Хук-боль: семья теряет капитал на 3-м поколении. CTA: диагностика за 7 минут. Язык ru. WEB ONLY: Rothschild Boulevard Tel Aviv 4K walk | Sarona Tel »",
+ "style_veto": "The scribble caption style is too gimmicky for a serious family office niche.",
+ "style": {
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "cost": {
+  "usd": 0.045,
+  "calls": 8,
+  "by": {
+   "script": 0.0047,
+   "create": 0.0401
+  }
+ },
+ "fish_model": "s2.1-pro",
+ "own_voice": true,
+ "date": "2026-12-21 17:41",
+ "version": 3
+}

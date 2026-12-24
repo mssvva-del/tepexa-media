@@ -1,0 +1,177 @@
+{
+ "id": "62b35eb5617be0ff34ae_x",
+ "plan_usd": 0.0452,
+ "company": "Federal Café",
+ "lang": "es",
+ "hook": "¿Brunch de verdad?",
+ "lines": [
+  "No el de las prisas, el de llevar.",
+  "En Federal Café todo se hace fresco, como toca.",
+  "Ven con hambre, vete feliz.",
+  "Reserva en la web de Federal Café"
+ ],
+ "say": [
+  "¿Brunch de verdad?",
+  "No el de las prisas, el de llevar.",
+  "En Federal Café todo se hace fresco, como toca.",
+  "Ven con hambre, vete feliz."
+ ],
+ "shots": [
+  {
+   "src": "clients/62b35eb5617be0ff34ae/donor_oiDhOK4tbtxAF_2_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhOK4tbtxAF",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m84/AQNeGoXOQKJZQSCT_5bdwjyZWOuOutecj4_tCM0GtFjnsSuie_xDzaEtlXnP9IjymB_-Y8vJF6f7WYmfUW60uRaBykYqb9BiKh300w4.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=Gzqw_eOzIBgQ7kNvwE6Ov6U&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQ0OTg1NTI4NTgyNDY0NCwiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjo0NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=12d73218adcb45fe&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC83MzhBMTIyNkFCOTQ0NTUzQTIyQjFEMEZCMzI5RjQzRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzE1OUFCNEIzQjZCODRCNjBBM0FFRTJFMDk3Mjk2REU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaIsoChrIjaCBUCKAJDMywXQEed0vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=SHb_UguyF2WGm4yU-7eSvA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-lPsFvL7t-NeAWkH9zOhnH2E8k5OGZMSEYWlZR1Swp7tZSX3jzrz4o7Yrel-z-gka8ay0gz4wFIvxY4IrI_6ZUQDsSGRI7VQx7Ul0bAz8xPoJR_VFrG1FtFLBo&oh=00_AQVsGo00mo5QW7CivZmrcdR_BLLuNgBiBytqSvU-WExjIw&oe=6B2C5039",
+    "start": 41.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 6,
+   "crop": [
+    0.38302083333333337,
+    0.0
+   ],
+   "kind": "dish",
+   "fit_ok": true,
+   "seen": "french toast y tarta en vitrina"
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/11.mp4",
+   "ss": 0.2,
+   "shows": "chef plating pasta in kitchen",
+   "kind": "process",
+   "dur": 1.5
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/00.mp4",
+   "ss": 0.2,
+   "shows": "croissants and fresh apricots display",
+   "kind": "product",
+   "dur": 1.5
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/12.mp4",
+   "ss": 0.2,
+   "shows": "sliced roasted meat garnished delicately",
+   "kind": "process",
+   "dur": 1.5
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/22.mp4",
+   "ss": 0.2,
+   "shows": "pancakes served on a plate",
+   "kind": "result",
+   "color": null,
+   "macro_long": null,
+   "dur": 1.5
+  },
+  {
+   "src": "/home/runner/Projects/tepexa-media/lib/food/24.mp4",
+   "ss": 0.2,
+   "shows": "steaming coffee cup on table",
+   "kind": "result",
+   "color": null,
+   "macro_long": null,
+   "dur": 1.5
+  },
+  {
+   "src": "clients/62b35eb5617be0ff34ae/donor_oiDaCxrkAIN7K_2_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDaCxrkAIN7K",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOnHXCmLHT3FhZ9gRHLXzJzDOScM7hCGwhgAo6_yVT_Dng2tfrqTzmZbJ4XOXYKt47kFZEib2pQFSRruAS5i1Ln-YacSkb9a3yS-XY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=TfTTrJPPKqQQ7kNvwHGTqL_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU1NjIxMDU4Mjg0MDU0OCwiYXNzZXRfYWdlX2RheXMiOjE3OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5399b6b0c57984bf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wMzRFRkUwMTIyRDQ0QTY5QkRGRERDOEFCNEY5NUQ4Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRGNDc0ODhGNTk2QTgzNUI5QjQ0MkM2RjNDNDRGMzk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIk-OvsNfDBRUCKAJDMywXQCdmZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=SHb_UguyF2WGm4yU-7eSvA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8QiR9F5xUsV112AoKBxb28-DxUpxVji2gogm4ZDlusFzVj3DAU2zy1Kg62TneVXmo7MCGmNwek--MrO7SdaTWUdQjU3Sd04mrs-CC6o7yhjIq_WfWixeThui8g&oh=00_AQWmbCEnRqcxBUqTkvFbMKtsW1jeecA-tIB7D_1tX6Bjfw&oe=6B2C58F7",
+    "start": 9.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 6,
+   "crop": [
+    0.2939583333333334,
+    0.0
+   ],
+   "kind": "place",
+   "fit_ok": true,
+   "seen": "local lleno, cóctel en mano",
+   "wlen": 1.95
+  }
+ ],
+ "stock_queries": [],
+ "llm_usd": 0,
+ "niche": "food",
+ "express": {
+  "category": "food",
+  "template": "pain",
+  "type": "venue",
+  "source": "own",
+  "niche": "food",
+  "proof_views": null
+ },
+ "music": "/home/runner/work/tpx-runner/tpx-runner/express/music/m51.mp3",
+ "spare": [
+  {
+   "src": "clients/62b35eb5617be0ff34ae/donor_oiDaCxrkAIN7K_1_c.mp4",
+   "ss": 0,
+   "dur": 2.2,
+   "donor": {
+    "id": "oiDaCxrkAIN7K",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOnHXCmLHT3FhZ9gRHLXzJzDOScM7hCGwhgAo6_yVT_Dng2tfrqTzmZbJ4XOXYKt47kFZEib2pQFSRruAS5i1Ln-YacSkb9a3yS-XY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=TfTTrJPPKqQQ7kNvwHGTqL_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU1NjIxMDU4Mjg0MDU0OCwiYXNzZXRfYWdlX2RheXMiOjE3OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjExLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5399b6b0c57984bf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wMzRFRkUwMTIyRDQ0QTY5QkRGRERDOEFCNEY5NUQ4Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRGNDc0ODhGNTk2QTgzNUI5QjQ0MkM2RjNDNDRGMzk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbIk-OvsNfDBRUCKAJDMywXQCdmZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=SHb_UguyF2WGm4yU-7eSvA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8QiR9F5xUsV112AoKBxb28-DxUpxVji2gogm4ZDlusFzVj3DAU2zy1Kg62TneVXmo7MCGmNwek--MrO7SdaTWUdQjU3Sd04mrs-CC6o7yhjIq_WfWixeThui8g&oh=00_AQWmbCEnRqcxBUqTkvFbMKtsW1jeecA-tIB7D_1tX6Bjfw&oe=6B2C58F7",
+    "start": 4.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.29291666666666666,
+    0.0
+   ],
+   "kind": "dish",
+   "fit_ok": true,
+   "seen": "bowl, brioche y huevos benedictinos"
+  },
+  {
+   "src": "clients/62b35eb5617be0ff34ae/donor_oiDN3Ajq00JVn_2_c.mp4",
+   "ss": 0,
+   "dur": 2.2,
+   "donor": {
+    "id": "oiDN3Ajq00JVn",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP6y3vtRTtIIip1nlmfYoxqP61Rs7ttlqgt-YKMAUWoZJ1QS9etzgYA4Wv7gEkDPHsvZ0xn8MCMEPyARzaVoTrxv4KHxZ5Zhet_um8.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=1F_563gVk0EQ7kNvwHARH8I&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTMwNzQ2NDcxNzMzNTg3MiwiYXNzZXRfYWdlX2RheXMiOjQ4MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=aa1c98557d2aa4c8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CNDQyRjk4MTBBQjAzODQ2N0JFRkMzOTAzRkFCRUM5N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMjY4OTQzNDkxNjczNDM5XzgzMjgwMDc3NTY5MzY3MzgwOTAubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoD1w6C7yNIEFQIoAkMzLBdAMG7ZFocrAhgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=SHb_UguyF2WGm4yU-7eSvA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U81nyvZ4CLlVloQQZ7nKj-C_496N3RqRz2PDJeK00gPsYuvoO7ebhAGEuhIQMVotONdCwa6luEvbVd-uwNvb8F49-3goBM-_w-EIcBb1Tx4LHUXX1tYW8AoOGOE&oh=00_AQVeAMtT4sDFn18I_msyQ9qbS4k4yXWVwY4dkW-CtBXc-A&oe=6B2C50BA",
+    "start": 12.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.0,
+    0.3158333333333333
+   ],
+   "kind": "staff",
+   "fit_ok": true,
+   "seen": "barista vertiendo latte art"
+  }
+ ],
+ "end_text": [
+  "Reserva en la web",
+  "Brunch y café de especia"
+ ],
+ "ad_end": true,
+ "end": "Reserva en la web · federalcafe.es",
+ "cost": {
+  "usd": 0.045,
+  "calls": 11,
+  "by": {
+   "niche_of": 0.0001,
+   "_donor_clips": 0.0034,
+   "clean_windows": 0.0043,
+   "fit_check": 0.023,
+   "express_script": 0.0145
+  }
+ }
+}

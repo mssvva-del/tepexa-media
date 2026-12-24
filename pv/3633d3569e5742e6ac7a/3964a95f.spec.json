@@ -1,0 +1,142 @@
+{
+ "id": "3633d3569e5742e6ac7a_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Anna Lumann",
+ "lang": "ru",
+ "hook": "3 знака опасного состава ваших добавок",
+ "lines": [
+  "Скрытые балластные вещества в составе добавок часто перегружают печень.",
+  "Я помогаю подобрать функциональное питание с чистой формулой.",
+  "Оцениваю безопасность каждого компонента строго по законам физиологии.",
+  "Пришлите фото состава в директ для проверки безопасности."
+ ],
+ "say": [
+  "Скрытые балластные вещества в составе добавок часто перегружают печень.",
+  "Я помогаю подобрать функциональное питание с чистой формулой.",
+  "Оцениваю безопасность каждого компонента строго по законам физиологии.",
+  "Пришлите фото состава в директ для проверки безопасности."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7525922.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/3633d3569e5742e6ac7a/donor_oiDPWikuLCIv7_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDPWikuLCIv7",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQO7t0C-f7FOhmAnxobeg_19REHPTQbdj6eOeTojqIi7EDupWu-Was2De53mGuV1EMchHpZALWY23_26-3GgVdl7WaT4uiS2MtSkNuk.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=zmfjBJhW39cQ7kNvwELx4t6&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmFkLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LWFkcy1tMV9xOTAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjU2NzA2NzM0MzM1MjQyNywiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTUxNjYwMzQwMjg1MjAxMCwiYXNzZXRfYWdlX2RheXMiOjQzNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjUzLCJiaXRyYXRlIjoxMDI4MjAxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=yczNs0kzBUShefgyY-Ijcw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6t6-Jul9VuUQ0x-gF_UHSIj6pYcrn-QCc1IonEIoZaPco9Mtiv1gnJTBnPROm8QNsb8j1Vv0du2Knpi8fkYFM_Jp5uXoGV-8dVufiBpeaggPcpueK5PhGrNkTw&oh=00_AQVe1-4KZqTsNI2RvhM6j6aUPgAJzpSZYX0MCIVwI9E2gQ&oe=6B27438B",
+    "start": 37.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "shows": "woman in glasses speaking directly",
+   "cam": true
+  },
+  {
+   "src": "stock/pexels_7525920.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/3633d3569e5742e6ac7a/donor_oiDPWikuLCIv7_1.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDPWikuLCIv7",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQO7t0C-f7FOhmAnxobeg_19REHPTQbdj6eOeTojqIi7EDupWu-Was2De53mGuV1EMchHpZALWY23_26-3GgVdl7WaT4uiS2MtSkNuk.mp4?_nc_cat=102&_nc_sid=9ca052&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=zmfjBJhW39cQ7kNvwELx4t6&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmFkLmlnd3d3LUMzLmRhc2hfcjJhdjEtcjFnZW4ydnA5LWFkcy1tMV9xOTAiLCJ2aWRlb19pZCI6bnVsbCwib2lsX3VybGdlbl9hcHBfaWQiOjU2NzA2NzM0MzM1MjQyNywiY2xpZW50X25hbWUiOiJpZyIsInhwdl9hc3NldF9pZCI6MTUxNjYwMzQwMjg1MjAxMCwiYXNzZXRfYWdlX2RheXMiOjQzNywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjUzLCJiaXRyYXRlIjoxMDI4MjAxLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=yczNs0kzBUShefgyY-Ijcw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U6t6-Jul9VuUQ0x-gF_UHSIj6pYcrn-QCc1IonEIoZaPco9Mtiv1gnJTBnPROm8QNsb8j1Vv0du2Knpi8fkYFM_Jp5uXoGV-8dVufiBpeaggPcpueK5PhGrNkTw&oh=00_AQVe1-4KZqTsNI2RvhM6j6aUPgAJzpSZYX0MCIVwI9E2gQ&oe=6B27438B",
+    "start": 41.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "shows": "woman talking and gesturing to camera",
+   "cam": true
+  },
+  {
+   "src": "stock/pexels_8295312.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "clients/3633d3569e5742e6ac7a/donor_oiDQO0EwaDWWh_0_still.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "woman speaking close to camera",
+   "cam": true
+  }
+ ],
+ "stock_queries": [
+  "reading supplement label jar close up daylight",
+  "pure vitamin liquid dropper glass table bright",
+  "clean organic nutrition powder stirring glass water"
+ ],
+ "llm_usd": 0.0245,
+ "niche": "supplements",
+ "hookscore": 71.8,
+ "ideascore": 76,
+ "disc": "Не является медицинским диагнозом или назначением лечения.",
+ "end_text": [
+  "Пишите в директ",
+  "Разбор состава добавок"
+ ],
+ "offer": "проверка безопасности составов",
+ "ad_end": true,
+ "end": "Пишите в директ",
+ "palette": {
+  "key": "ad6e49",
+  "band": "ad6e49",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "ad6e49",
+  "band": "ad6e49"
+ },
+ "why": "Серия «Разбор этикетки и безопасность». Использована формула хука «[N] signs your [X] needs [fixing]» на основе механики вирусного формата разборов составов (Dr. Will Cole, 1.4 млн просмотров), чтобы вовлечь знающую аудиторию в проверку нутрицевтиков через директ.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [
+   "chat",
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 70,
+  "parts": {
+   "hook": 12,
+   "relevance": 13,
+   "alive": 14,
+   "text": 12,
+   "match": 10,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Заголовок '3 знака опасного состава' обещает разбор 3 признаков, но в видео ни один знак так и не озвучен (обман ожидания)"
+  ],
+  "fix": "Измените хук и текст озвучки так, чтобы действительно назвать 3 опасных компонента в составе, либо замените заголовок на соответствие офферу проверки состава.",
+  "attempts": 1,
+  "ladder": [
+   "base:70"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0046
+  }
+ }
+}

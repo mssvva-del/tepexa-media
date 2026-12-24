@@ -1,0 +1,21 @@
+{
+ "id": "enc_b4_brocha",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Tu amiga: «¿Me dejas tu brocha?»",
+ "lines": [
+  "Mis brochas:",
+  "Te quiero mucho…",
+  "Pero no.",
+  "Mándaselo a esa amiga"
+ ],
+ "caption": "Te quiero mucho… pero mi brocha no se toca 😅\nMándaselo a esa amiga que siempre te pide las brochas. ¿Tú las dejas o no?\n\n#maquillaje #humor #amigas #brochasdemaquillaje #encanto",
+ "kind": "meme",
+ "style": "one line + reaction batch4",
+ "qa": {
+  "pass": true,
+  "score": 80,
+  "note": "gate 24.12"
+ }
+}

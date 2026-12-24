@@ -1,0 +1,166 @@
+{
+ "id": "d89cd0489091c19d7dd2",
+ "plan_usd": 0.0468,
+ "company": "A&T Contractors",
+ "lang": "en",
+ "hook": "Drafty windows wasting your money?",
+ "lines": [
+  "Drafty old windows drive up Atlanta heating bills.",
+  "We supply and install energy-efficient vinyl windows cleanly.",
+  "Message us on WhatsApp for window replacement measurements."
+ ],
+ "say": [
+  "Drafty old windows drive up Atlanta heating bills.",
+  "We supply and install energy-efficient vinyl windows cleanly.",
+  "Message us on Whats App for window replacement measurements."
+ ],
+ "shots": [
+  {
+   "src": "manual/0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 0
+  },
+  {
+   "src": "manual/1.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true,
+   "line": 1
+  },
+  {
+   "src": "manual/2.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true,
+   "line": 1
+  },
+  {
+   "src": "manual/3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 2
+  },
+  {
+   "src": "manual/4.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 2
+  },
+  {
+   "src": "manual/5.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true,
+   "line": 2
+  },
+  {
+   "src": "manual/6.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 3
+  },
+  {
+   "src": "manual/7.mp4",
+   "ss": 0,
+   "dur": 3,
+   "own": true,
+   "line": 3
+  }
+ ],
+ "stock_queries": [
+  "hands tilting open white vinyl window daylight trees",
+  "contractor installing new modern vinyl window frame indoor",
+  "close up person locking clean modern window latch"
+ ],
+ "llm_usd": 0.072,
+ "niche": "window installation",
+ "ideascore": 60,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Message on WhatsApp",
+  "Clean Window Installatio"
+ ],
+ "ad_end": true,
+ "end": "Message on WhatsApp · @at.contractors.group",
+ "why": "Series 4 focusing on energy efficiency and drafty window replacement for Atlanta homeowners, opening directly with hands tilting the sash open as instructed by the client correction.",
+ "rules": "The client's request for this video (must be visible on screen): TEAM: SILENT. English only (voice, titles, caption, call to action), for homeowners in the Atlanta area. Topic: drafty old windows and what a clean window replacement looks like. Do NOT mention sliding or patio doors. First shot: the hands tilting the window sash open, bright, with trees outside. Bo\n\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «TEAM: SILENT. English only (voice, titles, caption, call to action), for homeowners in the Atlanta area. Topic: drafty old windows and what a clean window replacement looks like. Do NOT mention sliding or patio doors. First shot: the hands tilting the window sash open, bright, with trees outside. Body: his own clips of the window being installed and opened. No packed window in plastic wrap, no sti»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "craft",
+  "grade": "film"
+ },
+ "cut": [
+  {
+   "src": "manual/0.mp4",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "manual/1.mp4",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "manual/2.mp4",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "manual/3.mp4",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "manual/4.mp4",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "manual/5.mp4",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "manual/6.mp4",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "manual/7.mp4",
+   "dur": 1.63,
+   "own": true
+  }
+ ],
+ "manual": true,
+ "qa": {
+  "score": 94,
+  "parts": {
+   "hook": 18,
+   "relevance": 20,
+   "alive": 18,
+   "text": 14,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "No critical changes needed; the video accurately demonstrates the service using authentic company footage with a clear offer and hook.",
+  "attempts": 1,
+  "ladder": [
+   "base:94"
+  ],
+  "fails": [],
+  "hard": []
+ }
+}

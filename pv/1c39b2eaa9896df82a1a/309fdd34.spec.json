@@ -1,0 +1,301 @@
+{
+ "id": "1c39b2eaa9896df82a1a",
+ "company": "LumiMuse",
+ "lang": "en",
+ "engine": "fish",
+ "voice_gender": "female",
+ "fish_voice": "b545c585f631496c914815291da4e893",
+ "niche": "facials and skin care, licensed esthetician",
+ "hook": "This or That? Facial Edition",
+ "lines": [
+  "This or that, facial edition.",
+  "Foam or steam?",
+  "White mask or golden mask?",
+  "Glow serum or deep clean?",
+  "Can't pick? At LumiMuse in Davie, your facial is built around your skin.",
+  "Comment your picks."
+ ],
+ "say": [
+  "This or that, facial edition.",
+  "Foam or steam?",
+  "White mask or golden mask?",
+  "Glow serum or deep clean?",
+  "Can't pick? At Loomy Muse in Davey, your facial is built around your skin.",
+  "Comment your picks."
+ ],
+ "shots": [
+  {
+   "src": "manual/lana_v2_goldpour.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "golden mask",
+   "shows": "esthetician spreading a golden mask on a client face",
+   "w": 0,
+   "strength": 10
+  },
+  {
+   "src": "manual/lana_v2_work.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "treatment",
+   "shows": "esthetician applying a product with a brush",
+   "w": 3
+  },
+  {
+   "src": "manual/lana_v2_foam.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "foam bowl",
+   "shows": "bowl of thick white foam",
+   "w": 5
+  },
+  {
+   "src": "manual/lana_v2_steam.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "steam",
+   "shows": "facial steamer blowing over the client",
+   "w": 7
+  },
+  {
+   "src": "manual/lana_v2_white.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "white mask",
+   "shows": "client face covered in a white mask, close",
+   "w": 8
+  },
+  {
+   "src": "manual/lana_v2_gold.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "golden mask top",
+   "shows": "glossy golden mask seen from above",
+   "w": 10
+  },
+  {
+   "src": "manual/lana_v2_serum.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "serum",
+   "shows": "glass dropper putting serum on the skin",
+   "w": 13
+  },
+  {
+   "src": "manual/lana_v2_hydra.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "device",
+   "shows": "deep cleaning tip gliding over the skin",
+   "w": 15
+  },
+  {
+   "src": "manual/lana_v2_glow.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "result",
+   "shows": "client looking around, fresh skin",
+   "w": 18
+  },
+  {
+   "src": "manual/lana_v2_lobby.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "lobby",
+   "shows": "LumiMuse reception",
+   "w": 20
+  },
+  {
+   "src": "manual/lana_v2_bed.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "bed",
+   "shows": "treatment bed under the lamp at LumiMuse",
+   "w": 22
+  },
+  {
+   "src": "manual/lana_v2_bowl.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "bowl",
+   "shows": "esthetician mixing a mask in a glass bowl",
+   "w": 25
+  },
+  {
+   "src": "manual/lana_v2_foamface.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "foam face",
+   "shows": "foam cleanse on the client face",
+   "w": 28
+  },
+  {
+   "src": "manual/lana_v2_cloud.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "steam wide",
+   "shows": "cloud of steam over the client",
+   "w": 31
+  }
+ ],
+ "end": "DM us to book · Davie, FL",
+ "end_text": [
+  "Which one are you?",
+  "Comment your picks"
+ ],
+ "ad_end": true,
+ "style": {
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "caption": "This or that, facial edition. Comment your three picks.\n\n1. Foam or steam?\n2. White mask or golden mask?\n3. Glow serum or deep clean?\n\nCan't pick? Every facial at LumiMuse is built around your skin: HydraFacial, BioRePeel, microneedling, peels.\n\n7750 Nova Drive, Davie, FL 33324. DM us to book.\n\n#daviefl #esthetician #facial #hydrafacial #thisorthat",
+ "why": "Формат «This or That» у медспа из Техаса набрал 32,7 млн просмотров и 4,8 тыс. комментариев: зритель выбирает между двумя вариантами и пишет свой выбор. В кадре только ваши съёмки и ваш кабинет в Davie.",
+ "no_talk": true,
+ "hook_fix_y": 400,
+ "manual": true,
+ "cut": [
+  {
+   "src": "manual/lana_v2_goldpour.mp4",
+   "ss": 0.05,
+   "dur": 1.2,
+   "own": true,
+   "look": "golden mask",
+   "shows": "esthetician spreading a golden mask on a client face"
+  },
+  {
+   "src": "manual/lana_v2_work.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "treatment",
+   "shows": "esthetician applying a product with a brush"
+  },
+  {
+   "src": "manual/lana_v2_foam.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "foam bowl",
+   "shows": "bowl of thick white foam"
+  },
+  {
+   "src": "manual/lana_v2_steam.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "steam",
+   "shows": "facial steamer blowing over the client"
+  },
+  {
+   "src": "manual/lana_v2_white.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "white mask",
+   "shows": "client face covered in a white mask, close"
+  },
+  {
+   "src": "manual/lana_v2_gold.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "golden mask top",
+   "shows": "glossy golden mask seen from above"
+  },
+  {
+   "src": "manual/lana_v2_serum.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "serum",
+   "shows": "glass dropper putting serum on the skin"
+  },
+  {
+   "src": "manual/lana_v2_hydra.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "device",
+   "shows": "deep cleaning tip gliding over the skin"
+  },
+  {
+   "src": "manual/lana_v2_glow.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "result",
+   "shows": "client looking around, fresh skin"
+  },
+  {
+   "src": "manual/lana_v2_lobby.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "lobby",
+   "shows": "LumiMuse reception"
+  },
+  {
+   "src": "manual/lana_v2_bed.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "bed",
+   "shows": "treatment bed under the lamp at LumiMuse"
+  },
+  {
+   "src": "manual/lana_v2_bowl.mp4",
+   "ss": 0.05,
+   "dur": 1.1,
+   "own": true,
+   "look": "bowl",
+   "shows": "esthetician mixing a mask in a glass bowl"
+  },
+  {
+   "src": "manual/lana_v2_cloud.mp4",
+   "ss": 0.05,
+   "dur": 1.56,
+   "own": true,
+   "look": "steam wide",
+   "shows": "cloud of steam over the client"
+  }
+ ],
+ "qa": {
+  "score": 95,
+  "parts": {
+   "hook": 17,
+   "relevance": 20,
+   "alive": 19,
+   "text": 14,
+   "match": 15,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Keep this engaging interactive format as it perfectly matches visuals with narration and showcases real studio treatments.",
+  "attempts": 1,
+  "ladder": [
+   "base:95"
+  ],
+  "fails": [],
+  "hard": []
+ }
+}

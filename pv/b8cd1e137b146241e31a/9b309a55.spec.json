@@ -1,0 +1,16 @@
+{
+ "id": "enc_b5_amigas",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Qué amiga eres?",
+ "lines": [],
+ "caption": "La que llega tarde, la que no presta nada o la que lo compra todo 😂\nEtiqueta a la tuya, que sabe perfectamente quién es.\n\n#maquillaje #amigas #humor #brochasdemaquillaje #encanto",
+ "kind": "meme",
+ "style": "one line + reaction batch5",
+ "qa": {
+  "pass": true,
+  "score": 91,
+  "note": "gate 24.12"
+ }
+}

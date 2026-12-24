@@ -1,0 +1,16 @@
+{
+ "id": "enc_b5_novio",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Mi novio: «¿Otra? Si ya tienes una igual»",
+ "lines": [],
+ "caption": "«Si ya tienes una igual»… Igual no: una es de día y otra de noche 💅\n¿Cuántas paletas son demasiadas? Te leo.\n\n#maquillaje #paletadesombras #novios #humor #encanto",
+ "kind": "meme",
+ "style": "one line + reaction batch5",
+ "qa": {
+  "pass": true,
+  "score": 87,
+  "note": "gate 24.12"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "enc_b5_nocompro",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Este mes no compro más maquillaje",
+ "lines": [],
+ "caption": "Este mes no compro más maquillaje. Bueno… era necesario 🙃\n¿Te suena? Dinos qué fue lo último que «necesitabas».\n\n#maquillaje #brochasdemaquillaje #paletadesombras #humor #encanto",
+ "kind": "meme",
+ "style": "one line + reaction batch5",
+ "qa": {
+  "pass": true,
+  "score": 90,
+  "note": "gate 24.12"
+ }
+}

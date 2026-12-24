@@ -1,0 +1,16 @@
+{
+ "id": "enc_b5_abajo",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Él: «Ya estoy abajo»",
+ "lines": [],
+ "caption": "«Dos minutos» en idioma de maquillaje son cuarenta 😌\n¿Cuánto le haces esperar tú?\n\n#maquillaje #ojosahumados #humor #novios #encanto",
+ "kind": "meme",
+ "style": "one line + reaction batch5",
+ "qa": {
+  "pass": true,
+  "score": 87,
+  "note": "gate 24.12"
+ }
+}

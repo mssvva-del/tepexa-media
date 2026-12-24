@@ -1,0 +1,16 @@
+{
+ "id": "enc_b5_poquito",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Difumino un poquito más…",
+ "lines": [],
+ "caption": "Un poquito más… y otro poquito… y ya son las tres 😅\n¿Tú sabes parar a tiempo?\n\n#maquillaje #difuminado #humor #brochasdemaquillaje #encanto",
+ "kind": "meme",
+ "style": "one line + reaction batch5",
+ "qa": {
+  "pass": true,
+  "score": 79,
+  "note": "gate 24.12"
+ }
+}

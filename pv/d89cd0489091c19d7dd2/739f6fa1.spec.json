@@ -1,0 +1,365 @@
+{
+ "id": "d89cd0489091c19d7dd2",
+ "plan_usd": 0.044,
+ "company": "A&T Contractors",
+ "lang": "ru",
+ "hook": "Как избежать сквозняков из окон",
+ "lines": [
+  "Оконные створки заедают и пропускают холодные сквозняки?",
+  "Мы поставляем и монтируем герметичные виниловые конструкции.",
+  "Напишите нам в WhatsApp для консультации по замерам."
+ ],
+ "say": [
+  "Оконные створки заедают и пропускают холодные сквозняки?",
+  "Мы поставляем и монтируем герметичные виниловые конструкции.",
+  "Напишите нам в вотсап для консультации по замерам."
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "installer fitting white vinyl window",
+   "cam": null,
+   "look": "window installation",
+   "end": false,
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgYPxniAUKN_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgYPxniAUKN",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-Fy5rk661LJ9hKPuJE2Uqhiq9JLw0GiisUJ60uwEfcQfBeCvhIX96SUE4OddzeqTcdMXlmiL_OtFrglFJaAnLnws3tdo5E31d8ao.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=tBPZ3eQhaIIQ7kNvwG8JttK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MzI1MzUwMDczNDUzNSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5840fc3873253de3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMUFCMzBCNDM2RkI0MkI0QTZGREEwOUE0NUM2QzFBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDREMzNkY4NkQ0MTRDMTNCNjhGMDQyRTk3QUVFMDU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOsfqTmLiMBBUCKAJDMywXQESzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5Vo1Ui-xUoRgTZ1iqdkMvBHyup02V99vxo1NYoh7uueSDpU4eCUJLgLdkd8ptcDIRtvvqcD3uT1uHbe591vjS4PCIQKqsy6RyoddKXvkNojxvPWSumD7Hr9dpU&oh=00_AQXIyVTy6M7UkjVPLggIG8c7jTTWRsxn48khGBonHo_bqg&oe=6B2ED600",
+    "start": 10.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.33614583333333337,
+    0.0
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "worker adjusting tilt-in vinyl window sash",
+   "cam": null,
+   "look": "window installation",
+   "end": false,
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgYPxniAUKN_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgYPxniAUKN",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-Fy5rk661LJ9hKPuJE2Uqhiq9JLw0GiisUJ60uwEfcQfBeCvhIX96SUE4OddzeqTcdMXlmiL_OtFrglFJaAnLnws3tdo5E31d8ao.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=tBPZ3eQhaIIQ7kNvwG8JttK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MzI1MzUwMDczNDUzNSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5840fc3873253de3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMUFCMzBCNDM2RkI0MkI0QTZGREEwOUE0NUM2QzFBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDREMzNkY4NkQ0MTRDMTNCNjhGMDQyRTk3QUVFMDU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOsfqTmLiMBBUCKAJDMywXQESzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5Vo1Ui-xUoRgTZ1iqdkMvBHyup02V99vxo1NYoh7uueSDpU4eCUJLgLdkd8ptcDIRtvvqcD3uT1uHbe591vjS4PCIQKqsy6RyoddKXvkNojxvPWSumD7Hr9dpU&oh=00_AQXIyVTy6M7UkjVPLggIG8c7jTTWRsxn48khGBonHo_bqg&oe=6B2ED600",
+    "start": 15.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1
+  },
+  {
+   "line": 1,
+   "shows": "close-up of dark vinyl door frame",
+   "cam": null,
+   "look": "frame profile",
+   "end": false,
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDfrvDaQgdrG_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDfrvDaQgdrG",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM5RghIf-O1NUNM2rE-BLJ1IuRjl2I-HIKHAz4i9BOSKNsvjRhASB874w9U1rV16N7r1F6qdZoV1t9TmPCUWW5EROzpe1nibsGFBEY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Y2bzTKEIj_gQ7kNvwHxOKxU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcwNTY4OTczNDMyMjg3MCwiYXNzZXRfYWdlX2RheXMiOjQwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9dcf759125e5d147&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ERTNGRjg2QjI3NjU0NjVBQUE1RDM3M0ZCNzk0RTU1OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NGQjY3QTkzM0QwMzQ5RDU4MEY2Njc5REZFNDJFQjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbs6rDrmtSHBhUCKAJDMywXQC4hysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2XGDvTy7brTZbvINh7_p_lHqLpPs2RPcgkUNsICY9EYyoVqrmUVVyU4lGUcbDxpyd4DXVRIiFmFJyCMD4W-uto3CHC2dAromoGa9QZZu7QzcqpgFLcQi5ENahE&oh=00_AQWYB8Aqp3QDRhaL16w9aapisp9BPGv96ZR57gi4QFT5SQ&oe=6B2EE504",
+    "start": 9.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 3,
+   "shows": "man measuring window sash frame",
+   "cam": null,
+   "look": "window installation",
+   "end": false,
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgYPxniAUKN_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgYPxniAUKN",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-Fy5rk661LJ9hKPuJE2Uqhiq9JLw0GiisUJ60uwEfcQfBeCvhIX96SUE4OddzeqTcdMXlmiL_OtFrglFJaAnLnws3tdo5E31d8ao.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=tBPZ3eQhaIIQ7kNvwG8JttK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MzI1MzUwMDczNDUzNSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5840fc3873253de3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMUFCMzBCNDM2RkI0MkI0QTZGREEwOUE0NUM2QzFBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDREMzNkY4NkQ0MTRDMTNCNjhGMDQyRTk3QUVFMDU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOsfqTmLiMBBUCKAJDMywXQESzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5Vo1Ui-xUoRgTZ1iqdkMvBHyup02V99vxo1NYoh7uueSDpU4eCUJLgLdkd8ptcDIRtvvqcD3uT1uHbe591vjS4PCIQKqsy6RyoddKXvkNojxvPWSumD7Hr9dpU&oh=00_AQXIyVTy6M7UkjVPLggIG8c7jTTWRsxn48khGBonHo_bqg&oe=6B2ED600",
+    "start": 30.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1
+  },
+  {
+   "line": 1,
+   "shows": "exterior wall with installed windows",
+   "cam": null,
+   "look": "exterior windows",
+   "end": true,
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgavNxeA7Cg_3.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDgavNxeA7Cg",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMw3x1ld7PSOHWQP7Td9oazzHVcjybk-x19XjO61hAVIMvZZyliQ1LH3jAKFrRfYjS1gXK2erA8eR2woJ-_H9B-9GHI7sYheucCGhY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=onqhdPv9LysQ7kNvwGYQsH9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNTE2ODkyODQyMzE4NiwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f609f5658ac97a12&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQzI3QTk5MUE1MEU0MDMzODFGNDIxNUZBMUIwNzBEOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzMwQTAzNEY0NzMzRjRCRDA5Q0YwQjNGODA4RjJBRTczX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak9LDqy466BRUCKAJDMywXQD8zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6AEdK3F_HgkYAsMsX1oGyjn4eJCJUI9Hr5r98up5MVBUKSv8AiSIk6FMDYC09XSvjTYdi45H6LetDvh80OCymRqebvsBpGvk6XyoBk2fWhtwahuodLiSWPaNl4&oh=00_AQVE73lQfy_fhVp8aOVLjC9nQQyx0ibD3rTqtByoL6YcyA&oe=6B2ED7B1",
+    "start": 22.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7
+  },
+  {
+   "line": 1,
+   "shows": "close-up of door weatherstripping frame",
+   "cam": null,
+   "look": "frame profile",
+   "end": false,
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDfrvDaQgdrG_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDfrvDaQgdrG",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM5RghIf-O1NUNM2rE-BLJ1IuRjl2I-HIKHAz4i9BOSKNsvjRhASB874w9U1rV16N7r1F6qdZoV1t9TmPCUWW5EROzpe1nibsGFBEY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Y2bzTKEIj_gQ7kNvwHxOKxU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcwNTY4OTczNDMyMjg3MCwiYXNzZXRfYWdlX2RheXMiOjQwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9dcf759125e5d147&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ERTNGRjg2QjI3NjU0NjVBQUE1RDM3M0ZCNzk0RTU1OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NGQjY3QTkzM0QwMzQ5RDU4MEY2Njc5REZFNDJFQjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbs6rDrmtSHBhUCKAJDMywXQC4hysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2XGDvTy7brTZbvINh7_p_lHqLpPs2RPcgkUNsICY9EYyoVqrmUVVyU4lGUcbDxpyd4DXVRIiFmFJyCMD4W-uto3CHC2dAromoGa9QZZu7QzcqpgFLcQi5ENahE&oh=00_AQWYB8Aqp3QDRhaL16w9aapisp9BPGv96ZR57gi4QFT5SQ&oe=6B2EE504",
+    "start": 12.0,
+    "dur": 2.2,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 1,
+   "shows": "exterior window with decorative shutters",
+   "cam": null,
+   "look": "exterior windows",
+   "end": true,
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgavNxeA7Cg_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgavNxeA7Cg",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMw3x1ld7PSOHWQP7Td9oazzHVcjybk-x19XjO61hAVIMvZZyliQ1LH3jAKFrRfYjS1gXK2erA8eR2woJ-_H9B-9GHI7sYheucCGhY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=onqhdPv9LysQ7kNvwGYQsH9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNTE2ODkyODQyMzE4NiwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f609f5658ac97a12&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQzI3QTk5MUE1MEU0MDMzODFGNDIxNUZBMUIwNzBEOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzMwQTAzNEY0NzMzRjRCRDA5Q0YwQjNGODA4RjJBRTczX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak9LDqy466BRUCKAJDMywXQD8zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6AEdK3F_HgkYAsMsX1oGyjn4eJCJUI9Hr5r98up5MVBUKSv8AiSIk6FMDYC09XSvjTYdi45H6LetDvh80OCymRqebvsBpGvk6XyoBk2fWhtwahuodLiSWPaNl4&oh=00_AQVE73lQfy_fhVp8aOVLjC9nQQyx0ibD3rTqtByoL6YcyA&oe=6B2ED7B1",
+    "start": 17.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7
+  },
+  {
+   "line": 1,
+   "shows": "exterior brick house with windows",
+   "cam": null,
+   "look": "exterior windows",
+   "end": true,
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgavNxeA7Cg_0.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDgavNxeA7Cg",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMw3x1ld7PSOHWQP7Td9oazzHVcjybk-x19XjO61hAVIMvZZyliQ1LH3jAKFrRfYjS1gXK2erA8eR2woJ-_H9B-9GHI7sYheucCGhY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=onqhdPv9LysQ7kNvwGYQsH9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNTE2ODkyODQyMzE4NiwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f609f5658ac97a12&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQzI3QTk5MUE1MEU0MDMzODFGNDIxNUZBMUIwNzBEOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzMwQTAzNEY0NzMzRjRCRDA5Q0YwQjNGODA4RjJBRTczX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak9LDqy466BRUCKAJDMywXQD8zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6AEdK3F_HgkYAsMsX1oGyjn4eJCJUI9Hr5r98up5MVBUKSv8AiSIk6FMDYC09XSvjTYdi45H6LetDvh80OCymRqebvsBpGvk6XyoBk2fWhtwahuodLiSWPaNl4&oh=00_AQVE73lQfy_fhVp8aOVLjC9nQQyx0ibD3rTqtByoL6YcyA&oe=6B2ED7B1",
+    "start": 7.0,
+    "dur": 2.2,
+    "band": "top"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  }
+ ],
+ "stock_queries": [
+  "sliding patio door sliding smoothly close up daylight",
+  "spirit level tool checking door frame alignment",
+  "modern vinyl sliding glass door patio daylight"
+ ],
+ "llm_usd": 0.0727,
+ "niche": "window installation",
+ "hookscore": 68.8,
+ "ideascore": 57,
+ "ideascore_first": 57,
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Точный монтаж конструкци"
+ ],
+ "offer": "Консультация по замерам",
+ "ad_end": true,
+ "end": "Напишите в WhatsApp · @at.contractors.group",
+ "why": "Серия 1 из стратегии с разбором ошибок монтажа и теста плавности хода раздвижных дверей. Хук привлекает домовладельцев с частой бытовой проблемой заедания дверей и ведет на целевой контакт в WhatsApp.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "card3d",
+   "offer"
+  ],
+  "ending": "comment",
+  "font": "beauty2",
+  "grade": "film"
+ },
+ "cut": [
+  {
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDfrvDaQgdrG_2.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDfrvDaQgdrG",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM5RghIf-O1NUNM2rE-BLJ1IuRjl2I-HIKHAz4i9BOSKNsvjRhASB874w9U1rV16N7r1F6qdZoV1t9TmPCUWW5EROzpe1nibsGFBEY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Y2bzTKEIj_gQ7kNvwHxOKxU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcwNTY4OTczNDMyMjg3MCwiYXNzZXRfYWdlX2RheXMiOjQwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9dcf759125e5d147&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ERTNGRjg2QjI3NjU0NjVBQUE1RDM3M0ZCNzk0RTU1OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NGQjY3QTkzM0QwMzQ5RDU4MEY2Njc5REZFNDJFQjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbs6rDrmtSHBhUCKAJDMywXQC4hysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2XGDvTy7brTZbvINh7_p_lHqLpPs2RPcgkUNsICY9EYyoVqrmUVVyU4lGUcbDxpyd4DXVRIiFmFJyCMD4W-uto3CHC2dAromoGa9QZZu7QzcqpgFLcQi5ENahE&oh=00_AQWYB8Aqp3QDRhaL16w9aapisp9BPGv96ZR57gi4QFT5SQ&oe=6B2EE504",
+    "start": 9.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "frame profile",
+   "shows": "close-up of dark vinyl door frame"
+  },
+  {
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgYPxniAUKN_0_c.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDgYPxniAUKN",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-Fy5rk661LJ9hKPuJE2Uqhiq9JLw0GiisUJ60uwEfcQfBeCvhIX96SUE4OddzeqTcdMXlmiL_OtFrglFJaAnLnws3tdo5E31d8ao.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=tBPZ3eQhaIIQ7kNvwG8JttK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MzI1MzUwMDczNDUzNSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5840fc3873253de3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMUFCMzBCNDM2RkI0MkI0QTZGREEwOUE0NUM2QzFBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDREMzNkY4NkQ0MTRDMTNCNjhGMDQyRTk3QUVFMDU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOsfqTmLiMBBUCKAJDMywXQESzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5Vo1Ui-xUoRgTZ1iqdkMvBHyup02V99vxo1NYoh7uueSDpU4eCUJLgLdkd8ptcDIRtvvqcD3uT1uHbe591vjS4PCIQKqsy6RyoddKXvkNojxvPWSumD7Hr9dpU&oh=00_AQXIyVTy6M7UkjVPLggIG8c7jTTWRsxn48khGBonHo_bqg&oe=6B2ED600",
+    "start": 10.5,
+    "dur": 2.2
+   },
+   "look": "window installation",
+   "shows": "installer fitting white vinyl window"
+  },
+  {
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgYPxniAUKN_1.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDgYPxniAUKN",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-Fy5rk661LJ9hKPuJE2Uqhiq9JLw0GiisUJ60uwEfcQfBeCvhIX96SUE4OddzeqTcdMXlmiL_OtFrglFJaAnLnws3tdo5E31d8ao.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=tBPZ3eQhaIIQ7kNvwG8JttK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MzI1MzUwMDczNDUzNSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5840fc3873253de3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMUFCMzBCNDM2RkI0MkI0QTZGREEwOUE0NUM2QzFBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDREMzNkY4NkQ0MTRDMTNCNjhGMDQyRTk3QUVFMDU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOsfqTmLiMBBUCKAJDMywXQESzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5Vo1Ui-xUoRgTZ1iqdkMvBHyup02V99vxo1NYoh7uueSDpU4eCUJLgLdkd8ptcDIRtvvqcD3uT1uHbe591vjS4PCIQKqsy6RyoddKXvkNojxvPWSumD7Hr9dpU&oh=00_AQXIyVTy6M7UkjVPLggIG8c7jTTWRsxn48khGBonHo_bqg&oe=6B2ED600",
+    "start": 15.5,
+    "dur": 2.2
+   },
+   "look": "window installation",
+   "shows": "worker adjusting tilt-in vinyl window sash"
+  },
+  {
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgavNxeA7Cg_3.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDgavNxeA7Cg",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMw3x1ld7PSOHWQP7Td9oazzHVcjybk-x19XjO61hAVIMvZZyliQ1LH3jAKFrRfYjS1gXK2erA8eR2woJ-_H9B-9GHI7sYheucCGhY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=onqhdPv9LysQ7kNvwGYQsH9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNTE2ODkyODQyMzE4NiwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f609f5658ac97a12&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQzI3QTk5MUE1MEU0MDMzODFGNDIxNUZBMUIwNzBEOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzMwQTAzNEY0NzMzRjRCRDA5Q0YwQjNGODA4RjJBRTczX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak9LDqy466BRUCKAJDMywXQD8zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6AEdK3F_HgkYAsMsX1oGyjn4eJCJUI9Hr5r98up5MVBUKSv8AiSIk6FMDYC09XSvjTYdi45H6LetDvh80OCymRqebvsBpGvk6XyoBk2fWhtwahuodLiSWPaNl4&oh=00_AQVE73lQfy_fhVp8aOVLjC9nQQyx0ibD3rTqtByoL6YcyA&oe=6B2ED7B1",
+    "start": 22.0,
+    "dur": 2.2
+   },
+   "look": "exterior windows",
+   "end": true,
+   "shows": "exterior wall with installed windows"
+  },
+  {
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgYPxniAUKN_3.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDgYPxniAUKN",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP-Fy5rk661LJ9hKPuJE2Uqhiq9JLw0GiisUJ60uwEfcQfBeCvhIX96SUE4OddzeqTcdMXlmiL_OtFrglFJaAnLnws3tdo5E31d8ao.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=tBPZ3eQhaIIQ7kNvwG8JttK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE1MzI1MzUwMDczNDUzNSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5840fc3873253de3&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMUFCMzBCNDM2RkI0MkI0QTZGREEwOUE0NUM2QzFBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVDREMzNkY4NkQ0MTRDMTNCNjhGMDQyRTk3QUVFMDU3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOsfqTmLiMBBUCKAJDMywXQESzMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5Vo1Ui-xUoRgTZ1iqdkMvBHyup02V99vxo1NYoh7uueSDpU4eCUJLgLdkd8ptcDIRtvvqcD3uT1uHbe591vjS4PCIQKqsy6RyoddKXvkNojxvPWSumD7Hr9dpU&oh=00_AQXIyVTy6M7UkjVPLggIG8c7jTTWRsxn48khGBonHo_bqg&oe=6B2ED600",
+    "start": 30.5,
+    "dur": 2.2
+   },
+   "look": "window installation",
+   "shows": "man measuring window sash frame"
+  },
+  {
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDfrvDaQgdrG_3.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDfrvDaQgdrG",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM5RghIf-O1NUNM2rE-BLJ1IuRjl2I-HIKHAz4i9BOSKNsvjRhASB874w9U1rV16N7r1F6qdZoV1t9TmPCUWW5EROzpe1nibsGFBEY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Y2bzTKEIj_gQ7kNvwHxOKxU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcwNTY4OTczNDMyMjg3MCwiYXNzZXRfYWdlX2RheXMiOjQwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9dcf759125e5d147&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9ERTNGRjg2QjI3NjU0NjVBQUE1RDM3M0ZCNzk0RTU1OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NGQjY3QTkzM0QwMzQ5RDU4MEY2Njc5REZFNDJFQjdFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbs6rDrmtSHBhUCKAJDMywXQC4hysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2XGDvTy7brTZbvINh7_p_lHqLpPs2RPcgkUNsICY9EYyoVqrmUVVyU4lGUcbDxpyd4DXVRIiFmFJyCMD4W-uto3CHC2dAromoGa9QZZu7QzcqpgFLcQi5ENahE&oh=00_AQWYB8Aqp3QDRhaL16w9aapisp9BPGv96ZR57gi4QFT5SQ&oe=6B2EE504",
+    "start": 12.0,
+    "dur": 2.2,
+    "band": "bottom"
+   },
+   "look": "frame profile",
+   "shows": "close-up of door weatherstripping frame"
+  },
+  {
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgavNxeA7Cg_2.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDgavNxeA7Cg",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMw3x1ld7PSOHWQP7Td9oazzHVcjybk-x19XjO61hAVIMvZZyliQ1LH3jAKFrRfYjS1gXK2erA8eR2woJ-_H9B-9GHI7sYheucCGhY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=onqhdPv9LysQ7kNvwGYQsH9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNTE2ODkyODQyMzE4NiwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f609f5658ac97a12&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQzI3QTk5MUE1MEU0MDMzODFGNDIxNUZBMUIwNzBEOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzMwQTAzNEY0NzMzRjRCRDA5Q0YwQjNGODA4RjJBRTczX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak9LDqy466BRUCKAJDMywXQD8zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6AEdK3F_HgkYAsMsX1oGyjn4eJCJUI9Hr5r98up5MVBUKSv8AiSIk6FMDYC09XSvjTYdi45H6LetDvh80OCymRqebvsBpGvk6XyoBk2fWhtwahuodLiSWPaNl4&oh=00_AQVE73lQfy_fhVp8aOVLjC9nQQyx0ibD3rTqtByoL6YcyA&oe=6B2ED7B1",
+    "start": 17.0,
+    "dur": 2.2
+   },
+   "look": "exterior windows",
+   "end": true,
+   "shows": "exterior window with decorative shutters"
+  },
+  {
+   "src": "clients/d89cd0489091c19d7dd2/donor_oiDgavNxeA7Cg_0.mp4",
+   "dur": 1.59,
+   "own": true,
+   "donor": {
+    "id": "oiDgavNxeA7Cg",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMw3x1ld7PSOHWQP7Td9oazzHVcjybk-x19XjO61hAVIMvZZyliQ1LH3jAKFrRfYjS1gXK2erA8eR2woJ-_H9B-9GHI7sYheucCGhY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=onqhdPv9LysQ7kNvwGYQsH9&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUzNTE2ODkyODQyMzE4NiwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f609f5658ac97a12&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EQzI3QTk5MUE1MEU0MDMzODFGNDIxNUZBMUIwNzBEOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzMwQTAzNEY0NzMzRjRCRDA5Q0YwQjNGODA4RjJBRTczX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak9LDqy466BRUCKAJDMywXQD8zMzMzMzMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=BuB4i2lEIL4VMERaM0znAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6AEdK3F_HgkYAsMsX1oGyjn4eJCJUI9Hr5r98up5MVBUKSv8AiSIk6FMDYC09XSvjTYdi45H6LetDvh80OCymRqebvsBpGvk6XyoBk2fWhtwahuodLiSWPaNl4&oh=00_AQVE73lQfy_fhVp8aOVLjC9nQQyx0ibD3rTqtByoL6YcyA&oe=6B2ED7B1",
+    "start": 7.0,
+    "dur": 2.2,
+    "band": "top"
+   },
+   "look": "exterior windows",
+   "end": true,
+   "shows": "exterior brick house with windows"
+  }
+ ],
+ "qa": {
+  "score": 83,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 16,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Первый кадр темный и малопонятный, не привлекает внимание зрителя мгновенно",
+   "Субтитры частично перекрывают друг друга и плашку хука в начале"
+  ],
+  "fix": "Замените открывающий кадр на яркий и понятный процесс демонтажа или открывания окна, чтобы усилить визуальный хук.",
+  "attempts": 1,
+  "ladder": [
+   "base:83"
+  ],
+  "fails": [],
+  "hard": []
+ },
+ "cost": {
+  "usd": 0.0599,
+  "calls": 31,
+  "parts": {
+   "script": 0.0136,
+   "forbidden_drop": 0.0096,
+   "fit_filter": 0.0083,
+   "clean_windows": 0.0081,
+   "_donor_clips": 0.006,
+   "idea_judge": 0.004,
+   "storyboard_check": 0.0033,
+   "edit_pass": 0.0027,
+   "judge_once": 0.0023,
+   "viral": 0.0007,
+   "brand_latin": 0.0004,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002,
+   "stress": 0.0001
+  }
+ }
+}

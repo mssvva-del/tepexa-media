@@ -1,0 +1,224 @@
+{
+ "id": "43eaf5b1e5c5627f25fa",
+ "company": "Lawn Livin",
+ "lang": "en",
+ "engine": "fish",
+ "niche": "lawn care and landscaping",
+ "hook": "What Would You Charge to Clean This?",
+ "lines": [
+  "What would you charge to clean this up?",
+  "Last winter's storm dropped trees all over Nashville. Lawn Livin cut it, loaded it and hauled it off.",
+  "Same driveway. Same yard.",
+  "And when spring comes, they stripe it. You approve the price before any work starts.",
+  "Call or text Lawn Livin."
+ ],
+ "say": [
+  "What would you charge to clean this up?",
+  "Last winter's storm dropped trees all over Nashville. Lawn Living cut it, loaded it and hauled it off.",
+  "Same driveway. Same yard.",
+  "And when spring comes, they stripe it. You approve the price before any work starts.",
+  "Call or text Lawn Living."
+ ],
+ "shots": [
+  {
+   "src": "manual/lawn_v2_tree.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "driveway",
+   "shows": "tree down across a driveway after the winter storm",
+   "strength": 10
+  },
+  {
+   "src": "manual/lawn_v2_pile.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "branches",
+   "shows": "broken branches all over a backyard"
+  },
+  {
+   "src": "manual/lawn_v2_fence.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "fence",
+   "shows": "branches hanging over the backyard fence"
+  },
+  {
+   "src": "manual/lawn_v2_logs.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "logs",
+   "shows": "cut logs in the trailer"
+  },
+  {
+   "src": "manual/lawn_v2_load.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "trailer",
+   "shows": "trailer loaded with branches"
+  },
+  {
+   "src": "manual/lawn_v2_after.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "after",
+   "shows": "the same driveway and the same yard, clean"
+  },
+  {
+   "src": "manual/lawn_v2_stripe1.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "stripes",
+   "shows": "fresh stripes on a lawn"
+  },
+  {
+   "src": "manual/lawn_v2_stripe2.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "front lawn",
+   "shows": "striped front lawn"
+  },
+  {
+   "src": "manual/lawn_v2_house.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "house front",
+   "shows": "tidy front of a brick house, edged driveway"
+  },
+  {
+   "src": "manual/lawn_v2_stripe3.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "own": true,
+   "look": "stripes2",
+   "shows": "striped backyard"
+  }
+ ],
+ "end": "Call or text: 615-933-1282",
+ "end_text": [
+  "What would you charge?",
+  "Comment your price"
+ ],
+ "ad_end": true,
+ "style": {
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "caption": "What would you charge to clean this up? Drop your number in the comments.\n\nLast winter's storm put trees on driveways and backyards all over Nashville. We cut it, loaded it and hauled it off. In spring we're back for the stripes.\n\nYou approve the work and the price before we start.\nDonelson, Hermitage, Mt. Juliet, Lebanon, Nashville, Brentwood, Franklin.\nCall or text 615-933-1282 · lawnlivin.com\n\n#nashville #lawncare #stormcleanup #beforeandafter #donelson",
+ "why": "Формат «сколько бы вы взяли за такую уборку» набрал 11,4 млн просмотров у ландшафтной компании: люди спорят о цене в комментариях. В кадре только ваши съёмки: шторм в Нэшвилле, тот же подъезд чистым и полосы на газоне.",
+ "no_talk": true,
+ "manual": true,
+ "cut": [
+  {
+   "src": "manual/lawn_v2_tree.mp4",
+   "dur": 1.5,
+   "own": true,
+   "look": "driveway",
+   "shows": "tree down across a driveway after the winter storm"
+  },
+  {
+   "src": "manual/lawn_v2_pile.mp4",
+   "dur": 1.6,
+   "speed": 0.97,
+   "own": true,
+   "look": "branches",
+   "shows": "broken branches all over a backyard"
+  },
+  {
+   "src": "manual/lawn_v2_fence.mp4",
+   "dur": 1.6,
+   "speed": 0.97,
+   "own": true,
+   "look": "fence",
+   "shows": "branches hanging over the backyard fence"
+  },
+  {
+   "src": "manual/lawn_v2_logs.mp4",
+   "dur": 1.6,
+   "speed": 0.97,
+   "own": true,
+   "look": "logs",
+   "shows": "cut logs in the trailer"
+  },
+  {
+   "src": "manual/lawn_v2_load.mp4",
+   "dur": 1.6,
+   "speed": 0.97,
+   "own": true,
+   "look": "trailer",
+   "shows": "trailer loaded with branches"
+  },
+  {
+   "src": "manual/lawn_v2_after.mp4",
+   "dur": 1.6,
+   "speed": 0.97,
+   "own": true,
+   "look": "after",
+   "shows": "the same driveway and the same yard, clean"
+  },
+  {
+   "src": "manual/lawn_v2_stripe1.mp4",
+   "dur": 1.6,
+   "speed": 0.97,
+   "own": true,
+   "look": "stripes",
+   "shows": "fresh stripes on a lawn"
+  },
+  {
+   "src": "manual/lawn_v2_stripe2.mp4",
+   "dur": 1.6,
+   "speed": 0.97,
+   "own": true,
+   "look": "front lawn",
+   "shows": "striped front lawn"
+  },
+  {
+   "src": "manual/lawn_v2_house.mp4",
+   "dur": 1.6,
+   "speed": 0.97,
+   "own": true,
+   "look": "house front",
+   "shows": "tidy front of a brick house, edged driveway"
+  },
+  {
+   "src": "manual/lawn_v2_stripe3.mp4",
+   "dur": 2.48,
+   "own": true,
+   "look": "stripes2",
+   "shows": "striped backyard"
+  }
+ ],
+ "qa": {
+  "score": 95,
+  "parts": {
+   "hook": 18,
+   "relevance": 20,
+   "alive": 18,
+   "text": 14,
+   "match": 15,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Keep as is; the video effectively showcases real before-and-after work with engaging hooks and clear call-to-action.",
+  "attempts": 1,
+  "ladder": [
+   "base:95"
+  ],
+  "fails": [],
+  "hard": []
+ }
+}

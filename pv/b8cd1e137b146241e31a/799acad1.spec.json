@@ -1,0 +1,21 @@
+{
+ "id": "enc_b4_minutos",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "«5 minutos y salgo»",
+ "lines": [
+  "2 horas después…",
+  "Valió la pena",
+  "¿Cuánto tardas tú?"
+ ],
+ "caption": "«5 minutos y salgo»… dos horas después 😅\n¿Cuánto tardas tú en maquillarte? Dinos la verdad en comentarios.\n\n#maquillaje #antesydespues #humor #transformacion #encanto",
+ "kind": "meme",
+ "style": "one line + reaction batch4",
+ "date": "2026-12-25 17:47 UTC",
+ "qa": {
+  "pass": true,
+  "score": 81,
+  "note": "gate 24.12"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "id": "enc_b5_natural",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Ellos: «Me gustas más sin maquillaje»",
+ "lines": [],
+ "caption": "«Me gustas más sin maquillaje»… y nosotras con seis pasos encima 🤫\n¿Y tú: natural o glam?\n\n#maquillaje #maquillajenatural #glam #humor #encanto",
+ "kind": "meme",
+ "style": "one line + reaction batch5",
+ "qa": {
+  "pass": true,
+  "score": 91,
+  "note": "gate 24.12"
+ }
+}

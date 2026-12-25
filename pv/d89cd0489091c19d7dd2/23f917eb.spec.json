@@ -1,0 +1,109 @@
+{
+ "id": "at_04",
+ "lang": "en",
+ "paid": true,
+ "hook": "Wood or aluminum? Check first.",
+ "lines": [
+  "Wood frames: $479 a window, installed.",
+  "Aluminum frames: $629.",
+  "We wrap the trim in new metal. That's capping."
+ ],
+ "say": [
+  "Wood frames: $479 a window, installed.",
+  "Aluminum frames: $629.",
+  "We wrap the trim in new metal. That's capping."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Wood or aluminum frames? It changes the price: $479 or $629 per window, installed. Aluminum needs capping, new metal around the outside trim.\n\nMinimum 6 windows, up to 101\" (width + height) each.\n\nWhich ones do you have? 470-622-4895\n\n#windowreplacement #homeowners #atlantahomes",
+ "why": "Короткий совет хозяину дома и честное объяснение, почему цена разная.",
+ "series": "Совет",
+ "kind": "own",
+ "date": "2026-12-28 18:00",
+ "niche": "window installation",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "SHOW_0.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_1.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_2.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_3.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_4.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_5.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_6.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_7.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_8.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_9.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_10.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_11.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_12.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_13.mp4",
+   "own": true,
+   "dur": 1.2
+  },
+  {
+   "src": "SHOW_14.mp4",
+   "own": true,
+   "dur": 1.2
+  }
+ ],
+ "qa": {
+  "score": 94,
+  "pass": true,
+  "by": "gate"
+ },
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0"
+}

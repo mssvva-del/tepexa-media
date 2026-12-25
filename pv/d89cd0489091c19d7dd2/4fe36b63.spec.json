@@ -1,0 +1,91 @@
+{
+ "id": "at_03",
+ "lang": "en",
+ "paid": true,
+ "hook": "33 old windows. One house.",
+ "lines": [
+  "The front.",
+  "The side.",
+  "The old ones.",
+  "Is your house next?"
+ ],
+ "say": [
+  "The front.",
+  "The side.",
+  "The old ones.",
+  "Is your house next?"
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "33 old windows out, 33 new ones in. Alpharetta, GA.\n\nWhich side changed more, the front or the siding side?\n\nCall 470-622-4895.\n\n#windowreplacement #beforeandafter #alpharettaga",
+ "why": "Ваш объект в Alpharetta, до и после. Формат «старое сняли, новое поставили» сильнее всего расходится в нише.",
+ "series": "До и после",
+ "kind": "own",
+ "date": "2026-12-27 18:00",
+ "niche": "window installation",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "ALPH_0.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_1.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_2.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_3.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_4.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_5.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_6.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_7.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_8.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_9.mp4",
+   "own": true,
+   "dur": 1.19
+  },
+  {
+   "src": "ALPH_10.mp4",
+   "own": true,
+   "dur": 1.19
+  }
+ ],
+ "qa": {
+  "score": 90,
+  "pass": true,
+  "by": "gate"
+ },
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0"
+}

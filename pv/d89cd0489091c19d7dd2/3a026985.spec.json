@@ -1,0 +1,96 @@
+{
+ "id": "at_07",
+ "lang": "en",
+ "paid": true,
+ "hook": "Why is this window so heavy?",
+ "lines": [
+  "Frame filled with foam, all the way around.",
+  "Thicker vinyl, better locks.",
+  "Almond outside, white inside.",
+  "Come feel it: 3778 Canton Rd, Marietta, GA."
+ ],
+ "say": [
+  "Frame filled with foam, all the way around.",
+  "Thicker vinyl, better locks.",
+  "Almond outside, white inside.",
+  "Come feel it: 3778 Canton Rd, Marietta, GA."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Why is this Ply Gem window so heavy? Foam-filled frame, thicker vinyl, better locks. Almond outside, white inside.\n\nCome feel it yourself: 3778 Canton Rd, Marietta. Call 470-622-4895.\n\n#plygem #vinylwindows #mariettaga",
+ "why": "Премиальные окна Ply Gem из вашего шоурума, показываем руками, за что платят больше.",
+ "series": "Шоурум",
+ "kind": "own",
+ "date": "2026-12-31 18:00",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "PLY_0.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_1.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_2.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_3.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_4.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_5.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_6.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_7.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_8.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_9.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_10.mp4",
+   "own": true,
+   "dur": 1.14
+  },
+  {
+   "src": "PLY_11.mp4",
+   "own": true,
+   "dur": 1.14
+  }
+ ],
+ "qa": {
+  "score": 92,
+  "pass": true,
+  "by": "gate"
+ }
+}

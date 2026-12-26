@@ -1,0 +1,337 @@
+{
+ "id": "ee82538b71ea33c1c202_own",
+ "pv": "own",
+ "plan_usd": 0.0348,
+ "company": "Becks Auto Group",
+ "lang": "en",
+ "hook": "Never Buy A Mercedes Blind",
+ "lines": [
+  "Most used car lots hide issues behind shiny paint.",
+  "Here is what we inspect on this Mercedes.",
+  "Check our current inventory and pricing online right now."
+ ],
+ "say": [
+  "Most used car lots hide issues behind shiny paint.",
+  "Here is what we inspect on this Mercedes.",
+  "Check our current inventory and pricing online right now."
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "white Mercedes SUV in showroom",
+   "cam": null,
+   "look": "car showroom",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDeHev9WhUYP_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDeHev9WhUYP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIS2aXlBPhVtfne4ILDcyi44iuxnJd0yjXkozeNPw1-2Q_7s22of1VaKHKjzpodVzte2ZyObCCr9Mp3mpYJKQJgtPKxRur5jzKPs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=AA-pYy-bKsgQ7kNvwEmv1Rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYwMzAyMjc3NjYzOTk1NywiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=219554825405f510&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTk0QTcyNEY5ODk0RUEzQUU1M0I1QUU0QkJDOTZEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q4NDNCMTYzRjlBMTRDMERBNERGM0FGNTIzODk1N0FBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqh_WXmJutEBUCKAJDMywXQDfrhR64UewYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U21_hpkZGf_Gpcx3ra2Z9xfbNeVKv7T4YnT7mXDwlnxi_eBMEvrSxVa7WSUmgglwoMGrn1LfQ6xdH78vfvwdp-OAUz4jlY4Nrx-xFL0QD_s2ItWTSeCy90cdkh0&oh=00_AQXsyjRslJDXxcSgoHBjOVGoUpVBBRsdFVTQSvT-Y8kaDA&oe=6B319D43",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 0,
+   "shows": "rows of cars parked outside",
+   "cam": null,
+   "look": "car lot",
+   "end": false,
+   "src": "clients/ee82538b71ea33c1c202/gal_4.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.15,
+   "fy": 0.5
+  },
+  {
+   "line": 2,
+   "shows": "white Mercedes SUV front view",
+   "cam": null,
+   "look": "car",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDeHev9WhUYP_4.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDeHev9WhUYP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIS2aXlBPhVtfne4ILDcyi44iuxnJd0yjXkozeNPw1-2Q_7s22of1VaKHKjzpodVzte2ZyObCCr9Mp3mpYJKQJgtPKxRur5jzKPs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=AA-pYy-bKsgQ7kNvwEmv1Rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYwMzAyMjc3NjYzOTk1NywiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=219554825405f510&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTk0QTcyNEY5ODk0RUEzQUU1M0I1QUU0QkJDOTZEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q4NDNCMTYzRjlBMTRDMERBNERGM0FGNTIzODk1N0FBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqh_WXmJutEBUCKAJDMywXQDfrhR64UewYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U21_hpkZGf_Gpcx3ra2Z9xfbNeVKv7T4YnT7mXDwlnxi_eBMEvrSxVa7WSUmgglwoMGrn1LfQ6xdH78vfvwdp-OAUz4jlY4Nrx-xFL0QD_s2ItWTSeCy90cdkh0&oh=00_AQXsyjRslJDXxcSgoHBjOVGoUpVBBRsdFVTQSvT-Y8kaDA&oe=6B319D43",
+    "start": 21.0,
+    "dur": 1.35
+   },
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "steering wheel and car dashboard",
+   "cam": null,
+   "look": "dashboard",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDeHev9WhUYP_2.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDeHev9WhUYP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIS2aXlBPhVtfne4ILDcyi44iuxnJd0yjXkozeNPw1-2Q_7s22of1VaKHKjzpodVzte2ZyObCCr9Mp3mpYJKQJgtPKxRur5jzKPs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=AA-pYy-bKsgQ7kNvwEmv1Rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYwMzAyMjc3NjYzOTk1NywiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=219554825405f510&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTk0QTcyNEY5ODk0RUEzQUU1M0I1QUU0QkJDOTZEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q4NDNCMTYzRjlBMTRDMERBNERGM0FGNTIzODk1N0FBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqh_WXmJutEBUCKAJDMywXQDfrhR64UewYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U21_hpkZGf_Gpcx3ra2Z9xfbNeVKv7T4YnT7mXDwlnxi_eBMEvrSxVa7WSUmgglwoMGrn1LfQ6xdH78vfvwdp-OAUz4jlY4Nrx-xFL0QD_s2ItWTSeCy90cdkh0&oh=00_AQXsyjRslJDXxcSgoHBjOVGoUpVBBRsdFVTQSvT-Y8kaDA&oe=6B319D43",
+    "start": 14.04,
+    "dur": 1.35
+   },
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 1,
+   "shows": "white convertible Mercedes car front",
+   "cam": null,
+   "look": "car",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDd2Cso0B8jB_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDd2Cso0B8jB",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQORdrjuHnKbPQaQK59LDPLQS1JNBwmsHTxdtesa0ngJ2hPSYepROOKo8uylZ3lD6n56XTphS5Ok-jcWQR3QJFEveCp5trGxttnBnFc.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=dukdPtEh8UgQ7kNvwFQ9XWu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTU3NDE1MzkwNzUwMzEyLCJhc3NldF9hZ2VfZGF5cyI6ODgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ee1d1007d65cff27&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNUZDRjAzMzJEQUQ0RkUzOTQ4MUU0RjNDMTU5OTE4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQwNjkyODg3Mjg2NDRFQjhBQjEzNTg4RDM3NzdENEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQmaXE9LCzAxUCKAJDMywXQDd64UeuFHsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-PuRw4NgdfSqmftGU6HHhUAj2unHfVMnmA5ib28kxfgK9aF16oh5LuKe0r_y_vvvvQKGeAmzE7TaRFmcBZUtY_vEYFiqgeqCj-hte0nZfbZms40GP8zIcL6eOY&oh=00_AQW3a1KMQ1TSiG4MHFtltiQ8V2B-tiQv-dK892jMW6zs_g&oe=6B319F68",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "close-up sports car steering wheel",
+   "cam": null,
+   "look": "car interior",
+   "end": false,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDfp16OFJyZj_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDfp16OFJyZj",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPXk4KuIN4cYhnKctiMMLJq-JopakwofFzgIdFzB4YRzIicevcBId6nMq0XMja0d8DXqQosIFVV5gcXWAqcy9sC3-S9rzJpZo2xeE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=pzWWOcPRSxgQ7kNvwHJWuvk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQzNzA5ODQ4NTI2NjU5OCwiYXNzZXRfYWdlX2RheXMiOjQzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=fd2e6f6778e7c537&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EODMxNkI2NEZDNzg0NzU2OTFCMzI2NTRFQUJENjYzNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EwODVEMTdENjNGRDRGNkZBQjlFRjUzRkUxRTY5MjZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM4sWLksKNBRUCKAJDMywXQCGZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3I-SQUpYk5IyN0KBBmyVZ9k1jvO6m7DiMcFvSOvbA0QBNjvIuUofvg_pyvvAheXiE_-Z_GdlipnqbJO00iKc07Cs_3QOMN6JCWIRJmyL6L4dqUWXcVZwblC5qQ&oh=00_AQUO5d_lqmR5ViSaCqvMQvDyXnXn4ck9XTTftd5t60ldSQ&oe=6B317AAD",
+    "start": 0.5,
+    "dur": 1.5,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "rear view of white convertible",
+   "cam": null,
+   "look": "car rear",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDd2Cso0B8jB_4_c.mp4",
+   "ss": 0,
+   "dur": 1.35,
+   "donor": {
+    "id": "oiDd2Cso0B8jB",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQORdrjuHnKbPQaQK59LDPLQS1JNBwmsHTxdtesa0ngJ2hPSYepROOKo8uylZ3lD6n56XTphS5Ok-jcWQR3QJFEveCp5trGxttnBnFc.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=dukdPtEh8UgQ7kNvwFQ9XWu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTU3NDE1MzkwNzUwMzEyLCJhc3NldF9hZ2VfZGF5cyI6ODgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ee1d1007d65cff27&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNUZDRjAzMzJEQUQ0RkUzOTQ4MUU0RjNDMTU5OTE4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQwNjkyODg3Mjg2NDRFQjhBQjEzNTg4RDM3NzdENEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQmaXE9LCzAxUCKAJDMywXQDd64UeuFHsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-PuRw4NgdfSqmftGU6HHhUAj2unHfVMnmA5ib28kxfgK9aF16oh5LuKe0r_y_vvvvQKGeAmzE7TaRFmcBZUtY_vEYFiqgeqCj-hte0nZfbZms40GP8zIcL6eOY&oh=00_AQW3a1KMQ1TSiG4MHFtltiQ8V2B-tiQv-dK892jMW6zs_g&oe=6B319F68",
+    "start": 18.56,
+    "dur": 1.4,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.0,
+    0.17052083333333332
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "black G-Wagon in dealership",
+   "cam": null,
+   "look": "car showroom",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/gal_2.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "fy": 0.5
+  }
+ ],
+ "stock_queries": [
+  "modern luxury suv parked daylight dealership lot",
+  "car steering wheel dashboard interior close up daylight",
+  "mechanic flashlight inspecting car engine bay detail"
+ ],
+ "llm_usd": 0.0548,
+ "niche": "used car dealer",
+ "hookscore": 67.5,
+ "ideascore": 74,
+ "ideascore_first": 56,
+ "end_text": [
+  "Check Our Inventory",
+  "becksautogroup.com"
+ ],
+ "ad_end": true,
+ "end": "Check Our Inventory · becksautogroup.com",
+ "palette": {
+  "key": "dc5f0d",
+  "band": "dc5f0d",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "dc5f0d",
+  "band": "dc5f0d"
+ },
+ "why": "Lot preview format built on donor #1 (Mercedes-Benz GLE 350 walkaround with 6,669 views). The conflict hook engages used car shoppers around Cincinnati looking for honest condition reports.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "scribble",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "auto",
+  "grade": "cold"
+ },
+ "cut": [
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDeHev9WhUYP_0.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDeHev9WhUYP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIS2aXlBPhVtfne4ILDcyi44iuxnJd0yjXkozeNPw1-2Q_7s22of1VaKHKjzpodVzte2ZyObCCr9Mp3mpYJKQJgtPKxRur5jzKPs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=AA-pYy-bKsgQ7kNvwEmv1Rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYwMzAyMjc3NjYzOTk1NywiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=219554825405f510&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTk0QTcyNEY5ODk0RUEzQUU1M0I1QUU0QkJDOTZEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q4NDNCMTYzRjlBMTRDMERBNERGM0FGNTIzODk1N0FBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqh_WXmJutEBUCKAJDMywXQDfrhR64UewYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U21_hpkZGf_Gpcx3ra2Z9xfbNeVKv7T4YnT7mXDwlnxi_eBMEvrSxVa7WSUmgglwoMGrn1LfQ6xdH78vfvwdp-OAUz4jlY4Nrx-xFL0QD_s2ItWTSeCy90cdkh0&oh=00_AQXsyjRslJDXxcSgoHBjOVGoUpVBBRsdFVTQSvT-Y8kaDA&oe=6B319D43",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "look": "car showroom",
+   "end": true,
+   "shows": "white Mercedes SUV in showroom"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/gal_4.jpg",
+   "dur": 1.2,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.15,
+   "look": "car lot",
+   "shows": "rows of cars parked outside"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDeHev9WhUYP_4.mp4",
+   "dur": 1.14,
+   "own": true,
+   "donor": {
+    "id": "oiDeHev9WhUYP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIS2aXlBPhVtfne4ILDcyi44iuxnJd0yjXkozeNPw1-2Q_7s22of1VaKHKjzpodVzte2ZyObCCr9Mp3mpYJKQJgtPKxRur5jzKPs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=AA-pYy-bKsgQ7kNvwEmv1Rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYwMzAyMjc3NjYzOTk1NywiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=219554825405f510&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTk0QTcyNEY5ODk0RUEzQUU1M0I1QUU0QkJDOTZEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q4NDNCMTYzRjlBMTRDMERBNERGM0FGNTIzODk1N0FBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqh_WXmJutEBUCKAJDMywXQDfrhR64UewYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U21_hpkZGf_Gpcx3ra2Z9xfbNeVKv7T4YnT7mXDwlnxi_eBMEvrSxVa7WSUmgglwoMGrn1LfQ6xdH78vfvwdp-OAUz4jlY4Nrx-xFL0QD_s2ItWTSeCy90cdkh0&oh=00_AQXsyjRslJDXxcSgoHBjOVGoUpVBBRsdFVTQSvT-Y8kaDA&oe=6B319D43",
+    "start": 21.0,
+    "dur": 1.35
+   },
+   "look": "car",
+   "end": true,
+   "shows": "white Mercedes SUV front view"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDeHev9WhUYP_2.mp4",
+   "dur": 1.26,
+   "own": true,
+   "donor": {
+    "id": "oiDeHev9WhUYP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIS2aXlBPhVtfne4ILDcyi44iuxnJd0yjXkozeNPw1-2Q_7s22of1VaKHKjzpodVzte2ZyObCCr9Mp3mpYJKQJgtPKxRur5jzKPs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=AA-pYy-bKsgQ7kNvwEmv1Rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYwMzAyMjc3NjYzOTk1NywiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=219554825405f510&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTk0QTcyNEY5ODk0RUEzQUU1M0I1QUU0QkJDOTZEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q4NDNCMTYzRjlBMTRDMERBNERGM0FGNTIzODk1N0FBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqh_WXmJutEBUCKAJDMywXQDfrhR64UewYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U21_hpkZGf_Gpcx3ra2Z9xfbNeVKv7T4YnT7mXDwlnxi_eBMEvrSxVa7WSUmgglwoMGrn1LfQ6xdH78vfvwdp-OAUz4jlY4Nrx-xFL0QD_s2ItWTSeCy90cdkh0&oh=00_AQXsyjRslJDXxcSgoHBjOVGoUpVBBRsdFVTQSvT-Y8kaDA&oe=6B319D43",
+    "start": 14.04,
+    "dur": 1.35
+   },
+   "look": "dashboard",
+   "end": true,
+   "shows": "steering wheel and car dashboard"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDd2Cso0B8jB_0.mp4",
+   "dur": 1.22,
+   "own": true,
+   "donor": {
+    "id": "oiDd2Cso0B8jB",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQORdrjuHnKbPQaQK59LDPLQS1JNBwmsHTxdtesa0ngJ2hPSYepROOKo8uylZ3lD6n56XTphS5Ok-jcWQR3QJFEveCp5trGxttnBnFc.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=dukdPtEh8UgQ7kNvwFQ9XWu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTU3NDE1MzkwNzUwMzEyLCJhc3NldF9hZ2VfZGF5cyI6ODgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ee1d1007d65cff27&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNUZDRjAzMzJEQUQ0RkUzOTQ4MUU0RjNDMTU5OTE4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQwNjkyODg3Mjg2NDRFQjhBQjEzNTg4RDM3NzdENEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQmaXE9LCzAxUCKAJDMywXQDd64UeuFHsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-PuRw4NgdfSqmftGU6HHhUAj2unHfVMnmA5ib28kxfgK9aF16oh5LuKe0r_y_vvvvQKGeAmzE7TaRFmcBZUtY_vEYFiqgeqCj-hte0nZfbZms40GP8zIcL6eOY&oh=00_AQW3a1KMQ1TSiG4MHFtltiQ8V2B-tiQv-dK892jMW6zs_g&oe=6B319F68",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "look": "car",
+   "end": true,
+   "shows": "white convertible Mercedes car front"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDfp16OFJyZj_0.mp4",
+   "dur": 1.18,
+   "own": true,
+   "donor": {
+    "id": "oiDfp16OFJyZj",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPXk4KuIN4cYhnKctiMMLJq-JopakwofFzgIdFzB4YRzIicevcBId6nMq0XMja0d8DXqQosIFVV5gcXWAqcy9sC3-S9rzJpZo2xeE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=pzWWOcPRSxgQ7kNvwHJWuvk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQzNzA5ODQ4NTI2NjU5OCwiYXNzZXRfYWdlX2RheXMiOjQzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=fd2e6f6778e7c537&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EODMxNkI2NEZDNzg0NzU2OTFCMzI2NTRFQUJENjYzNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EwODVEMTdENjNGRDRGNkZBQjlFRjUzRkUxRTY5MjZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM4sWLksKNBRUCKAJDMywXQCGZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3I-SQUpYk5IyN0KBBmyVZ9k1jvO6m7DiMcFvSOvbA0QBNjvIuUofvg_pyvvAheXiE_-Z_GdlipnqbJO00iKc07Cs_3QOMN6JCWIRJmyL6L4dqUWXcVZwblC5qQ&oh=00_AQUO5d_lqmR5ViSaCqvMQvDyXnXn4ck9XTTftd5t60ldSQ&oe=6B317AAD",
+    "start": 0.5,
+    "dur": 1.5,
+    "band": "bottom"
+   },
+   "look": "car interior",
+   "shows": "close-up sports car steering wheel"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/gal_2.jpg",
+   "dur": 1.63,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "look": "car showroom",
+   "end": true,
+   "shows": "black G-Wagon in dealership"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 78,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 16,
+   "text": 13,
+   "match": 8,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Voiceover promises to show what is inspected on the Mercedes, but instead shows generic luxury cars including a Ferrari steering wheel and cuts immediately to inventory check"
+  ],
+  "fix": "Replace the random interior clips and Ferrari shot with actual footage of inspecting engine components, undercarriage, or diagnostics on the Mercedes to match the voiceover claim.",
+  "attempts": 1,
+  "ladder": [
+   "base:78"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0409,
+  "calls": 15,
+  "parts": {
+   "script": 0.0103,
+   "forbidden_drop": 0.0085,
+   "idea_judge": 0.0044,
+   "clean_windows": 0.0036,
+   "fit_filter": 0.0033,
+   "storyboard_check": 0.0033,
+   "edit_pass": 0.0026,
+   "judge_once": 0.0023,
+   "_donor_clips": 0.0022,
+   "style_pick": 0.0003,
+   "style_judge": 0.0002
+  }
+ }
+}

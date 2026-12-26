@@ -1,0 +1,180 @@
+{
+ "id": "lead_majeur",
+ "pv": "own",
+ "plan_usd": 0.0315,
+ "company": "Restaurant Majeur",
+ "lang": "en",
+ "hook": "Montreal’s coziest authentic Eastern European table",
+ "lines": [
+  "Craving rich hearty comfort food tonight?",
+  "Majeur prepares traditional recipes with passion.",
+  "Our authentic family feasts celebrate life.",
+  "Visit restaurantmajeur.com to reserve your table today."
+ ],
+ "say": [
+  "Craving rich hearty comfort food tonight?",
+  "Restaurant Mah zhur prepares traditional recipes with passion.",
+  "Our authentic family feasts celebrate life.",
+  "Visit restaurantmajeur.com to reserve your table today."
+ ],
+ "shots": [
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m3.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "line": 0,
+   "shows": "glazed ribs on plates",
+   "end": false,
+   "recipe": {
+    "id": "oiC8H8_hgpIPr",
+    "start": 2.0,
+    "dur": 1.6
+   }
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m5.mp4",
+   "ss": 0,
+   "dur": 1.25,
+   "own": true,
+   "line": 1,
+   "shows": "salmon and herring platter with caviar",
+   "end": false,
+   "recipe": {
+    "id": "oiC8H8_hgpIPr",
+    "start": 0.0,
+    "dur": 1.6
+   }
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m4.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "banquet table being shown",
+   "end": false,
+   "recipe": {
+    "id": "oiC8H8_hgpIPr",
+    "start": 6.0,
+    "dur": 1.7
+   }
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m8.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 3,
+   "shows": "three-tier appetizer stand and salads",
+   "end": false,
+   "recipe": {
+    "id": "oiC8H8_hgpIPr",
+    "start": 10.0,
+    "dur": 1.6
+   }
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m7.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "own": true,
+   "line": 2,
+   "shows": "guests dancing in a circle",
+   "end": false,
+   "recipe": {
+    "id": "oiC8H8_hgpIPr",
+    "start": 12.9,
+    "dur": 1.5
+   }
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 0,
+   "shows": "birthday cake with a sparkler, guests clapping",
+   "end": false,
+   "recipe": {
+    "id": "oiC-s1l_oJGsw",
+    "start": 18.4,
+    "dur": 1.7
+   }
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m9.mp4",
+   "ss": 0,
+   "dur": 1.2,
+   "own": true,
+   "line": 3,
+   "shows": "full room of guests at long tables",
+   "end": false,
+   "recipe": {
+    "id": "oiDhYQgyjRzaU",
+    "start": 13.0,
+    "dur": 1.3
+   }
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m6.mp4",
+   "ss": 0,
+   "dur": 1.2,
+   "own": true,
+   "line": 2,
+   "shows": "guests dancing",
+   "end": false,
+   "recipe": {
+    "id": "oiC-s1l_oJGsw",
+    "start": 25.0,
+    "dur": 1.6
+   }
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/m10.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 3,
+   "shows": "festive table with dishes",
+   "end": false,
+   "recipe": {
+    "id": "oiC-s1l_oJGsw",
+    "start": 12.95,
+    "dur": 3.0
+   }
+  }
+ ],
+ "stock_queries": [
+  "dumplings steaming hot plate restaurant daylight",
+  "rustic soup bowl sour cream cozy dining",
+  "warm cozy restaurant table setting dinner daylight"
+ ],
+ "llm_usd": 0.0281,
+ "niche": "restaurant",
+ "end_text": [
+  "Book your table",
+  "Authentic comfort food"
+ ],
+ "ad_end": true,
+ "end": "Book your table · restaurantmajeur.com",
+ "why": "Первый кадр сразу показывает еду, дальше накрытые столы и живой праздник гостей. Все кадры сняты в самом ресторане, в конце приглашение забронировать стол.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "food",
+  "grade": "warm"
+ },
+ "fixed": true,
+ "no_talk": true,
+ "caption": "Montreal's coziest Eastern European table.\n\nGlazed ribs, salmon and herring, salads, and a dance floor for your family celebration.\n\nBook your table: restaurantmajeur.com\n\n#montrealrestaurant #montrealfood #easterneuropeanfood",
+ "qa": {
+  "score": 91,
+  "pass": true,
+  "by": "gate"
+ }
+}

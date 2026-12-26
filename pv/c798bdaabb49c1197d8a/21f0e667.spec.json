@@ -1,0 +1,364 @@
+{
+ "id": "c798bdaabb49c1197d8a",
+ "plan_usd": 0.0449,
+ "company": "Restaurant Majeur",
+ "lang": "en",
+ "hook": "Montreal’s secret Eastern European comfort food",
+ "lines": [
+  "Craving authentic Eastern European comfort food tonight?",
+  "At Restaurant Majeur, we cook handmade recipes daily.",
+  "Reserve your dinner table online at restaurant majeur dot com."
+ ],
+ "say": [
+  "Craving authentic Eastern European comfort food tonight?",
+  "At Restaurant Mah zhur, we cook handmade recipes daily.",
+  "Reserve your dinner table online at restaurant majeur dot com."
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "chef cutting green vegetable indoors",
+   "cam": null,
+   "look": "chef cooking",
+   "end": false,
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC9CwDiMtF-k_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiC9CwDiMtF-k",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNa1_HBIwJciRy0r-SQxzz10fBBT-uTPhsj8TCJtCZCMXW-NQCjz0yxEGnXuOOMCbdfzG0jfXFwshukA68EF-dwjdJwdOUs1QqExNk.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=VpmnmLomiowQ7kNvwGC4ReL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTAwNzU4NzY1MjE0ODYyLCJhc3NldF9hZ2VfZGF5cyI6OTAzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=95f5db732f6beefb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNzQzMTBCNUI4Q0VGRDNBM0I2QUFCMzM5QTJBMTE4Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80OTc3MjQzNjI5MjkwMzBfNjE1OTIwNzMwNDk5MDM3MDU5My5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnPLU44fPmQMVAigCQzMsF0AtVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8xXNiOioV726CFdlG8bVmb4uc-_8pEY30mDWaeGNk-LwQ5EqLGEA8iham8Jh0FlT-1kHf_w3V1y71DoKXcDp_I_80ivzRdVibrF_cHp8IHQcmlPPvoDDpSAyT0&oh=00_AQWrJDcm7ADuRGfSQk-x-DaE613028h3IQJ_btfV-HNcYg&oe=6B317916",
+    "start": 5.0,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "line": 1,
+   "shows": "chef peeling a round melon",
+   "cam": null,
+   "look": "chef cooking",
+   "end": false,
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC9CwDiMtF-k_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiC9CwDiMtF-k",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNa1_HBIwJciRy0r-SQxzz10fBBT-uTPhsj8TCJtCZCMXW-NQCjz0yxEGnXuOOMCbdfzG0jfXFwshukA68EF-dwjdJwdOUs1QqExNk.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=VpmnmLomiowQ7kNvwGC4ReL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTAwNzU4NzY1MjE0ODYyLCJhc3NldF9hZ2VfZGF5cyI6OTAzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=95f5db732f6beefb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNzQzMTBCNUI4Q0VGRDNBM0I2QUFCMzM5QTJBMTE4Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80OTc3MjQzNjI5MjkwMzBfNjE1OTIwNzMwNDk5MDM3MDU5My5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnPLU44fPmQMVAigCQzMsF0AtVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8xXNiOioV726CFdlG8bVmb4uc-_8pEY30mDWaeGNk-LwQ5EqLGEA8iham8Jh0FlT-1kHf_w3V1y71DoKXcDp_I_80ivzRdVibrF_cHp8IHQcmlPPvoDDpSAyT0&oh=00_AQWrJDcm7ADuRGfSQk-x-DaE613028h3IQJ_btfV-HNcYg&oe=6B317916",
+    "start": 12.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "line": 2,
+   "shows": "close-up bowls of red solyanka soup",
+   "cam": null,
+   "look": "soup",
+   "end": true,
+   "src": "clients/c798bdaabb49c1197d8a/gal_11.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "fy": 0.5
+  },
+  {
+   "line": 3,
+   "shows": "guests seated at restaurant tables",
+   "cam": null,
+   "look": "banquet party",
+   "end": false,
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiDhYQgyjRzaU_1.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "donor": {
+    "id": "oiDhYQgyjRzaU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOADHChdToLyOkAxvWXzMlIakIL3pLmD2kr-kqCG361p63khPHt47Ug8dIQsKS0BCGyDNorrizFgDmuP_VqWjxUrzfOEcUkpvA8Dt4.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=f0hEZ_G6O0MQ7kNvwHoYJxJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY0NTg5MzgyMzk1NDY2MywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f5d1da2c98a23775&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85QjhBQTRFNTU5Qzg0QTQ3OTg1NEI4NDZGMTYzQ0ZCNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzJFMzNEQzRBOTk1QTRBMDM5RUU5NDk1NUU4MzE0Mjk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO-7fL0LvsBRUCKAJDMywXQC3ul41P3zsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uy-xphVangHlNhlrqgHZq9x17G8InmFDv5Ro2axSL754SbfNJjl55buDXm__Hp5qyWMLXdkgd-z9IEUn0NsM8SdoJbhmTtorNVEXPmo7C3jqnZnAJfpb1YaAack&oh=00_AQVUl3GCzfpDBduFkMcBD4OGIIRvciXCvelAHAu3N9SzCQ&oe=6B317A2D",
+    "start": 6.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 7
+  },
+  {
+   "line": 3,
+   "shows": "people celebrating with birthday cake",
+   "cam": null,
+   "look": "banquet party",
+   "end": false,
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC-s1l_oJGsw_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiC-s1l_oJGsw",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMROo-Dt_XHPbMMB4D51-T3vlFc4WLaeymq0Xgh-d1R5myHbd2WHsiUs8Y9dULmxXrc4kPdhCw6WmCiRjj10sNaqIMdv3mMsI7ldlE.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=Sbce7cX_7N8Q7kNvwEhd2TL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzNTkyMzM2NDE2NDI5MCwiYXNzZXRfYWdlX2RheXMiOjg2MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c3f53b163b120881&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9ENjgyNTA1RUFFM0E0MTk5QjA5M0I0QkJGNjBFQkQyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80OTM1MTQ3OTMyODUwNTFfNTEyOTUxMDY0MzEwMDAzOTE4OS5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhMvnybjHhAQVAigCQzMsF0A7XfO2RaHLGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0bv6GFOngkwPb3ullVp_naYxVZiBz-se0Bh1NIdN-s6-YzMnLIYOZgZ-RbYWqRA9duWMPZqcJPD5tMimtQkBNKDJmMpCXn8ssTTouLQRrRqNwguqy3imQDsKoU&oh=00_AQUjfPTrCaUyajjuMm8EGi1Kj5gWq2HboO9Nq4y-cbpbqA&oe=6B3584C4",
+    "start": 18.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 4
+  },
+  {
+   "line": 3,
+   "shows": "decorated banquet tables in restaurant",
+   "cam": null,
+   "look": "banquet room",
+   "end": false,
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC8H8_hgpIPr_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiC8H8_hgpIPr",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQORJu4__hE5LoAl-9g7sntxFde24n9GPI3UlVXIZaO07uTVsWV3t4exR4tLsXDPXmwP5Bqw7PYwzqYDFccEAJSGY8XG7zejqBxrA6k.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=GiRw8qgbgfkQ7kNvwHqqrbQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDUzNjkxODUzOTM2ODk4LCJhc3NldF9hZ2VfZGF5cyI6OTI2LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d5215e81046d7208&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9BRTQ5NTM5NkM2NEZCQTZCNDZDMzgxM0NCNTc4QzBBRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zNTQ3Nzg3NTM5ODEyMjdfNDY5MzgzMzAzNzY5ODA0NjY1OC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhOTU3KuozgEVAigCQzMsF0AszMzMzMzNGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uwkrj7FPKLpwlNy7DdsYyTrVPfaGVJvU76nwLvlc9BQQTjPfL0g4w631P0uw9ndP4d5RRilu15PPj24-UKuR0do1vW3VISL1Ygu91HG92NxBVteDBeMOEk2bhEI&oh=00_AQUu9pEjLC4FURDJgfOtyMmkCrejbOGmVPK9K0x6RHkZtA&oe=6B317ADF",
+    "start": 6.0,
+    "dur": 1.84
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 0,
+   "shows": "close-up caviar and smoked salmon",
+   "cam": null,
+   "look": "cold cuts",
+   "end": true,
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiDQh2dpgEQR6_0.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDQh2dpgEQR6",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPLd9DGloeTCcV3TwhFifmoODlcgHMumWGk6dRLsbefWf9EsKXwppYrxCXXvcSheuhpvyElrU3QtE74K0Wy0wyla3JJP1EMCu6XiFE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=m3pT_9KjfMQQ7kNvwEYilM5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzk2MzU2Njg5OTA2MDI3LCJhc3NldF9hZ2VfZGF5cyI6NDE5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4ac417c780d7508a&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9CQTQ1RTg0QzU5MUMyMDMxRkU4NDA3QUIyODExQzA5OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTM4MTU3Nzg4NTMyMDUzXzU4ODk0NjUxNjU0ODg0Nzg0NTcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtal7tmHkuoCFQIoAkMzLBdAJ1T987ZFohgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7nfkpMxxt-z0LyiZf-LS4BSyYcgyMByg9tFZcWX_nUf_te5tB8kBzUvfsXLCOGFvn88DPjLOf4wLGj5Mf9r1lmd2NCAz7Xa56p5NNDvpivY_lNmNmYfS4s8h-s&oh=00_AQXt4ua8OEIf-CF9NmY5IhrZ-BcDJq7TN-K-DMQHR-lV1A&oe=6B356C8C",
+    "start": 1.0,
+    "dur": 1.35,
+    "band": "top"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 3,
+   "shows": "guests dancing at banquet party",
+   "cam": null,
+   "look": "banquet party",
+   "end": false,
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC-s1l_oJGsw_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiC-s1l_oJGsw",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMROo-Dt_XHPbMMB4D51-T3vlFc4WLaeymq0Xgh-d1R5myHbd2WHsiUs8Y9dULmxXrc4kPdhCw6WmCiRjj10sNaqIMdv3mMsI7ldlE.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=Sbce7cX_7N8Q7kNvwEhd2TL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzNTkyMzM2NDE2NDI5MCwiYXNzZXRfYWdlX2RheXMiOjg2MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c3f53b163b120881&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9ENjgyNTA1RUFFM0E0MTk5QjA5M0I0QkJGNjBFQkQyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80OTM1MTQ3OTMyODUwNTFfNTEyOTUxMDY0MzEwMDAzOTE4OS5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhMvnybjHhAQVAigCQzMsF0A7XfO2RaHLGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0bv6GFOngkwPb3ullVp_naYxVZiBz-se0Bh1NIdN-s6-YzMnLIYOZgZ-RbYWqRA9duWMPZqcJPD5tMimtQkBNKDJmMpCXn8ssTTouLQRrRqNwguqy3imQDsKoU&oh=00_AQUjfPTrCaUyajjuMm8EGi1Kj5gWq2HboO9Nq4y-cbpbqA&oe=6B3584C4",
+    "start": 25.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 4
+  },
+  {
+   "line": 2,
+   "shows": "close-up bowl of hot pelmeni dumplings",
+   "cam": null,
+   "look": "pelmeni",
+   "end": true,
+   "src": "clients/c798bdaabb49c1197d8a/gal_18.jpg",
+   "dur": 3,
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "dumplings served steaming plate",
+  "hot soup bowl sour cream garnish",
+  "cozy restaurant dining table food feast"
+ ],
+ "llm_usd": 0.0266,
+ "niche": "restaurant",
+ "hookscore": 69.0,
+ "ideascore": 70,
+ "end_text": [
+  "Book your table",
+  "Authentic family recipes"
+ ],
+ "ad_end": true,
+ "end": "Book your table · restaurantmajeur.com",
+ "why": "Series 1 introduction adapted from the viral Montreal restaurant discovery format (over 1.2M views on donor 0). It highlights authentic comfort dishes and invites local diners to book on the website.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "food",
+  "grade": "warm"
+ },
+ "cut": [
+  {
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC9CwDiMtF-k_0.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiC9CwDiMtF-k",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNa1_HBIwJciRy0r-SQxzz10fBBT-uTPhsj8TCJtCZCMXW-NQCjz0yxEGnXuOOMCbdfzG0jfXFwshukA68EF-dwjdJwdOUs1QqExNk.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=VpmnmLomiowQ7kNvwGC4ReL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTAwNzU4NzY1MjE0ODYyLCJhc3NldF9hZ2VfZGF5cyI6OTAzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=95f5db732f6beefb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNzQzMTBCNUI4Q0VGRDNBM0I2QUFCMzM5QTJBMTE4Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80OTc3MjQzNjI5MjkwMzBfNjE1OTIwNzMwNDk5MDM3MDU5My5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnPLU44fPmQMVAigCQzMsF0AtVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8xXNiOioV726CFdlG8bVmb4uc-_8pEY30mDWaeGNk-LwQ5EqLGEA8iham8Jh0FlT-1kHf_w3V1y71DoKXcDp_I_80ivzRdVibrF_cHp8IHQcmlPPvoDDpSAyT0&oh=00_AQWrJDcm7ADuRGfSQk-x-DaE613028h3IQJ_btfV-HNcYg&oe=6B317916",
+    "start": 5.0,
+    "dur": 2.2
+   },
+   "look": "chef cooking",
+   "shows": "chef cutting green vegetable indoors"
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC9CwDiMtF-k_1.mp4",
+   "dur": 1.15,
+   "own": true,
+   "donor": {
+    "id": "oiC9CwDiMtF-k",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNa1_HBIwJciRy0r-SQxzz10fBBT-uTPhsj8TCJtCZCMXW-NQCjz0yxEGnXuOOMCbdfzG0jfXFwshukA68EF-dwjdJwdOUs1QqExNk.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=VpmnmLomiowQ7kNvwGC4ReL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTAwNzU4NzY1MjE0ODYyLCJhc3NldF9hZ2VfZGF5cyI6OTAzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=95f5db732f6beefb&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNzQzMTBCNUI4Q0VGRDNBM0I2QUFCMzM5QTJBMTE4Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80OTc3MjQzNjI5MjkwMzBfNjE1OTIwNzMwNDk5MDM3MDU5My5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnPLU44fPmQMVAigCQzMsF0AtVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8xXNiOioV726CFdlG8bVmb4uc-_8pEY30mDWaeGNk-LwQ5EqLGEA8iham8Jh0FlT-1kHf_w3V1y71DoKXcDp_I_80ivzRdVibrF_cHp8IHQcmlPPvoDDpSAyT0&oh=00_AQWrJDcm7ADuRGfSQk-x-DaE613028h3IQJ_btfV-HNcYg&oe=6B317916",
+    "start": 12.5,
+    "dur": 2.0
+   },
+   "look": "chef cooking",
+   "shows": "chef peeling a round melon"
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/gal_11.jpg",
+   "dur": 1.15,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "look": "soup",
+   "end": true,
+   "shows": "close-up bowls of red solyanka soup"
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiDhYQgyjRzaU_1.mp4",
+   "dur": 1.15,
+   "own": true,
+   "donor": {
+    "id": "oiDhYQgyjRzaU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOADHChdToLyOkAxvWXzMlIakIL3pLmD2kr-kqCG361p63khPHt47Ug8dIQsKS0BCGyDNorrizFgDmuP_VqWjxUrzfOEcUkpvA8Dt4.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=f0hEZ_G6O0MQ7kNvwHoYJxJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY0NTg5MzgyMzk1NDY2MywiYXNzZXRfYWdlX2RheXMiOjAsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=f5d1da2c98a23775&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85QjhBQTRFNTU5Qzg0QTQ3OTg1NEI4NDZGMTYzQ0ZCNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzJFMzNEQzRBOTk1QTRBMDM5RUU5NDk1NUU4MzE0Mjk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO-7fL0LvsBRUCKAJDMywXQC3ul41P3zsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uy-xphVangHlNhlrqgHZq9x17G8InmFDv5Ro2axSL754SbfNJjl55buDXm__Hp5qyWMLXdkgd-z9IEUn0NsM8SdoJbhmTtorNVEXPmo7C3jqnZnAJfpb1YaAack&oh=00_AQVUl3GCzfpDBduFkMcBD4OGIIRvciXCvelAHAu3N9SzCQ&oe=6B317A2D",
+    "start": 6.0,
+    "dur": 2.0
+   },
+   "look": "banquet party",
+   "shows": "guests seated at restaurant tables"
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC-s1l_oJGsw_1.mp4",
+   "dur": 1.15,
+   "own": true,
+   "donor": {
+    "id": "oiC-s1l_oJGsw",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMROo-Dt_XHPbMMB4D51-T3vlFc4WLaeymq0Xgh-d1R5myHbd2WHsiUs8Y9dULmxXrc4kPdhCw6WmCiRjj10sNaqIMdv3mMsI7ldlE.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=Sbce7cX_7N8Q7kNvwEhd2TL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzNTkyMzM2NDE2NDI5MCwiYXNzZXRfYWdlX2RheXMiOjg2MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c3f53b163b120881&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9ENjgyNTA1RUFFM0E0MTk5QjA5M0I0QkJGNjBFQkQyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80OTM1MTQ3OTMyODUwNTFfNTEyOTUxMDY0MzEwMDAzOTE4OS5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhMvnybjHhAQVAigCQzMsF0A7XfO2RaHLGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0bv6GFOngkwPb3ullVp_naYxVZiBz-se0Bh1NIdN-s6-YzMnLIYOZgZ-RbYWqRA9duWMPZqcJPD5tMimtQkBNKDJmMpCXn8ssTTouLQRrRqNwguqy3imQDsKoU&oh=00_AQUjfPTrCaUyajjuMm8EGi1Kj5gWq2HboO9Nq4y-cbpbqA&oe=6B3584C4",
+    "start": 18.5,
+    "dur": 2.0
+   },
+   "look": "banquet party",
+   "shows": "people celebrating with birthday cake"
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC8H8_hgpIPr_2.mp4",
+   "dur": 1.22,
+   "own": true,
+   "donor": {
+    "id": "oiC8H8_hgpIPr",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQORJu4__hE5LoAl-9g7sntxFde24n9GPI3UlVXIZaO07uTVsWV3t4exR4tLsXDPXmwP5Bqw7PYwzqYDFccEAJSGY8XG7zejqBxrA6k.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=GiRw8qgbgfkQ7kNvwHqqrbQ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDUzNjkxODUzOTM2ODk4LCJhc3NldF9hZ2VfZGF5cyI6OTI2LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d5215e81046d7208&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9BRTQ5NTM5NkM2NEZCQTZCNDZDMzgxM0NCNTc4QzBBRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zNTQ3Nzg3NTM5ODEyMjdfNDY5MzgzMzAzNzY5ODA0NjY1OC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhOTU3KuozgEVAigCQzMsF0AszMzMzMzNGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uwkrj7FPKLpwlNy7DdsYyTrVPfaGVJvU76nwLvlc9BQQTjPfL0g4w631P0uw9ndP4d5RRilu15PPj24-UKuR0do1vW3VISL1Ygu91HG92NxBVteDBeMOEk2bhEI&oh=00_AQUu9pEjLC4FURDJgfOtyMmkCrejbOGmVPK9K0x6RHkZtA&oe=6B317ADF",
+    "start": 6.0,
+    "dur": 1.84
+   },
+   "look": "banquet room",
+   "shows": "decorated banquet tables in restaurant"
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiDQh2dpgEQR6_0.mp4",
+   "dur": 1.08,
+   "own": true,
+   "donor": {
+    "id": "oiDQh2dpgEQR6",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPLd9DGloeTCcV3TwhFifmoODlcgHMumWGk6dRLsbefWf9EsKXwppYrxCXXvcSheuhpvyElrU3QtE74K0Wy0wyla3JJP1EMCu6XiFE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=m3pT_9KjfMQQ7kNvwEYilM5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzk2MzU2Njg5OTA2MDI3LCJhc3NldF9hZ2VfZGF5cyI6NDE5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4ac417c780d7508a&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9CQTQ1RTg0QzU5MUMyMDMxRkU4NDA3QUIyODExQzA5OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTM4MTU3Nzg4NTMyMDUzXzU4ODk0NjUxNjU0ODg0Nzg0NTcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtal7tmHkuoCFQIoAkMzLBdAJ1T987ZFohgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U7nfkpMxxt-z0LyiZf-LS4BSyYcgyMByg9tFZcWX_nUf_te5tB8kBzUvfsXLCOGFvn88DPjLOf4wLGj5Mf9r1lmd2NCAz7Xa56p5NNDvpivY_lNmNmYfS4s8h-s&oh=00_AQXt4ua8OEIf-CF9NmY5IhrZ-BcDJq7TN-K-DMQHR-lV1A&oe=6B356C8C",
+    "start": 1.0,
+    "dur": 1.35,
+    "band": "top"
+   },
+   "look": "cold cuts",
+   "end": true,
+   "shows": "close-up caviar and smoked salmon"
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/donor_oiC-s1l_oJGsw_3.mp4",
+   "dur": 1.15,
+   "own": true,
+   "donor": {
+    "id": "oiC-s1l_oJGsw",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMROo-Dt_XHPbMMB4D51-T3vlFc4WLaeymq0Xgh-d1R5myHbd2WHsiUs8Y9dULmxXrc4kPdhCw6WmCiRjj10sNaqIMdv3mMsI7ldlE.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=Sbce7cX_7N8Q7kNvwEhd2TL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTEzNTkyMzM2NDE2NDI5MCwiYXNzZXRfYWdlX2RheXMiOjg2MiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c3f53b163b120881&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9ENjgyNTA1RUFFM0E0MTk5QjA5M0I0QkJGNjBFQkQyMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80OTM1MTQ3OTMyODUwNTFfNTEyOTUxMDY0MzEwMDAzOTE4OS5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmhMvnybjHhAQVAigCQzMsF0A7XfO2RaHLGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=DXLb7eztz-HTiL4GvyLQTQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0bv6GFOngkwPb3ullVp_naYxVZiBz-se0Bh1NIdN-s6-YzMnLIYOZgZ-RbYWqRA9duWMPZqcJPD5tMimtQkBNKDJmMpCXn8ssTTouLQRrRqNwguqy3imQDsKoU&oh=00_AQUjfPTrCaUyajjuMm8EGi1Kj5gWq2HboO9Nq4y-cbpbqA&oe=6B3584C4",
+    "start": 25.0,
+    "dur": 2.0
+   },
+   "look": "banquet party",
+   "shows": "guests dancing at banquet party"
+  },
+  {
+   "src": "clients/c798bdaabb49c1197d8a/gal_18.jpg",
+   "dur": 1.36,
+   "own": true,
+   "zoom": 1.35,
+   "look": "pelmeni",
+   "end": true,
+   "shows": "close-up bowl of hot pelmeni dumplings"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 89,
+  "parts": {
+   "hook": 16,
+   "relevance": 19,
+   "alive": 16,
+   "text": 14,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "No urgent fixes needed; consider replacing the static dish photos with short motion video clips of hot, steaming food.",
+  "attempts": 1,
+  "ladder": [
+   "base:89"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0618,
+  "calls": 31,
+  "parts": {
+   "fit_filter": 0.0127,
+   "clean_windows": 0.0106,
+   "forbidden_drop": 0.0099,
+   "_donor_clips": 0.0093,
+   "script": 0.005,
+   "storyboard_check": 0.0044,
+   "edit_pass": 0.0027,
+   "judge_once": 0.0021,
+   "idea_judge": 0.002,
+   "place_of": 0.0019,
+   "viral": 0.0008,
+   "style_pick": 0.0003,
+   "style_judge": 0.0002
+  }
+ }
+}

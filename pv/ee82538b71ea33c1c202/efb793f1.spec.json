@@ -1,0 +1,203 @@
+{
+ "id": "lead_becks",
+ "plan_usd": 0.0495,
+ "company": "Becks Auto Group",
+ "lang": "en",
+ "hook": "You'd never guess this is a used car lot",
+ "lines": [
+  "You'd never guess this is a used car lot in Ohio.",
+  "Mercedes. BMW. Convertibles.",
+  "All under one roof in Mason.",
+  "Which one would you drive home?",
+  "See what's in stock at becksautogroup.com."
+ ],
+ "say": [
+  "You'd never guess this is a used car lot in Ohio.",
+  "Mercedes. BMW. Convertibles.",
+  "All under one roof in Mason.",
+  "Which one would you drive home?",
+  "See what's in stock at Becks auto group dot com."
+ ],
+ "shots": [
+  {
+   "src": "clients/ee82538b71ea33c1c202/b1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 0,
+   "shows": "hand pressing the red start button on a steering wheel",
+   "end": false,
+   "recipe": {
+    "id": "oiDfp16OFJyZj",
+    "start": 0,
+    "dur": 1.7
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 0,
+   "shows": "indoor showroom full of cars, white convertible",
+   "end": false,
+   "recipe": {
+    "id": "oiDd2Cso0B8jB",
+    "start": 0.1,
+    "dur": 1.9
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b3.mp4",
+   "ss": 0,
+   "dur": 1.15,
+   "own": true,
+   "line": 1,
+   "shows": "white Mercedes G-Wagon in the showroom",
+   "end": false,
+   "recipe": {
+    "id": "oiDdlz6nTB54s",
+    "start": 11.88,
+    "dur": 1.15
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b4.mp4",
+   "ss": 0,
+   "dur": 0.7,
+   "own": true,
+   "line": 1,
+   "shows": "white BMW front in the showroom",
+   "end": false,
+   "recipe": {
+    "id": "oiDf-KzMDhGC2",
+    "start": 0,
+    "dur": 1.3
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b5.mp4",
+   "ss": 0,
+   "dur": 1.05,
+   "own": true,
+   "line": 1,
+   "shows": "convertible roof folding down",
+   "end": false,
+   "recipe": {
+    "id": "oiDd2Cso0B8jB",
+    "start": 3.0,
+    "dur": 1.9
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b6.mp4",
+   "ss": 0,
+   "dur": 1.05,
+   "own": true,
+   "line": 2,
+   "shows": "white Mercedes SUV in the wide showroom",
+   "end": false,
+   "recipe": {
+    "id": "oiDeHev9WhUYP",
+    "start": 0,
+    "dur": 2.0
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b9.mp4",
+   "ss": 0,
+   "dur": 0.7,
+   "own": true,
+   "line": 2,
+   "shows": "black Mercedes in the wide showroom",
+   "end": false,
+   "recipe": {
+    "id": "oiDd_y4gXNYK5",
+    "start": 0,
+    "dur": 0.75
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b7.mp4",
+   "ss": 0,
+   "dur": 1.25,
+   "own": true,
+   "line": 3,
+   "shows": "woman opens the door of a white G-Wagon",
+   "end": false,
+   "recipe": {
+    "id": "oiDdlz6nTB54s",
+    "start": 3.6,
+    "dur": 1.9
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b10.mp4",
+   "ss": 0,
+   "dur": 0.65,
+   "own": true,
+   "line": 3,
+   "shows": "woman at the wheel of the G-Wagon",
+   "end": false,
+   "recipe": {
+    "id": "oiDdlz6nTB54s",
+    "start": 5.3,
+    "dur": 1.2
+   }
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/b8.mp4",
+   "ss": 0,
+   "dur": 3.3,
+   "own": true,
+   "line": 4,
+   "shows": "rear of a convertible with the Becks plate",
+   "end": false,
+   "recipe": {
+    "id": "oiDd2Cso0B8jB",
+    "start": 5.6,
+    "dur": 3.6
+   }
+  }
+ ],
+ "stock_queries": [
+  "used car dealership lot daylight drone",
+  "modern clean car interior steering wheel dashboard",
+  "car keys hand over dealership exterior"
+ ],
+ "llm_usd": 0.0515,
+ "niche": "used car dealership",
+ "end_text": [
+  "See what’s in stock"
+ ],
+ "ad_end": true,
+ "end": "See what’s in stock · becksautogroup.com",
+ "palette": {
+  "key": "dc5f0d",
+  "band": "dc5f0d",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "dc5f0d",
+  "band": "dc5f0d"
+ },
+ "why": "Удивление в первой секунде: кнопка старта Ferrari и надпись «никогда не скажешь, что это салон подержанных машин». Все кадры сняты в самом салоне, вопрос в конце собирает комментарии.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "auto",
+  "grade": "cold"
+ },
+ "fixed": true,
+ "no_talk": true,
+ "caption": "You'd never guess this is a used car lot.\n\nMercedes, BMW, convertibles, all under one roof in Mason, Ohio. Which one would you drive home?\n\nSee what's in stock at becksautogroup.com\n\n#usedcars #masonohio #cincinnati",
+ "qa": {
+  "score": 96,
+  "pass": true,
+  "by": "gate"
+ }
+}

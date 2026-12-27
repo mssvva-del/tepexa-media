@@ -1,0 +1,28 @@
+{
+ "id": "jvk_v14",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "Garāžas stāsts",
+ "caption": "BMW X5 mērījumā rādīja 1 800 000 daļiņu.\n\nNorma ir 1 000 000. Noņēmām kvēpu filtru, un tajā jau brūk šūnas.\nCik rādītu tavs dīzelis? Raksti marku un gadu 👇\n\n📍 JVK PRO, Rīga · Pieraksts: +371 22 11 11 16\n\n#jvkpro #bmwx5 #dizelis #dpf #tehniskaapskate #riga",
+ "why": "Замер X5: 1,8 млн частиц, фильтр разваливается (5m-SDzWPWpo). Повод измерить свой дизель.",
+ "date": "2027-01-02 16:23",
+ "hook": "BMW X5 mērījums: 1 800 000 daļiņu",
+ "lines": [
+  "Miljons astoņi simti!",
+  "Šis gan ir interesants stāsts.",
+  "Šķiet, ir kādas problēmas.",
+  "Un tiešām: arī viņam sāk brukt šūnas.",
+  "Tātad kvēpu filtrs vairs nestrādā."
+ ],
+ "end_text": [
+  "Izmēri savu dīzeli",
+  "+371 22 11 11 16"
+ ],
+ "qa": {
+  "score": 92,
+  "by": "gate",
+  "pass": true
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "jvk_v17",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "Pirms pirkuma",
+ "caption": "Pirksta tests pirms dīzeļa pirkuma.\n\nTikai ar aukstu izpūtēju un izslēgtu motoru. Melns pirksts nozīmē, ka filtru vajag pārbaudīt. Precīzu atbildi dod tikai daļiņu mērījums.\nSaglabā pirms auto pirkuma 👇\n\n📍 JVK PRO, Rīga · Pieraksts: +371 22 11 11 16\n\n#jvkpro #lietotsauto #dizelis #dpf #csdd #riga",
+ "why": "Простой тест, который зритель повторит сам; сохраняют перед покупкой.",
+ "date": "2027-01-08 15:18",
+ "hook": "Pirksta tests pirms pirkuma",
+ "lines": [
+  "Atradām vienu primitīvu testu:",
+  "vienkārši pirksts.",
+  "Iebāz izpūtējā.",
+  "Ja pirksts tev melns,",
+  "100 punkti: neiziesi.",
+  "Pat ja mazākais melnums.",
+  "Ja tīrs, sterils, tad ir okei."
+ ],
+ "end_text": [
+  "Drošāk ir izmērīt",
+  "JVK PRO · +371 22 11 11 16"
+ ],
+ "qa": {
+  "score": 89,
+  "by": "gate",
+  "pass": true
+ }
+}

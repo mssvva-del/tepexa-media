@@ -1,0 +1,28 @@
+{
+ "id": "jvk_v16",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "Kā tas strādā",
+ "caption": "Motoru tīra ar riekstu čaumalām. Nopietni.\n\nSmalki sadrupinātas čaumalas notīra sodrējus no ieplūdes kanāliem.\nVai tu zināji par šādu tīrīšanu? Raksti 👇\n\n📍 JVK PRO, Rīga · Pieraksts: +371 22 11 11 16\n\n#jvkpro #bmw #dizelis #motors #autoserviss #riga",
+ "why": "Необычный факт: чистка впуска ореховой скорлупой, крупный план засыпки.",
+ "date": "2027-01-06 16:52",
+ "hook": "Motoru tīra ar riekstu čaumalām",
+ "lines": [
+  "Tagad tīrīšu ieplūdes kanālus",
+  "ar mūsu aparātu.",
+  "Tiem, kas šajā tēmā neorientējas:",
+  "tās ir riekstu čaumalas,",
+  "sasmalcinātas sīkos gabaliņos."
+ ],
+ "end_text": [
+  "Kad tīrīji savējo?",
+  "JVK PRO · +371 22 11 11 16"
+ ],
+ "qa": {
+  "score": 86,
+  "by": "gate",
+  "pass": true
+ }
+}

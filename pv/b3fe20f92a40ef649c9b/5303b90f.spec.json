@@ -1,0 +1,33 @@
+{
+ "id": "jvk_v15",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "Humors",
+ "caption": "Mehāniķa darbam ir trīs stadijas: klusē, lamājas un kliedz 😅\n\nKurā stadijā esi tu, kad remontē savu auto? Raksti komentāros 👇\nNosūti draugam mehāniķim.\n\n📍 JVK PRO, Rīga · Pieraksts: +371 22 11 11 16\n\n#jvkpro #mehanikis #autoserviss #humors #garaza #riga",
+ "why": "Живой юмор механика под машиной; его юмор в TikTok 24 тыс. Цель — пересылки и комментарии.",
+ "date": "2027-01-04 14:47",
+ "hook": "Mehāniķa darba 3 stadijas",
+ "lines": [
+  "Ir trīs darba stadijas.",
+  "Kad viņš strādā klusu,",
+  "klusi skrūvē un klusē.",
+  "Tas ir tāds vieglais režīms.",
+  "Tad viņš sāk lamāties,",
+  "jau tāds nokaitināts.",
+  "Un ir, kad sāk gāzt pilnā,",
+  "bez apstājas, un kliegt.",
+  "Tas nozīmē: mehāniķis strādā uz robežas."
+ ],
+ "end_text": [
+  "Kurā stadijā esi tu?",
+  "Raksti! JVK PRO, Rīga",
+  "+371 22 11 11 16"
+ ],
+ "qa": {
+  "score": 87,
+  "by": "gate",
+  "pass": true
+ }
+}

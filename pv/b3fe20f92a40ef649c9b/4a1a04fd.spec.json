@@ -1,0 +1,28 @@
+{
+ "id": "jvk_v18",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "Garāžas mīts",
+ "caption": "Kvēpu filtrs var pat aizdegties. Mums ir bijuši šādi gadījumi.\n\nJa auto dūmo un pazūd jauda, negaidi un pārbaudi filtru.\nTavs dīzelis dūmo? Raksti marku un gadu 👇\n\n📍 JVK PRO, Rīga · Pieraksts: +371 22 11 11 16\n\n#jvkpro #dpf #dizelis #autoserviss #csdd #riga",
+ "why": "Опасность, о которой не знают: реальные случаи из сервиса.",
+ "date": "2027-01-10 14:36",
+ "hook": "Kvēpu filtrs var aizdegties",
+ "lines": [
+  "Mums ir gadījumi, kad filtrs ir aizdedzies.",
+  "Jo, ja viņam ir kāda problēma,",
+  "viņš sāk vairāk dūmot,",
+  "pazūd jauda,",
+  "var pat aizdegties."
+ ],
+ "end_text": [
+  "Pārbaudi filtru laikus",
+  "JVK PRO · +371 22 11 11 16"
+ ],
+ "qa": {
+  "score": 90,
+  "by": "gate",
+  "pass": true
+ }
+}

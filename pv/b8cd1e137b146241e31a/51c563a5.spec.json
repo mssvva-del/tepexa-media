@@ -1,0 +1,21 @@
+{
+ "id": "enc_b6_rubor",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu rubor parece dos círculos?",
+ "lines": [
+  "Error: ponerlo junto a la nariz",
+  "Empieza en el pómulo",
+  "Difumina hacia la sien",
+  "¿Te pasa? Escribe sí o no"
+ ],
+ "caption": "¿Tu rubor parece dos círculos? 😅 Empieza en el pómulo, no junto a la nariz, y difumina hacia la sien.\n¿Te pasa? Escribe SÍ o NO en comentarios.\n\n#rubor #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch6",
+ "qa": {
+  "pass": true,
+  "score": 88,
+  "note": "gate 27.12"
+ }
+}

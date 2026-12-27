@@ -1,0 +1,21 @@
+{
+ "id": "enc_b6_puntas",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Mojas toda la brocha?",
+ "lines": [
+  "Aquí va el pegamento",
+  "El agua lo va deshaciendo",
+  "Moja solo las puntas",
+  "¿Lo sabías? Sí o no"
+ ],
+ "caption": "¿Mojas toda la brocha al lavarla? 💧 El agua deshace el pegamento y se caen los pelos. Moja solo las puntas, con agua tibia y champú suave.\n¿Lo sabías? Escribe SÍ o NO.\n\n#brochasdemaquillaje #lavarbrochas #maquillaje #tipsdemaquillaje #encanto",
+ "kind": "fact",
+ "style": "new format batch6",
+ "qa": {
+  "pass": true,
+  "score": 87,
+  "note": "gate 27.12"
+ }
+}

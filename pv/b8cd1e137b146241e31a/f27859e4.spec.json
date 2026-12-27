@@ -1,0 +1,20 @@
+{
+ "id": "enc_b6_prestas",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Le prestas tu brocha a tu amiga?",
+ "lines": [
+  "Dermatólogos: nunca la compartas",
+  "Guarda grasa y bacterias",
+  "¿Se la prestarías? Sí o no"
+ ],
+ "caption": "¿Le prestas tu brocha a tu amiga? 😬 Los dermatólogos recomiendan no compartirla nunca: guarda grasa, células muertas y bacterias.\n¿Se la prestarías? Escribe SÍ o NO.\n\n#brochasdemaquillaje #maquillaje #amigas #tipsdemaquillaje #encanto",
+ "kind": "fact",
+ "style": "new format batch6",
+ "qa": {
+  "pass": true,
+  "score": 89,
+  "note": "gate 27.12"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "id": "enc_b6_secado",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Secas tus brochas de pie?",
+ "lines": [
+  "El agua baja y afloja el pegamento",
+  "Acuéstalas sobre una toalla",
+  "Con las puntas fuera del borde",
+  "¿Cómo las secas tú?"
+ ],
+ "caption": "¿Secas tus brochas de pie? 👀 El agua baja hacia el mango y afloja el pegamento. Mejor acostadas sobre una toalla, con las puntas fuera del borde.\n¿Cómo las secas tú? Cuéntalo en comentarios.\n\n#brochasdemaquillaje #limpiezadebrochas #maquillaje #trucosdemaquillaje #encanto",
+ "kind": "fact",
+ "style": "new format batch6",
+ "qa": {
+  "pass": true,
+  "score": 87,
+  "note": "gate 27.12"
+ }
+}

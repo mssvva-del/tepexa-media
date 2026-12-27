@@ -1,0 +1,21 @@
+{
+ "id": "enc_b6_sombra",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu sombra parece una mancha?",
+ "lines": [
+  "Error: demasiado producto de golpe",
+  "Sacude la brocha",
+  "Difumina el borde, no el centro",
+  "¿Te pasa? Escribe sí o no"
+ ],
+ "caption": "¿Tu sombra parece una mancha? 👁️ Poco producto, sacude la brocha y difumina el borde, no el centro.\n¿Te pasa? Escribe SÍ o NO en comentarios.\n\n#sombras #maquillajedeojos #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch6",
+ "qa": {
+  "pass": true,
+  "score": 89,
+  "note": "gate 27.12"
+ }
+}

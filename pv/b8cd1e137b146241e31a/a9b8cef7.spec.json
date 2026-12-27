@@ -1,0 +1,21 @@
+{
+ "id": "enc_b6_brillo",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu sombra con brillo casi no se ve?",
+ "lines": [
+  "Error: arrastrarla con la brocha",
+  "Ponla con el dedo",
+  "A toques, sin arrastrar",
+  "¿Dedo o brocha?"
+ ],
+ "caption": "¿Tu sombra con brillo casi no se ve? ✨ Ponla con el dedo, a toques, sin arrastrar. La brocha, para difuminar los bordes.\n¿Dedo o brocha? Cuéntalo en comentarios.\n\n#sombrasconbrillo #maquillajedeojos #trucosdemaquillaje #maquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch6",
+ "qa": {
+  "pass": true,
+  "score": 90,
+  "note": "gate 27.12"
+ }
+}

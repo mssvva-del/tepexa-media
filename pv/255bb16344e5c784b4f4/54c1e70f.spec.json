@@ -1,0 +1,130 @@
+{
+ "id": "255bb16344e5c784b4f4_h1",
+ "company": "BOXROOM",
+ "lang": "ru",
+ "hook": "Дома тесно? Не переезжай",
+ "lines": [
+  "Кажется, тебе уже нужна квартира побольше?",
+  "Но зачем менять квартиру, если можно освободить место?",
+  "В BOXROOM можно подобрать отдельную кладовую для вещей, которыми пользуешься не каждый день.",
+  "Напишите «место», подберём кладовую."
+ ],
+ "lines_fixed": true,
+ "ownvoice": {
+  "src": "clients/255bb16344e5c784b4f4/raw/oiDgc4fobgUgO.mp4",
+  "segs": [
+   [
+    1.65,
+    4.3
+   ],
+   [
+    10.8,
+    14.1
+   ],
+   [
+    14.8,
+    20.05
+   ],
+   [
+    25.3,
+    28.1
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/a.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/b.mp4",
+   "ss": 0,
+   "dur": 0.65,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/c.mp4",
+   "ss": 0,
+   "dur": 0.79,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/d.mp4",
+   "ss": 0,
+   "dur": 1.31,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/e.mp4",
+   "ss": 0,
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/f.mp4",
+   "ss": 0,
+   "dur": 1.01,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/g.mp4",
+   "ss": 0,
+   "dur": 1.19,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/h.mp4",
+   "ss": 0,
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/i.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/j.mp4",
+   "ss": 0,
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/k.mp4",
+   "ss": 0,
+   "dur": 0.68,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/l.mp4",
+   "ss": 0,
+   "dur": 1.12,
+   "own": true
+  },
+  {
+   "src": "clients/255bb16344e5c784b4f4/cut/m.mp4",
+   "ss": 0,
+   "dur": 2.01,
+   "own": true
+  }
+ ],
+ "cam_end": true,
+ "end_text": [
+  "Напишите «место»",
+  "boxroom.kz"
+ ],
+ "end": "Напишите «место» · boxroom.kz",
+ "caption_style": {
+  "key": "ff6a13",
+  "band": "1a1a1a"
+ },
+ "palette": {
+  "key": "ff6a13",
+  "band": "1a1a1a",
+  "from": "hand"
+ },
+ "kind": "own"
+}

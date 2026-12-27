@@ -1,0 +1,124 @@
+{
+ "id": "b8cd1e137b146241e31a_s20",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Técnica limpia para difuminar sombras",
+ "lines": [
+  "Un pincel plano no difumina transiciones.",
+  "Escribe RUTINA para aprender la técnica correcta."
+ ],
+ "say": [
+  "Un pincel plano no difumina transiciones.",
+  "Escribe RUTINA para aprender la técnica correcta."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_8479190.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_10.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "basic star brush set line",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igChC2z1kIRWV_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "igChC2z1kIRWV",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNQx6initEKPcvQehMT4-EHsZwcy2Vz_PPg6px-03HEjr-aCCjSvp08VJ9HKlU-OiO5lY-VyberclgQE7rk6xRSdbHGumfrUXCDVEE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=gS4aORCHedkQ7kNvwHf9IEv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODAwMDI2ODExMDIxNjE3LCJhc3NldF9hZ2VfZGF5cyI6MTU4OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9tYyJdfQ%3D%3D&ccb=17-1&vs=6c0db40e02c9ce73&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85MzQzRDZBRjMzMEZCNEZDMzREODM0QUY4M0RGQzZCM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYQGZiX2VwaGVtZXJhbC9GMDQyRUQ2RDNFMjBBNjE5NDg4MDBGQ0U0Q0JBQkZCQl9hdWRpb19kYXNoaW5pdC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm4uSNntjn6wIVAigCQzMsF0AlRBiTdLxqGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=K-QG92bJVwU-zC4rqhR9mQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U9OoVQNqz2tIubFphbHGmjEFcnA9sw2-23gcNpGSq4LBmbq_orMl14_N48qvi5cVfTEMDFEQcSWLLNUzpo1R8YC46di6cftORQTcVPIlwozzG9NcaikCHLnoEV8&oh=00_AQUXpeHDmOo5BO7h0nNEZlWnnZ-rIub2wZqt_gDxIrjX-A&oe=6B246474",
+    "start": 3.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "line": 0,
+   "shows": "curler eyeliner hack using brush",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_32107165.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "close up closed eyes with eyeshadow",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_80615.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "close up of colorful eye makeup",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_9.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "contour powder trio palette",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "blending eyeshadow with fluffy brush crease close up",
+  "woman applying eyeshadow palette shades with brush",
+  "eye makeup blending macro shot clean eyelid"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "-20% con tu Club Card",
+ "caption": "El secreto de una mirada sin cortes no es la sombra, sino el pincel de difuminar. Escribe RUTINA en comentarios para ver el paso a paso. #sombrasdeojos #difuminado #pincelesdeojos #trucodemaquillaje\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Разбор ошибок нанесения",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия 'Разбор ошибок нанесения'. Опирается на популярный туториал по тушевке пушистой кистью (донор 15, 1.1 млн просмотров).\nЧасть кадров — из вирусного ролика вашей ниши (43.9 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.",
+ "hookscore": 56.5,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 10,
+   "relevance": 10,
+   "alive": 12,
+   "text": 10,
+   "match": 8,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "The video mixes completely unrelated clips (macro eye, brush table, different eye, product still, girl using eyelash curler hack) instead of showing the actual technique promised"
+  ],
+  "fix": "Replace the static catalog product shot and unrelated eyelash curler clip with a real step-by-step video demonstration of blending eyeshadow with CTR brushes.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:42",
+   "nodonor:38"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "alive",
+   "text"
+  ]
+ },
+ "date": "2026-12-23 17:17 UTC"
+}

@@ -1,0 +1,128 @@
+{
+ "id": "b8cd1e137b146241e31a_s23_v2",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Tarjeta Club: -20 % en todo hasta 2027",
+ "lines": [
+  "Mi lista de deseos creció demasiado rápido al ver este precio.",
+  "Escribe RUTINA en comentarios y te enviamos el enlace directo."
+ ],
+ "say": [
+  "Mi lista de deseos creció demasiado rápido al ver este precio.",
+  "Escribe RUTINA en comentarios y te enviamos el enlace directo."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7709650240025972000_0_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "ot7709650240025972000",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7709650240025972000.mp4",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 0,
+   "shows": "two girls reacting excitedly to palette",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7701788191367384352_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7701788191367384352",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7701788191367384352.mp4",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 7,
+   "line": 0,
+   "shows": "eyeshadow palette swatch macro closeup",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7708908167459114273_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7708908167459114273",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7708908167459114273.mp4",
+    "start": 4.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "line": 1,
+   "shows": "woman talking excitedly near camera",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7709650240025972000_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7709650240025972000",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7709650240025972000.mp4",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "woman talking directly into camera",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7708908167459114273_2_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7708908167459114273",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7708908167459114273.mp4",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 5,
+   "line": 1,
+   "shows": "woman smiling and talking to camera",
+   "cam": true
+  }
+ ],
+ "stock_queries": [
+  "woman looking surprised holding smartphone makeup brushes desk",
+  "makeup brushes collection organized on vanity table luxury",
+  "smiling woman holding fluffy powder makeup brush close up"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "-20 % con Tarjeta Club",
+ "caption": "Cuando descubres que equipar tu neceser cuesta mucho menos de lo que pensabas. Escribe RUTINA y te pasamos el acceso directo. #brochasdemaquillaje #tarjetaclub #encantoshop #maquillajehacks #automaquillaje\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "юмор-мем про клубную карту",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия юмор-мем про клубную карту (донор #11 с 64,115 просмотрами в TikTok клиента). Вирусный триггер неожиданной выгоды для набора базы подписчиков.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\n- 18.12 CLUB CARD FACTS (client rejected a video for wrong card info): Tarjeta Club = 49 €, 20 % off ALL ENCANTO products incl. sets, valid to 30.11.2027, digital, one per client, not combinable with coupons. NEVER «2,45 €» or «-95 %» (expired Black Friday promo, also baked into old TikTok @encanto_ctr clips — do not reuse those clips/frames). Meme format of their TikTok is ok with these facts only.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "date": "2026-12-24 17:47 UTC",
+ "version": 2
+}

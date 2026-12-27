@@ -1,0 +1,142 @@
+{
+ "id": "602ba44daa5a11097392",
+ "pv": "viral",
+ "plan_usd": 0.0302,
+ "company": "Eli's Walks",
+ "lang": "en",
+ "hook": "Stop visiting Old City like this",
+ "lines": [
+  "Most visitors walk straight past Philadelphia's oldest cobblestones.",
+  "Historic brick walls hide what truly happened here back in 1776.",
+  "Eli reveals untold founding stories on easy 90-minute walks.",
+  "Reserve your spot today at eli-walking.tours."
+ ],
+ "say": [
+  "Most visitors walk straight past Philadelphia's oldest cobblestones.",
+  "Historic brick walls hide what truly happened here back in seventeen seventy-six.",
+  "Eli reveals untold founding stories on easy ninety-minute walks.",
+  "Reserve your spot today at eli-walking dot tours."
+ ],
+ "shots": [
+  {
+   "src": "stock/pov_Viefde3jfvc_1.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_38686204.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pov_7VVKjpFv2ks_1.mp4",
+   "ss": 0.2,
+   "dur": 1.5,
+   "pov": true,
+   "line": 2,
+   "shows": "interior gift shop with columns",
+   "cam": null
+  },
+  {
+   "src": "stock/pov_7VVKjpFv2ks_2.mp4",
+   "ss": 0.2,
+   "dur": 1.5,
+   "pov": true,
+   "line": 0,
+   "shows": "brick walkway through iron gate",
+   "cam": null
+  },
+  {
+   "src": "stock/pov_Viefde3jfvc_2.mp4",
+   "ss": 0.2,
+   "dur": 1.5,
+   "pov": true,
+   "line": 0,
+   "shows": "cobblestone ground and garden bushes",
+   "cam": null
+  },
+  {
+   "src": "stock/pov_6TVYOkeXWS8_0.mp4",
+   "ss": 0.2,
+   "dur": 1.5,
+   "pov": true,
+   "line": 1,
+   "shows": "historic street with hanging flags",
+   "cam": null
+  },
+  {
+   "src": "stock/pov_6TVYOkeXWS8_1.mp4",
+   "ss": 0.2,
+   "dur": 1.5,
+   "pov": true,
+   "line": 1,
+   "shows": "historic brick wall and window",
+   "cam": null
+  },
+  {
+   "src": "stock/pov_Viefde3jfvc_0.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "Philadelphia Old City walking tour 4K",
+  "Elfreth's Alley 4K walk",
+  "Independence Hall Liberty Bell 4K walk Philadelphia"
+ ],
+ "llm_usd": 0.0484,
+ "niche": "walking tours",
+ "hookscore": 69.0,
+ "ideascore": 89,
+ "ideascore_first": 56,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Reserve your spot",
+  "eli-walking.tours"
+ ],
+ "ad_end": true,
+ "end": "Reserve your spot · eli-walking.tours",
+ "why": "Series 1 follows the high-performing myth-buster inspection format (1.7M+ views donor 2), using a concrete tourist mistake hook to guide viewers into booking Eli's authentic Old City walk.",
+ "rules": "The client's request for this video (must be visible on screen): WEB ONLY: Philadelphia Old City walking tour 4K | Elfreth's Alley 4K walk | Independence Hall Liberty Bell 4K walk | Philadelphia\n\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «WEB ONLY: Philadelphia Old City walking tour 4K | Elfreth's Alley 4K walk | Independence Hall Liberty Bell 4K walk | Philadelphia»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "anton-mont",
+  "grade": "cold"
+ },
+ "qa": {
+  "score": 78,
+  "parts": {
+   "hook": 14,
+   "relevance": 15,
+   "alive": 13,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Repeated shots (the brick gateway opening at 0:00 and 0:03 is repeated at 0:13; Elfreth's alley street scene repeats at 0:01, 0:06, 0:12, and 0:15)",
+   "Repetitive shots of the red fire station gate at 0:00, 0:03, and 0:14 make the video feel recycled and static."
+  ],
+  "fix": "Replace the duplicate shots of the red gates and Elfreth's Alley with other iconic Philadelphia Old City locations like Independence Hall or the Liberty Bell.",
+  "attempts": 1,
+  "ladder": [
+   "base:78"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.046,
+  "calls": 7,
+  "by": {
+   "script": 0.0044,
+   "create": 0.0413
+  }
+ }
+}

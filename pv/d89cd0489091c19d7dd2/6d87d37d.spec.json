@@ -1,0 +1,185 @@
+{
+ "id": "d89cd0489091c19d7dd2_s6_v2",
+ "company": "И Логотипы): Simonton",
+ "lang": "en",
+ "hook": "Fiber cement siding installed properly",
+ "lines": [
+  "Fiber cement siding protects your home exterior with durability.",
+  "Text WINDOW in WhatsApp for your clear project estimate."
+ ],
+ "say": [
+  "Fiber cement siding protects your home exterior with durability.",
+  "Text WINDOW in WhatsApp for your clear project estimate."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38949057.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "worker installing siding tape on ladder",
+   "cam": null,
+   "look": "siding",
+   "end": false
+  },
+  {
+   "src": "stock/pexels_8829707.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "wooden frame structure interior view",
+   "cam": null,
+   "look": "framing",
+   "end": false
+  },
+  {
+   "src": "stock/pexels_29254283.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "screwing",
+   "end": true,
+   "shows": "Screwing into a wood board"
+  },
+  {
+   "src": "stock/pexels_31552733.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "siding",
+   "end": true,
+   "shows": "Neat corner siding finished detail"
+  },
+  {
+   "src": "stock/pixabay_143755.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "shows": "stone cottage exterior with lawn",
+   "cam": null,
+   "look": "house",
+   "end": true
+  },
+  {
+   "src": "stock/pixabay_9741.mp4",
+   "ss": 2.5,
+   "dur": 3,
+   "shows": "brown siding and window exterior",
+   "cam": null,
+   "look": "siding",
+   "end": true,
+   "wlen": 1.5
+  }
+ ],
+ "stock_queries": [
+  "contractor installing fiber cement siding planks exterior house",
+  "carpenter checking siding level on residential home exterior",
+  "close up hands nailing primed lap siding on wall"
+ ],
+ "paid": true,
+ "end": "Text WINDOW in WhatsApp",
+ "offer": "Replacement windows from $479 installed",
+ "caption": "Looking to upgrade your home exterior in Metro Atlanta? We install fiber cement siding from $9.59/sq. ft. (materials, removal, install included; painting separate). Text WINDOW in WhatsApp to get started! #AtlantaContractor #SidingReplacement #MariettaGA #HomeRenovation\n\n👉 reels.tepexa.com/w/d89cd0489091c19d7dd2",
+ "end_site": "",
+ "series": "Вопрос",
+ "kind": "offer",
+ "engine": "fish",
+ "fish_voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+ "own_voice": false,
+ "disc": "Min. 6 windows up to 101 united inches. Limited lifetime warranty.",
+ "why": "Series: Вопрос. Resolves the repetition feedback by shifting focus from repetitive window frame color comparisons to durable fiber cement siding installation at transparent pricing.",
+ "rules": "Язык роликов английский, аудитория: домовладельцы 30–70 лет, Metro Atlanta. Приоритет: окна, сайдинг, покраска, продажа окон строителям. Кухни не показывать, пока клиент не попросит. Главная мысль: ONE PRICE. FOR EVERYONE.\nЦЕНЫ называть можно, только эти и только с условиями на экране: окна $479 (замена деревянных) и $629 (алюминиевые + capping), installed, min. 6 windows, up to 101\" (W + H); сайдинг fiber cement from $9.59 per sq. ft., покраска отдельно. Цены $379, $439, $529, $619 не использовать. Без «today only», «скидка» и давления.\nБРЕНДЫ показывать можно (названия и логотипы): Simonton, Ply Gem, Atrium, Harvey, Silver Line, MIRA, Window Crafters. Говорить «official distributor». American Craftsman не показывать: продаётся только в Home Depot. Видео и фото с сайтов производителей не брать, только съёмка клиента.\nГАРАНТИЯ: окна «limited lifetime warranty»; на сайдинг её не распространять.\nВ роликах для строителей не говорить «одна цена для всех»: у них оптовые условия.\nНе обещать процент экономии на счетах. Онлайн-калькулятор не рекламировать. Не использовать проекты из Illinois и «500+ projects» с сайта. Только реальные объекты и люди клиента; отзывы только настоящие, из Google. Не показывать номер дома и лица заказчиков. Призыв: позвонить 470-622-4895 или приехать в шоурум 3778 Canton Rd, Marietta.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #6: «повторяемся»\nThe business name is «И Логотипы): Simonton» (the client's correction): exactly this name in the voice, the captions and the end card.",
+ "hookscore": 56.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "beauty2",
+  "grade": "film"
+ },
+ "cut": [
+  {
+   "src": "stock/pexels_8829707.mp4",
+   "ss": 1,
+   "dur": 1.35,
+   "look": "framing",
+   "shows": "wooden frame structure interior view"
+  },
+  {
+   "src": "stock/pexels_38949057.mp4",
+   "ss": 1,
+   "dur": 1.35,
+   "look": "siding",
+   "shows": "worker installing siding tape on ladder"
+  },
+  {
+   "src": "stock/pexels_29254283.mp4",
+   "ss": 1,
+   "dur": 1.34,
+   "look": "screwing",
+   "end": true,
+   "shows": "Screwing into a wood board"
+  },
+  {
+   "src": "stock/pexels_31552733.mp4",
+   "ss": 1,
+   "dur": 1.48,
+   "speed": 1.7,
+   "look": "siding",
+   "end": true,
+   "shows": "Neat corner siding finished detail"
+  },
+  {
+   "src": "stock/pixabay_143755.mp4",
+   "ss": 1,
+   "dur": 1.23,
+   "look": "house",
+   "end": true,
+   "shows": "stone cottage exterior with lawn"
+  },
+  {
+   "src": "stock/pixabay_9741.mp4",
+   "ss": 2.5,
+   "dur": 1.75,
+   "look": "siding",
+   "end": true,
+   "shows": "brown siding and window exterior"
+  }
+ ],
+ "qa": {
+  "score": 55,
+  "parts": {
+   "hook": 11,
+   "relevance": 10,
+   "alive": 13,
+   "text": 8,
+   "match": 8,
+   "cta": 5
+  },
+  "rule_break": false,
+  "problems": [
+   "Mismatch between voice/hook discussing siding and the overlay/CTA pushing replacement windows ($479)",
+   "100% generic stock footage used without showing real team or finished projects"
+  ],
+  "fix": "Align the visuals, voiceover, and text overlay around a single offer—either windows or fiber cement siding—and replace generic stock clips with actual project footage.",
+  "attempts": 2,
+  "ladder": [
+   "base:55",
+   "nostock:50"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "text",
+   "match",
+   "cta",
+   "foreign_footage",
+   "rule_break"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "date": "2027-01-01 11:49 ET"
+}

@@ -1,0 +1,109 @@
+{
+ "id": "b8cd1e137b146241e31a_s14",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "El secreto de una brocha perfecta",
+ "lines": [
+  "Fibras suaves evitan cortes y cuidan tu piel.",
+  "El sellado perfecto mantiene las cerdas siempre intactas.",
+  "Escribe RUTINA en comentarios y pide la Tarjeta Club con veinte por ciento de descuento."
+ ],
+ "say": [
+  "Fibras suaves evitan cortes y cuidan tu piel.",
+  "El sellado perfecto mantiene las cerdas siempre intactas.",
+  "Escribe RUTINA en comentarios y pide la Tarjeta Club con veinte por ciento de descuento."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_40083360.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "macro texture of purple bristles",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7291757.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7291130.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7477550.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "macro texture of human skin",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_263172.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "makeup brush handmade assembly craftsman",
+  "macro soft makeup bristles skin",
+  "professional makeup artist selecting brushes"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "Respondemos a la duda mas repetida: que herramientas necesitas para un resultado profesional en casa. Escribe RUTINA en comentarios y aprovecha tu Tarjeta Club con 20% de descuento. #automaquillaje #brochasprofesionales #encantoshop #maquillajehacks\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Ответ на частый вопрос",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Прямой ответ на запрос клиента из брифа (vision2: Как подобрать домашний уход), демонстрирующий ручную сборку и запатентованное качество ENCANTO.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.",
+ "hookscore": 59.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 9,
+   "relevance": 8,
+   "alive": 10,
+   "text": 10,
+   "match": 8,
+   "cta": 6
+  },
+  "rule_break": true,
+  "problems": [
+   "Template repetition rule violated: relies on the banned repetitive messenger chat-bubble animation template",
+   "Irrelevant generic stock footage used (person clicking laptop touchpad at 0:05)",
+   "Opening hook starts on blurry abstract skin texture without showing brushes in action or clear benefit",
+   "Missing product demonstration: no actual makeup application or dynamic brush action"
+  ],
+  "fix": "Remove the laptop shot and fake chat UI, replacing them with authentic macro videos showing makeup brush fibers and application techniques.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "nostock:41"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "text"
+  ]
+ },
+ "date": "2026-12-19 17:49 UTC"
+}

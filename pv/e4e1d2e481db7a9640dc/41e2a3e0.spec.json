@@ -1,0 +1,114 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s32",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Почему Иешуа крестился в Иордане?",
+ "lines": [
+  "Для еврея первого века это было древнее омовение.",
+  "Напишите СЛОВО в WhatsApp, чтобы разобрать еврейский контекст."
+ ],
+ "say": [
+  "Для еврея первого века это было древнее омовение.",
+  "Напишите СЛОВО в вотсап, чтобы разобрать еврейский контекст."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_40194123.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "line": 0,
+   "shows": "close up of turquoise rushing water",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_4769627.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "hand flipping pages of open book",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_171250.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "churning river water close up",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_358693.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "cascading waterfall over weir",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_19212226.mp4",
+   "ss": 1,
+   "dur": 3,
+   "line": 0,
+   "shows": "person sitting alone in park lawn",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "flowing fresh river water close up nature",
+  "young people walking near river bank summer",
+  "hands holding open paper book outdoors"
+ ],
+ "paid": true,
+ "end": "Напишите СЛОВО в WhatsApp",
+ "offer": "",
+ "caption": "Знакомые сюжеты раскрываются иначе, если знать обычаи эпохи Второго Храма. Напишите СЛОВО в WhatsApp для диалога. #библия #иешуа #израиль #история\n\n👉 reels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "series": "Вопрос-интрига",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Вирусный донор 7 (2,9M просмотров). Показывает контекст Писания через реалии земли Израиля без стереотипов.\nЧасть кадров — из вирусного ролика вашей ниши (3.5 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "STRATEGY 06.12 (Sergey): main audience is now YOUTH, 16–25, Russian-speaking in Israel. Every video: bright, fast, alive, viral. Hook in the first 1–2 s (provocative question, myth vs fact, «POV:», «you were told… but», a surprising Hebrew word, a trending format); cuts every 1–2 s; bold motion text; energetic music; 8–20 s; ending CTA every time: comment a word / question, «пиши нам в WhatsApp», «сохрани и отправь другу». Topics youth care about: identity, loneliness, anxiety, meaning, faith vs science, relationships, social media pressure, «is the Bible fake?», Hebrew roots, life in Israel. Language: simple, «ты», modern, light humour; no preaching, no church jargon. Formats: street-style questions, myth-busting, quiz/guess, «3 facts», reaction-style, short dialogues.\nRussian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Big text NEVER over faces. Allowed footage: young people in Israel (city, beach, friends, study), Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters. FORBIDDEN in any frame: Torah scrolls or synagogue objects, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, praying hands on church pews. Say «Иешуа» or «Иисус»; framing is Jewish Christianity, no talit/kippah/menorah. No pressure, no promises, never «бесплатно», no gifts for coming, never address children or school-age kids directly.",
+ "hookscore": 68.7,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "graphic",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 65,
+  "parts": {
+   "hook": 12,
+   "relevance": 12,
+   "alive": 11,
+   "text": 12,
+   "match": 11,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Слишком скучный и абстрактный визуальный ряд: generic водопад и перелистывание книги не удерживают внимание молодежи 16-25 лет",
+   "Искусственный темп и искусственная графика чата на 03-05 с, выбивающаяся из динамики"
+  ],
+  "fix": "Замените стоковые кадры воды и абстрактной книги на динамичные съемки молодежи в Израиле или живого спикера, объясняющего контекст погружения (миквы) за 3-4 емких факта перед призывом написать в WhatsApp.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:65"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "alive"
+  ]
+ },
+ "date": "2026-12-20 09:17 UTC"
+}

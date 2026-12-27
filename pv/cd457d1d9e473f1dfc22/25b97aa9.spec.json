@@ -1,0 +1,128 @@
+{
+ "id": "cd457d1d9e473f1dfc22",
+ "pv": "viral",
+ "plan_usd": 0.032,
+ "company": "OSNOVATEL",
+ "lang": "ru",
+ "hook": "Капитал исчезает на третьем поколении",
+ "lines": [
+  "Большинство семейных состояний полностью теряются к третьему поколению.",
+  "Платформа Основатель помогает выстроить долгосрочную систему управления активами.",
+  "Здесь объединяются ваш капитал и надежные правила рода.",
+  "Пройдите интерактивную диагностику за 7 минут на сайте."
+ ],
+ "say": [
+  "Большинство семейных состояний полностью теряются к третьему поколению.",
+  "Платформа Основатель помогает выстроить долгосрочную систему управления активами.",
+  "Здесь объединяются ваш капитал и надежные правила рода.",
+  "Пройдите интерактивную диагностику за семь минут на сайте."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38500066.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "Modern Tel Aviv skyline by water",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_39686968.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "People sitting on Tel Aviv boardwalk",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_35259470.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "Skyscraper view over modern city",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_39177642.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "Tel Aviv coastline from sea",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8937982.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "Rothschild Boulevard Tel Aviv walk daylight",
+  "Sarona Tel Aviv modern architecture daylight",
+  "Tel Aviv business towers skyline daylight"
+ ],
+ "llm_usd": 0.0251,
+ "niche": "family office",
+ "hookscore": 70.2,
+ "ideascore": 73,
+ "engine": "fish",
+ "fish_voice": "48ec28a45588422b977a86460c11977f",
+ "disc": "Образовательная платформа, не является инвестиционной консультацией.",
+ "end_text": [
+  "Пройдите тест на сайте",
+  "Диагностика за 7 минут"
+ ],
+ "offer": "Интерактивная диагностика за 7 минут",
+ "ad_end": true,
+ "end": "Пройдите тест на сайте · osnovatel.co.il",
+ "why": "Серия 1 с опорой на корректировку клиента: хук про потерю капитала к 3 поколению и понятный переход к интерактивной диагностике за 7 минут на сайте osnovatel.co.il.",
+ "rules": "The client's request for this video (must be visible on screen): SILENT TEAM: пересборка, без стоков отелей/бассейнов/балконов, без пустых карточек с цифрами. Кадры: скрины и скролл сайта osnovatel.co.il крупно (Диагностика 40 вопросов, Книга КЛАН, кабинет платформы), без мелкого текста + живые 4K кадры Тель-Авива. Хук-боль: семья теряет капитал на 3-м поколении.\n\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «SILENT TEAM: пересборка, без стоков отелей/бассейнов/балконов, без пустых карточек с цифрами. Кадры: скрины и скролл сайта osnovatel.co.il крупно (Диагностика 40 вопросов, Книга КЛАН, кабинет платформы), без мелкого текста + живые 4K кадры Тель-Авива. Хук-боль: семья теряет капитал на 3-м поколении. CTA: диагностика за 7 минут. Язык ru. WEB ONLY: Rothschild Boulevard Tel Aviv 4K walk | Sarona Tel »",
+ "style_veto": "The scribble caption style is too gimmicky for a serious family office niche.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 4,
+   "alive": 11,
+   "text": 12,
+   "match": 7,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Нарушено прямое техзадание: нет скринов и скролла платформы osnovatel.co.il (диагностика, Книга КЛАН, кабинет), показаны случайные стоковые кадры йоги на набережной и покупок с ноутбука",
+   "Видеоряд состоит из неподходящих generic-стоков вместо демонстрации реального цифрового семейного офиса и атмосферы Тель-Авива"
+  ],
+  "fix": "Замените случайные стоковые кадры на крупный скролл и скрины интерфейса платформы osnovatel.co.il и аутентичные кадры Тель-Авива строго по ТЗ.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.045,
+  "calls": 8,
+  "by": {
+   "script": 0.0047,
+   "create": 0.0401
+  }
+ }
+}

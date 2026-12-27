@@ -1,0 +1,134 @@
+{
+ "id": "b8cd1e137b146241e31a_s6",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "3 errores al sellar la piel",
+ "lines": [
+  "Sellar con brocha tupida sobre piel deshidratada crea efecto acartonado.",
+  "Escribe RUTINA en comentarios para recibir la guia personalizada."
+ ],
+ "say": [
+  "Sellar con brocha tupida sobre piel deshidratada crea efecto acartonado.",
+  "Escribe RUTINA en comentarios para recibir la guía personalizada."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_8479189.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "dipping brush into powder container",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8479190.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_tt7709035388039367943_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "tt7709035388039367943",
+    "media": "https://v16m.tiktokcdn-us.com/2cc7a39d4dd0136195111a0487d0c334/6b21ef77/video/tos/alisg/tos-alisg-pve-0037c001/o8RGr7AkLx7fRFwhhk1G7OfAIPwu39Fg4AeLGf/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=607&ft=aEKfuqT0mmjPD127DIrS3wUH68SPEeF~O5&mime_type=video_mp4&rc=MzdlODMzODM7aTk3OWk6NkBpM2lrOnM5cml5ZTMzODczNEAyYzFhNTRfXzQxLi8uNC5jYSNiNGUxMmRjcXFhLS1kMWBzcw%3D%3D&vvpl=1&l=20261215195442758E27E9D2E3C90115A3&btag=e000b8000",
+    "start": 15.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 0,
+   "shows": "woman peeling off face mask",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igDRSqrqfEo1W_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDRSqrqfEo1W",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m69/AQN-bdgAJfsCH9HXzl_T17lyzOyXQ33jLXh8HgCxhyJfnt4-UjCZwcCOBtiVrJSZgLo6rCJZ6BEbn0V8cGAu6FLI.mp4?strext=1&_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=PUga-LJjQJkQ7kNvwEf2lg-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ2OTAxODc3MDgzMDIzOSwiYXNzZXRfYWdlX2RheXMiOjM4OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQwLCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9tYyJdfQ%3D%3D&ccb=17-1&vs=fb36ca61c707642&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HQktKOXlKbTFheXZXQUFEQUlSV2psVjJJcHhDYnNwVEFRQUYVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80MTQ2MDMyMTk4OTk1ODgwXzI3ODkxMzE1NzU4MTI1MzE3NjEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJr7Oh-CShJwFFQIoAkMzLBdAREAAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=ALMQC9lzVzo__VE_4YYLlQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U98zAFK7cU5IFHrXOiPg3wWrVLc0HcD32KuHmwyVS7ykAoVjy2tt0Xpk5ENK8BgPEdtxC_TW7wq7bsAon85ieNqDBlSBKWSoIafQLJROYg5L_g9k_025--kg4Pg&oh=00_AQV767t5LNTPGKv5wpWVMsIfI8twaM6m8Dh-BW6oW4q3CA&oe=6B27794B",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 0,
+   "shows": "woman dispensing skincare cream",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igDRSqrqfEo1W_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "igDRSqrqfEo1W",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m69/AQN-bdgAJfsCH9HXzl_T17lyzOyXQ33jLXh8HgCxhyJfnt4-UjCZwcCOBtiVrJSZgLo6rCJZ6BEbn0V8cGAu6FLI.mp4?strext=1&_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=PUga-LJjQJkQ7kNvwEf2lg-&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ2OTAxODc3MDgzMDIzOSwiYXNzZXRfYWdlX2RheXMiOjM4OSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQwLCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9tYyJdfQ%3D%3D&ccb=17-1&vs=fb36ca61c707642&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HQktKOXlKbTFheXZXQUFEQUlSV2psVjJJcHhDYnNwVEFRQUYVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80MTQ2MDMyMTk4OTk1ODgwXzI3ODkxMzE1NzU4MTI1MzE3NjEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJr7Oh-CShJwFFQIoAkMzLBdAREAAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=ALMQC9lzVzo__VE_4YYLlQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U98zAFK7cU5IFHrXOiPg3wWrVLc0HcD32KuHmwyVS7ykAoVjy2tt0Xpk5ENK8BgPEdtxC_TW7wq7bsAon85ieNqDBlSBKWSoIafQLJROYg5L_g9k_025--kg4Pg&oh=00_AQV767t5LNTPGKv5wpWVMsIfI8twaM6m8Dh-BW6oW4q3CA&oe=6B27794B",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 1,
+   "shows": "woman showing beauty bottles",
+   "cam": true
+  }
+ ],
+ "stock_queries": [
+  "soft focus translucent powder brush swirl",
+  "face powder dusting smooth skin slow motion",
+  "makeup artist setting powder under eye"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "El exceso de polvo o la brocha inadecuada acentúan las líneas de expresión al instante. Aprende a sellar con suavidad respetando tu piel. Escribe RUTINA en comentarios. #sellarmaquillaje #polvoscompactos #pieldeseda #consejosdebelleza #rutinademaquillaje\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Разбор ошибок нанесения",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия 'Разбор ошибок нанесения'. Донор №6 (11.1 млн просмотров) построен на вирусной шпаргалке по нанесению. Показывает, как деликатные кисти и минеральная пудра спасают текстуру кожи.\nЧасть кадров — из вирусного ролика вашей ниши (13.0 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.",
+ "hookscore": 67.1,
+ "style": {
+  "edit": "dynamic",
+  "hook": "d3",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [
+   "phone",
+   "counter"
+  ],
+  "ending": "comment",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 8,
+   "alive": 12,
+   "text": 8,
+   "match": 8,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "Se promocionan productos de otras marcas reconocibles (Anua, etc.) que no corresponden a CTR GROUP / Encanto"
+  ],
+  "fix": "Graba demostraciones reales de cómo sellar la piel con productos y brochas de CTR Group/Encanto, enumerando claramente los 3 errores prometidos en el gancho.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "nodonor:46"
+  ],
+  "fails": [
+   "relevance",
+   "text",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "hook"
+  ]
+ },
+ "date": "2026-12-18 10:11 UTC"
+}

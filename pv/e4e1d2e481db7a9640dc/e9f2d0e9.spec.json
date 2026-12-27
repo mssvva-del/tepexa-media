@@ -1,0 +1,127 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s49",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "В Библии нет запретного яблока?",
+ "lines": [
+  "Все уверены, что в Эдеме сорвали яблоко.",
+  "Латинское malum означает и «зло», и «яблоко».",
+  "В Бытие 3:6 упомянут плод без названия.",
+  "А ты знал об этом? Напиши ПЛОД в комментариях, если узнал что-то новое."
+ ],
+ "say": [
+  "Все уверены, что в Эдеме сорвали яблоко.",
+  "Латинское малум означает и «зло», и «яблоко».",
+  "В Бытие три шесть упомянут плод без названия.",
+  "А ты знал об этом? Напиши ПЛОД в комментариях, если узнал что-то новое."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_40760572.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 2,
+   "shows": "green apples growing on tree",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_40773896.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_39341008.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "close up of bible pages",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7683401.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 3,
+   "shows": "students standing outside modern building",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7683346.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 3,
+   "shows": "students walking across lawn together",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_32115261.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "lush green tree branches canopy",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_31389688.mp4",
+   "ss": 1,
+   "dur": 3,
+   "line": 0,
+   "shows": "twisted trees in a park",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "young man reading study bible close up table",
+  "students talking outdoor university campus jerusalem",
+  "tree branches green nature galilee sunlight"
+ ],
+ "paid": true,
+ "end": "Напиши ПЛОД в комментариях",
+ "offer": "",
+ "caption": "Популярный миф о запретном плоде не подтверждается текстом оригинала. Проверяем Писание без фантазий. Напиши ПЛОД в комментариях! Сайт: mdbaisrael.com #библиябезмифов #мифы #израиль #факты\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Миф или текст",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "caption_style": {
+  "key": "bb6d4d",
+  "band": "b35d39"
+ },
+ "why": "Серия «Миф или текст». Разрушение популярного стереотипа с точной библейской цитатой (по формату топового ролика на 4,003 просмотров).\nЧасть кадров — из вирусного ролика вашей ниши (1.2 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "Russian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Audience: YOUTH 16–25, Russian-speaking in Israel. Hook 1–2 s (question, myth vs fact, «POV», a surprising Hebrew word); a cut every ≤1.5 s; 15–20 s; language simple, «ты», light humour, no preaching, no church jargon. Big text NEVER over faces.\nDEEPER + MORE VIRAL: every video = one real insight (Hebrew word / root → example → verse reference), not slogans. End: comment-bait CTA (write a WORD in the comments, own word per video). No phone numbers, no WhatsApp, no meeting ads in the voice.\nFootage: the community's OWN videos (services, youth, people) first; allowed: young people in Israel, Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters.\nFORBIDDEN in any frame: Torah scrolls or synagogue objects, Torah case or mantle, talit, menorah, tefillin, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, damaged / torn / cracked / burning Bibles or holy books, close-up faces of children, Christmas tree or New Year / winter holiday decorations, praying hands on church pews.\nSay «Иешуа» or «Иисус»; Jewish Christianity framing. No pressure, no promises, never «бесплатно», no gifts for coming, never address children directly.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКОЙ, ПРАВДА, СПИСОК, ХЕТ, КОРНИ, АМИНЬ, ШАЛОМ, НЕФЕШ, РУАХ, ХЕСЕД, ПАВЕЛ",
+ "hookscore": 61.4,
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 71,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 14,
+   "text": 13,
+   "match": 12,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Весь ролик состоит исключительно из безликих зарубежных стоков вместо съемок молодежи и локаций Израиля"
+  ],
+  "fix": "Замените стоковых студентов и абстрактные деревья на живые кадры израильской молодежи общины и визуализацию текста книги Бытие на иврите.",
+  "attempts": 1,
+  "ladder": [
+   "base:71"
+  ],
+  "fails": []
+ },
+ "date": "2027-01-03 09:07 UTC"
+}

@@ -1,0 +1,21 @@
+{
+ "id": "enc_b3_cejas",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tus cejas se bajan a mediodía?",
+ "lines": [
+  "1 · Poca cera en el cepillo",
+  "2 · Peina hacia arriba",
+  "3 · Fija la punta",
+  "¿Naturales o marcadas?"
+ ],
+ "caption": "¿Tus cejas se bajan a mediodía? Tres pasos con cera 👇\n¿Las prefieres naturales o marcadas? Cuéntanos en comentarios.\n\n#cejas #cejasperfectas #maquillaje #trucosdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch3",
+ "qa": {
+  "pass": true,
+  "score": 76,
+  "note": "gate 23.12"
+ }
+}

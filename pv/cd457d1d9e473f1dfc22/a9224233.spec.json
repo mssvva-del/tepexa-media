@@ -1,0 +1,119 @@
+{
+ "id": "cd457d1d9e473f1dfc22",
+ "pv": "viral",
+ "plan_usd": 0.0281,
+ "company": "OSNOVATEL",
+ "lang": "ru",
+ "hook": "Падение стоимости и риски распределения капитала",
+ "lines": [
+  "Без единой структуры активы стремительно теряют свою ценность.",
+  "Цифровая платформа объединяет данные и капитал в систему.",
+  "Разберите ключевые пространства жизни на интерактивной карте семьи.",
+  "Пройдите 7-минутную экспресс-диагностику капитала на нашем сайте."
+ ],
+ "say": [
+  "Без единой структуры активы стремительно теряют свою ценность.",
+  "Цифровая платформа объединяет данные и капитал в систему.",
+  "Разберите ключевые пространства жизни на интерактивной карте семьи.",
+  "Пройдите семиминутную экспресс-диагностику капитала на нашем сайте."
+ ],
+ "shots": [
+  {
+   "src": "stock/pixabay_33805.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6931255.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "hands interacting with financial graphs",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_38454843.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8828866.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7778547.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "digital dashboard analytics screen glowing daylight",
+  "hands pointing financial diagram chart architecture table",
+  "tablet computer displaying modern family office structure interface"
+ ],
+ "llm_usd": 0.0485,
+ "niche": "family office",
+ "hookscore": 80.2,
+ "ideascore": 69,
+ "ideascore_first": 66,
+ "disc": "Образовательно-методологическая платформа, не является инвестиционной консультацией.",
+ "end_text": [
+  "П",
+  "р"
+ ],
+ "offer": "7-минутная онлайн-диагностика капитала",
+ "ad_end": true,
+ "end": "П · osnovatel.co.il",
+ "why": "Серия 1: Маршрут построения семейного офиса. Хук построен на формуле скрытой ошибки капитала без абстракций, с фокусом на интерактивную диагностику платформы.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "graphic",
+  "scenes": [
+   "card3d"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 56,
+  "parts": {
+   "hook": 11,
+   "relevance": 7,
+   "alive": 12,
+   "text": 10,
+   "match": 8,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Generic stock video collage (world map with pins, stock trader charts) with repeated shots",
+   "Visuals do not show the actual digital platform interface or real family office product"
+  ],
+  "fix": "Replace the repeated stock map and trading charts with actual screen recordings of the Osnovatel digital platform and family capital map.",
+  "attempts": 2,
+  "ladder": [
+   "base:56",
+   "refill:55"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "match",
+   "foreign_footage",
+   "alive"
+  ]
+ },
+ "cost": {
+  "usd": 0.037,
+  "calls": 10,
+  "by": {
+   "viral": 0.0007,
+   "place_of": 0.0001,
+   "script": 0.0045,
+   "create": 0.0313
+  }
+ }
+}

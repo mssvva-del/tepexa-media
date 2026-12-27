@@ -1,0 +1,136 @@
+{
+ "id": "92e0ac6bf67faafa70e2",
+ "pv": "viral",
+ "plan_usd": 0.0063,
+ "company": "Lak Perfect",
+ "lang": "he",
+ "hook": "מניקור מושלם שמחזיק מעמד",
+ "lines": [
+  "חלמת על מניקור מבריק ומדויק שנשאר מושלם לאורך זמן?",
+  "בסטודיו שלנו בשנקין אנחנו מקפידים על מבנה אנטומי נקי.",
+  "דיוק בכל פרט קטן ועבודה עדינה ומקצועית במיוחד.",
+  "שלחי לנו הודעה בוואטסאפ לתיאום התור הבא שלך."
+ ],
+ "say": [
+  "חלמת על מניקור מבריק ומדויק שנשאר מושלם לאורך זמן?",
+  "בסטודיו שלנו בשנקין אנחנו מקפידים על מבנה אנטומי נקי.",
+  "דיוק בכל פרט קטן ועבודה עדינה ומקצועית במיוחד.",
+  "שלחי לנו הודעה בוואטסאפ לתיאום התור הבא שלך."
+ ],
+ "shots": [
+  {
+   "src": "clients/92e0ac6bf67faafa70e2/donor_igC9Kri8zsqw3_2.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "igC9Kri8zsqw3",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMq2IKBIvR4LPLWKH6KNG9ORewdeRVKAssjiTadrz6MrEdLOAncK7b9YwFWQPnaCdt0UU-Rx5yyGYv68P-7V_LqAO6KGk0KK-L_JPI.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=bKrXCFkK7cEQ7kNvwFBo5A6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzYwNTM2NTAzNDgzMDQ5LCJhc3NldF9hZ2VfZGF5cyI6ODkwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiLCJvaWxfbWMiXX0%3D&ccb=17-1&vs=f887cab102e12341&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BNDQxOTk2NTFGNkVFQzAzOEVDNzJFMEZBRjdENjY4MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80NjE3NTQ3OTAxMzEzMDBfOTIxMDk4MjcxMjg3ODc0OTg5Mi5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0uq_o_75owEVAigCQzMsF0AyT987ZFodGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=jWi617RpafqRQMq9zOtbpg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyUfAc6lW__XXoO_poyz1v-2DvAHt3TMJVkfLkgsIG3Pt9Z-tuF1poJTU59sTwJvo-cVW8fqqBTguHiRegLOt9sYgmoNOJhkjrpJzXsPW4Zx1fBbzULMcpyveFc&oh=00_AQUQImUltilWsbk__DbBlv4BuLAnvPPoU18ZVJeTw9V-Lw&oe=6B2450FD",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "line": 1,
+   "shows": "Hand showing iridescent chrome manicure",
+   "cam": null
+  },
+  {
+   "src": "clients/92e0ac6bf67faafa70e2/donor_igC9Kri8zsqw3_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igC9Kri8zsqw3",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMq2IKBIvR4LPLWKH6KNG9ORewdeRVKAssjiTadrz6MrEdLOAncK7b9YwFWQPnaCdt0UU-Rx5yyGYv68P-7V_LqAO6KGk0KK-L_JPI.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=bKrXCFkK7cEQ7kNvwFBo5A6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzYwNTM2NTAzNDgzMDQ5LCJhc3NldF9hZ2VfZGF5cyI6ODkwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiLCJvaWxfbWMiXX0%3D&ccb=17-1&vs=f887cab102e12341&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BNDQxOTk2NTFGNkVFQzAzOEVDNzJFMEZBRjdENjY4MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80NjE3NTQ3OTAxMzEzMDBfOTIxMDk4MjcxMjg3ODc0OTg5Mi5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0uq_o_75owEVAigCQzMsF0AyT987ZFodGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=jWi617RpafqRQMq9zOtbpg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyUfAc6lW__XXoO_poyz1v-2DvAHt3TMJVkfLkgsIG3Pt9Z-tuF1poJTU59sTwJvo-cVW8fqqBTguHiRegLOt9sYgmoNOJhkjrpJzXsPW4Zx1fBbzULMcpyveFc&oh=00_AQUQImUltilWsbk__DbBlv4BuLAnvPPoU18ZVJeTw9V-Lw&oe=6B2450FD",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "line": 1,
+   "shows": "Nail artist painting delicate nail art",
+   "cam": null
+  },
+  {
+   "src": "clients/92e0ac6bf67faafa70e2/donor_igC9Kri8zsqw3_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igC9Kri8zsqw3",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMq2IKBIvR4LPLWKH6KNG9ORewdeRVKAssjiTadrz6MrEdLOAncK7b9YwFWQPnaCdt0UU-Rx5yyGYv68P-7V_LqAO6KGk0KK-L_JPI.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=bKrXCFkK7cEQ7kNvwFBo5A6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzYwNTM2NTAzNDgzMDQ5LCJhc3NldF9hZ2VfZGF5cyI6ODkwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTgsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiLCJvaWxfbWMiXX0%3D&ccb=17-1&vs=f887cab102e12341&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BNDQxOTk2NTFGNkVFQzAzOEVDNzJFMEZBRjdENjY4MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80NjE3NTQ3OTAxMzEzMDBfOTIxMDk4MjcxMjg3ODc0OTg5Mi5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0uq_o_75owEVAigCQzMsF0AyT987ZFodGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=jWi617RpafqRQMq9zOtbpg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyUfAc6lW__XXoO_poyz1v-2DvAHt3TMJVkfLkgsIG3Pt9Z-tuF1poJTU59sTwJvo-cVW8fqqBTguHiRegLOt9sYgmoNOJhkjrpJzXsPW4Zx1fBbzULMcpyveFc&oh=00_AQUQImUltilWsbk__DbBlv4BuLAnvPPoU18ZVJeTw9V-Lw&oe=6B2450FD",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "line": 2,
+   "shows": "Manicurist working on client's nails",
+   "cam": null
+  },
+  {
+   "src": "clients/92e0ac6bf67faafa70e2/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 1,
+   "shows": "Close up of manicured natural nails",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "gel manicure application macro close up daylight",
+  "clean cuticle nail prep professional manicure",
+  "glossy gel nails perfection light reflection"
+ ],
+ "llm_usd": 0.0555,
+ "niche": "nail salon",
+ "hookscore": 64.5,
+ "ideascore": 74,
+ "end_text": [
+  "כתבי לנו בוואטסאפ",
+  "שנקין 15 תל אביב"
+ ],
+ "ad_end": true,
+ "end": "כתבי לנו בוואטסאפ · lak-perfect.co.il",
+ "why": "Ролик серии №1 по брифу клиента (показ работ: маникюр с гель-лаком). Использован хук через боль быстрого скола с переходом в эстетику идеального макро-покрытия (механика трендового ролика донора #0 с глянцевым бликом на 83 млн просмотров).\nЧасть кадров — из вирусного ролика вашей ниши (53.7 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "pastel"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 10,
+   "relevance": 5,
+   "alive": 8,
+   "text": 10,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Used third-party viral footage to showcase own manicure salon work (rule break)",
+   "Video loops repetitive short clips of the same hand multiple times",
+   "Synthetic, unnatural AI voiceover pronunciation in Hebrew",
+   "Static still image cut into the sequence"
+  ],
+  "fix": "Replace all stock/viral clips with authentic video recordings of Lak Perfect's actual manicure process and finished work from the Shenkin studio.",
+  "attempts": 1,
+  "ladder": [
+   "base:50"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.001,
+   "script": 0.0052
+  }
+ }
+}

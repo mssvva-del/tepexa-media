@@ -1,0 +1,193 @@
+{
+ "id": "c084248db2717f60a9b0",
+ "pv": "viral",
+ "plan_usd": 0.0367,
+ "company": "Pit Stop For Pets",
+ "lang": "en",
+ "hook": "Home dog blowouts ruin your bathroom",
+ "lines": [
+  "Drying thick dog undercoat at home creates endless mess.",
+  "Professional express wash blasts out trapped undercoat instantly.",
+  "High velocity blowers remove damp fur right to skin.",
+  "Tap the link to book your pup's blowout."
+ ],
+ "say": [
+  "Drying thick dog undercoat at home creates endless mess.",
+  "Professional express wash blasts out trapped undercoat instantly.",
+  "High velocity blowers remove damp fur right to skin.",
+  "Tap the link to book your pup's blowout."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_10914655.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDbxjGPaRBCC_0_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDbxjGPaRBCC",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPG6UDT6s_m9B9hqtprhG8EB6wHQjloBHKLidlYd8QAPGP4HjLiYq7SXeF878y6PrsDHhJQrOE_hxnFGJHdlrl-qM3uTpfrik8Pyp0.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Z-WOUmNh2_EQ7kNvwG_eG5q&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjU3NTU1MzQ1MjkxODQ3MSwiYXNzZXRfYWdlX2RheXMiOjEzNCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjE1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=1cfc8da2d420f5d5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85RDRCNjJEQjcwNTYzNkUxNkU0MDVCRUM0M0ExMEZCRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ4NDQwN0VCN0RBNENBQkE2ODFFRTlCODk4QkQwRUI4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOm8rK-JyTCRUCKAJDMywXQC6ZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=w34OKBD6xZiD_E0xNMMSWg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U_Bgg3JWaEvwlW2iqyivqRxBQIdJhXTWU69toYqc1halaQqd6xOhX1kOJTzQDpJm3cYRcaccysK-z9jwErkHHjSNrQ2b4wBg5hEGFwmfQ_rRBXPDijFeo2qyM7o&oh=00_AQWfFIeyuJ886278m1kb1S4JQ33TdjRNXQIeUJ975QrnCw&oe=6B2AA7BF",
+    "start": 0.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.16947916666666665,
+    0.0
+   ],
+   "line": 1,
+   "shows": "groomer shampooing dog in wash tub",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDcsY_oGxj4a_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDcsY_oGxj4a",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOJE348tzZtcLXp7MLuT4Kgw3vOU4eUI30wfLp2foxQ47DPE4NDBmNHEe9tCXumho86NSiTxpVRVipXLU7S-EZY6cJMvtlSEQdZfDs.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=_yn9ovhWps0Q7kNvwFr0uj3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjA5MjA0MTIxODA4MzAwNywiYXNzZXRfYWdlX2RheXMiOjExMiwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjIwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c693fce5fce92697&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82QTQ0NjM1QzJGRERDMjdERERBQjIxODJBMzYxOTVBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzhCNDY0NkJGQzQ4RTJERDE3NkM0QkFBREIzQjBCQjhDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-osba6ay3BxUCKAJDMywXQDTVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=6cKHYWzdsibrDvgFubj6NQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U06eLxCZBzx6rdOYexvjKxMvYhtsAC6KwbMFY5aKLZxNSYJTEF7hh_20wshKfdQ_CbBhzm0x8kd7kxgAQgdEEMofdaA_LEiqr6kwrsFJYp1DCtGR4MHU-erNXYA&oh=00_AQX6yAN0AD_5-l8pP1sk3AOyHWTkAVlbOHbXnBTU8R9ZlQ&oe=6B2AB435",
+    "start": 7.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "washing dog legs in tub",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_15305.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "close up of resting golden dog",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_6132703.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "groomer drying dog on hydraulic table",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8498484.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "blow drying small fluffy white dog",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_131824.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 3,
+   "shows": "fluffy dog sitting by rocky waterfall",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDcO-kI6PnOM_0_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDcO-kI6PnOM",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOpu3qbcKhaec-gDcQvGthx2e65HTNJcqVEt8Au_kF8s1E_KaRluWmB2V_ARnRPqTjB6sVFovPfOIkQ5CmO0j7lxQLV0PjFHWd0jX0.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=1DYauQOI6DQQ7kNvwE1YqD7&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExNzc1NDU0MjUwNTY2NywiYXNzZXRfYWdlX2RheXMiOjEyMywidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjEwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=91ed839fa200e722&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xOTQyNzk2QTI1MTI3ODhBRDMzMDBENTQwRUZEREU4RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NEE3MzJGOTgzMUZBRjMzRjEzNjk3OUUwMDA3QThCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaG-9HzxIXDBxUCKAJDMywXQCSZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=6cKHYWzdsibrDvgFubj6NQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=UymtDvggd0YDrtcO_ieTzFyIbfwL9VvTypIYaFQ-9q5BFke3IVAEVM0vq2OGdjaA7ttbNpTH9WRe8OUZAIk_Q8vVAHLFx0u1MaoMCIRw-hjaLXIIYaqZQppfceg&oh=00_AQWZ1LFqQY1MO_NNR_y3wqLpxnCIN_Ra43_hpYiY2rtuDQ&oe=6B2AB7B2",
+    "start": 1.2,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "crop": [
+    0.395,
+    0.0
+   ],
+   "line": 2,
+   "shows": "groomer drying small dog",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "professional dog grooming bath washing fur",
+  "high velocity dog dryer blowout fur flying",
+  "clean fluffy golden retriever happy dog grooming"
+ ],
+ "llm_usd": 0.0518,
+ "niche": "dog grooming",
+ "hookscore": 62.0,
+ "ideascore": 82,
+ "ideascore_first": 48,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Book your pup's blowout",
+  "pitstopforpets.com"
+ ],
+ "ad_end": true,
+ "end": "Book your pup's blowout · pitstopforpets.com",
+ "palette": {
+  "key": "c45c5d",
+  "band": "bd4a4b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "c45c5d",
+  "band": "bd4a4b"
+ },
+ "why": "Series 1: Express Wash and Blowout. Modeled on viral transformation formats showing high-velocity drying and undercoat removal that generate millions of views, solving the owner's mess at home.",
+ "rules": "The client's request for this video (must be visible on screen): SILENT REBUILD: на английском (язык сайта pitstopforpets.com): assisted grooming, self-wash, shedding. CTA: book at pitstopforpets.com/appointmentrequest\n\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #2: «SILENT REBUILD: на английском (язык сайта pitstopforpets.com): assisted grooming, self-wash, shedding. CTA: book at pitstopforpets.com/appointmentrequest»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "anton-mont",
+  "grade": "vivid"
+ },
+ "qa": {
+  "score": 80,
+  "parts": {
+   "hook": 16,
+   "relevance": 15,
+   "alive": 16,
+   "text": 13,
+   "match": 13,
+   "cta": 7
+  },
+  "rule_break": false,
+  "problems": [
+   "At 08-10s a dog sitting under a waterfall in nature is irrelevant to professional grooming or dog blowouts",
+   "CTA URL displayed is incomplete (pitstopforpets.com instead of pitstopforpets.com/appointmentrequest as requested)",
+   "CTA URL is slightly truncated (missing /appointmentrequest specified by client)"
+  ],
+  "fix": "Replace the outdoor waterfall shot with real high-velocity blowout grooming footage, and update the final CTA link to pitstopforpets.com/appointmentrequest as requested.",
+  "attempts": 1,
+  "ladder": [
+   "base:80"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.043,
+  "calls": 8,
+  "by": {
+   "viral": 0.0007,
+   "place_of": 0.0002,
+   "script": 0.0048,
+   "create": 0.0376
+  }
+ }
+}

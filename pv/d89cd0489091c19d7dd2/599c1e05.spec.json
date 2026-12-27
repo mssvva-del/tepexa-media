@@ -1,0 +1,89 @@
+{
+ "id": "at_02",
+ "lang": "en",
+ "paid": true,
+ "hook": "$479 per window. Installed.",
+ "lines": [
+  "New double-hung vinyl window, Low-E glass, argon gas.",
+  "Our crew puts it in and seals it.",
+  "One price for every homeowner."
+ ],
+ "say": [
+  "New double-hung vinyl window, Low-E glass, argon gas.",
+  "Our crew puts it in and seals it.",
+  "One price for every homeowner."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "$479 per window, installed. One price for every homeowner.\n\nDouble-hung vinyl, Low-E glass, argon gas. Replacing wood windows, minimum 6, up to 101\" (width + height) each.\n\nMetro Atlanta: call 470-622-4895 or visit 3778 Canton Rd, Marietta.\n\n#windowreplacement #atlantahomes #mariettaga",
+ "why": "Цена в первом кадре: в нише такие ролики собирают миллионы, а в вашей рекламе лучше всего кликают на цену.",
+ "series": "Цена",
+ "kind": "own",
+ "date": "2026-12-26 18:00",
+ "niche": "window installation",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "OPEN_0.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_1.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_2.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_3.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_4.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_5.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_6.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_7.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_8.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_9.mp4",
+   "own": true,
+   "dur": 1.32
+  },
+  {
+   "src": "OPEN_10.mp4",
+   "own": true,
+   "dur": 1.32
+  }
+ ],
+ "qa": {
+  "score": 92,
+  "pass": true,
+  "by": "gate"
+ },
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0"
+}

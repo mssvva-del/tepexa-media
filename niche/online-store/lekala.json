@@ -1,0 +1,114 @@
+[
+ {
+  "id": "most_complimented",
+  "hook": "This is my most complimented {product}",
+  "lines": [
+   "This is my most complimented {product}",
+   "Just take the {result} and just like that",
+   "You've got my favorite {product}",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Это мой самый хвалимый {product}",
+   "lines": [
+    "Это мой самый хвалимый {product}",
+    "Просто возьми {result} и вот так",
+    "У тебя мой любимый {product}",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "result",
+   "process",
+   "result"
+  ],
+  "source_text": "This is my most complimented wallet / just like that you've got my favorite wallet",
+  "src": "tt7674264125035318541",
+  "proof_views": 3917760,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "sells_out_quick",
+  "hook": "My favorite {product} sells out super quick",
+  "lines": [
+   "The only downside is that they sell out super quick",
+   "Every time there's a really good sale",
+   "I'd just be fast",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Мой любимый {product} разбирают супер быстро",
+   "lines": [
+    "Единственный минус в том, что их разбирают супер быстро",
+    "Каждый раз, когда идёт хорошая распродажа",
+    "Я бы просто поторопился",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "any"
+  ],
+  "source_text": "The only downside with this wallet is that they sell out super quick every time they go on a really good flash sale... I would just be fast.",
+  "src": "tt7671373181877292302",
+  "proof_views": 14604562,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "affordable_pick",
+  "hook": "Affordable {product} you need",
+  "lines": [
+   "Affordable {product}",
+   "Look at everything it can hold",
+   "Let me show you {result}",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Недорогой {product}, который тебе нужен",
+   "lines": [
+    "Недорогой {product}",
+    "Смотри, сколько всего в него помещается",
+    "Покажу тебе {result}",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "result",
+   "process",
+   "result"
+  ],
+  "source_text": "affordable leather wallet",
+  "src": "tt7608879330323647765",
+  "proof_views": 10857408,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "recommendations_needed",
+  "hook": "{product} recommendations needed",
+  "lines": [
+   "{product} recommendations needed",
+   "Give me your favorite one",
+   "It doesn't even have to be designer, it doesn't matter",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Нужны советы по {product}",
+   "lines": [
+    "Нужны советы по {product}",
+    "Расскажи, какой твой любимый",
+    "Он даже не обязан быть дизайнерским, это неважно",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "any"
+  ],
+  "source_text": "Wallet recommendations needed / give me your favorite wallet it doesn't even have to be designer it doesn't matter",
+  "src": "tt7696576910721027341",
+  "proof_views": 1979359,
+  "copy": "niche research 17.12"
+ }
+]

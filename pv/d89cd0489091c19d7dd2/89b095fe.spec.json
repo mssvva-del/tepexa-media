@@ -1,0 +1,81 @@
+{
+ "id": "at_05",
+ "lang": "en",
+ "paid": true,
+ "hook": "Old window out. New one in.",
+ "lines": [
+  "First, the old one comes loose.",
+  "The new one goes in from the outside.",
+  "Then screws. Then new trim.",
+  "Want yours done?"
+ ],
+ "say": [
+  "First, the old one comes loose.",
+  "The new one goes in from the outside.",
+  "Then screws. Then new trim.",
+  "Want yours done?"
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Old window out, new one in. Here is how the swap goes, step by step.\n\nReplacing windows in Metro Atlanta? Call 470-622-4895.\n\n#windowreplacement #windowinstallation #atlantahomes",
+ "why": "Замена окна от начала до конца. Ролики, где мастер работает руками, у вас досматривают лучше всего.",
+ "series": "Стройка",
+ "kind": "own",
+ "date": "2026-12-29 18:00",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "INST_0.mp4",
+   "own": true,
+   "dur": 1.11
+  },
+  {
+   "src": "INST_1.mp4",
+   "own": true,
+   "dur": 1.11
+  },
+  {
+   "src": "INST_2.mp4",
+   "own": true,
+   "dur": 1.11
+  },
+  {
+   "src": "INST_3.mp4",
+   "own": true,
+   "dur": 1.11
+  },
+  {
+   "src": "INST_4.mp4",
+   "own": true,
+   "dur": 1.11
+  },
+  {
+   "src": "INST_5.mp4",
+   "own": true,
+   "dur": 1.11
+  },
+  {
+   "src": "INST_6.mp4",
+   "own": true,
+   "dur": 1.11
+  },
+  {
+   "src": "INST_7.mp4",
+   "own": true,
+   "dur": 1.11
+  },
+  {
+   "src": "INST_8.mp4",
+   "own": true,
+   "dur": 1.11
+  }
+ ],
+ "qa": {
+  "score": 93,
+  "pass": true,
+  "by": "gate"
+ }
+}

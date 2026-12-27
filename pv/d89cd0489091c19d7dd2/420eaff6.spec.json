@@ -1,0 +1,88 @@
+{
+ "id": "at_13",
+ "lang": "en",
+ "paid": true,
+ "hook": "Press the corner. Is it soft?",
+ "lines": [
+  "Press the corner of your window frame. Is it soft?",
+  "Soft wood means water got in. Paint only hides it.",
+  "This house in Norcross had tired old frames.",
+  "Now it has new vinyl windows. And vinyl doesn't rot.",
+  "Found a soft spot? Call A and T."
+ ],
+ "say": [
+  "Press the corner of your window frame. Is it soft?",
+  "Soft wood means water got in. Paint only hides it.",
+  "This house in Norcross had tired old frames.",
+  "Now it has new vinyl windows. And vinyl doesn't rot.",
+  "Found a soft spot? Call A and T."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Press the corner of your window frame. Is it soft? Soft wood means water got in, and paint only hides it.\n\nThis house in Norcross had tired old frames. Now it has new vinyl windows, and vinyl doesn't rot.\n\nFound a soft spot? Call 470-622-4895.\n\n#windowreplacement #homemaintenance #norcrossga",
+ "why": "Проверка, которую можно сделать прямо сейчас. Мягкая рама это повод позвонить.",
+ "series": "Совет",
+ "kind": "own",
+ "date": "2027-01-06 17:33",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "SHOW_0.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_1.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_2.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_3.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_4.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_5.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_6.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_7.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_8.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_9.mp4",
+   "own": true,
+   "dur": 1.05
+  }
+ ],
+ "qa": {
+  "score": 89,
+  "pass": true,
+  "by": "gate"
+ }
+}

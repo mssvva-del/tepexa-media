@@ -1,0 +1,145 @@
+{
+ "id": "af5a97c0a04e4e7fd94d_own",
+ "pv": "own",
+ "plan_usd": 0.0,
+ "company": "Best Sigma",
+ "lang": "ru",
+ "hook": "Как не потерять деньги на налогах",
+ "lines": [
+  "При увольнении или выходе на пенсию легко потерять деньги.",
+  "Спешка с формой 161 часто приводит к лишним налогам.",
+  "Мы поможем сохранить ваш капитал для спокойного будущего.",
+  "Запишитесь на консультацию на нашем сайте прямо сейчас."
+ ],
+ "say": [
+  "При увольнении или выходе на пенсию легко потерять деньги.",
+  "Спешка с формой сто шестьдесят один часто приводит к лишним налогам.",
+  "Мы поможем сохранить ваш капитал для спокойного будущего.",
+  "Запишитесь на консультацию на нашем сайте прямо сейчас."
+ ],
+ "shots": [
+  {
+   "src": "clients/af5a97c0a04e4e7fd94d/donor_oiDJ1kfIdodkY_1.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDJ1kfIdodkY",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m266/AQPh3CfDKItkpifuNGGGFbFjpLRApXQUNylHTsFvledchLgqu2ZUmeJOlmE5JbpN6EagpFsd0OuOyGlgjPXKeQtFew0oc-P4Ogc.mp4?strext=1&_nc_cat=107&_nc_sid=8bf8fe&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=MhSu6_nYMi4Q7kNvwGKQOU2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTA4MC5jb21wcmVzc2VkX3NvdXJjZSIsInhwdl9hc3NldF9pZCI6MTEzMTY5OTU2ODc4MTkwNCwiYXNzZXRfYWdlX2RheXMiOjU3NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ0LCJ3YXRjaF90aW1lX3MiOjAsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiLCJvaWxfbWMiXX0%3D&ccb=17-1&_nc_gid=RzbXWZ7TwpC2Vb9Wc1ft_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7AJD6ZMHJLr-l3E9-lLSvTox5TbptFYFRPTDMr1_gJOfAjAAHEPrIT5gKXfSebk9EV4B4F7JfnL-VTpWUPjwtDTmNbkUaJah2MFFGYVk3VXEzkVTiaeWswgBaU&oh=00_AQW1BqnXrmEJYHZl9flw3LooJIpmF85grbkos7bRx6Cagw&oe=6B248A89",
+    "start": 11.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "advisor explaining in brown shirt",
+   "cam": true
+  },
+  {
+   "src": "clients/af5a97c0a04e4e7fd94d/donor_oiDKUXfAHoR80_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDKUXfAHoR80",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPlj1PqlaFvp3oPe673FJZC0ElApF97XTPORb9wkIMJSqLG1-yIIzAS2J9RQjg0241mlKGcK2w2Q2YNNXjUgVCxj5Oiv28SLY1sJgU.mp4?_nc_cat=111&_nc_sid=9ca052&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=z29S7oYoSMYQ7kNvwFgF1zn&efg=eyJ2ZW5jb2RlX3RhZyI6ImlnLXhwdmRzLmFkLmlnd3d3LUMzLmRhc2hfYmFzZWxpbmVfMV92MSIsInZpZGVvX2lkIjpudWxsLCJvaWxfdXJsZ2VuX2FwcF9pZCI6NTY3MDY3MzQzMzUyNDI3LCJjbGllbnRfbmFtZSI6ImlnIiwieHB2X2Fzc2V0X2lkIjoxNzk3NTc4OTA0NDk5OTI0LCJhc3NldF9hZ2VfZGF5cyI6NTY0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzYsIndhdGNoX3RpbWVfcyI6MTMsImJpdHJhdGUiOjEzNjAxMjgsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiLCJvaWxfbWMiXX0%3D&ccb=17-1&_nc_gid=RzbXWZ7TwpC2Vb9Wc1ft_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=Uwa0Ko9BVGJPBYKkE9ti8fEPND1Bx95G0ym4wLVhkOHRQz276k99qwnUeByveL4GbPhEB--ijYCegeeBTKK9wRa3IYjH6MNY38QCHI-HHoyWl6yNp4AdFh9-5KA&oh=00_AQWQ2NgR-mPok-W3_80t7WEUVmd1o8aY7HC1-rtGzhT-Ng&oe=6B286578",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "advisor gesturing and speaking",
+   "cam": true
+  },
+  {
+   "src": "clients/af5a97c0a04e4e7fd94d/donor_oiDJ1kfIdodkY_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDJ1kfIdodkY",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m266/AQPh3CfDKItkpifuNGGGFbFjpLRApXQUNylHTsFvledchLgqu2ZUmeJOlmE5JbpN6EagpFsd0OuOyGlgjPXKeQtFew0oc-P4Ogc.mp4?strext=1&_nc_cat=107&_nc_sid=8bf8fe&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=MhSu6_nYMi4Q7kNvwGKQOU2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTA4MC5jb21wcmVzc2VkX3NvdXJjZSIsInhwdl9hc3NldF9pZCI6MTEzMTY5OTU2ODc4MTkwNCwiYXNzZXRfYWdlX2RheXMiOjU3NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ0LCJ3YXRjaF90aW1lX3MiOjAsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiLCJvaWxfbWMiXX0%3D&ccb=17-1&_nc_gid=RzbXWZ7TwpC2Vb9Wc1ft_w&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7AJD6ZMHJLr-l3E9-lLSvTox5TbptFYFRPTDMr1_gJOfAjAAHEPrIT5gKXfSebk9EV4B4F7JfnL-VTpWUPjwtDTmNbkUaJah2MFFGYVk3VXEzkVTiaeWswgBaU&oh=00_AQW1BqnXrmEJYHZl9flw3LooJIpmF85grbkos7bRx6Cagw&oe=6B248A89",
+    "start": 16.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "consultant talking in brown polo",
+   "cam": true
+  },
+  {
+   "src": "clients/af5a97c0a04e4e7fd94d/gal_1.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "senior couple walking on beach",
+   "cam": null
+  },
+  {
+   "src": "clients/af5a97c0a04e4e7fd94d/gal_2.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "two business founders smiling",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "official legal tax form signing pen desk",
+  "financial documents calculator desk close up daylight",
+  "israeli shekel banknotes on office table"
+ ],
+ "llm_usd": 0.0276,
+ "niche": "pension consulting",
+ "hookscore": 75.0,
+ "ideascore": 70,
+ "disc": "Не является налоговой консультацией. Каждый случай индивидуален.",
+ "end_text": [
+  "Запись на консультацию",
+  "Защита ваших выплат"
+ ],
+ "ad_end": true,
+ "end": "Запись на консультацию · pensiya.co.il",
+ "why": "Серия #2 про форму 161 и выплату компенсаций. Используется проверенная механика хука через предотвращение критической юридической ошибки в документах при увольнении или завершении карьеры.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 10,
+   "relevance": 12,
+   "alive": 10,
+   "text": 6,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Voiceover speaks over footage of another person talking on camera (fake lip-sync)",
+   "Foreign Hebrew text burned into the video footage overlapping captions",
+   "Generic stock footage of elderly couple reused multiple times"
+  ],
+  "fix": "Replace the footage where the speaker is actively talking with B-roll or match the speaker's original audio, remove the Hebrew baked-in captions, and format all video full-screen 9:16.",
+  "attempts": 1,
+  "ladder": [
+   "base:50"
+  ],
+  "fails": [
+   "hook",
+   "alive",
+   "text",
+   "rule_break"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 1,
+  "by": {
+   "script": 0.005
+  }
+ }
+}

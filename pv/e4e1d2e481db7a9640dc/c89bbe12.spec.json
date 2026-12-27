@@ -1,0 +1,113 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s36",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Душа в Библии — совсем другое",
+ "lines": [
+  "Слово «душа» на иврите — нефеш, а не призрак.",
+  "Корень связан с дыханием: это всё живое существо целиком.",
+  "В Бытие 2:7 человек сам стал душою живою.",
+  "Напиши НЕФЕШ в комментариях, и я разберу это слово ещё глубже."
+ ],
+ "say": [
+  "Слово душа на иврите — нефеш, а не призрак.",
+  "Корень связан с дыханием: это всё живое существо целиком.",
+  "В Бытие два семь человек сам стал душою живою.",
+  "Напиши НЕФЕШ в комментариях, и я разберу это слово ещё глубже."
+ ],
+ "shots": [
+  {
+   "src": "stock/pixabay_185092.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "book pages turning on beach",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_39686968.mp4",
+   "ss": 1,
+   "dur": 3,
+   "line": 1,
+   "shows": "girl sitting on sunny pier",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7823341.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "young people walking past building",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_5975317.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_107240.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "hand writing with ink pen",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_34246585.mp4",
+   "ss": 1,
+   "dur": 3,
+   "shows": "people walking night city street",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "young people walking tel aviv street",
+  "hands holding open bible book",
+  "hebrew letters calligraphy writing"
+ ],
+ "paid": true,
+ "end": "Напиши НЕФЕШ в комментариях",
+ "offer": "",
+ "caption": "Что на самом деле значит слово «нефеш» в оригинале Писания? Напиши НЕФЕШ в комментариях, пришлем разбор оригинала. #библиябезмифов #иврит #израиль #нефеш\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Иврит: что теряется в переводе",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Серия «Иврит: что теряется в переводе». Хук разрушает привычный стереотип о душе через авторитет книги (как в доноре 5 на 4,7 млн просмотров).",
+ "rules": "STRATEGY 06.12 (Sergey): main audience is now YOUTH, 16–25, Russian-speaking in Israel. Every video: bright, fast, alive, viral. Hook in the first 1–2 s (provocative question, myth vs fact, «POV:», «you were told… but», a surprising Hebrew word, a trending format); cuts every 1–2 s; bold motion text; energetic music; 8–20 s; ending CTA every time: comment a word / question, «пиши нам в WhatsApp», «сохрани и отправь другу». Topics youth care about: identity, loneliness, anxiety, meaning, faith vs science, relationships, social media pressure, «is the Bible fake?», Hebrew roots, life in Israel. Language: simple, «ты», modern, light humour; no preaching, no church jargon. Formats: street-style questions, myth-busting, quiz/guess, «3 facts», reaction-style, short dialogues.\nRussian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Big text NEVER over faces. Allowed footage: young people in Israel (city, beach, friends, study), Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters. FORBIDDEN in any frame: Torah scrolls or synagogue objects, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, praying hands on church pews. Say «Иешуа» or «Иисус»; framing is Jewish Christianity, no talit/kippah/menorah. No pressure, no promises, never «бесплатно», no gifts for coming, never address children or school-age kids directly.\n17.12 client: DEEPER + MORE VIRAL. Every video gives one real insight (Hebrew word/root, context, myth vs text with ref), not slogans. Hook 1-2 s (question/myth/POV). End: comment-bait CTA (write a WORD / answer in comments). No phone numbers in voice.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКО",
+ "hookscore": 56.8,
+ "style_veto": "The current hook type 'breaker' and ending 'logo' directly repeat the exact pattern of the second to last video, violating the uniqueness rule for recent looks.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [
+   "counter",
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 81,
+  "parts": {
+   "hook": 15,
+   "relevance": 14,
+   "alive": 15,
+   "text": 14,
+   "match": 13,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Replace the yoga clips with shots of Israeli youth talking or interacting in urban or nature settings to better fit the Hebrew insight and target audience.",
+  "attempts": 1,
+  "ladder": [
+   "base:81"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-21 09:37 UTC"
+}

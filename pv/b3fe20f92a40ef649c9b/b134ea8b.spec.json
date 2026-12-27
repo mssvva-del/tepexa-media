@@ -1,0 +1,26 @@
+{
+ "id": "jvk_v12",
+ "lang": "lv",
+ "paid": true,
+ "format": "talk",
+ "kind": "recut",
+ "series": "Pirms pirkuma",
+ "hook": "Pērc dīzeli? Vispirms izmēri",
+ "lines": [
+  "Kad tirgotāji ņem mašīnas uz maiņu, viņi nevar garantēt, ka viss ir kārtībā.",
+  "Tāpēc ļoti bieži būtu labi atbraukt vai nu uz CSDD, vai arī uz jebkuru servisu, piemēram, pie mums,",
+  "veikt mērījumu un paskatīties, cik tiešām rāda, lai neiekristu uz naudu."
+ ],
+ "end_text": [
+  "Daļiņu mērījums — JVK PRO, Rīga",
+  "Pieraksts: +371 22 11 11 16"
+ ],
+ "caption": "Pērc lietotu dīzeli? Vispirms izmēri daļiņas.\n\nPārdevējs ne vienmēr zina, kas notiek ar kvēpu filtru. Mērījums pirms pirkuma parāda, cik ir patiesībā.\nTu pārbaudīji filtru, pirms nopirki savu auto? Raksti komentāros 👇\n\n📍 JVK PRO, Rīga · Pieraksts uz mērījumu: +371 22 11 11 16\n\n#jvkpro #lietotsauto #dizelis #dpf #csdd #riga",
+ "why": "Нарезка радиоэфира Виталия (32:17) с его кадрами замера. Повод записаться на замер до покупки машины.",
+ "date": "2026-12-29 16:17",
+ "qa": {
+  "score": 89,
+  "by": "gate",
+  "pass": true
+ }
+}

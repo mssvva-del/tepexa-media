@@ -1,0 +1,16 @@
+{
+ "id": "enc_nf07_quiz",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Cuántas paletas ves?",
+ "lines": [
+  "Paleta 1",
+  "Paleta 2",
+  "Paleta 3",
+  "¿Cuál eliges? 1, 2 o 3"
+ ],
+ "caption": "¿Cuántas paletas ves? 👀 Son 3, un solo look.\n¿Cuál eliges, 1, 2 o 3? Cuéntanos en comentarios.\n\n#maquillaje #paletadesombras #sombrasdeojos #encanto",
+ "kind": "quiz",
+ "style": "new format b"
+}

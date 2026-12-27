@@ -1,0 +1,21 @@
+{
+ "id": "enc_b3_unojo",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Un ojo listo, el otro no",
+ "lines": [
+  "Paleta CTR, paso a paso",
+  "Ahora abajo: brocha fina",
+  "Ahora sí: los dos",
+  "¿Natural o glam?"
+ ],
+ "caption": "Un ojo listo, el otro no 👁️ Mira cómo se igualan con la misma paleta.\n¿Natural o glam? Cuéntanos en comentarios.\n\n#maquillajedeojos #sombrasdeojos #paletadesombras #maquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch3",
+ "qa": {
+  "pass": true,
+  "score": 82,
+  "note": "gate 23.12"
+ }
+}

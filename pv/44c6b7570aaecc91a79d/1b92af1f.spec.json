@@ -1,0 +1,129 @@
+{
+ "id": "44c6b7570aaecc91a79d",
+ "pv": "viral",
+ "plan_usd": 0.0273,
+ "company": "Kyryos007 Accio",
+ "lang": "ru",
+ "hook": "Как проверить авто перед покупкой",
+ "lines": [
+  "Каждая вторая машина со скрученным пробегом или ДТП.",
+  "Найти честный автомобиль самостоятельно становится все сложнее.",
+  "Важно тщательно проверять кузов, техническое состояние и документы.",
+  "Напишите в WhatsApp — проверим авто перед покупкой."
+ ],
+ "say": [
+  "Каждая вторая машина со скрученным пробегом или ДТП.",
+  "Найти честный автомобиль самостоятельно становится все сложнее.",
+  "Важно тщательно проверять кузов, техническое состояние и документы.",
+  "Напишите в вотсап — проверим авто перед покупкой."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_5777431.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/44c6b7570aaecc91a79d/donor_igDB_LMt8tF_G_2.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDB_LMt8tF_G",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNFrFoqx2I6BcZtsrd7uJrbKKxpsmjf95arT8Wymfn-g5HVseXXdBpUlPkjjuG7-9VwYTXV6IulriA9m7DPnDYgSR8mGsoUW5rZyOk.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=xSplhKhcP-UQ7kNvwE6WNaX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5Nzk4NTQwNDYzNzI1MCwiYXNzZXRfYWdlX2RheXMiOjc3MywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjU0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=7d67e08c981e7eca&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC84QjRENjA5REQ5OUMyMTdCM0Q2RkZCQTU4OERGMTZBM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzY5MzY1MzMzODM0NzIxXzc1ODUzODE4ODY1NjY0NjM4NTgubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoTB6uf246AEFQIoAkMzLBdAS0AAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=8GMgIWMRiezM_MKkdpBNIw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4dz_hxGU5EQjVXZuWMeHccT51_fYNANhCu_I5oUI_4f-DdpQQbKxu82Qt_c1MvE1mRQbtyQoOTRtt_Fj6PXkAvnXqm8wB09Hv8viWjmqZMyzP8ssCUWNh-1cfM&oh=00_AQU6K9DNme2JY7IEPLpCc7FVPrleCS4uXMqCEBkI2sLVHg&oe=6B2B08F0",
+    "start": 32.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "line": 2,
+   "shows": "checking car engine oil cap",
+   "cam": null
+  },
+  {
+   "src": "clients/44c6b7570aaecc91a79d/donor_igDB_LMt8tF_G_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDB_LMt8tF_G",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNFrFoqx2I6BcZtsrd7uJrbKKxpsmjf95arT8Wymfn-g5HVseXXdBpUlPkjjuG7-9VwYTXV6IulriA9m7DPnDYgSR8mGsoUW5rZyOk.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=xSplhKhcP-UQ7kNvwE6WNaX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5Nzk4NTQwNDYzNzI1MCwiYXNzZXRfYWdlX2RheXMiOjc3MywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjU0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=7d67e08c981e7eca&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC84QjRENjA5REQ5OUMyMTdCM0Q2RkZCQTU4OERGMTZBM192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzY5MzY1MzMzODM0NzIxXzc1ODUzODE4ODY1NjY0NjM4NTgubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJoTB6uf246AEFQIoAkMzLBdAS0AAAAAAABgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=8GMgIWMRiezM_MKkdpBNIw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4dz_hxGU5EQjVXZuWMeHccT51_fYNANhCu_I5oUI_4f-DdpQQbKxu82Qt_c1MvE1mRQbtyQoOTRtt_Fj6PXkAvnXqm8wB09Hv8viWjmqZMyzP8ssCUWNh-1cfM&oh=00_AQU6K9DNme2JY7IEPLpCc7FVPrleCS4uXMqCEBkI2sLVHg&oe=6B2B08F0",
+    "start": 16.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "line": 2,
+   "shows": "inspecting car VIN plate sticker",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8987287.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "car paint depth gauge inspection close up",
+  "mechanic diagnostic tool plugged into car port",
+  "car engine bay inspection daylight detail"
+ ],
+ "llm_usd": 0.0387,
+ "niche": "auto inspection",
+ "hookscore": 68.8,
+ "ideascore": 62,
+ "ideascore_first": 61,
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Проверим авто перед поку"
+ ],
+ "ad_end": true,
+ "end": "Напишите в WhatsApp",
+ "why": "Ролик использует формулу разбора рисков покупки подержанного авто на базе вирусного донора номер 6 с 1,9 млн просмотров. Хук сфокусирован на конкретной угрозе скрытых дефектов, вызывая доверие к профессиональной диагностике.\nЧасть кадров — из вирусного ролика вашей ниши (23.4 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "cold"
+ },
+ "qa": {
+  "score": 62,
+  "parts": {
+   "hook": 12,
+   "relevance": 10,
+   "alive": 11,
+   "text": 9,
+   "match": 11,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Шоты повторяются по кругу (одни и те же нарезки с механиком и крышкой масла идут дважды)",
+   "Слишком длинная статичная концовка пэкшота без движения"
+  ],
+  "fix": "Замените зацикленные стоковые фрагменты на уникальные реальные кадры автоподбора: замер ЛКП толщиномером, компьютерную диагностику и осмотр салона, убрав отзеркаленные кадры.",
+  "attempts": 2,
+  "ladder": [
+   "base:62",
+   "refill:54"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "foreign_footage",
+   "text",
+   "match"
+  ]
+ },
+ "cost": {
+  "usd": 0.042,
+  "calls": 8,
+  "by": {
+   "viral": 0.0005,
+   "script": 0.0035,
+   "create": 0.0381
+  }
+ }
+}

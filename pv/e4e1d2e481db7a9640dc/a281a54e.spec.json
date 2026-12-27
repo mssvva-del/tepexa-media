@@ -1,0 +1,103 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s30",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "В Библии нет слова ад?",
+ "lines": [
+  "В древнем иврите там написано Шеол или долина Енном.",
+  "Напишите СЛОВО в WhatsApp, чтобы узнать настоящий смысл текста."
+ ],
+ "say": [
+  "В древнем иврите там написано Шеол или долина Енном.",
+  "Напишите СЛОВО в вотсап, чтобы узнать настоящий смысл текста."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_5975317.mp4",
+   "ss": 1,
+   "dur": 1.6
+  },
+  {
+   "src": "stock/pixabay_185096.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "open book pages flipping in wind",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_5986566.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_159029.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "young people studying with notebooks",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_6353363.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "hands flipping pages of study book closeup",
+  "young man highlighting text with marker desk",
+  "friends talking in tel aviv cafe daylight"
+ ],
+ "paid": true,
+ "end": "Напишите СЛОВО в WhatsApp",
+ "offer": "",
+ "caption": "Что на самом деле написано в оригинале Писания? Разбираем древние тексты без мифов. Напишите СЛОВО в WhatsApp! #библиябезмифов #иврит #израиль #факты\n\n👉 reels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "series": "Миф и что написано на самом деле",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Вирусный донор 4 (4,7M просмотров, формат внимательного разбора страниц книги). Развенчивание популярного стереотипа цепляет молодежь.\nЧасть кадров — из вирусного ролика вашей ниши (10.9 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "STRATEGY 06.12 (Sergey): main audience is now YOUTH, 16–25, Russian-speaking in Israel. Every video: bright, fast, alive, viral. Hook in the first 1–2 s (provocative question, myth vs fact, «POV:», «you were told… but», a surprising Hebrew word, a trending format); cuts every 1–2 s; bold motion text; energetic music; 8–20 s; ending CTA every time: comment a word / question, «пиши нам в WhatsApp», «сохрани и отправь другу». Topics youth care about: identity, loneliness, anxiety, meaning, faith vs science, relationships, social media pressure, «is the Bible fake?», Hebrew roots, life in Israel. Language: simple, «ты», modern, light humour; no preaching, no church jargon. Formats: street-style questions, myth-busting, quiz/guess, «3 facts», reaction-style, short dialogues.\nRussian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Big text NEVER over faces. Allowed footage: young people in Israel (city, beach, friends, study), Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters. FORBIDDEN in any frame: Torah scrolls or synagogue objects, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, praying hands on church pews. Say «Иешуа» or «Иисус»; framing is Jewish Christianity, no talit/kippah/menorah. No pressure, no promises, never «бесплатно», no gifts for coming, never address children or school-age kids directly.",
+ "hookscore": 63.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "card",
+  "transitions": "cut",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 3,
+   "alive": 13,
+   "text": 12,
+   "match": 12,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Запрещенные кадры: свиток Торы со специальной указкой (яд) прямо нарушает редполитику клиента (FORBIDDEN: Torah scrolls or synagogue objects)",
+   "Текст хука перекрыт и накладывается на плашки",
+   "Использованы полностью обезличенные стоковые кадры вместо реальных материалов общины"
+  ],
+  "fix": "Удалите кадр со свитком Торы и указкой (замените на открытую современную Библию или молодежь в Израиле) и сдвиньте начальный заголовок вниз, чтобы он не закрывал лицо.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "date": "2026-12-18 09:49 UTC"
+}

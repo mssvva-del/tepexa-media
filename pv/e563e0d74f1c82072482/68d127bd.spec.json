@@ -1,0 +1,369 @@
+{
+ "id": "e563e0d74f1c82072482",
+ "plan_usd": 0.036,
+ "company": "Tartine Bakery",
+ "lang": "en",
+ "hook": "Real sourdough takes 24 hours",
+ "lines": [
+  "Most store-bought bread is rushed with artificial yeast.",
+  "We bake country loaves through slow wild fermentation.",
+  "Pick up your fresh loaf today at Tartine."
+ ],
+ "say": [
+  "Most store-bought bread is rushed with artificial yeast.",
+  "We bake country loaves through slow wild fermentation.",
+  "Pick up your fresh loaf today at Tar teen."
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "close-up of fermenting bubbly dough starter",
+   "cam": null,
+   "look": "dough starter",
+   "end": false,
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.07364583333333333,
+    0.0
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "baker folding sourdough in tub",
+   "cam": null,
+   "look": "kneading dough",
+   "end": false,
+   "src": "clients/e563e0d74f1c82072482/donor_oiCy7HinwxJ4v_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCy7HinwxJ4v",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQNlEfAeFoYqrlttmS4FYNGnHuknSg83Nmd_nVJrz_u0GL_9k6RB8eSTrxoymJY5Oh3-zEABQ-K5hTKpSFxZdWR3PoH1ueMNoPzkjpc.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pW2UBboixwoQ7kNvwE98_FA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Njc3ODE0NDg3Nzc2MDc4LCJhc3NldF9hZ2VfZGF5cyI6MTE1MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=43bb6082908d5a09&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9ENTQ1MUQxRDdBODEzNTNEMEJFQTFGNDJBREQ3OTA4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HRl8zZ0JjcG1VdXk4OHNFQU5mXzdzbm1lemdCYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnO2jvP-dtAIVAigCQzMsF0AiVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8qbQ94yFzqsr1MH-1pGv8PaBZVK9K57jqYMIfqHvgWoDNM13dWyXSOo2pMowIYa1VsAzmA4ajPo0_t3Q3nc86pZzjZ5BYCBP_kBeB8l0wbhAvG9dbAmJ1QDzjU&oh=00_AQUBtmNaOt1ewZXXDKubWF4ToubDEPmJOO11Wh4ZACH7Wg&oe=6B2CBE57",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1
+  },
+  {
+   "line": 1,
+   "shows": "baker lifting stretchy bread dough",
+   "cam": null,
+   "look": "kneading dough",
+   "end": false,
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_4_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 16.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.13041666666666665,
+    0.0
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "bakers shaping round dough loaves",
+   "cam": null,
+   "look": "shaping dough",
+   "end": false,
+   "src": "clients/e563e0d74f1c82072482/donor_oiCy7HinwxJ4v_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCy7HinwxJ4v",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQNlEfAeFoYqrlttmS4FYNGnHuknSg83Nmd_nVJrz_u0GL_9k6RB8eSTrxoymJY5Oh3-zEABQ-K5hTKpSFxZdWR3PoH1ueMNoPzkjpc.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pW2UBboixwoQ7kNvwE98_FA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Njc3ODE0NDg3Nzc2MDc4LCJhc3NldF9hZ2VfZGF5cyI6MTE1MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=43bb6082908d5a09&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9ENTQ1MUQxRDdBODEzNTNEMEJFQTFGNDJBREQ3OTA4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HRl8zZ0JjcG1VdXk4OHNFQU5mXzdzbm1lemdCYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnO2jvP-dtAIVAigCQzMsF0AiVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8qbQ94yFzqsr1MH-1pGv8PaBZVK9K57jqYMIfqHvgWoDNM13dWyXSOo2pMowIYa1VsAzmA4ajPo0_t3Q3nc86pZzjZ5BYCBP_kBeB8l0wbhAvG9dbAmJ1QDzjU&oh=00_AQUBtmNaOt1ewZXXDKubWF4ToubDEPmJOO11Wh4ZACH7Wg&oe=6B2CBE57",
+    "start": 7.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 10
+  },
+  {
+   "line": 1,
+   "shows": "fresh loaves coming from oven",
+   "cam": null,
+   "look": "oven",
+   "end": false,
+   "src": "clients/e563e0d74f1c82072482/donor_oiDgatiofPmL2_0_c.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDgatiofPmL2",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMjhwOAnlX8OUzrJxrW4aSthrsEL5wrOn1-RdFeirXAehVVNlaofQb_r6sNHUTGxXjRhGi2927XW1_59mpX55qbQlgvjXy_Pe0EhqU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=7-vk9AQADC8Q7kNvwHqhSgm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5MDY3MTExNzIzMDUyNiwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bb29aeca0a386471&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9ENTE1QTY1Q0Y5NjM0MDA4OUQ0NUM2OUQ4MDcwQ0VDQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBQTREMzY0MUI4MjQxN0ZBRUEzMTQ3NkRFNjUwMDY1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8huWPl7qdBBUCKAJDMywXQBwhysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uy-Zgh7cd_A4ZjAJie8ayJUjWm5cVWA3k19IE-O_hGDIVeYzarDTYnbvORo-ftSxW9u4FZ7UEH4iRJVLzSExD1uzCFwvizlPBaJAo7iN31cqSSuIESWeTJP08lo&oh=00_AQWvI5fmvGvzm2C2VROd2w6-epAz7R4HAOGvW8nJ7_XGXQ&oe=6B2C9AF7",
+    "start": 0.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.12572916666666667,
+    0.0
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "close-up of baked country loaves",
+   "cam": null,
+   "look": "cooling bread",
+   "end": true,
+   "src": "clients/e563e0d74f1c82072482/donor_oiDgatiofPmL2_2.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDgatiofPmL2",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMjhwOAnlX8OUzrJxrW4aSthrsEL5wrOn1-RdFeirXAehVVNlaofQb_r6sNHUTGxXjRhGi2927XW1_59mpX55qbQlgvjXy_Pe0EhqU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=7-vk9AQADC8Q7kNvwHqhSgm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5MDY3MTExNzIzMDUyNiwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bb29aeca0a386471&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9ENTE1QTY1Q0Y5NjM0MDA4OUQ0NUM2OUQ4MDcwQ0VDQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBQTREMzY0MUI4MjQxN0ZBRUEzMTQ3NkRFNjUwMDY1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8huWPl7qdBBUCKAJDMywXQBwhysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uy-Zgh7cd_A4ZjAJie8ayJUjWm5cVWA3k19IE-O_hGDIVeYzarDTYnbvORo-ftSxW9u4FZ7UEH4iRJVLzSExD1uzCFwvizlPBaJAo7iN31cqSSuIESWeTJP08lo&oh=00_AQWvI5fmvGvzm2C2VROd2w6-epAz7R4HAOGvW8nJ7_XGXQ&oe=6B2C9AF7",
+    "start": 3.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1
+  },
+  {
+   "line": 3,
+   "shows": "close-up of assembling sandwich plates",
+   "cam": null,
+   "look": "plating toast",
+   "end": true,
+   "src": "clients/e563e0d74f1c82072482/donor_oiDXm9Mrjkosn_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDXm9Mrjkosn",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPFviBZDD1JZvlJapLxgko7PWXXCxbYEyIyKVfpUyq0B133n4H8OL4qdHUqa6UUQiFAQwNO9XUaEivuo05RmD5FPupleZs-3mFJAA8.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=hCUzKSulI_gQ7kNvwHNzJpw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg1NzczODY5MDEwMDA4MzcsImFzc2V0X2FnZV9kYXlzIjoyMzksInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=68734724cec4c36c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84QjQ4RDg1QTVCQzlCNTcwOTlBRkM3NTIzRjAxRUNBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBNEZEMkM2QjBDNTFCRTdEN0YxNjY0N0Y5ODc3MTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKyraxnoKAQhUCKAJDMywXQCoQ5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=Uel67eGD6LRpF7Tqm4_Uqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U1cyYjmJiTjKG4c6jMTo76D4wE_iy_4zrFHh04VpbS6vkUcXLZ4WwgGRM1M2HQ0LHF3AQLIoiAPWXawC_gSI-GenGn3OIetPudBResEVOaSd-YK37pI1ynRS5pA&oh=00_AQXdRmwKjrueokrajO4DvGf_qiFyH63fw_3n2Ado77vwXQ&oe=6B2C89E7",
+    "start": 8.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 9
+  },
+  {
+   "line": 3,
+   "shows": "close-up of dressing breakfast toast",
+   "cam": null,
+   "look": "plating toast",
+   "end": true,
+   "src": "clients/e563e0d74f1c82072482/donor_oiDfsKBl2uvWU_2.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDfsKBl2uvWU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMD4pg7DmkG0WZcqZkrtqy0nLjDzJ_Sd16VRK7Jz4kWZrGzXHOEFW_83YISOyQAeR49cDX7fnA0di18Kw2AHuPDymcFg-69cVdPzwo.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=TKUnyTlnocQQ7kNvwGZOa3w&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzU4NDUxOTIwNTA0MzkxMywiYXNzZXRfYWdlX2RheXMiOjM5LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=47946afe86dd8f97&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC81M0UzMTE0MEQxOEI0Q0YwQTQ0RjZCMEEyNUU4NjBBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZFREY2MjRDRjcwQTQzMzI5OTExOTA3NkNFRkU4RUVGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaS-8GevYbeDBUCKAJDMywXQCWqfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2VuGWTih9lEulb-YcLlxDKQIhhEZDgQHOyUE15PupPgrPbARifD0jL10VgMwtR9EKn0bh1FSwhpuRmPUS-L3d0_i7ca2ixZmbs0tUc9von4afLVeHLQeD8toTY&oh=00_AQU0JTIhDmAoMNp0wWaQIDteW5d5hDZLak6-iLLGFZ7OGg&oe=6B2CA8A4",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1
+  }
+ ],
+ "stock_queries": [
+  "artisan sourdough loaf sliced open macro",
+  "baker scoring sourdough bread dough razor",
+  "fresh baked sourdough crust crackling close up"
+ ],
+ "llm_usd": 0.0246,
+ "niche": "bakery",
+ "hookscore": 70.2,
+ "ideascore": 91,
+ "end_text": [
+  "Pick up today",
+  "Wild fermented daily"
+ ],
+ "ad_end": true,
+ "end": "Pick up today · tartinebakery.com",
+ "palette": {
+  "key": "e69e42",
+  "band": "b87e35",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "e69e42",
+  "band": "b87e35"
+ },
+ "why": "Following Series 1 (The Country Loaf) and viral dough mechanics, using the 3.3M view dough folding dynamic to contrast rushed commercial bread with Tartine's signature 24-hour slow fermentation.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "anton-mont",
+  "grade": "warm"
+ },
+ "cut": [
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCy7HinwxJ4v_2.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiCy7HinwxJ4v",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQNlEfAeFoYqrlttmS4FYNGnHuknSg83Nmd_nVJrz_u0GL_9k6RB8eSTrxoymJY5Oh3-zEABQ-K5hTKpSFxZdWR3PoH1ueMNoPzkjpc.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pW2UBboixwoQ7kNvwE98_FA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Njc3ODE0NDg3Nzc2MDc4LCJhc3NldF9hZ2VfZGF5cyI6MTE1MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=43bb6082908d5a09&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9ENTQ1MUQxRDdBODEzNTNEMEJFQTFGNDJBREQ3OTA4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HRl8zZ0JjcG1VdXk4OHNFQU5mXzdzbm1lemdCYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnO2jvP-dtAIVAigCQzMsF0AiVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8qbQ94yFzqsr1MH-1pGv8PaBZVK9K57jqYMIfqHvgWoDNM13dWyXSOo2pMowIYa1VsAzmA4ajPo0_t3Q3nc86pZzjZ5BYCBP_kBeB8l0wbhAvG9dbAmJ1QDzjU&oh=00_AQUBtmNaOt1ewZXXDKubWF4ToubDEPmJOO11Wh4ZACH7Wg&oe=6B2CBE57",
+    "start": 7.0,
+    "dur": 2.0
+   },
+   "look": "shaping dough",
+   "shows": "bakers shaping round dough loaves"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_0_c.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "look": "dough starter",
+   "shows": "close-up of fermenting bubbly dough starter"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCy7HinwxJ4v_0.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiCy7HinwxJ4v",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQNlEfAeFoYqrlttmS4FYNGnHuknSg83Nmd_nVJrz_u0GL_9k6RB8eSTrxoymJY5Oh3-zEABQ-K5hTKpSFxZdWR3PoH1ueMNoPzkjpc.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pW2UBboixwoQ7kNvwE98_FA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Njc3ODE0NDg3Nzc2MDc4LCJhc3NldF9hZ2VfZGF5cyI6MTE1MSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjksInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=43bb6082908d5a09&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC9ENTQ1MUQxRDdBODEzNTNEMEJFQTFGNDJBREQ3OTA4MF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HRl8zZ0JjcG1VdXk4OHNFQU5mXzdzbm1lemdCYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnO2jvP-dtAIVAigCQzMsF0AiVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8qbQ94yFzqsr1MH-1pGv8PaBZVK9K57jqYMIfqHvgWoDNM13dWyXSOo2pMowIYa1VsAzmA4ajPo0_t3Q3nc86pZzjZ5BYCBP_kBeB8l0wbhAvG9dbAmJ1QDzjU&oh=00_AQUBtmNaOt1ewZXXDKubWF4ToubDEPmJOO11Wh4ZACH7Wg&oe=6B2CBE57",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "look": "kneading dough",
+   "shows": "baker folding sourdough in tub"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiCyKC3wtvcoS_4_c.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiCyKC3wtvcoS",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQP0vf_sf9pFX21YFIrRBdUdM7P1wizQ0qNE2J-mylNx_aCwn0Kb8XvoOtp6DlzwCASnQz6x7IYLS7X-6syI6KJ3gArQvhzUUMmZC8Y.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-UmvhYx5x6gQ7kNvwEv14z5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Nzg3Mjk0NTk2NTMwOTU4LCJhc3NldF9hZ2VfZGF5cyI6MTE3MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjIzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=b8d20f9634aa9dff&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC83ODQ4Q0IyMzlBOUMxMTU2NDc3NDc5QkFGNUU4M0Y5QV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUF94RFJlWHh0S21tOFlBQUhKSHdCT3FnNzFvYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmnIyU7MmC5gIVAigCQzMsF0A35mZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U6wo7lLI7rU29aYt7qy0pMLO6iOkvzaxUiAsH4CDxl94v5gKlGS0mRN3N_e79VS--OtdMf00xDe3aNKiMHGxlITXbqk4639GmRhPp-BceojqT4CXtC1kI2LmC20&oh=00_AQUOW-OTZRRVhr-d8a7skS8kqBPN3gIyL8A67G1f3TG1BQ&oe=6B2CBAFA",
+    "start": 16.0,
+    "dur": 2.0
+   },
+   "look": "kneading dough",
+   "shows": "baker lifting stretchy bread dough"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDgatiofPmL2_0_c.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDgatiofPmL2",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMjhwOAnlX8OUzrJxrW4aSthrsEL5wrOn1-RdFeirXAehVVNlaofQb_r6sNHUTGxXjRhGi2927XW1_59mpX55qbQlgvjXy_Pe0EhqU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=7-vk9AQADC8Q7kNvwHqhSgm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5MDY3MTExNzIzMDUyNiwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bb29aeca0a386471&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9ENTE1QTY1Q0Y5NjM0MDA4OUQ0NUM2OUQ4MDcwQ0VDQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBQTREMzY0MUI4MjQxN0ZBRUEzMTQ3NkRFNjUwMDY1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8huWPl7qdBBUCKAJDMywXQBwhysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uy-Zgh7cd_A4ZjAJie8ayJUjWm5cVWA3k19IE-O_hGDIVeYzarDTYnbvORo-ftSxW9u4FZ7UEH4iRJVLzSExD1uzCFwvizlPBaJAo7iN31cqSSuIESWeTJP08lo&oh=00_AQWvI5fmvGvzm2C2VROd2w6-epAz7R4HAOGvW8nJ7_XGXQ&oe=6B2C9AF7",
+    "start": 0.0,
+    "dur": 1.5
+   },
+   "look": "oven",
+   "shows": "fresh loaves coming from oven"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDgatiofPmL2_2.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDgatiofPmL2",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMjhwOAnlX8OUzrJxrW4aSthrsEL5wrOn1-RdFeirXAehVVNlaofQb_r6sNHUTGxXjRhGi2927XW1_59mpX55qbQlgvjXy_Pe0EhqU.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=7-vk9AQADC8Q7kNvwHqhSgm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE5MDY3MTExNzIzMDUyNiwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bb29aeca0a386471&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9ENTE1QTY1Q0Y5NjM0MDA4OUQ0NUM2OUQ4MDcwQ0VDQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBQTREMzY0MUI4MjQxN0ZBRUEzMTQ3NkRFNjUwMDY1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8huWPl7qdBBUCKAJDMywXQBwhysCDEm8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uy-Zgh7cd_A4ZjAJie8ayJUjWm5cVWA3k19IE-O_hGDIVeYzarDTYnbvORo-ftSxW9u4FZ7UEH4iRJVLzSExD1uzCFwvizlPBaJAo7iN31cqSSuIESWeTJP08lo&oh=00_AQWvI5fmvGvzm2C2VROd2w6-epAz7R4HAOGvW8nJ7_XGXQ&oe=6B2C9AF7",
+    "start": 3.0,
+    "dur": 1.5
+   },
+   "look": "cooling bread",
+   "end": true,
+   "shows": "close-up of baked country loaves"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDXm9Mrjkosn_1.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDXm9Mrjkosn",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPFviBZDD1JZvlJapLxgko7PWXXCxbYEyIyKVfpUyq0B133n4H8OL4qdHUqa6UUQiFAQwNO9XUaEivuo05RmD5FPupleZs-3mFJAA8.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=hCUzKSulI_gQ7kNvwHNzJpw&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg1NzczODY5MDEwMDA4MzcsImFzc2V0X2FnZV9kYXlzIjoyMzksInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjoxMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=68734724cec4c36c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84QjQ4RDg1QTVCQzlCNTcwOTlBRkM3NTIzRjAxRUNBMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRBNEZEMkM2QjBDNTFCRTdEN0YxNjY0N0Y5ODc3MTkyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKyraxnoKAQhUCKAJDMywXQCoQ5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=Uel67eGD6LRpF7Tqm4_Uqg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U1cyYjmJiTjKG4c6jMTo76D4wE_iy_4zrFHh04VpbS6vkUcXLZ4WwgGRM1M2HQ0LHF3AQLIoiAPWXawC_gSI-GenGn3OIetPudBResEVOaSd-YK37pI1ynRS5pA&oh=00_AQXdRmwKjrueokrajO4DvGf_qiFyH63fw_3n2Ado77vwXQ&oe=6B2C89E7",
+    "start": 8.5,
+    "dur": 2.0
+   },
+   "look": "plating toast",
+   "end": true,
+   "shows": "close-up of assembling sandwich plates"
+  },
+  {
+   "src": "clients/e563e0d74f1c82072482/donor_oiDfsKBl2uvWU_2.mp4",
+   "dur": 1.44,
+   "own": true,
+   "donor": {
+    "id": "oiDfsKBl2uvWU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m84/AQMD4pg7DmkG0WZcqZkrtqy0nLjDzJ_Sd16VRK7Jz4kWZrGzXHOEFW_83YISOyQAeR49cDX7fnA0di18Kw2AHuPDymcFg-69cVdPzwo.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=TKUnyTlnocQQ7kNvwGZOa3w&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzU4NDUxOTIwNTA0MzkxMywiYXNzZXRfYWdlX2RheXMiOjM5LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=47946afe86dd8f97&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC81M0UzMTE0MEQxOEI0Q0YwQTQ0RjZCMEEyNUU4NjBBOF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0ZFREY2MjRDRjcwQTQzMzI5OTExOTA3NkNFRkU4RUVGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaS-8GevYbeDBUCKAJDMywXQCWqfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=sjfNtotlSADgCCSkG1g-aQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U2VuGWTih9lEulb-YcLlxDKQIhhEZDgQHOyUE15PupPgrPbARifD0jL10VgMwtR9EKn0bh1FSwhpuRmPUS-L3d0_i7ca2ixZmbs0tUc9von4afLVeHLQeD8toTY&oh=00_AQU0JTIhDmAoMNp0wWaQIDteW5d5hDZLak6-iLLGFZ7OGg&oe=6B2CA8A4",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "look": "plating toast",
+   "end": true,
+   "shows": "close-up of dressing breakfast toast"
+  }
+ ],
+ "qa": {
+  "score": 95,
+  "parts": {
+   "hook": 18,
+   "relevance": 20,
+   "alive": 19,
+   "text": 14,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Keep up the excellent pacing and authentic footage.",
+  "attempts": 1,
+  "ladder": [
+   "base:95"
+  ],
+  "fails": [],
+  "hard": []
+ },
+ "cost": {
+  "usd": 0.1067,
+  "calls": 37,
+  "parts": {
+   "fit_check": 0.0262,
+   "forbidden_drop": 0.0135,
+   "express_script": 0.0133,
+   "fit_filter": 0.0132,
+   "clean_windows": 0.0112,
+   "_donor_clips": 0.0106,
+   "script": 0.0046,
+   "storyboard_check": 0.0044,
+   "judge_once": 0.0042,
+   "edit_pass": 0.0025,
+   "idea_judge": 0.0016,
+   "viral": 0.0007,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "niche_of": 0.0001,
+   "style_judge": 0.0001
+  }
+ }
+}

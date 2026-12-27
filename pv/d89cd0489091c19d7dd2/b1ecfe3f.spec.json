@@ -1,0 +1,96 @@
+{
+ "id": "at_09",
+ "lang": "en",
+ "paid": true,
+ "hook": "24 windows. One day.",
+ "lines": [
+  "This is a house in Conyers, Georgia.",
+  "Old ones out, new ones in. All 24.",
+  "Plus 10 new window sills. Same day.",
+  "How many windows in your house? Call A&T for a price."
+ ],
+ "say": [
+  "This is a house in Conyers, Georgia.",
+  "Old ones out, new ones in. All 24.",
+  "Plus 10 new window sills. Same day.",
+  "How many windows in your house? Call A&T for a price."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "24 windows and 10 window sills in one day. Conyers, GA.\n\nHow many windows does your house have? Tell us in the comments, or call 470-622-4895 for a price.\n\n#windowreplacement #conyersga #atlantahomes",
+ "why": "Новая тема вместо рам: ваш объект в Conyers, который в этих роликах ещё не показывали. Большая цифра и счётчик держат внимание, вопрос в конце собирает комментарии.",
+ "series": "До и после",
+ "kind": "own",
+ "date": "2026-12-30 17:52",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "AT9_0.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_1.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_2.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_3.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_4.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_5.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_6.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_7.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_8.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_9.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_10.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT9_11.mp4",
+   "own": true,
+   "dur": 1.1
+  }
+ ],
+ "qa": {
+  "score": 90,
+  "pass": true,
+  "by": "gate"
+ }
+}

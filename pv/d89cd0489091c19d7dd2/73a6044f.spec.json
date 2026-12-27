@@ -1,0 +1,88 @@
+{
+ "id": "at_08",
+ "lang": "en",
+ "paid": true,
+ "hook": "This window is now a door.",
+ "lines": [
+  "This window... is now a door.",
+  "Same wall, in Atlanta. The old double window came out.",
+  "The opening went down, and a sliding glass door went in.",
+  "And this is how it looks from inside.",
+  "Which wall in your house needs a door? Call A and T."
+ ],
+ "say": [
+  "This window... is now a door.",
+  "Same wall, in Atlanta. The old double window came out.",
+  "The opening went down, and a sliding glass door went in.",
+  "And this is how it looks from inside.",
+  "Which wall in your house needs a door? Call A and T."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "This window is now a door. Same wall, same house in Atlanta: the old double window came out, the opening went down, and a sliding glass door went in.\n\nWhich wall in your house needs a door? Tell us in the comments, or call 470-622-4895.\n\n#slidingglassdoor #homerenovation #atlantahomes",
+ "why": "Окно превращается в дверь прямо в первом кадре: такое превращение досматривают.",
+ "series": "Результат",
+ "kind": "own",
+ "date": "2027-01-01 17:26",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "SHOW_0.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_1.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_2.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_3.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_4.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_5.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_6.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_7.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_8.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_9.mp4",
+   "own": true,
+   "dur": 1.05
+  }
+ ],
+ "qa": {
+  "score": 87,
+  "pass": true,
+  "by": "gate"
+ }
+}

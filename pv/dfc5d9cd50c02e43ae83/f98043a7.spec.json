@@ -1,0 +1,171 @@
+{
+ "id": "dfc5d9cd50c02e43ae83",
+ "pv": "viral",
+ "plan_usd": 0.0414,
+ "company": "Global Travel Club",
+ "lang": "ru",
+ "hook": "Шумный город портит ваш долгожданный отдых",
+ "lines": [
+  "Шумные пробки и суета портят любой дорогой отдых.",
+  "Откройте для себя приватные виллы и закрытые маршруты.",
+  "Вы получаете персональный сервис без лишней туристической суеты.",
+  "Напишите нам в WhatsApp для подбора маршрута."
+ ],
+ "say": [
+  "Шумные пробки и суета портят любой дорогой отдых.",
+  "Откройте для себя приватные виллы и закрытые маршруты.",
+  "Вы получаете персональный сервис без лишней туристической суеты.",
+  "Напишите нам в вотсап для подбора маршрута."
+ ],
+ "shots": [
+  {
+   "src": "clients/dfc5d9cd50c02e43ae83/donor_igDeCVQgOAmvq_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "igDeCVQgOAmvq",
+    "media": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQP6zKmqaO3oSFlXuLQqbBP1vDn9c4bKpjQNeIrIuhKek5QgJNx3PXMVjZMVWnj1mQi_PZ7_nnio0r7ND3KCIKS_94mW1u5gYo0miSQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=ZKDn_aZOv68Q7kNvwF7kXFl&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MTAzODQ5MzM1MjA3ODgsImFzc2V0X2FnZV9kYXlzIjo3OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjEyLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=197ea8d363823288&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83OUJDRDI2RUEzMjc0REZBQjgwOUU5NjZFODFCMkYwQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYyN0JDMDk0NTc3MjQ2QUU5MTBFN0Q1NzhGNzU0ODUwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaoloa8ztnQPxUCKAJDMywXQCkQ5WBBiTcYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=hXCxCf0rmNrezd6-R4Y-rg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=Uz_QPuDTxExwaWM3H8p03oPNxocimviqVwYv1Irm66fPxCVA5DtsJH4V7j2JZm3SSArv1QtBk9IESJ6Q9Mwn9zgHWwtMwg7y38ljH3eBd_hvIkIIYpgtjjXSUiM&oh=00_AQWGjdIi4uV16fhLuR0hInjraLmDxiH9Nm3hbsrVM9sxwA&oe=6B2ADDA1",
+    "start": 3.5,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "top",
+   "line": 0,
+   "shows": "aerial view crowded city traffic",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_39644465.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "stock/pexels_38413586.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_36371109.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "luxury villa patio with private pool",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_38413547.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "infinity pool at modern villa",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_36371113.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "top view villa terrace pool",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_36720422.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "aerial view of luxury resort",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_41340156.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "door opening to bright hotel room",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_29681899.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "luxurious spacious living room interior",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8556285.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "luxury private villa infinity pool ocean view",
+  "exclusive resort private terrace sunset daylight",
+  "luxury hotel suite interior ocean panorama daylight"
+ ],
+ "llm_usd": 0.0482,
+ "niche": "travel club",
+ "hookscore": 56.8,
+ "ideascore": 62,
+ "ideascore_first": 49,
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Персональный маршрут"
+ ],
+ "offer": "персональный подбор маршрута",
+ "ad_end": true,
+ "end": "Напишите в WhatsApp · @globaltravelclib55.com",
+ "why": "Серия 1 из стратегии (презентация клубного формата через разрушение шаблонов стандартных туров). Использована механика донора #7 (1,3 млн просмотров) с контрастом массовых отелей и закрытых локаций клуба для перевода в WhatsApp.\nЧасть кадров — из вирусного ролика вашей ниши (13.2 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "tealorange"
+ },
+ "qa": {
+  "score": 60,
+  "parts": {
+   "hook": 11,
+   "relevance": 10,
+   "alive": 11,
+   "text": 11,
+   "match": 8,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Первые кадры показывают тихую виллу с бассейном, хотя речь идет о шумных пробках и суете города",
+   "Использованы случайные стоковые интерьеры не самого высокого качества, не передающие дух премиального отдыха",
+   "Синяя плашка на 0:04 выглядит как пустая заставка без видеоряда"
+  ],
+  "fix": "Show chaotic city traffic and crowds during the opening pain hook, then transition to stunning high-end private villas, and remove the random low-quality hotel room shots.",
+  "attempts": 2,
+  "ladder": [
+   "base:60",
+   "refill:56"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.061,
+  "calls": 13,
+  "by": {
+   "viral": 0.0008,
+   "place_of": 0.0001,
+   "script": 0.0043,
+   "create": 0.0555
+  }
+ }
+}

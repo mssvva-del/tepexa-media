@@ -1,0 +1,115 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s31",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Чувствуешь одиночество прямо сейчас?",
+ "lines": [
+  "Даже пророк Илия сидел у моря и думал, что один.",
+  "Напишите СЛОВО в WhatsApp, если вам нужна поддержка сегодня."
+ ],
+ "say": [
+  "Даже пророк Илия сидел у моря и думал, что один.",
+  "Напишите СЛОВО в вотсап, если вам нужна поддержка сегодня."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_39122725.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "person on bench overlooking sea",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_5992456.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "rocky coast by the sea",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_131985.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "waves rolling at sunset landscape",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_85303.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 1,
+   "shows": "woman walking on wooden bridge",
+   "cam": true
+  },
+  {
+   "src": "clients/e4e1d2e481db7a9640dc/donor_tt7674738317765676318_2.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "tt7674738317765676318",
+    "media": "https://v16m.tiktokcdn-us.com/413bb89d14e0c881569d4b7272ba6859/6b24777b/video/tos/useast8/tos-useast8-ve-0068c003-tx2/o8fEAbBIx9FJIIVNTFCfIREHCDpgfYAajQCqmq/?a=1233&bti=NEBzNTY6QGo6OjZALnAjNDQuYCMxNDNg&&bt=1619&ft=ha56B2WCjBk9w8cLOiXgp0~OaJS4_opiT6.W-ZBMEeF&mime_type=video_mp4&rc=ZDtlN2hnNWhmNGk0MzplN0BpanR1ZG45cnE0ZDMzaTczNEA0Y2IvXjIxNV8xLi5gYi5jYSMzcmNwMmRzXi5hLS1kMTJzcw%3D%3D&vvpl=1&l=202612171759197413FDF988B9FD139E7A&btag=e07088000",
+    "start": 21.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 1,
+   "shows": "girl showing colorful Bible notes",
+   "cam": true
+  }
+ ],
+ "stock_queries": [
+  "young person looking at sea sunset israel",
+  "thoughtful teen sitting alone on city bench",
+  "person typing on smartphone outdoors evening"
+ ],
+ "paid": true,
+ "end": "Напишите СЛОВО в WhatsApp",
+ "offer": "",
+ "caption": "Каждый сталкивается с чувством одиночества, но выход есть. Мы открыты для искреннего диалога. Напишите СЛОВО в WhatsApp. #одиночество #поддержка #израиль #вера\n\n👉 reels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "series": "Ты читаешь это не случайно",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Вирусный донор 2 (10,9M просмотров, формат 'ты не один'). Работает на личную тревогу и запрос на честную поддержку.\nЧасть кадров — из вирусного ролика вашей ниши (4.8 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "STRATEGY 06.12 (Sergey): main audience is now YOUTH, 16–25, Russian-speaking in Israel. Every video: bright, fast, alive, viral. Hook in the first 1–2 s (provocative question, myth vs fact, «POV:», «you were told… but», a surprising Hebrew word, a trending format); cuts every 1–2 s; bold motion text; energetic music; 8–20 s; ending CTA every time: comment a word / question, «пиши нам в WhatsApp», «сохрани и отправь другу». Topics youth care about: identity, loneliness, anxiety, meaning, faith vs science, relationships, social media pressure, «is the Bible fake?», Hebrew roots, life in Israel. Language: simple, «ты», modern, light humour; no preaching, no church jargon. Formats: street-style questions, myth-busting, quiz/guess, «3 facts», reaction-style, short dialogues.\nRussian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Big text NEVER over faces. Allowed footage: young people in Israel (city, beach, friends, study), Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters. FORBIDDEN in any frame: Torah scrolls or synagogue objects, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, praying hands on church pews. Say «Иешуа» or «Иисус»; framing is Jewish Christianity, no talit/kippah/menorah. No pressure, no promises, never «бесплатно», no gifts for coming, never address children or school-age kids directly.",
+ "hookscore": 63.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 62,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 13,
+   "text": 9,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Использованы случайные стоковые кадры вместо реальной израильской локации/молодежи общины"
+  ],
+  "fix": "Снимите живое видео с русскоязычной молодежью в Израиле, сместите титры с лиц и добавьте кадры дружеского общения общины.",
+  "attempts": 1,
+  "ladder": [
+   "base:62"
+  ],
+  "fails": [
+   "relevance",
+   "foreign_footage"
+  ]
+ },
+ "date": "2026-12-19 09:53 UTC"
+}

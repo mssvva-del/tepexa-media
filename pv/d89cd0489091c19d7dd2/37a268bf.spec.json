@@ -1,0 +1,86 @@
+{
+ "id": "at_06",
+ "lang": "en",
+ "paid": true,
+ "hook": "Black or white frames?",
+ "lines": [
+  "Black makes it stand out.",
+  "White goes with almost any house.",
+  "See both in our showroom, Marietta, GA.",
+  "So, black or white? Tell us in the comments."
+ ],
+ "say": [
+  "Black makes it stand out.",
+  "White goes with almost any house.",
+  "See both in our showroom, Marietta, GA.",
+  "So, black or white? Tell us in the comments."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Black or white window frames? Tell us your pick in the comments.\n\nSee both in person: 3778 Canton Rd, Marietta. Call 470-622-4895.\n\n#blackwindows #windowreplacement #mariettaga",
+ "why": "Вопрос зрителю: такие ролики собирают комментарии, а комментарии поднимают охват.",
+ "series": "Вопрос",
+ "kind": "own",
+ "date": "2026-12-30 18:00",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "SHOW_0.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_1.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_2.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_3.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_4.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_5.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_6.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_7.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_8.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_9.mp4",
+   "own": true,
+   "dur": 1.05
+  }
+ ],
+ "qa": {
+  "score": 91,
+  "pass": true,
+  "by": "gate"
+ }
+}

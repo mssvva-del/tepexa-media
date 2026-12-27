@@ -1,0 +1,88 @@
+{
+ "id": "at_12",
+ "lang": "en",
+ "paid": true,
+ "hook": "Crew is ready. Where are the windows?",
+ "lines": [
+  "Your crew is ready. Where are the windows?",
+  "We keep double-hung windows in stock, right here in Marietta.",
+  "Standard white. And Ply Gem.",
+  "Need them installed, too? We do that.",
+  "Got a job coming up? Call, and ask what's in stock."
+ ],
+ "say": [
+  "Your crew is ready. Where are the windows?",
+  "We keep double-hung windows in stock, right here in Marietta.",
+  "Standard white. And Ply Gem.",
+  "Need them installed, too? We do that.",
+  "Got a job coming up? Call, and ask what's in stock."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Crew is ready, but where are the windows? We keep double-hung windows in stock in Marietta: standard white and Ply Gem. Need them installed? We do that too.\n\nGot a job coming up? Call 470-622-4895 and ask what's in stock.\n3778 Canton Rd, Marietta.\n\n#contractors #vinylwindows #mariettaga",
+ "why": "Для подрядчиков: окна есть на складе в Marietta. Второй сегмент клиентов из вашего брифа.",
+ "series": "Строителям",
+ "kind": "own",
+ "date": "2027-01-05 16:18",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "SHOW_0.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_1.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_2.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_3.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_4.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_5.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_6.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_7.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_8.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_9.mp4",
+   "own": true,
+   "dur": 1.05
+  }
+ ],
+ "qa": {
+  "score": 88,
+  "pass": true,
+  "by": "gate"
+ }
+}

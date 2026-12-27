@@ -1,0 +1,129 @@
+{
+ "id": "508130acbbb08f9632c2",
+ "pv": "viral",
+ "plan_usd": 0.0036,
+ "company": "by_nadia",
+ "lang": "pl",
+ "hook": "Makijaż i fryzura w 1 miejscu",
+ "lines": [
+  "Przed ważnym wyjściem brakuje czasu na dwóch stylistów.",
+  "Tworzę spójny makijaż oraz fryzurę w jednych rękach.",
+  "Zrobiłam 7 fryzur w zaledwie 4,5 godziny.",
+  "Napisz w wiadomości prywatnej i zarezerwuj swój termin."
+ ],
+ "say": [
+  "Przed ważnym wyjściem brakuje czasu na dwóch stylistów.",
+  "Tworzę spójny makijaż oraz fryzurę w jednych rękach.",
+  "Zrobiłam siedem fryzur w zaledwie cztery i pół godziny.",
+  "Napisz w wiadomości prywatnej i zarezerwuj swój termin."
+ ],
+ "shots": [
+  {
+   "src": "clients/508130acbbb08f9632c2/donor_igDaEUezrC5ge_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "igDaEUezrC5ge",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQP2q08w5n0E5rN7F7GUcYwfOkECix0T3DOy4TxSvcCJcrCPw0aU27g6KHdgJq0z18fKjvVeuJ1Y61RHC6cIPFL4K0suCV_UEXy3yUU.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=HkFaw6B9kZoQ7kNvwGb-v1G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzIuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTAzNTQ3MzU0NTc0MTk3NiwiYXNzZXRfYWdlX2RheXMiOjE1NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5f84b41abf0132be&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84NjQ5MzQwNjczMEM3QzRCMjQ4Njg1ODZCNkVCNUY4MV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzhENEZFQThDRTkxNEY2MzBBODE4OEM5MUFDQzZEMUJEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACawmvKNv_DWAxUCKAJDMiwXQBvkWhysCDEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=Nf1v8Gedj98nkyYu2gVqBw&_nc_ss=703ba&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2j2Ng5oQbDf7w68sd2s42O-U4lAFSPrRW5Xs52F82-8D2E8zYOxP5kuDfJJKT_73QEHMSCFtRrzus2g2qkpr-SHvIb1JV6bNg1JPaGXXsCB6ZYEEnaQVH5Huzc&oh=00_AQU71seWK-TboGgV2IftgGLzGmwX3ZbRqB3uJR3SzzU3OQ&oe=6B0F1918",
+    "start": 2.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "Applying lip gloss on woman",
+   "cam": null
+  },
+  {
+   "src": "clients/508130acbbb08f9632c2/donor_igDG_Ph_VOXJb_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDG_Ph_VOXJb",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPw_0SpiKM4TYgQfsqK9fq0ngPUVVztPDLOqByxSx_JWFOrMp2-YNXP5NCAGQuGYt1rWsR9PsRCRdgVebqCGOez5a5129PE0adJbo4.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pKqzejT-D3kQ7kNvwEB06PY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTQ2MTkwOTg3NzI0MjU1LCJhc3NldF9hZ2VfZGF5cyI6NjMwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5b2f9fb0eab71095&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wOTRGOTFCQkU3MzdGQkU2ODU0RTg5NjY0Mjg2MkZBQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80MjUzNzA1MTczMDA5MTVfNDM5Mjg1NTg2NjMxMDY5NjAyOC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmvpe0m8ijrgMVAigCQzMsF0Asd0vGp--eGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=VrVl91a1EHrhjJzm1vGgpQ&_nc_ss=703ba&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-d_u3Z8Q8peVlQJB8DOE-WzGB55Kp-Py1PRxqVtwwDwZzCt4RJ1Y7rWZhEwfQmLMLD-JNvuWQQBm1CO41Z41gxbWtAAgZHLsz_VIKf5JyXwY0_9vwb8zjUNhEg&oh=00_AQXRvSQ3IUba6NGim5QBMpdkmqF9MHqJC1vtc7x27GixIg&oe=6B130842",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "Cleaning eye makeup with swab",
+   "cam": null
+  },
+  {
+   "src": "clients/508130acbbb08f9632c2/donor_igDG_Ph_VOXJb_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igDG_Ph_VOXJb",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPw_0SpiKM4TYgQfsqK9fq0ngPUVVztPDLOqByxSx_JWFOrMp2-YNXP5NCAGQuGYt1rWsR9PsRCRdgVebqCGOez5a5129PE0adJbo4.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pKqzejT-D3kQ7kNvwEB06PY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTQ2MTkwOTg3NzI0MjU1LCJhc3NldF9hZ2VfZGF5cyI6NjMwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5b2f9fb0eab71095&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wOTRGOTFCQkU3MzdGQkU2ODU0RTg5NjY0Mjg2MkZBQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80MjUzNzA1MTczMDA5MTVfNDM5Mjg1NTg2NjMxMDY5NjAyOC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmvpe0m8ijrgMVAigCQzMsF0Asd0vGp--eGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=VrVl91a1EHrhjJzm1vGgpQ&_nc_ss=703ba&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-d_u3Z8Q8peVlQJB8DOE-WzGB55Kp-Py1PRxqVtwwDwZzCt4RJ1Y7rWZhEwfQmLMLD-JNvuWQQBm1CO41Z41gxbWtAAgZHLsz_VIKf5JyXwY0_9vwb8zjUNhEg&oh=00_AQXRvSQ3IUba6NGim5QBMpdkmqF9MHqJC1vtc7x27GixIg&oe=6B130842",
+    "start": 9.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "Applying mascara on eye makeup",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7440196.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_16268879.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/508130acbbb08f9632c2/donor_igDG_Ph_VOXJb_2.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "igDG_Ph_VOXJb",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPw_0SpiKM4TYgQfsqK9fq0ngPUVVztPDLOqByxSx_JWFOrMp2-YNXP5NCAGQuGYt1rWsR9PsRCRdgVebqCGOez5a5129PE0adJbo4.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pKqzejT-D3kQ7kNvwEB06PY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTQ2MTkwOTg3NzI0MjU1LCJhc3NldF9hZ2VfZGF5cyI6NjMwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5b2f9fb0eab71095&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wOTRGOTFCQkU3MzdGQkU2ODU0RTg5NjY0Mjg2MkZBQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80MjUzNzA1MTczMDA5MTVfNDM5Mjg1NTg2NjMxMDY5NjAyOC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmvpe0m8ijrgMVAigCQzMsF0Asd0vGp--eGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=VrVl91a1EHrhjJzm1vGgpQ&_nc_ss=703ba&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-d_u3Z8Q8peVlQJB8DOE-WzGB55Kp-Py1PRxqVtwwDwZzCt4RJ1Y7rWZhEwfQmLMLD-JNvuWQQBm1CO41Z41gxbWtAAgZHLsz_VIKf5JyXwY0_9vwb8zjUNhEg&oh=00_AQXRvSQ3IUba6NGim5QBMpdkmqF9MHqJC1vtc7x27GixIg&oe=6B130842",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "shows": "Model showing finished makeup look",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "bridal makeup artist applying eyeshadow",
+  "elegant wedding hairstyle curling close up",
+  "woman looking in mirror glowing makeup"
+ ],
+ "llm_usd": 0.0193,
+ "hookscore": 68.8,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Napisz w wiadomości",
+  "Spójny look na ślub"
+ ],
+ "ad_end": true,
+ "end": "Napisz w wiadomości",
+ "why": "Серия «Портфолио мастера» на основе прямого пожелания клиента на польском языке. Использована вирусная механика демонстрации чистоты работы из ролика с 24,9 млн просмотров с конкретным фактом скорости мастера.\nЧасть кадров — из вирусного ролика вашей ниши (129.4 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "qa": {
+  "score": 80,
+  "parts": {
+   "hook": 16,
+   "relevance": 16,
+   "alive": 16,
+   "text": 12,
+   "match": 12,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Subtitles are broken into 1-2 words at a time at the bottom, making reading difficult",
+   "A static header plate covers the top area throughout the whole video",
+   "Robotic AI voiceover pronunciation in Polish sounds artificial and disjointed"
+  ],
+  "fix": "Use a natural human voiceover, display readable multi-word subtitles, and replace repetitive stock-like beauty shots with dynamic real clips showing complete hair-and-makeup transformations."
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0036
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "id": "9e5a24af06d4ddc783b8_h2",
+ "company": "Sayana Media",
+ "lang": "en",
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "hook": "This caviar ad had no film crew",
+ "lines": [
+  "No camera. No studio. No actors.",
+  "Sayana Media made this entire caviar ad with AI.",
+  "Plus an AI assistant that answers your leads at 2 AM.",
+  "Want ads like this? Book a call with Sayana Media."
+ ],
+ "shots": [
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/caviar.mp4",
+   "ss": 0,
+   "dur": 0.95,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/fjord.mp4",
+   "ss": 0,
+   "dur": 0.85,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/fish.mp4",
+   "ss": 0,
+   "dur": 0.9,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/spoon.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/jar.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/spoon2.mp4",
+   "ss": 0,
+   "dur": 1.05,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/neon.mp4",
+   "ss": 0,
+   "dur": 1.8,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/night.mp4",
+   "ss": 0,
+   "dur": 2.0,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/fjord.mp4",
+   "ss": 0.85,
+   "dur": 0.65,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/caviar.mp4",
+   "ss": 0.95,
+   "dur": 0.65,
+   "own": true
+  },
+  {
+   "src": "clients/9e5a24af06d4ddc783b8/cut/jar.mp4",
+   "ss": 1.3,
+   "dur": 1.1,
+   "own": true
+  }
+ ],
+ "end_text": [
+  "Book a call",
+  "sayanamedia.com"
+ ],
+ "ad_end": true,
+ "end": "Book a call · sayanamedia.com",
+ "caption_style": {
+  "key": "ff3ea5",
+  "band": "3b1d8f"
+ },
+ "palette": {
+  "key": "ff3ea5",
+  "band": "3b1d8f",
+  "from": "hand"
+ },
+ "kind": "own",
+ "say": [
+  "No camera. No studio. No actors.",
+  "Sah-yah-nah Media made this entire caviar ad with AI.",
+  "Plus an AI assistant that answers your leads at 2 AM.",
+  "Want ads like this? Book a call with Sah-yah-nah Media."
+ ]
+}

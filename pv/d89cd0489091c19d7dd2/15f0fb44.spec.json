@@ -1,0 +1,88 @@
+{
+ "id": "at_09",
+ "lang": "en",
+ "paid": true,
+ "hook": "New siding from $9.59 / sq. ft.",
+ "lines": [
+  "New siding. From nine fifty-nine a square foot.",
+  "It's fiber cement: strong, and made for bad weather.",
+  "The price covers materials, installation, and removing the old siding.",
+  "Painting is extra. You know that before we start.",
+  "Call us, and get the number for your house."
+ ],
+ "say": [
+  "New siding. From nine fifty-nine a square foot.",
+  "It's fiber cement: strong, and made for bad weather.",
+  "The price covers materials, installation, and removing the old siding.",
+  "Painting is extra. You know that before we start.",
+  "Call us, and get the number for your house."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "New siding from $9.59 per sq. ft. What's in that price? Fiber cement materials, installation, and removal of the old siding. Painting is extra.\n\nMetro Atlanta: call 470-622-4895 and get the number for your house.\n\n#fibercementsiding #sidingreplacement #atlantahomes",
+ "why": "В вашей рекламе чаще всего нажимали на цену сайдинга. Здесь сразу видно, что в неё входит.",
+ "series": "Цена",
+ "kind": "own",
+ "date": "2027-01-02 16:41",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "SHOW_0.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_1.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_2.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_3.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_4.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_5.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_6.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_7.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_8.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_9.mp4",
+   "own": true,
+   "dur": 1.05
+  }
+ ],
+ "qa": {
+  "score": 82,
+  "pass": true,
+  "by": "gate"
+ }
+}

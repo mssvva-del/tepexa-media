@@ -1,0 +1,131 @@
+{
+ "id": "38637cb6154900468375",
+ "pv": "viral",
+ "plan_usd": 0.0041,
+ "company": "Ganzza",
+ "lang": "en",
+ "hook": "Freight moving in 1 hour",
+ "lines": [
+  "Urgent freight delays can completely shut down your business.",
+  "Fast logistics keeps cargo moving smoothly across forty-eight states.",
+  "We launch direct point-to-point delivery within 1 hour.",
+  "Visit ganzza.com now to get your instant freight quote."
+ ],
+ "say": [
+  "Urgent freight delays can completely shut down your business.",
+  "Fast logistics keeps cargo moving smoothly across forty eight states.",
+  "We launch direct point to point delivery within one hour.",
+  "Visit ganzza dot com now to get your instant freight quote."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_39189857.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/38637cb6154900468375/s0.png",
+   "dur": 1.5,
+   "fit": "pad"
+  },
+  {
+   "src": "stock/pexels_37805320.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/38637cb6154900468375/gal_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "pink neon outlined delivery truck",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_35210503.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "clients/38637cb6154900468375/s2.png",
+   "dur": 3,
+   "fit": "pad"
+  }
+ ],
+ "stock_queries": [
+  "box truck highway driving daylight",
+  "warehouse loading cargo pallet forklift",
+  "freight truck trailer driving sunny road"
+ ],
+ "llm_usd": 0.0219,
+ "niche": "expedite freight",
+ "hookscore": 74.0,
+ "ideascore": 73,
+ "end_text": [
+  "Get your quote",
+  "Moving in 1 hour"
+ ],
+ "offer": "Direct point-to-point delivery",
+ "ad_end": true,
+ "end": "Get your quote · ganzza.com",
+ "palette": {
+  "key": "dd3594",
+  "band": "d50379",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "dd3594",
+  "band": "d50379"
+ },
+ "why": "Серия 1 «Expedite Standard» по стратегии. Используется формула конкретного тайминга («[Result] in [N hours]»), опирающаяся на интерес к скорости подачи транспорта из анализа ниши (ролики с регламентами до 243 тыс. просмотров) для конверсии B2B-грузоотправителей в заявки на расчет.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "slam",
+  "transitions": "cut",
+  "scenes": [
+   "counter"
+  ],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 9,
+   "alive": 11,
+   "text": 11,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Forklift footage with foreign branding is repeated multiple times (0:01, 0:09, 0:13)",
+   "Another truck company branding ('Naturally A Deal', dot numbers) visible at 0:12",
+   "Contains Indian/foreign container truck at 0:07 not fitting US expedite freight service",
+   "The video heavily relies on UI animations/screen recordings rather than authentic trucking and dispatch operations"
+  ],
+  "fix": "Replace the repeated forklift footage and foreign container trucks with real clips of US expedite sprinters and straight trucks in transit or being loaded.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "rule_break",
+   "foreign_footage",
+   "hook",
+   "text"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0041
+  }
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "at_10",
+ "lang": "en",
+ "paid": true,
+ "hook": "OLD or NEW? Take a guess.",
+ "lines": [
+  "Old window, or new window? Take a guess.",
+  "Number one. Look at the frame. Old.",
+  "Number two. That one's new.",
+  "Number three, careful... Old!",
+  "Three out of three? Now go look at yours."
+ ],
+ "say": [
+  "Old window, or new window? Take a guess.",
+  "Number one. Look at the frame. Old.",
+  "Number two. That one's new.",
+  "Number three, careful... Old!",
+  "Three out of three? Now go look at yours."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Old window or new window? Three photos, three guesses.\n\nHow many did you get right? Tell us in the comments.\nA&T, window replacement in Metro Atlanta: 470-622-4895.\n\n#windowreplacement #oldornew #atlantahomes",
+ "why": "Игра «старое или новое»: зритель ждёт ответа и пишет свой результат в комментариях.",
+ "series": "Вопрос",
+ "kind": "own",
+ "date": "2027-01-03 17:52",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "SHOW_0.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_1.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_2.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_3.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_4.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_5.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_6.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_7.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_8.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_9.mp4",
+   "own": true,
+   "dur": 1.05
+  }
+ ],
+ "qa": {
+  "score": 88,
+  "pass": true,
+  "by": "gate"
+ }
+}

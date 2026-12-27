@@ -1,0 +1,88 @@
+{
+ "id": "at_11",
+ "lang": "en",
+ "paid": true,
+ "hook": "Measure this before you call.",
+ "lines": [
+  "Measure this before you call anyone about windows.",
+  "The width, plus the height. In inches.",
+  "Say thirty-six, plus sixty. That's ninety-six.",
+  "Up to a hundred and one, our price doesn't change: four seventy-nine if you're replacing wood, six twenty-nine if it's aluminum.",
+  "So, what's your number? Call A and T."
+ ],
+ "say": [
+  "Measure this before you call anyone about windows.",
+  "The width, plus the height. In inches.",
+  "Say thirty-six, plus sixty. That's ninety-six.",
+  "Up to a hundred and one, our price doesn't change: four seventy-nine if you're replacing wood, six twenty-nine if it's aluminum.",
+  "So, what's your number? Call A and T."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Measure this before you call about windows: width + height, in inches. Example: 36\" + 60\" = 96\".\n\nUp to 101\", our price stays the same: $479 per window replacing wood, $629 replacing aluminum + capping. Installed, minimum 6 windows.\n\nWhat's your number? 470-622-4895\n\n#windowreplacement #homeownertips #mariettaga",
+ "why": "Полезный совет перед звонком: человек сам меряет окно и сразу понимает цену.",
+ "series": "Совет",
+ "kind": "own",
+ "date": "2027-01-04 18:09",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "SHOW_0.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_1.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_2.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_3.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_4.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_5.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_6.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_7.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_8.mp4",
+   "own": true,
+   "dur": 1.05
+  },
+  {
+   "src": "SHOW_9.mp4",
+   "own": true,
+   "dur": 1.05
+  }
+ ],
+ "qa": {
+  "score": 94,
+  "pass": true,
+  "by": "gate"
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "602ba44daa5a11097392",
+ "pv": "viral",
+ "plan_usd": 0.0359,
+ "company": "Eli's Walking Tours",
+ "lang": "ru",
+ "hook": "Туристы упускают эту улицу Филадельфии",
+ "lines": [
+  "Большинство туристов упускают самое интересное на старых улицах.",
+  "Это исторические фасады Филадельфии с многовековой архитектурой.",
+  "Мы гуляем по городу, раскрывая тайны отцов-основателей.",
+  "Забронируйте место на сайте eli-walking.tours с печатным гидом."
+ ],
+ "say": [
+  "Большинство туристов упускают самое интересное на старых улицах.",
+  "Это исторические фасады Филадельфии с многовековой архитектурой.",
+  "Мы гуляем по городу, раскрывая тайны отцов-основателей.",
+  "Забронируйте место на сайте эли вокинг турс с печатным гидом."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38167876.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_25.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "fy": 0.5,
+   "line": 2,
+   "shows": "First Bank of the United States",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_37258796.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_20685205.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "stock/pexels_39513188.mp4",
+   "ss": 1,
+   "dur": 3,
+   "line": 3,
+   "shows": "hand holding sketchbook with architectural sketch",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "Elfreths Alley Philadelphia cobblestone historic street daylight",
+  "Old City Philadelphia brick historic buildings sunny",
+  "Independence Hall Philadelphia historic architecture exterior"
+ ],
+ "llm_usd": 0.0552,
+ "niche": "walking tours",
+ "hookscore": 68.8,
+ "ideascore": 70,
+ "ideascore_first": 65,
+ "engine": "fish",
+ "fish_voice": "48ec28a45588422b977a86460c11977f",
+ "end_text": [
+  "Забронируйте место на са",
+  "Печатный гид в подарок"
+ ],
+ "offer": "печатный гид по секретным локациям в подарок",
+ "ad_end": true,
+ "end": "Забронируйте место на сайте · eli-walking.tours",
+ "why": "Серия 1 («Philly Honest Walk») с хуком-разоблачением о скрытой жемчужине города, основанная на вирусном интересе к аутентичным улочкам Филадельфии (донор с 6,1M просмотров). Ролик сразу называет конкретную локацию — Elfreth's Alley, вовлекая самостоятельных путешественников и приводя их к бронированию на сайте.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 68,
+  "parts": {
+   "hook": 14,
+   "relevance": 11,
+   "alive": 12,
+   "text": 13,
+   "match": 10,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Повторяются одинаковые кадры: вид с высоты на Сити-холл (0:00, 0:02, 0:09) и фахверковая европейская улочка (0:05, 0:10)",
+   "Кадр с фахверковыми домами на брусчатке (0:05, 0:10) явно из Европы, а не из Филадельфии"
+  ],
+  "fix": "Замените европейскую фахверковую улицу и скетчбук на реальные аутентичные улицы Филадельфии (например, Elfreth's Alley) и уберите повторяющиеся планы.",
+  "attempts": 3,
+  "ladder": [
+   "base:68",
+   "nostock:68",
+   "refill:62"
+  ],
+  "fails": [
+   "relevance",
+   "foreign_footage",
+   "hook",
+   "alive"
+  ]
+ },
+ "cost": {
+  "usd": 0.053,
+  "calls": 12,
+  "by": {
+   "viral": 0.0007,
+   "place_of": 0.0002,
+   "script": 0.005,
+   "create": 0.0467
+  }
+ }
+}

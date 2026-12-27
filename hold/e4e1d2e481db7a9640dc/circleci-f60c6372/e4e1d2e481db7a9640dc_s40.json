@@ -1,0 +1,75 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s40",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Что на самом деле значит благословение?",
+ "lines": [
+  "Древние строки Писания хранят глубокий смысл привычных слов.",
+  "Среди природы пустыни значение слова раскрывается с новой силой.",
+  "В древней земле звучит обещание Творца для всех народов.",
+  "Напиши БРАХА в комментариях, чтобы увидеть глубину оригинального языка Писания."
+ ],
+ "say": [
+  "Древние строки Писания хранят глубокий смысл привычных слов.",
+  "Среди природы пустыни значение слова раскрывается с новой силой.",
+  "В древней земле звучит обещание Творца для всех народов.",
+  "Напиши БРАХА в комментариях, чтобы увидеть глубину оригинального языка Писания."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38169603.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "writing calligraphy with dip pen",
+   "cam": null
+  },
+  {
+   "src": "stock/pixabay_130438.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "stock/pixabay_130438.mp4",
+   "ss": 2.5,
+   "dur": 1.5,
+   "wlen": 1.5
+  },
+  {
+   "src": "stock/pexels_30402660.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "Hebrew calligraphic text on parchment close up",
+  "young people group meeting talking smiling Israel",
+  "hands holding open Bible outside daylight",
+  "pastor speaking friendly discussion group outdoors"
+ ],
+ "paid": true,
+ "end": "Напиши БРАХА в комментариях",
+ "offer": "",
+ "caption": "Раскрываем ивритский корень слова благословение: почему это действие, а не пустые слова. Напиши БРАХА в комментариях! mdbaisrael.com #библиябезмифов #иврит #браха #бытие\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Иврит: что теряется в переводе",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Серия «Иврит: что теряется в переводе». Глубокий 4-строчный разбор корня БРАХА с конкретной ссылкой (Бытие 12:2) по правилу DEEPER.",
+ "rules": "Russian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Audience: YOUTH 16–25, Russian-speaking in Israel. Hook 1–2 s (question, myth vs fact, «POV», a surprising Hebrew word); a cut every ≤1.5 s; 15–20 s; language simple, «ты», light humour, no preaching, no church jargon. Big text NEVER over faces.\nDEEPER + MORE VIRAL: every video = one real insight (Hebrew word / root → example → verse reference), not slogans. End: comment-bait CTA (write a WORD in the comments, own word per video). No phone numbers, no WhatsApp, no meeting ads in the voice.\nFootage: the community's OWN videos (services, youth, people) first; allowed: young people in Israel, Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters.\nFORBIDDEN in any frame: Torah scrolls or synagogue objects, Torah case or mantle, talit, menorah, tefillin, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, damaged / torn / cracked / burning Bibles or holy books, close-up faces of children, Christmas tree or New Year / winter holiday decorations, praying hands on church pews.\nSay «Иешуа» or «Иисус»; Jewish Christianity framing. No pressure, no promises, never «бесплатно», no gifts for coming, never address children directly.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКОЙ, ПРАВДА, СПИСОК, ХЕТ, КОРНИ, АМИНЬ, ШАЛОМ, НЕФЕШ, РУАХ, ХЕСЕД, ПАВЕЛ",
+ "hookscore": 62.4,
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "minimal",
+  "transitions": "graphic",
+  "scenes": [
+   "chat"
+  ],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ }
+}

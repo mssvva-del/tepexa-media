@@ -1,0 +1,102 @@
+{
+ "id": "0e0bf041b5f3b62f6a69_h1",
+ "company": "Preen",
+ "lang": "he",
+ "engine": "fish",
+ "fish_voice": "e1edebf6ea454244a902c10e79d59b1c",
+ "hook": "איך בוחרים את המטפל הנכון?",
+ "lines": [
+  "רוצים טיפול אסתטי, אבל לא יודעים אצל מי?",
+  "בפרין מוצאים טיפולים ורופאים במקום אחד.",
+  "מסמנים אזור בגוף, ומקבלים טיפולים שמתאימים לכם.",
+  "חפשו את המטפל שלכם עכשיו בפרין."
+ ],
+ "shots": [
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/q1.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/q2.mp4",
+   "ss": 0,
+   "dur": 0.9,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/model.jpg",
+   "dur": 0.65,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/tlogo.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/t72.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/t51.mp4",
+   "ss": 0,
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/t60.mp4",
+   "ss": 0,
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/t63.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/t69.mp4",
+   "ss": 0,
+   "dur": 0.9,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/t75.mp4",
+   "ss": 0,
+   "dur": 0.9,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/consult.jpg",
+   "dur": 1.05,
+   "own": true
+  },
+  {
+   "src": "clients/0e0bf041b5f3b62f6a69/cut/logo2.mp4",
+   "ss": 0,
+   "dur": 1.82,
+   "own": true
+  }
+ ],
+ "end_text": [
+  "היכנסו לאתר",
+  "Preen.co.il"
+ ],
+ "ad_end": true,
+ "end": "היכנסו לאתר · Preen.co.il",
+ "caption_style": {
+  "key": "c27aa8",
+  "band": "3b2233"
+ },
+ "palette": {
+  "key": "c27aa8",
+  "band": "3b2233",
+  "from": "hand"
+ },
+ "kind": "own"
+}

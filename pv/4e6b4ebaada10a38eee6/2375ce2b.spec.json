@@ -1,0 +1,126 @@
+{
+ "id": "4e6b4ebaada10a38eee6_h1",
+ "company": "europraca.com.ua",
+ "lang": "uk",
+ "hook": "Склад TEMU: 31 zł на годину",
+ "lines": [
+  "Склад TEMU у Польщі шукає людей.",
+  "31 zł на годину — до 9 600 zł чистими.",
+  "Житло з першого дня, доїзд — 0 грн.",
+  "Без знання мови й передоплат.",
+  "Заявка — на europraca.com.ua"
+ ],
+ "say": [
+  "Склад TEMU у Польщі шукає людей.",
+  "Тридцять один злотий на годину, до дев'яти тисяч шестисот чистими.",
+  "Житло з першого дня, доїзд — нуль гривень.",
+  "Без знання мови й передоплат.",
+  "Заявка — на сайті Європраца."
+ ],
+ "end_text": [
+  "Залишай заявку",
+  "europraca.com.ua"
+ ],
+ "ad_end": true,
+ "end": "Залишай заявку · europraca.com.ua",
+ "caption_style": {
+  "key": "ffd23f",
+  "band": "1f4fa8"
+ },
+ "palette": {
+  "key": "ffd23f",
+  "band": "1f4fa8",
+  "from": "hand"
+ },
+ "kind": "stock",
+ "engine": "eleven",
+ "eleven_voice": "EXAVITQu4vr4xnSDxMaL",
+ "shots": [
+  {
+   "src": "stock/pexels_38052460.mp4",
+   "ss": 2,
+   "dur": 1.4,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_16971219.mp4",
+   "ss": 3,
+   "dur": 1.34,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_40033690.mp4",
+   "ss": 1,
+   "dur": 1.7,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_9603569.mp4",
+   "ss": 4,
+   "dur": 1.66,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_6169102.mp4",
+   "ss": 4,
+   "dur": 1.7,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_7986204.mp4",
+   "ss": 2,
+   "dur": 1.6,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_36538096.mp4",
+   "ss": 2,
+   "dur": 1.42,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_15170997.mp4",
+   "ss": 5,
+   "dur": 1.3,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_41467079.mp4",
+   "ss": 3,
+   "dur": 1.26,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_37651089.mp4",
+   "ss": 3,
+   "dur": 1.3,
+   "own": false
+  },
+  {
+   "src": "stock/pexels_7019230.mp4",
+   "ss": 10,
+   "dur": 1.42,
+   "own": false
+  }
+ ],
+ "qa": {
+  "score": 82,
+  "pass": true,
+  "parts": {
+   "hook": 15,
+   "relevance": 16,
+   "alive": 16,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "problems": [
+   "At 00:04-00:06 generic handoff of boxes feels slightly stock/abstract compared to warehouse operations",
+   "Robotic AI voiceover lacks warmth"
+  ],
+  "fix": "Replace the generic stock clip of passing cardboard boxes with real warehouse packing or conveyor footage, and use a more natural voiceover.",
+  "by": "hand 11.12, worker.py gate"
+ },
+ "paid": true,
+ "caption": "Склад TEMU у Польщі шукає працівників: 31 zł на годину — до 9 600 zł чистими.\nЖитло з першого дня, доїзд — 0 грн. Без знання мови й передоплат.\n\nЗалишай заявку: europraca.com.ua"
+}

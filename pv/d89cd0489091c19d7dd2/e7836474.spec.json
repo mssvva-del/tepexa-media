@@ -1,0 +1,106 @@
+{
+ "id": "at_08",
+ "lang": "en",
+ "paid": true,
+ "hook": "Windows sweating? Check the frame.",
+ "lines": [
+  "If it's aluminum, that's often why. The metal gets cold, and water builds up on it.",
+  "We take the old aluminum out, and put insulated vinyl in.",
+  "Then we wrap the outside trim in new metal.",
+  "$629 a window, installed. Got aluminum? Call A&T."
+ ],
+ "say": [
+  "If it's aluminum, that's often why. The metal gets cold, and water builds up on it.",
+  "We take the old aluminum out, and put insulated vinyl in.",
+  "Then we wrap the outside trim in new metal.",
+  "$629 a window, installed. Got aluminum? Call A&T."
+ ],
+ "end_text": [
+  "Call 470-622-4895"
+ ],
+ "caption": "Windows sweating? Check the frame. Old aluminum gets cold, and water builds up on it.\n\nWe replace aluminum windows with insulated vinyl and wrap the outside trim in new metal: $629 per window, installed. Minimum 6 windows, up to 101\" (width + height) each.\n\nGot aluminum windows? Call 470-622-4895.\n\n#aluminumwindows #windowreplacement #atlantahomes",
+ "why": "По вашей просьбе: ролик про алюминиевые окна, кадры из интернета с лицензией. Начинаем с проблемы, которую знает каждый владелец таких окон: вода на раме.",
+ "series": "Совет",
+ "kind": "own",
+ "date": "2026-12-29 17:37",
+ "niche": "window installation",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "engine": "fish",
+ "shots": [
+  {
+   "src": "pexels_5192033.mp4",
+   "own": 0,
+   "dur": 1.1
+  },
+  {
+   "src": "pexels_5192033.mp4",
+   "own": 0,
+   "dur": 1.1
+  },
+  {
+   "src": "pexels_38782629.mp4",
+   "own": 0,
+   "dur": 1.1
+  },
+  {
+   "src": "pexels_38782629.mp4",
+   "own": 0,
+   "dur": 1.1
+  },
+  {
+   "src": "pexels_5192033.mp4",
+   "own": 0,
+   "dur": 1.1
+  },
+  {
+   "src": "pexels_39218436.mp4",
+   "own": 0,
+   "dur": 1.1
+  },
+  {
+   "src": "AT8_1.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT8_2.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT8_3.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "pexels_31751364.mp4",
+   "own": 0,
+   "dur": 1.1
+  },
+  {
+   "src": "AT8_4.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT8_5.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT8_6.mp4",
+   "own": true,
+   "dur": 1.1
+  },
+  {
+   "src": "AT8_7.mp4",
+   "own": true,
+   "dur": 1.1
+  }
+ ],
+ "qa": {
+  "score": 93,
+  "pass": true,
+  "by": "gate"
+ }
+}

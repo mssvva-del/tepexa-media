@@ -1,0 +1,19 @@
+{
+ "id": "enc_b3_unabrocha",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Yo: «solo necesito una brocha»",
+ "lines": [
+  "También yo:",
+  "¿Cuántas tienes tú?"
+ ],
+ "caption": "Yo: «solo necesito una brocha». También yo: 😅\n¿Cuántas tienes tú? Cuéntanos en comentarios.\n\n#maquillaje #brochasdemaquillaje #humor #makeuplover #encanto",
+ "kind": "meme",
+ "style": "new format batch3",
+ "qa": {
+  "pass": true,
+  "score": 87,
+  "note": "gate 23.12"
+ }
+}

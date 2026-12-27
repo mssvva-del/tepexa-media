@@ -1,0 +1,169 @@
+{
+ "id": "d89cd0489091c19d7dd2",
+ "plan_usd": 0.0468,
+ "company": "A&T Contractors",
+ "lang": "en",
+ "hook": "Drafty windows wasting your money?",
+ "lines": [
+  "Drafty old windows drive up Atlanta heating bills.",
+  "We supply and install energy-efficient vinyl windows cleanly.",
+  "Call us for window replacement measurements."
+ ],
+ "say": [
+  "Drafty old windows drive up Atlanta heating bills.",
+  "We supply and install energy-efficient vinyl windows cleanly.",
+  "Call us for window replacement measurements."
+ ],
+ "shots": [
+  {
+   "src": "manual/0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 0
+  },
+  {
+   "src": "manual/1.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true,
+   "line": 1
+  },
+  {
+   "src": "manual/2.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true,
+   "line": 1
+  },
+  {
+   "src": "manual/3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 2
+  },
+  {
+   "src": "manual/4.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 2
+  },
+  {
+   "src": "manual/5.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true,
+   "line": 2
+  },
+  {
+   "src": "manual/6.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "own": true,
+   "line": 3
+  },
+  {
+   "src": "manual/7.mp4",
+   "ss": 0,
+   "dur": 3,
+   "own": true,
+   "line": 3
+  }
+ ],
+ "stock_queries": [
+  "hands tilting open white vinyl window daylight trees",
+  "contractor installing new modern vinyl window frame indoor",
+  "close up person locking clean modern window latch"
+ ],
+ "llm_usd": 0.072,
+ "niche": "window installation",
+ "ideascore": 60,
+ "engine": "fish",
+ "fish_voice": "542fc7aab61e4561bae5ebd536d717c0",
+ "end_text": [
+  "Call us",
+  "Clean Window Installation"
+ ],
+ "ad_end": true,
+ "end": "Call us +1-470-622-4895",
+ "why": "Series 4 focusing on energy efficiency and drafty window replacement for Atlanta homeowners, opening directly with hands tilting the sash open as instructed by the client correction.",
+ "rules": "The client's request for this video (must be visible on screen): TEAM: SILENT. English only (voice, titles, caption, call to action), for homeowners in the Atlanta area. Topic: drafty old windows and what a clean window replacement looks like. Do NOT mention sliding or patio doors. First shot: the hands tilting the window sash open, bright, with trees outside. Bo\n\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «TEAM: SILENT. English only (voice, titles, caption, call to action), for homeowners in the Atlanta area. Topic: drafty old windows and what a clean window replacement looks like. Do NOT mention sliding or patio doors. First shot: the hands tilting the window sash open, bright, with trees outside. Body: his own clips of the window being installed and opened. No packed window in plastic wrap, no sti»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "craft",
+  "grade": "film"
+ },
+ "cut": [
+  {
+   "src": "manual/0.mp4",
+   "dur": 1.2,
+   "own": true
+  },
+  {
+   "src": "manual/1.mp4",
+   "dur": 1.1,
+   "speed": 1.7,
+   "own": true
+  },
+  {
+   "src": "manual/2.mp4",
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "manual/3.mp4",
+   "dur": 1.12,
+   "own": true
+  },
+  {
+   "src": "manual/4.mp4",
+   "dur": 1.08,
+   "own": true
+  },
+  {
+   "src": "manual/5.mp4",
+   "dur": 1.1,
+   "speed": 1.7,
+   "own": true
+  },
+  {
+   "src": "manual/6.mp4",
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "manual/7.mp4",
+   "dur": 1.32,
+   "own": true
+  }
+ ],
+ "manual": true,
+ "qa": {
+  "score": 89,
+  "parts": {
+   "hook": 17,
+   "relevance": 19,
+   "alive": 17,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "No urgent fixes needed; you could make the auto-captions larger and centered in the upper middle to avoid overlapping window details.",
+  "attempts": 1,
+  "ladder": [
+   "base:89"
+  ],
+  "fails": [],
+  "hard": []
+ },
+ "caption": "Drafty windows wasting your money?\n\nDrafty old windows drive up Atlanta heating bills. We supply and install energy-efficient vinyl windows cleanly. Call us for window replacement measurements: +1-470-622-4895."
+}

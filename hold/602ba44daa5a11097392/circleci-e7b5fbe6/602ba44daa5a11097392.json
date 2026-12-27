@@ -1,0 +1,119 @@
+{
+ "id": "602ba44daa5a11097392",
+ "pv": "viral",
+ "plan_usd": 0.0306,
+ "company": "Eli's Walks",
+ "lang": "ru",
+ "hook": "Тихие улочки Филадельфии мимо туристов",
+ "lines": [
+  "Большинство туристов спешат мимо тихих улочек Филадельфии.",
+  "На Элфретс Элли каждый старинный кирпич скрывает историю.",
+  "Мы гуляем полтора часа без нудных лекций.",
+  "Бронируйте прогулку на сайте eli-walking.tours прямо сейчас."
+ ],
+ "say": [
+  "Большинство туристов спешат мимо тихих улочек Филадельфии.",
+  "На Элфретс Элли каждый старинный кирпич скрывает историю.",
+  "Мы гуляем полтора часа без нудных лекций.",
+  "Бронируйте прогулку на сайте эли вокинг турс прямо сейчас."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_39310558.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_22.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 1,
+   "shows": "Historic brick houses along Elfreth's Alley",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_20685205.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/602ba44daa5a11097392/gal_20.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.5,
+   "fy": 0.5,
+   "line": 1,
+   "shows": "Independence Hall tower and statue",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "historic brick cobblestone street daylight philadelphia",
+  "old colonial brick building alley architecture",
+  "historic lantern stone sidewalk sunlight"
+ ],
+ "llm_usd": 0.0531,
+ "niche": "walking tours",
+ "hookscore": 68.8,
+ "ideascore": 62,
+ "ideascore_first": 55,
+ "engine": "fish",
+ "fish_voice": "48ec28a45588422b977a86460c11977f",
+ "end_text": [
+  "Бронируйте на сайте",
+  "Честные экскурсии"
+ ],
+ "ad_end": true,
+ "end": "Бронируйте на сайте · eli-walking.tours",
+ "why": "Серия 1 из стратегии с хуком через незаметную историческую деталь старого города. Цель — показать экспертный инсайдерский подход и направить на бронирование прогулки на сайте.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 66,
+  "parts": {
+   "hook": 11,
+   "relevance": 13,
+   "alive": 10,
+   "text": 12,
+   "match": 11,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Повтор одних и тех же статичных кадров (здание Независимости и кирпичные дома крутятся по кругу)",
+   "Статичные фотографии без выраженной динамики на нескольких планах",
+   "Кадр 0:04 с мощеной улочкой выглядит как стоковый европейский переулок, а не Филадельфия"
+  ],
+  "fix": "Замените статичные фото и повторные кадры на живые видеопроходки по колоритным скрытым улочкам Филадельфии с динамичным движением камеры.",
+  "attempts": 2,
+  "ladder": [
+   "base:66",
+   "nostock:65"
+  ],
+  "fails": [
+   "hook",
+   "alive",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.035,
+  "calls": 10,
+  "by": {
+   "viral": 0.0007,
+   "place_of": 0.0002,
+   "script": 0.005,
+   "create": 0.029
+  }
+ }
+}

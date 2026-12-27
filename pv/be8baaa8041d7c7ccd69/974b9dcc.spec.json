@@ -1,0 +1,126 @@
+{
+ "id": "be8baaa8041d7c7ccd69_r",
+ "pv": "viral",
+ "plan_usd": 0.0,
+ "company": "Holy Simchas",
+ "lang": "en",
+ "hook": "Why your simcha dance floor empties",
+ "lines": [
+  "Awkward music pauses quickly drain your event energy.",
+  "A vibrant party keeps the dance floor moving.",
+  "Our team reads the room to keep crowds moving.",
+  "Message us on WhatsApp for your event date."
+ ],
+ "say": [
+  "Awkward music pauses quickly drain your event energy.",
+  "A vibrant party keeps the dance floor moving.",
+  "Our team reads the room to keep crowds moving.",
+  "Message us on WhatsApp for your event date."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_12330889.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "Close-up of sound mixer knobs",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8114958.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "Lit-up DJ audio mixer console",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8114968.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "Hand adjusting sound board fader",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7271357.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "DJ hand operating mixing equipment",
+   "cam": null
+  },
+  {
+   "src": "clients/be8baaa8041d7c7ccd69/gal_0.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "Holy Simchas logo animation",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "dj mixer console illuminated knobs close up",
+  "hands adjusting sound mixer sliders party event",
+  "event celebration party lights energetic blur motion"
+ ],
+ "llm_usd": 0.0205,
+ "niche": "simcha dj",
+ "hookscore": 68.2,
+ "ideascore": 71,
+ "end_text": [
+  "Message on WhatsApp",
+  "Holy Interactive DJ"
+ ],
+ "offer": "Holy Interactive DJ Experience",
+ "ad_end": true,
+ "end": "Message on WhatsApp · holysimchas.org",
+ "palette": {
+  "key": "f6d961",
+  "band": "94823a",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "f6d961",
+  "band": "94823a"
+ },
+ "why": "Built from Series #1 and Series #4 using the 'Why your [X] [specific symptom]' viral mechanic (adapted from high-energy entrance and transition formats with up to 14.9M views) to target simcha planning anxieties and convert viewers via direct WhatsApp inquiries.\nSome shots come from a viral video in your niche (24.8M views) to boost reach; your product and call to action open and close the video.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "pov",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [
+   "chat",
+   "card3d"
+  ],
+  "ending": "offer",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 58,
+  "parts": {
+   "hook": 13,
+   "relevance": 9,
+   "alive": 10,
+   "text": 10,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Generic close-up stock shots of mixing consoles without showing actual simchas, dancing, or crowds"
+  ],
+  "fix": "Replace the static graphics, fake chat animations, and generic mixer close-ups with real, high-energy clips of guests dancing at a live religious simcha and the DJ engaging the crowd.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "refill:58"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "rule_break",
+   "foreign_footage",
+   "hook",
+   "match"
+  ]
+ }
+}

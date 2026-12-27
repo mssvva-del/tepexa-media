@@ -1,0 +1,152 @@
+{
+ "id": "9ab223eac0e67ac8dd9d",
+ "pv": "viral",
+ "plan_usd": 0.0417,
+ "company": "Fayman Group",
+ "lang": "he",
+ "hook": "החצר שלכם הופכת לתנור בקיץ",
+ "lines": [
+  "בלי פתרון הצללה נכון החצר הופכת לתנור לוהט.",
+  "אנחנו מתקינים פרגולות חזקות ודקים איכותיים בדיוק מקסימלי.",
+  "ההתקנה המדויקת מחזיקה מעמד שנים ארוכות בלי תחזוקה.",
+  "שלחו לנו הודעה בפרטי לתיאום ייעוץ ומדידה בחצר."
+ ],
+ "say": [
+  "בלי פתרון הצללה נכון החצר הופכת לתנור לוהט.",
+  "אנחנו מתקינים פרגולות חזקות ודקים איכותיים בדיוק מקסימלי.",
+  "ההתקנה המדויקת מחזיקה מעמד שנים ארוכות בלי תחזוקה.",
+  "שלחו לנו הודעה בפרטי לתיאום ייעוץ ומדידה בחצר."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_39256912.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/9ab223eac0e67ac8dd9d/donor_oiDWYlNTmDYOX_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDWYlNTmDYOX",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQOPclP8DdmVI4zo8oNcQ6GyiW469SgcRiuNdcnrvhQtbZ-IDnjAMk6K9YebaPYmk8PCPr9-cE0fLGA5l2Ogv8vBfm1CJRqo9P62cUk.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=MNCixBa7uGAQ7kNvwGbH7qy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODAxOTYzNDc1MDk5NjYsImFzc2V0X2FnZV9kYXlzIjoyNjksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=5e3b06faed123f52&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9BNkIyMDBENDMyRDQ0RjJDQTUxMTg2NTJDMzc4NjFDQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0I3NDAyN0RDQzhFODAyQTIyNUNFREE1M0I1NDI3RTk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACac8_X8s_zCPxUCKAJDMywXQE0MzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=P8xSNPLz4HCyHNMuSlQptA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U0sqgtBj3Odw8tDlEpaaheQtPqM9ZhOBJVJ0EgRUdigB0c-UlDDvsWtiH5BAgeoBMiFNdCMqQzU5KFLp3MkK5y5oWoztojdzlAZFRinvBpt0BsPdpKLnv3iLeIw&oh=00_AQWjx_co8zWEiOT5iN2T4KNPDk1aghs3I8VOu1kyItCzHQ&oe=6B2F785F",
+    "start": 1.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 5,
+   "line": 2,
+   "shows": "worker carrying pergola beam outdoors",
+   "cam": null
+  },
+  {
+   "src": "clients/9ab223eac0e67ac8dd9d/donor_oiDX0xjdNB3-g_1_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDX0xjdNB3-g",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMKqeqa_iw5mp66idD289w0HcB52k6m9mFoRRma60G041z6OdBpm5nJMBk8HIN1jjaOEnZdWQDPq6XZPt36PESDyVnQgnlsUO71yNU.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=Xl3ZF7WbzFkQ7kNvwHWjAWf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY4MDM0ODM5MzAwMTU3NSwiYXNzZXRfYWdlX2RheXMiOjIzNCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=2a78554a95559f1a&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC81ODMxODU0QzVDQTU0RUM2QkU4NjY0NkRBNTUyRjI5Nl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MxNDM4NDE1QTJDQUU0MTU3RThCQkRBMzE3MUJEM0E4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbOyYKRk5H8BRUCKAJDMywXQEbMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=P8xSNPLz4HCyHNMuSlQptA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U8cxtIf_n6S6IZ-wU7hAamOABNNr4NzE3sgXCoUbub_oebVMhJBgk_UzdccjO-FX6AjIJdHzrwdxbLtihs6G_kDaadKgjbGWc7TT0OFbZFShiX5mJHX1WnyPOgI&oh=00_AQUIveAxGnguF4KgIWpoPvaiCIsXEK8ERjwBPPke0t6eLA&oe=6B2F5130",
+    "start": 30.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1,
+   "crop": [
+    0.33197916666666666,
+    0.0
+   ],
+   "line": 2,
+   "shows": "men installing wooden deck outdoors",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_35386928.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_38413572.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_34208853.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "modern aluminum pergola patio sunlight installation",
+  "pergola roof construction outdoors daylight close up",
+  "wooden patio deck under modern pergola shade"
+ ],
+ "llm_usd": 0.0852,
+ "niche": "pergola and decking",
+ "hookscore": 56.8,
+ "ideascore": 75,
+ "ideascore_first": 60,
+ "end_text": [
+  "כתבו לנו בפרטי",
+  "פיימן גרופ"
+ ],
+ "offer": "ייעוץ ומדידה מקדימה",
+ "ad_end": true,
+ "end": "כתבו לנו בפרטי · @fayman_group",
+ "palette": {
+  "key": "cf8d24",
+  "band": "ba7f20",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "cf8d24",
+  "band": "ba7f20"
+ },
+ "why": "סדרה 1 ופורמט המומחיות של מובילי הנישה: הוק חזק על טעות נפוצה בחצר הלוהטת בקיץ במקום שאלות ריקות, עם התמקדות בפתרון הנדסי מדויק והנעת צופים לייעוץ ומדידה.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "sharp",
+  "scenes": [
+   "card3d",
+   "offer"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 74,
+  "parts": {
+   "hook": 14,
+   "relevance": 14,
+   "alive": 13,
+   "text": 12,
+   "match": 13,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Stock footage is used to showcase finished pergolas and decks while the voiceover says 'we install' (rule break: showing stock as client's work)",
+   "Multiple 3D animated generic graphic title cards interrupt the flow of the real work showcase (0:04, 0:09)"
+  ],
+  "fix": "Replace the generic 3D logo and graphic title slides with continuous real footage of pergola and deck installations.",
+  "attempts": 1,
+  "ladder": [
+   "base:74"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.063,
+  "calls": 11,
+  "by": {
+   "viral": 0.0007,
+   "place_of": 0.0002,
+   "script": 0.0052,
+   "create": 0.0568
+  }
+ }
+}

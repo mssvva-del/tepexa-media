@@ -1,0 +1,172 @@
+{
+ "id": "b8cd1e137b146241e31a_s2",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu base se ve acartonada?",
+ "lines": [
+  "El acabado depende de la densidad de tu brocha diaria.",
+  "Escribe RUTINA para elegir tu set perfecto."
+ ],
+ "say": [
+  "El acabado depende de la densidad de tu brocha diaria.",
+  "Escribe RUTINA para elegir tu set perfecto."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_igC_nUhqEvOzi_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "igC_nUhqEvOzi",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPX3d06Fr0JjkOAJG_cpJsPG-B3iseJ8NLgDhkcOO-ws08TxWeMZRtMLMu-moLzJIvvTiqW-iCSKDFi6XBZ5tRa45G1cZ9_VHWOpQk.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=LK1pq2I_vsoQ7kNvwF15_5X&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ1Njk1MjAyMTY2OTY4NCwiYXNzZXRfYWdlX2RheXMiOjgyOSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=feabcbc4e644254e&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FQzQ1MjE5OTAyNTRFQ0E1MEEyN0YxMTdERDg1NzBCMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTY3NTIxNTY0NTQ3OTk4Xzg5MjA0OTAxMDY4OTM5MTcyNDkubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJujcprvixZYFFQIoAkMzLBdALbtkWhysCBgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=yuccN8j88abNtWUZhxzDXA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwqOa8p6fbmRKKKVQH0zOYGp-angi8283fHnE2LPKPtIGrlOyc9riS9R8C8qfUApAmlwwzdH9KFDM16JK2o3NuHq1_rb5NdTdORCUpZjY4nzQS8izfZaB7yTfOs&oh=00_AQVcipJwKa1K8qIVWhLgABoZEPH-9Ibt2Ri7DA2RwsV1Dg&oe=6B27737F",
+    "start": 4.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "shows": "woman applying skincare tonic to face",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718865814119615783_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718865814119615783",
+    "media": "https://v45.tiktokcdn-eu.com/d769fca80a0d27ca79408d9eb3d7a40c/6b22e333/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oAHdgCeIDMFescwM6ggdSIyPQJEWfAG9rv6GLD/?a=1233&bti=MzU8OGYpNHYpNzo5ZjEuLjpkLTptNDQwOg%3D%3D&&bt=658&ft=td_Lr8QLodzR12NvuCzJlIxRQT8biq_45SY&mime_type=video_mp4&rc=aDY0ZDNmZGlkNTloNDw1aUBpM2h5amo5cjhoZjQzZjM2NUAxMS42YjBfX2AxYjUtXy41YSNnYF8tMmRza2NhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215191441A15D507233FDC87D0307&btag=e000bd000",
+    "start": 4.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "woman shaping eyebrow with brow pencil",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718343446209039649_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718343446209039649",
+    "media": "https://v45.tiktokcdn-eu.com/246b82331121636607696bd8ba0b30b3/6b22e335/video/tos/useast2a/tos-useast2a-ve-4864-euttp/okTIJlILDDEHBmedaIFsQCEEBElCQICfwBBrtR/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=719&ft=td_Lr8QLodzR12NvuCzJlIxRQT8biq_45SY&mime_type=video_mp4&rc=ODVlODVlNTdnO2g1NThoOUBpMzs2c2w5cjNrZjQzZjM2NUAxLzQ2NDFiXi4xLmJjYDAvYSMxcGBoMmRrLmJhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215191441A15D507233FDC87D0307&btag=e000bd000",
+    "start": 6.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "applying foundation with dense brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718343446209039649_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718343446209039649",
+    "media": "https://v45.tiktokcdn-eu.com/246b82331121636607696bd8ba0b30b3/6b22e335/video/tos/useast2a/tos-useast2a-ve-4864-euttp/okTIJlILDDEHBmedaIFsQCEEBElCQICfwBBrtR/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=719&ft=td_Lr8QLodzR12NvuCzJlIxRQT8biq_45SY&mime_type=video_mp4&rc=ODVlODVlNTdnO2g1NThoOUBpMzs2c2w5cjNrZjQzZjM2NUAxLzQ2NDFiXi4xLmJjYDAvYSMxcGBoMmRrLmJhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215191441A15D507233FDC87D0307&btag=e000bd000",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "blending foundation along jawline with brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717382461302377767_1.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "ot7717382461302377767",
+    "media": "https://v45.tiktokcdn-eu.com/8d8901f8b91b1580535d78ebd230add1/6b22e337/video/tos/useast2a/tos-useast2a-ve-4864-euttp/ogBZXzseEAYjSIiToPApYp7BsMuvNotoQCCCi1/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=905&ft=td_Lr8QLodzR12NvuCzJlIxRQT8biq_45SY&mime_type=video_mp4&rc=NzU4MzpnZmY1Njk2Zjs1PEBpamc8ZHU5cnh0ZjQzZjM2NUAvNTEtMF9iXzUxYjAwXzEuYSNrZS8uMmQ0YGBhLS1kLTNzcw%3D%3D&vvpl=1&l=20261215191441A15D507233FDC87D0307&btag=e000bd000",
+    "start": 13.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "taking false lashes from tray",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7716268370768809249_0_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 0,
+   "shows": "woman brushing her eyebrow with gel",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717010063428291879_0_still.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 0,
+   "shows": "woman applying lash clusters with tweezers",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "woman applying foundation with brush macro",
+  "clean makeup brush blending on skin",
+  "aesthetic professional makeup brushes set"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "Una mala herramienta arruina el mejor producto de tu rutina diaria. Te ayudamos a encontrar la brocha exacta para unificar tu piel. Escribe RUTINA en comentarios y te enviamos la guía. #maquillaje #brochasdemaquillaje #rutinafacial #pielperfecta #beautytips\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Шпаргалка по кистям",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Шпаргалка по кистям». Формула разбора ошибки нанесения тона, вдохновленная вирусным форматом шпаргалок (донор 5, 3.6M просмотров) и разборами Rose Siard (303K просмотров). Задача — привлечь холодный охват и дать лид-магнит.\nЧасть кадров — из вирусного ролика вашей ниши (5.1 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.",
+ "hookscore": 72.8,
+ "style": {
+  "edit": "dynamic",
+  "hook": "question",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [
+   "counter",
+   "chat"
+  ],
+  "ending": "comment",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 66,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 13,
+   "text": 10,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "At 00:01-00:02 the video shows a girl applying toner while talking on camera, which mismatches the voiceover discussing brush density.",
+   "Multiple conflicting text overlays (captions, animated kinetic typography, pre-existing clip labels like '3/3 DIFUMINA') create visual clutter over the faces.",
+   "Shot at 0:03-0:04 is an artificial messenger animation that disrupts product demonstration",
+   "Shot at 0:05 shows eyebrow drawing when the voice speaks about foundation brushes and sets"
+  ],
+  "fix": "Replace the talking head clip and the irrelevant eyebrow shot with seamless footage of foundation application using the branded makeup brushes.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:66",
+   "nodonor:58"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "hook",
+   "text"
+  ]
+ },
+ "date": "2026-12-16 10:37 UTC"
+}

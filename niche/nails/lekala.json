@@ -1,0 +1,114 @@
+[
+ {
+  "id": "elegant_tutorial",
+  "hook": "Elegant Nail Art Tutorial",
+  "lines": [
+   "Nail art tutorial: watch how {work} comes together.",
+   "Elegant design, delicate lines, every detail done by hand.",
+   "This is {result}, save it for your next visit.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Элегантный нейл-арт туториал",
+   "lines": [
+    "Нейл-арт туториал: смотри, как складывается {work}.",
+    "Элегантный дизайн, тонкие линии, каждая деталь вручную.",
+    "Это {result}, сохрани себе для следующего визита.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "process",
+   "any",
+   "result"
+  ],
+  "source_text": "Nail Art Tutorial Elegant design with delicate",
+  "src": "tt7703345258557426977",
+  "proof_views": 10282299,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "follow_full_tutorial",
+  "hook": "Follow me to watch full tutorial",
+  "lines": [
+   "Follow me to watch full video tutorial for this nail design.",
+   "Here is {result}, made step by step.",
+   "Every detail, from first layer to last, in {work}.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Подписывайся, смотри полный туториал",
+   "lines": [
+    "Подписывайся, чтобы смотреть полный видео-туториал по этому дизайну ногтей.",
+    "Вот {result}, сделано шаг за шагом.",
+    "Каждая деталь, от первого слоя до последнего, в {work}.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "process"
+  ],
+  "source_text": "Follow me to watch full video tutorial for this nail design",
+  "src": "tt7689079801147067678",
+  "proof_views": 9073078,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "hands_up_break_it_down",
+  "hook": "Hands up everybody",
+  "lines": [
+   "Hands up everybody, break it down: {work} step by step.",
+   "Don't wanna be like everyone else? Pick {result}.",
+   "Nail inspo for your next visit, ready when you are.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Руки вверх, все",
+   "lines": [
+    "Руки вверх, все, разбираем по шагам: {work}.",
+    "Не хочешь быть как все? Выбирай {result}.",
+    "Идея для ногтей на твой следующий визит, готово, когда ты готова.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "process",
+   "result",
+   "any"
+  ],
+  "source_text": "Hands up everybody Break it down Don't wanna be like",
+  "src": "tt7673905988809837832",
+  "proof_views": 18101494,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "viral_nailart_inspo",
+  "hook": "Viral nail art inspo",
+  "lines": [
+   "Nails, inspo nails, nail art: {result}.",
+   "Viral nail art that you will want to save.",
+   "Watch {work} from the first stroke to the last.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Вирусный нейл-арт вдохновение",
+   "lines": [
+    "Ногти, идеи для ногтей, нейл-арт: {result}.",
+    "Вирусный нейл-арт, который ты захочешь сохранить.",
+    "Смотри {work} от первого штриха до последнего.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "result",
+   "result",
+   "process"
+  ],
+  "source_text": "#nails #insponails #viral #nailart",
+  "src": "tt7660671337605647634",
+  "proof_views": 11880553,
+  "copy": "niche research 17.12"
+ }
+]

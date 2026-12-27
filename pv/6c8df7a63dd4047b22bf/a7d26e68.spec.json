@@ -1,0 +1,119 @@
+{
+ "id": "6c8df7a63dd4047b22bf",
+ "pv": "viral",
+ "plan_usd": 0.0045,
+ "company": "Leekkee.com",
+ "lang": "ru",
+ "hook": "Консультации экспертов за 60 секунд",
+ "lines": [
+  "Устали часами отвечать на деловые вопросы в директе?",
+  "Платформа Leekkee переводит личные консультации в платный формат.",
+  "Сервис автоматизирует бронирование и выводит средства в 100 странах.",
+  "Создайте свой профиль на сайте Leekkee.com прямо сейчас."
+ ],
+ "say": [
+  "Устали часами отвечать на деловые вопросы в директе?",
+  "Платформа Ликки переводит личные консультации в платный формат.",
+  "Сервис автоматизирует бронирование и выводит средства в ста странах.",
+  "Создайте свой профиль на сайте Ликки точка ком прямо сейчас."
+ ],
+ "shots": [
+  {
+   "src": "stock/pixabay_137257.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7013893.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_39892.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "typing on laptop with interface open",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_12909796.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6823847.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "hands holding smartphone online booking calendar daylight",
+  "laptop screen with video call interface workspace bright",
+  "entrepreneur typing on modern laptop keyboard desk sunny"
+ ],
+ "llm_usd": 0.0721,
+ "niche": "consulting platform",
+ "hookscore": 72.5,
+ "ideascore": 52,
+ "end_text": [
+  "Создайте профиль",
+  "Leekkee.com"
+ ],
+ "ad_end": true,
+ "end": "Создайте профиль · Leekkee.com",
+ "palette": {
+  "key": "8eaa33",
+  "band": "80992e",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "8eaa33",
+  "band": "80992e"
+ },
+ "why": "Серия №1 по стратегии: хук на ценность времени и быстрый запуск экспертных консультаций (адаптация механики лидеров Cameo и Intro с охватом до 24.9M). Цель — мотивировать авторов и экспертов зарегистрироваться на платформе.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [
+   "counter",
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "cold"
+ },
+ "qa": {
+  "score": 65,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 12,
+   "text": 10,
+   "match": 10,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Repetitive stock shot of laptop with video call appears multiple times (0:00, 0:02, 0:09, 0:14)",
+   "Generic countdown animation (0:03-0:05) breaks flow without adding value"
+  ],
+  "fix": "Замените generic-стоки и нерелевантные экраны на скринкасты реального интерфейса Leekkee.com и процесса бронирования экспертов.",
+  "attempts": 1,
+  "ladder": [
+   "base:65"
+  ],
+  "fails": [
+   "relevance",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0045
+  }
+ }
+}

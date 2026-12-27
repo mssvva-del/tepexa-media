@@ -1,0 +1,187 @@
+{
+ "id": "be787995dad527b0ea80",
+ "plan_usd": 0.041,
+ "company": "Tips Nail Salon",
+ "lang": "en",
+ "hook": "Rushed manicures ruin your cuticles",
+ "lines": [
+  "Rushed nail appointments always leave dry damaged cuticles.",
+  "Careful cuticle care and sculpted shaping come first.",
+  "Link in bio to book your next set."
+ ],
+ "say": [
+  "Rushed nail appointments always leave dry damaged cuticles.",
+  "Careful cuticle care and sculpted shaping come first.",
+  "Link in bio to book your next set."
+ ],
+ "shots": [
+  {
+   "src": "manual/tips_0.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "shows": "close-up manicurist drilling customer nail"
+  },
+  {
+   "src": "manual/tips_2.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "shows": "gloved hands treating the cuticle"
+  },
+  {
+   "src": "manual/tips_3.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "shows": "nail forms and gel extension"
+  },
+  {
+   "src": "manual/tips_1.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "shows": "close-up filing nails with nail file"
+  },
+  {
+   "src": "manual/tips_4.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "shows": "electric drill shaping nails"
+  },
+  {
+   "src": "manual/tips_5.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "shows": "gloved hands with drill on a fingertip"
+  },
+  {
+   "src": "manual/tips_6.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "shows": "cuticle oil on finished nails"
+  },
+  {
+   "src": "manual/tips_7.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "own": true,
+   "shows": "fresh pink polish on finished nails"
+  }
+ ],
+ "stock_queries": [
+  "manicure cuticle care close up daylight",
+  "applying gel polish clean aesthetic nails",
+  "manicurist shaping sculpted nails close up"
+ ],
+ "llm_usd": 0.0397,
+ "niche": "nail salon",
+ "hookscore": 62.0,
+ "ideascore": 88,
+ "ideascore_first": 58,
+ "end_text": [
+  "Book your set",
+  "Flawless cuticle care"
+ ],
+ "ad_end": true,
+ "end": "Book your set · www.tipsnailsalon.com",
+ "palette": {
+  "key": "b18a31",
+  "band": "b18a31",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "b18a31",
+  "band": "b18a31"
+ },
+ "why": "Follows the viral process refresh formula from donor #0 (52M views) focusing on satisfying, precise nail preparation and aesthetic steps rather than hard promotional copy.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "beauty",
+  "grade": "pastel"
+ },
+ "engine": "fish",
+ "manual": true,
+ "cut": [
+  {
+   "src": "manual/tips_0.mp4",
+   "dur": 1.2,
+   "own": true,
+   "shows": "close-up manicurist drilling customer nail"
+  },
+  {
+   "src": "manual/tips_2.mp4",
+   "dur": 1.1,
+   "own": true,
+   "shows": "gloved hands treating the cuticle"
+  },
+  {
+   "src": "manual/tips_3.mp4",
+   "dur": 1.1,
+   "own": true,
+   "shows": "nail forms and gel extension"
+  },
+  {
+   "src": "manual/tips_1.mp4",
+   "dur": 1.12,
+   "own": true,
+   "shows": "close-up filing nails with nail file"
+  },
+  {
+   "src": "manual/tips_4.mp4",
+   "dur": 1.0,
+   "own": true,
+   "shows": "electric drill shaping nails"
+  },
+  {
+   "src": "manual/tips_5.mp4",
+   "dur": 1.18,
+   "own": true,
+   "shows": "gloved hands with drill on a fingertip"
+  },
+  {
+   "src": "manual/tips_6.mp4",
+   "dur": 1.1,
+   "own": true,
+   "shows": "cuticle oil on finished nails"
+  },
+  {
+   "src": "manual/tips_7.mp4",
+   "dur": 1.2,
+   "own": true,
+   "shows": "fresh pink polish on finished nails"
+  }
+ ],
+ "qa": {
+  "score": 91,
+  "parts": {
+   "hook": 17,
+   "relevance": 20,
+   "alive": 18,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Text overlays in the first three seconds cover the manicurist's work area",
+   "Overexposed blown-out lighting in the shot around 00:03"
+  ],
+  "fix": "Reposition the top caption higher or lower to avoid obstructing the cuticle work and adjust the lighting/exposure at second 3.",
+  "attempts": 1,
+  "ladder": [
+   "base:91"
+  ],
+  "fails": [],
+  "hard": []
+ },
+ "caption": "Rushed manicures ruin your cuticles. Careful cuticle care and sculpted shaping come first.\n\nBook your set: www.tipsnailsalon.com"
+}

@@ -1,0 +1,106 @@
+{
+ "id": "b5d9ce81194f0b6e4885_h1",
+ "company": "Maison Éclore",
+ "lang": "en",
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "hook": "Tequila, iron and venom milk",
+ "lines": [
+  "Agave Blood: lime, tequila and blue agave.",
+  "Choronos: time that smells of iron.",
+  "Venom Milk: milk and white leather, with a hidden threat.",
+  "Extrait Brut by Maison Éclore. Discover it at maison-eclore.com."
+ ],
+ "say": [
+  "Agave Blood: lime, tequila and blue agave.",
+  "Choronos: time that smells of iron.",
+  "Venom Milk: milk and white leather, with a hidden threat.",
+  "Extrait Brut by Maison Eclore. Discover it at maison eclore dot com."
+ ],
+ "shots": [
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/p_03.jpg",
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_8195693.mp4",
+   "ss": 2,
+   "dur": 1.1,
+   "shows": "agave plant"
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/gal_9.jpg",
+   "dur": 0.9,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_5660498.mp4",
+   "ss": 3,
+   "dur": 1.2,
+   "shows": "hourglass sand"
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/p_02.jpg",
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/gal_11.jpg",
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_36930848.mp4",
+   "ss": 2,
+   "dur": 1.1,
+   "shows": "milk pouring"
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/p_01.jpg",
+   "dur": 1.1,
+   "own": true
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/gal_13.jpg",
+   "dur": 1.0,
+   "own": true
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/p_00.jpg",
+   "dur": 1.3,
+   "own": true
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/gal_10.jpg",
+   "dur": 1.2,
+   "own": true
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/gal_12.jpg",
+   "dur": 1.2,
+   "own": true
+  },
+  {
+   "src": "clients/b5d9ce81194f0b6e4885/raw/p_04.jpg",
+   "dur": 1.97,
+   "own": true
+  }
+ ],
+ "end_text": [
+  "Discover the collection",
+  "Maison Éclore · Paris"
+ ],
+ "ad_end": true,
+ "end": "Discover the collection · maison-eclore.com",
+ "caption_style": {
+  "key": "d4af37",
+  "band": "6b1d2a"
+ },
+ "palette": {
+  "key": "d4af37",
+  "band": "6b1d2a",
+  "from": "hand"
+ },
+ "kind": "own"
+}

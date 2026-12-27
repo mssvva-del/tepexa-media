@@ -1,0 +1,119 @@
+{
+ "id": "b8cd1e137b146241e31a_s8",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Tu rutina básica de maquillaje fácil",
+ "lines": [
+  "Crear tu rutina de maquillaje diaria ahora es simple.",
+  "El Set Basic Star aplica cremas y polvos perfectamente.",
+  "Tus brochas profesionales cuentan con fijación patentada de calidad.",
+  "Escribe RUTINA en comentarios para obtener tu Tarjeta Club con 20% descuento."
+ ],
+ "say": [
+  "Crear tu rutina de maquillaje diaria ahora es simple.",
+  "El Set Básic Star aplica cremas y polvos perfectamente.",
+  "Tus brochas profesionales cuentan con fijación patentada de calidad.",
+  "Escribe RUTINA en comentarios para obtener tu Tarjeta Club con veinte por ciento de descuento."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_12322624.mp4",
+   "ss": 1,
+   "dur": 1.6,
+   "line": 0,
+   "shows": "Woman sitting at vanity table",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_7311588.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 0,
+   "shows": "cosmetics and makeup brushes table",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_6.jpg",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "stock/pexels_7291757.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8581282.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 2,
+   "shows": "Makeup brushes organized on table",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_8.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "cosmetic set unboxing elegant aesthetic",
+  "touching soft brush bristles macro beauty",
+  "clean vanity table luxury cosmetics makeup"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "Todo lo que necesitas para tu rutina diaria de cuidado y maquillaje en un solo set profesional. Escribe RUTINA en comentarios y consigue tu Tarjeta Club con 20% de descuento directo. #setdebrochas #cuidadofacial #encantoshop #maquillajeperfecto #ofertabelleza\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Ответ на частый вопрос",
+ "kind": "offer",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия прямых офферов в мягкой подаче. Закрывает ответ на частый вопрос о подборе базового ухода готовым решением (Set Basic Start) со скидкой 20% по клубной карте.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.",
+ "hookscore": 64.7,
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "scribble",
+  "transitions": "graphic",
+  "scenes": [
+   "card3d"
+  ],
+  "ending": "logo",
+  "font": "anton"
+ },
+ "qa": {
+  "score": 65,
+  "parts": {
+   "hook": 12,
+   "relevance": 10,
+   "alive": 12,
+   "text": 12,
+   "match": 11,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Generic stock footage of random brushes and beauty room dilutes brand identity",
+   "Repeated stock shots and still graphic placeholders reduce video dynamism and authenticity"
+  ],
+  "fix": "Replace generic stock clips and graphic chat cards with real video close-ups demonstrating the CTR Basic Star brushes in action on real skin.",
+  "attempts": 2,
+  "ladder": [
+   "base:65",
+   "nostock:46"
+  ],
+  "fails": [
+   "relevance",
+   "foreign_footage",
+   "hook",
+   "alive",
+   "text",
+   "match"
+  ]
+ },
+ "date": "2026-12-19 10:41 UTC"
+}

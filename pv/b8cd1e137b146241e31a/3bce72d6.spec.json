@@ -1,0 +1,175 @@
+{
+ "id": "b8cd1e137b146241e31a_s7",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Tu rutina diaria en 3 pasos",
+ "lines": [
+  "Para un cuidado diario impecable necesitas solo 3 herramientas bien ensambladas.",
+  "Logras una cobertura uniforme sin acumular producto en los poros.",
+  "Nuestras brochas conservan el corte natural del pelo sin agredir la piel.",
+  "Escribe RUTINA en comentarios y accede a la Tarjeta Club con 20% descuento."
+ ],
+ "say": [
+  "Para un cuidado diario impecable necesitas solo tres herramientas bien ensambladas.",
+  "Logras una cobertura uniforme sin acumular producto en los poros.",
+  "Nuestras brochas conservan el corte natural del pelo sin agredir la piel.",
+  "Escribe RUTINA en comentarios y accede a la Tarjeta Club con veinte por ciento de descuento."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_9.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/prod_6.jpg",
+   "dur": 1.8,
+   "own": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7716639362733116711_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "ot7716639362733116711",
+    "media": "https://v45.tiktokcdn-eu.com/9eec5094b2f1b4fa60844b57bf5dcd50/6b22ecf3/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oUEQXFRdKFXqDAaBBfEBwzwfQmEkDEbEar7rI1/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=602&ft=7Xz8TB95IxRfAhEv-RbzVgmaQ6KXtBawm7QEebNYH-LD1Inz&mime_type=video_mp4&rc=ZDdpZmlnNTU6NDkzNjplZkBpanRna3k5cjpqZjQzZjM2NUBgMDEwYWBgXmExYi8wYmFeYSNuLzJfMmRjMl9hLS1kLTNzcw%3D%3D&vvpl=1&l=2026121519561625CAD2A665B7E16B935F&btag=e000bd000",
+    "start": 6.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "Close up of false eyelashes application",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718865814119615783_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718865814119615783",
+    "media": "https://v45.tiktokcdn-eu.com/69470d1bc9cd957e01e50477c2cf80f1/6b22ecf1/video/tos/useast2a/tos-useast2a-ve-4864-euttp/oAHdgCeIDMFescwM6ggdSIyPQJEWfAG9rv6GLD/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=658&ft=7Xz8TB95IxRfAhEv-RbzVgmaQ6KXtBawm7QEebNYH-LD1Inz&mime_type=video_mp4&rc=aDY0ZDNmZGlkNTloNDw1aUBpM2h5amo5cjhoZjQzZjM2NUAxMS42YjBfX2AxYjUtXy41YSNnYF8tMmRza2NhLS1kLTNzcw%3D%3D&vvpl=1&l=2026121519561625CAD2A665B7E16B935F&btag=e000bd000",
+    "start": 4.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "Marking eyebrow with cosmetic pencil",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7718343446209039649_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7718343446209039649",
+    "media": "https://v45.tiktokcdn-eu.com/d2c9bf496376575a565d412b0c13ce5b/6b22ecf3/video/tos/useast2a/tos-useast2a-ve-4864-euttp/okTIJlILDDEHBmedaIFsQCEEBElCQICfwBBrtR/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=719&ft=7Xz8TB95IxRfAhEv-RbzVgmaQ6KXtBawm7QEebNYH-LD1Inz&mime_type=video_mp4&rc=ODVlODVlNTdnO2g1NThoOUBpMzs2c2w5cjNrZjQzZjM2NUAxLzQ2NDFiXi4xLmJjYDAvYSMxcGBoMmRrLmJhLS1kLTNzcw%3D%3D&vvpl=1&l=2026121519561625CAD2A665B7E16B935F&btag=e000bd000",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 0,
+   "shows": "Blending foundation with makeup brush",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717382461302377767_1.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7717382461302377767",
+    "media": "https://v45.tiktokcdn-eu.com/71d00e12b1a00dece52e3087fddd1a4e/6b22ecf5/video/tos/useast2a/tos-useast2a-ve-4864-euttp/ogBZXzseEAYjSIiToPApYp7BsMuvNotoQCCCi1/?a=1233&bti=M0BzMzU8OGYpNzo5Zi5wIzEuLjpkNDQwOg%3D%3D&&bt=905&ft=7Xz8TB95IxRfAhEv-RbzVgmaQ6KXtBawm7QEebNYH-LD1Inz&mime_type=video_mp4&rc=NzU4MzpnZmY1Njk2Zjs1PEBpamc8ZHU5cnh0ZjQzZjM2NUAvNTEtMF9iXzUxYjAwXzEuYSNrZS8uMmQ0YGBhLS1kLTNzcw%3D%3D&vvpl=1&l=2026121519561625CAD2A665B7E16B935F&btag=e000bd000",
+    "start": 13.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "line": 1,
+   "shows": "Unboxing lash trays from package",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7717010063428291879_0_still.jpg",
+   "dur": 3,
+   "own": true,
+   "line": 0,
+   "shows": "Applying eyeliner with precise tool",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "makeup brush bristle macro handmade quality",
+  "woman softly applying blush cheeks natural",
+  "cosmetic store beauty tools packaging"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club con 20% descuento",
+ "caption": "No necesitas decenas de pinceles para cuidarte bien en casa: la clave es el corte y la suavidad del pelo. Escribe RUTINA en comentarios y te ayudamos a elegir tu set con la Tarjeta Club con 20% de descuento. #brochasprofesionales #cuidadopersonal #pielradiante #bellezaconsciente #autocuidado\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "series": "Анатомия инструмента",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия 'Анатомия инструмента' в формате work. Демонстрирует экспертность ENCANTO и технологию ручной сборки ворса без грубого машинного среза, закрывая клиента на подбор ухода.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.",
+ "hookscore": 75.7,
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [
+   "card3d"
+  ],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "palette": {
+  "key": "aa7961",
+  "band": "955739",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "aa7961",
+  "band": "955739"
+ },
+ "qa": {
+  "score": 57,
+  "parts": {
+   "hook": 11,
+   "relevance": 12,
+   "alive": 12,
+   "text": 8,
+   "match": 8,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Voice talks about 3 brushes while footage shows eyelashes, eyebrow pencils, and random graphics before showing brushes",
+   "Fast montage jumps erratically between completely different makeup procedures",
+   "Excessive overlaid burnt-in graphics and interface elements clashing with text subtitles",
+   "Text titles and burned-in captions overlap and clutter the visuals"
+  ],
+  "fix": "Replace the unrelated clips of eyelashes and brow drawing with clear dynamic footage of applying foundation and contouring using the featured CTR brushes to match the narration.",
+  "attempts": 3,
+  "ladder": [
+   "base:52",
+   "nostock:57",
+   "refill:49"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "foreign_footage",
+   "text",
+   "match",
+   "rule_break"
+  ]
+ },
+ "date": "2026-12-18 17:07 UTC"
+}

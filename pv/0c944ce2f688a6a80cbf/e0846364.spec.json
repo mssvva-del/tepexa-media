@@ -1,0 +1,107 @@
+{
+ "id": "0c944ce2f688a6a80cbf",
+ "pv": "viral",
+ "plan_usd": 0.0045,
+ "company": "Virro",
+ "lang": "ru",
+ "hook": "Лиды из Reels без рекламного бюджета",
+ "lines": [
+  "Сложные рум-туры в Дубае часто не приносят реальных заявок.",
+  "Платформа Virro оценивает триггеры вовлечения до публикации контента.",
+  "Искусственный интеллект находит точные паттерны удержания внимания зрителей.",
+  "Откройте ознакомительный доступ к аналитике на нашей платформе."
+ ],
+ "say": [
+  "Сложные рум-туры в Дубае часто не приносят реальных заявок.",
+  "Платформа Вирро оценивает триггеры вовлечения до публикации контента.",
+  "Искусственный интеллект находит точные паттерны удержания внимания зрителей.",
+  "Откройте ознакомительный доступ к аналитике на нашей платформе."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_26804170.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/0c944ce2f688a6a80cbf/gal_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "video feed on software platform interface",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_35311246.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/0c944ce2f688a6a80cbf/gal_1.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "shows": "software interface displaying account analytics",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_40549107.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/0c944ce2f688a6a80cbf/gal_3.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "shows": "dashboard with charts and metrics",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "dubai luxury apartment interior panoramic view daylight",
+  "modern penthouse terrace glass railing daytime architecture",
+  "tablet screen showing data graphs glowing technology closeup"
+ ],
+ "llm_usd": 0.0239,
+ "niche": "real estate ai",
+ "hookscore": 67.5,
+ "engine": "fish",
+ "fish_voice": "48ec28a45588422b977a86460c11977f",
+ "end_text": [
+  "Попробуйте Virro",
+  "virro.pro"
+ ],
+ "offer": "План Preview",
+ "ad_end": true,
+ "end": "Попробуйте Virro · virro.pro",
+ "why": "Серия о превью возможностей ИИ-аналитики недвижимости. Согласно правкам, убраны стоковые лица, адрес сайта убран из озвучки, а хук бьет в получение лидов без рекламного бюджета для премиальных рынков вроде Дубая.",
+ "qa": {
+  "score": 75,
+  "parts": {
+   "hook": 14,
+   "relevance": 14,
+   "alive": 12,
+   "text": 12,
+   "match": 14,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Скриншоты интерфейса платформы слишком мелкие и статичные, трудно прочитать данные",
+   "Некоторые стоковые футажи повторяются или выглядят однообразно (отели/города)"
+  ],
+  "fix": "Сделайте динамичный зум на ключевые графики и интерфейс Virro вместо мелких статичных скриншотов всей страницы.",
+  "attempts": 1,
+  "ladder": [
+   "base:75"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0045
+  }
+ }
+}

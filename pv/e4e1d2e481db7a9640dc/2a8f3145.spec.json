@@ -1,0 +1,108 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s47",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Почему еврей читает 53 главу?",
+ "lines": [
+  "Слово Мессия происходит от еврейского Машиах — избранник Бога.",
+  "Пророки описывали отверженного людьми, страдающего служителя, а не царя.",
+  "Исаия 53:5 утверждает: он изъязвлен за наши грехи.",
+  "Напиши ПРОРОК в комментариях, чтобы проверить этот древний текст лично."
+ ],
+ "say": [
+  "Слово Мессия происходит от еврейского Машиах — избранник Бога.",
+  "Пророки описывали отверженного людьми, страдающего служителя, а не царя.",
+  "Исаия, глава пятьдесят три, стих пять утверждает: он изъязвлен за наши грехи.",
+  "Напиши ПРОРОК в комментариях, чтобы проверить этот древний текст лично."
+ ],
+ "shots": [
+  {
+   "src": "stock/pixabay_134413.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "stock/pexels_5975317.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pov_66N7Oed3ZNc_0.mp4",
+   "ss": 0.2,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "empty city sidewalk in israel",
+   "cam": null
+  },
+  {
+   "src": "stock/pov_66N7Oed3ZNc_1.mp4",
+   "ss": 0.2,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "narrow street with trees israel",
+   "cam": null
+  },
+  {
+   "src": "stock/pov_66N7Oed3ZNc_2.mp4",
+   "ss": 0.2,
+   "dur": 3,
+   "line": 3,
+   "shows": "street cafe walkway in israel",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "young people discussing street tel aviv",
+  "hands holding open book outdoor daylight",
+  "student walking jerusalem street sunny"
+ ],
+ "paid": true,
+ "end": "Напиши ПРОРОК в комментариях",
+ "offer": "",
+ "caption": "Почему этот пророческий текст вызывает столько споров среди знатоков Писания? Читаем первоисточник вместе. Напиши ПРОРОК в комментариях. mdbaisrael.com #библиябезмифов #пророк #исаия #израиль #вера\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Еврей и вера в Иешуа: корни",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "caption_style": {
+  "key": "bb6d4d",
+  "band": "b35d39"
+ },
+ "why": "Серия «Еврей и вера в Иешуа: корни». Хук на механике донора №2 (1.9M просмотров) с реакцией на 53 главу Исаии.\nЧасть кадров — из вирусного ролика вашей ниши (2.4 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "Russian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Audience: YOUTH 16–25, Russian-speaking in Israel. Hook 1–2 s (question, myth vs fact, «POV», a surprising Hebrew word); a cut every ≤1.5 s; 15–20 s; language simple, «ты», light humour, no preaching, no church jargon. Big text NEVER over faces.\nDEEPER + MORE VIRAL: every video = one real insight (Hebrew word / root → example → verse reference), not slogans. End: comment-bait CTA (write a WORD in the comments, own word per video). No phone numbers, no WhatsApp, no meeting ads in the voice.\nFootage: the community's OWN videos (services, youth, people) first; allowed: young people in Israel, Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters.\nFORBIDDEN in any frame: Torah scrolls or synagogue objects, Torah case or mantle, talit, menorah, tefillin, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, damaged / torn / cracked / burning Bibles or holy books, close-up faces of children, Christmas tree or New Year / winter holiday decorations, praying hands on church pews.\nSay «Иешуа» or «Иисус»; Jewish Christianity framing. No pressure, no promises, never «бесплатно», no gifts for coming, never address children directly.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКОЙ, ПРАВДА, СПИСОК, ХЕТ, КОРНИ, АМИНЬ, ШАЛОМ, НЕФЕШ, РУАХ, ХЕСЕД, ПАВЕЛ",
+ "hookscore": 79.4,
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "scribble",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 74,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 13,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Некоторые кадры длиннее 2-2.5 секунд (например, план улицы с 0:03 до 0:05.9), что замедляет динамику ролика"
+  ],
+  "fix": "Замените повторяющиеся стоковые проходки по улице на реальные кадры русскоязычной израильской молодежи и людей из общины, сократив длительность планов до 1.5 секунд.",
+  "attempts": 1,
+  "ladder": [
+   "base:74"
+  ],
+  "fails": []
+ },
+ "date": "2027-01-01 09:47 UTC"
+}

@@ -1,0 +1,111 @@
+{
+ "id": "b8cd1e137b146241e31a_s26",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "Cómo elegir brochas para diario",
+ "lines": [
+  "Para tu rutina básica en casa solo necesitas tres herramientas precisas.",
+  "Una para base fluida, otra cónica para sellar y una biselada.",
+  "Escribe RUTINA en comentarios y aprovecha tu Tarjeta Club con 20% de descuento."
+ ],
+ "say": [
+  "Para tu rutina básica en casa solo necesitas tres herramientas precisas.",
+  "Una para base fluida, otra cónica para sellar y una biselada.",
+  "Escribe RUTINA en comentarios y aprovecha tu Tarjeta Club con veinte por ciento de descuento."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_10.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "basic star makeup brush set",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_7.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "eyeshadow palette warm neutral tones",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_11.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "ctr professional makeup brush isolated",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_8.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "trio face palette dark background",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/photo_5.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "applying eyebrow gel to brows",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "woman applying liquid foundation with dense buffer brush smooth skin",
+  "detail of applying powder contour with angled cheek makeup brush",
+  "woman admiring flawless makeup finish in mirror holding brush"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club 20% descuento",
+ "caption": "Simplifica tu tocador con las herramientas esenciales que sí vas a usar a diario. Escribe RUTINA y te ayudamos con tu kit básico. #brochasbasicas #automaquillaje #rutinadiaria #encantoshop #maquillajefacil\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "Ответ на частый вопрос: подбор домашнего ухода и кистей",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Точное соответствие брифу клиента (vision/vision2: «Как подобрать домашний уход / базовые кисти под свои задачи»). Повторяет механику топ-ролика на 577 просмотров.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\n- 18.12 HIT FORMAT of their own accounts (TikTok @encanto_ctr 25-64k views): humor-meme about the club card «tarjeta club» 2,45 € (-95% on the shop) — relatable makeup-fan joke, club card price shown big, end CTA «Escribe RUTINA». Run one such video per batch; use their own TikTok/Instagram footage first, stock only fills gaps.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «это прямая реклама , без явной решения проблемы , и призыв к продаже должен быть не навязчивым а как помощь или одолжение»",
+ "hookscore": 60.3,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 9,
+   "relevance": 11,
+   "alive": 7,
+   "text": 12,
+   "match": 8,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "Client rule violation: 'Product shown in action, not catalogue slideshows' — video is entirely a static photo slideshow of catalog images",
+   "Voice explains three specific brush types (fluid base, conical, angled) but visuals show static palettes, sets, or unrelated shots rather than demonstrating them in use",
+   "Direct aggressive sales pitch instead of helpful advice / mistake-fix / relatable viral format"
+  ],
+  "fix": "Replace the static photo slideshow with dynamic video clips demonstrating each of the 3 brushes in action on the face, turning it into a practical tutorial instead of a catalogue ad.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:34"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "match",
+   "rule_break"
+  ]
+ },
+ "date": "2026-12-25 17:47 UTC"
+}

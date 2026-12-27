@@ -1,0 +1,118 @@
+{
+ "id": "d92d9f27082ee26eed35",
+ "pv": "viral",
+ "plan_usd": 0.0056,
+ "company": "Korean Kiosk",
+ "lang": "ru",
+ "hook": "Твои поры забьются от этих банок",
+ "lines": [
+  "Случайный выбор банок часто перегружает кожу и забивает поры.",
+  "Мы подбираем трехступенчатый корейский уход точно под твой запрос.",
+  "В каталоге собрано больше ста оригинальных брендов прямо из Кореи.",
+  "Заберите свой разбор ухода на сайте кореанкиоск точка ру."
+ ],
+ "say": [
+  "Случайный выбор банок часто перегружает кожу и забивает поры.",
+  "Мы подбираем трехступенчатый корейский уход точно под твой запрос.",
+  "В каталоге собрано больше ста оригинальных брендов прямо из Кореи.",
+  "Заберите свой разбор ухода на сайте кореанкиоск точка ру."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7477515.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/d92d9f27082ee26eed35/own_0.mp4",
+   "ss": 1,
+   "dur": 3.0,
+   "own": true,
+   "line": 1,
+   "shows": "woman talking to camera in shop",
+   "cam": true
+  },
+  {
+   "src": "stock/pexels_7011327.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7316385.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7754395.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_8937986.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "foaming face cleanser texture close up macro",
+  "applying serum pipette drop skin close up",
+  "korean cosmetics bottles shelf display aesthetic"
+ ],
+ "llm_usd": 0.0759,
+ "niche": "korean cosmetics",
+ "hookscore": 56.8,
+ "ideascore": 84,
+ "ideascore_first": 40,
+ "end_text": [
+  "Заберите разбор ухода",
+  "100+ корейских брендов"
+ ],
+ "ad_end": true,
+ "end": "Заберите разбор ухода · koreankiosk.ru",
+ "why": "Первая серия по стратегии с триггерным хуком о забитых порах по механике донора №7 (Pore bomb, 14.1M просмотров). Ролик удерживает внимание на текстурах и ведёт за персональным подбором ухода на сайт.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 11,
+   "alive": 12,
+   "text": 11,
+   "match": 11,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "voiceover speaks over a person talking on camera at 0:08-0:10 (moving lips / fake dubbing)",
+   "too much generic stock footage instead of the real Korean cosmetic store"
+  ],
+  "fix": "Remove the shot of the girl speaking on camera under another voiceover and replace stock shots with real footage of the store and products.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.006,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0047
+  }
+ }
+}

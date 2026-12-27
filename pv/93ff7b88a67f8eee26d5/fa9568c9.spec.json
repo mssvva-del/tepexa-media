@@ -1,0 +1,120 @@
+{
+ "id": "igor_v2",
+ "company": "E-Z Sell Realty",
+ "lang": "en",
+ "engine": "fish",
+ "niche": "real estate",
+ "hook": "Co-op Board Ghosting You? New NYC Law: 45 Days",
+ "lines": [
+  "Buying a Queens co-op? The rules just changed.",
+  "Once your package is complete, the board has 45 days to answer.",
+  "Miss one document, and that clock never starts.",
+  "Talk to E-Z Sell Realty before you apply."
+ ],
+ "say": [
+  "Buying a Queens co-op? The rules just changed.",
+  "Once your package is complete, the board has forty five days to answer.",
+  "Miss one document, and that clock never starts.",
+  "Talk to Easy Sell Realty before you apply."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_10374888.mp4",
+   "ss": 2,
+   "dur": 1.4,
+   "look": "interior",
+   "shows": "hand scrolling apartment photos on a phone, waiting for news"
+  },
+  {
+   "src": "stock/pexels_37692139.mp4",
+   "ss": 2,
+   "dur": 1.2,
+   "look": "building",
+   "shows": "New York apartment towers and school bus"
+  },
+  {
+   "src": "clients/igor_ez/1031842_9.jpg",
+   "dur": 1.3,
+   "own": true,
+   "zoom": 1.45,
+   "z0": 1.0,
+   "look": "interior",
+   "shows": "renovated Rego Park co-op living room"
+  },
+  {
+   "src": "stock/pexels_6100897.mp4",
+   "ss": 3,
+   "dur": 1.4,
+   "look": "interior",
+   "shows": "stack of application papers"
+  },
+  {
+   "src": "stock/pexels_34568988.mp4",
+   "ss": 2,
+   "dur": 1.2,
+   "look": "building",
+   "shows": "brick apartment building on a New York corner"
+  },
+  {
+   "src": "stock/pexels_7647337.mp4",
+   "ss": 3,
+   "dur": 1.4,
+   "look": "interior",
+   "shows": "buyers reading the documents"
+  },
+  {
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "signing",
+   "shows": "hand signing an application"
+  },
+  {
+   "src": "stock/pexels_7646762.mp4",
+   "ss": 2,
+   "dur": 1.4,
+   "look": "interior",
+   "shows": "agent talking with buyers"
+  },
+  {
+   "src": "stock/pexels_7424469.mp4",
+   "ss": 2,
+   "dur": 1.3,
+   "look": "interior",
+   "shows": "apartment keys"
+  },
+  {
+   "src": "clients/igor_ez/1067823_8.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.45,
+   "z0": 1.0,
+   "look": "building",
+   "shows": "brick apartment tower in Rego Park, Queens"
+  }
+ ],
+ "disc": "NYC Local Law 58 of 2026: 10+ unit buildings, one 14-day extension possible. Not legal advice.",
+ "end_text": [
+  "Ask us before you apply",
+  "Rego Park, Queens"
+ ],
+ "ad_end": true,
+ "end": "Ask us first: ezsellrealty.com",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "caption": "Co-op board ghosting you? Since July 28, 2026, NYC boards have 45 days to answer once your application is complete.\n\nMiss a document and the clock does not start. Buying in Queens? Ask E-Z Sell Realty before you apply: ezsellrealty.com\n\nLocal Law 58 of 2026, buildings with 10+ units, one 14-day extension possible. General information, not legal advice.\n\n#queensrealestate #coopnyc #regopark #foresthills #nychomes",
+ "why": "Новый закон Нью-Йорка (Local Law 58 of 2026) — свежий повод, который касается каждого покупателя кооператива. В кадре ваши объекты в Rego Park, Forest Hills и Briarwood.",
+ "qa": {
+  "pass": true,
+  "score": 84,
+  "note": "v2 manual build 23.12: subtitles pinned low"
+ }
+}

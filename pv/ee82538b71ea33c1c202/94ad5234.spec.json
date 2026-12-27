@@ -1,0 +1,368 @@
+{
+ "id": "ee82538b71ea33c1c202",
+ "plan_usd": 0.0495,
+ "company": "Becks Auto Group",
+ "lang": "en",
+ "hook": "Stop buying used cars blindly",
+ "lines": [
+  "Most used car lots hide surprise dealer fees.",
+  "At Becks Auto Group, our prices stay transparent.",
+  "Visit our website today to explore current inventory."
+ ],
+ "say": [
+  "Most used car lots hide surprise dealer fees.",
+  "At Becks Auto Group, our prices stay transparent.",
+  "Visit our website today to explore current inventory."
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "close-up hand on steering wheel",
+   "cam": null,
+   "look": "driving",
+   "end": false,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDdlz6nTB54s_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDdlz6nTB54s",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPXe45R-Ask3Ww-qnbmNoUWkvB8vov49Gyy7h43JML2fcdPBCVaE2LWRfKjH-uS_QM2L5N2N_uKKUMKXQ_byVyESFpAavYRfyZIEkE.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=mG9FslH5484Q7kNvwH4eucV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjEyNzY2Mzc5NzgzMTU5MiwiYXNzZXRfYWdlX2RheXMiOjk0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ab1b0f24e2e71290&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQjRDNzBFQTIxNDcwREVFNEVFNzQ2RTIzODJBQjRBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlGNEM1MkE2MTI5NDZDQzZENDgyQkZEM0EwNjE2NUI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQnvjNqsbHBxUCKAJDMywXQDgqfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UzsYH2zsOkJYiIXK9RgNy-I-cCxksIgNOFkS3eDxav30d5wRbG_-49KH6ZzFlxUUifuKxa4idw-WMMgAp4b740SC6ccMjG_kPgmSEV1Lh2MBYVC9GFeE8VDQxgA&oh=00_AQVs7uMLadouaNZD4x0cx9ruS7NfuNq2igeIkJ1w6pck6g&oe=6B316D9F",
+    "start": 8.24,
+    "dur": 1.69
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 1,
+   "shows": "black Mercedes sedans in dealership",
+   "cam": null,
+   "look": "car showroom",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDd_y4gXNYK5_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDd_y4gXNYK5",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNqu_h4tVwlNu_W_PK8wL41Z01nbumZ8Hui-9kjYyG96iO7EOtqt6QjKzIkeZ-uMoVpvEV-GZ3hiqiqnhsgFFkFXwFj-oMJy_6X3g4.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=RpkDj2CvcZ0Q7kNvwHiWoWY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjkyOTM5MzkwNDA5MTE0NiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=acf7f1dcbe7d6742&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83MUYxRDEwRThCRTM0Mjg0OEJDQjlBNDM5NDIxNUNCN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0RBNTI0OUNDOEJDNzQ4NDA4N0FGQTVFQzUyMjg1QjMwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaUgPywlZG0ChUCKAJDMywXQECj1wo9cKQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5qz_YpfDzw5P1Spm6UCa3xFERfMaBPsrLopXHOmqDDYFGM4J-nngkb6_C2QYoaDkzzLzAKPcxZUYIX8iLnPJtZy322_5uzbW3T3e-VF7VouNQSgXe1Z6UfTQ8Q&oh=00_AQXSmEprfMrgMaf5qShWCBe8wTmv4STrtAt8imcsktlhVQ&oe=6B319E34",
+    "start": 0.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "close-up sports car steering wheel",
+   "cam": null,
+   "look": "car interior",
+   "end": false,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDfp16OFJyZj_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDfp16OFJyZj",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPXk4KuIN4cYhnKctiMMLJq-JopakwofFzgIdFzB4YRzIicevcBId6nMq0XMja0d8DXqQosIFVV5gcXWAqcy9sC3-S9rzJpZo2xeE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=pzWWOcPRSxgQ7kNvwHJWuvk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQzNzA5ODQ4NTI2NjU5OCwiYXNzZXRfYWdlX2RheXMiOjQzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=fd2e6f6778e7c537&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EODMxNkI2NEZDNzg0NzU2OTFCMzI2NTRFQUJENjYzNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EwODVEMTdENjNGRDRGNkZBQjlFRjUzRkUxRTY5MjZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM4sWLksKNBRUCKAJDMywXQCGZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3I-SQUpYk5IyN0KBBmyVZ9k1jvO6m7DiMcFvSOvbA0QBNjvIuUofvg_pyvvAheXiE_-Z_GdlipnqbJO00iKc07Cs_3QOMN6JCWIRJmyL6L4dqUWXcVZwblC5qQ&oh=00_AQUO5d_lqmR5ViSaCqvMQvDyXnXn4ck9XTTftd5t60ldSQ&oe=6B317AAD",
+    "start": 0.5,
+    "dur": 1.5,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 5
+  },
+  {
+   "line": 1,
+   "shows": "white luxury SUV in showroom",
+   "cam": null,
+   "look": "car showroom",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDdlz6nTB54s_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDdlz6nTB54s",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPXe45R-Ask3Ww-qnbmNoUWkvB8vov49Gyy7h43JML2fcdPBCVaE2LWRfKjH-uS_QM2L5N2N_uKKUMKXQ_byVyESFpAavYRfyZIEkE.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=mG9FslH5484Q7kNvwH4eucV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjEyNzY2Mzc5NzgzMTU5MiwiYXNzZXRfYWdlX2RheXMiOjk0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ab1b0f24e2e71290&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQjRDNzBFQTIxNDcwREVFNEVFNzQ2RTIzODJBQjRBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlGNEM1MkE2MTI5NDZDQzZENDgyQkZEM0EwNjE2NUI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQnvjNqsbHBxUCKAJDMywXQDgqfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UzsYH2zsOkJYiIXK9RgNy-I-cCxksIgNOFkS3eDxav30d5wRbG_-49KH6ZzFlxUUifuKxa4idw-WMMgAp4b740SC6ccMjG_kPgmSEV1Lh2MBYVC9GFeE8VDQxgA&oh=00_AQVs7uMLadouaNZD4x0cx9ruS7NfuNq2igeIkJ1w6pck6g&oe=6B316D9F",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "luxurious interior of car cabin",
+   "cam": null,
+   "look": "car interior",
+   "end": false,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDeHev9WhUYP_1_c.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "donor": {
+    "id": "oiDeHev9WhUYP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIS2aXlBPhVtfne4ILDcyi44iuxnJd0yjXkozeNPw1-2Q_7s22of1VaKHKjzpodVzte2ZyObCCr9Mp3mpYJKQJgtPKxRur5jzKPs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=AA-pYy-bKsgQ7kNvwEmv1Rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYwMzAyMjc3NjYzOTk1NywiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=219554825405f510&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTk0QTcyNEY5ODk0RUEzQUU1M0I1QUU0QkJDOTZEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q4NDNCMTYzRjlBMTRDMERBNERGM0FGNTIzODk1N0FBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqh_WXmJutEBUCKAJDMywXQDfrhR64UewYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U21_hpkZGf_Gpcx3ra2Z9xfbNeVKv7T4YnT7mXDwlnxi_eBMEvrSxVa7WSUmgglwoMGrn1LfQ6xdH78vfvwdp-OAUz4jlY4Nrx-xFL0QD_s2ItWTSeCy90cdkh0&oh=00_AQXsyjRslJDXxcSgoHBjOVGoUpVBBRsdFVTQSvT-Y8kaDA&oe=6B319D43",
+    "start": 5.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "crop": [
+    0.0,
+    0.1996875
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "close-up front grill of BMW",
+   "cam": null,
+   "look": "car grill",
+   "end": false,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDf-KzMDhGC2_0_c.mp4",
+   "ss": 0,
+   "dur": 1.29,
+   "donor": {
+    "id": "oiDf-KzMDhGC2",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMzI5aQABo73QGwMmO-H7sTWC3Ze2bB8-ZrmR4eiyAAIeUZujv5F8J_HE42h-_ZHfIWIUHfb2pqzbFTp_1P7ZKq_iN4oSjgG8_39co.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=ebMOLXlySLgQ7kNvwFHMapA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTYxNDMzMTQ1MDQ0OTcwMywiYXNzZXRfYWdlX2RheXMiOjM1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=6fa35f0f26c3c30b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUQ4OEZGRDdBRTg0OERCQkI2RUU3OTBGRDVFMDVFNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ5NUI4QzBEQTcwQzQ3QkZCNERDMzIyOEIxRTJDNzhDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO_LrKuo7eBRUCKAJDMywXQCuZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4yQtEpnHxujBRlkPvjP3oWKTCmrKZ7uagCwRgJvJ7wsCQJJTSCe671IZ7YvnuL9c4GhAHwWR-3-WtIMnHOh4TQRNnOOD5o_gvxnMKlHNBugLA7Ura74e9FIeLo&oh=00_AQW5Qnn2WYdw8qFiLFgmb5-E3iTUVihK6T05SKWvBll_eg&oe=6B319138",
+    "start": 0.0,
+    "dur": 1.34
+   },
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.38302083333333337,
+    0.0
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "white convertible sports car",
+   "cam": null,
+   "look": "car exterior",
+   "end": true,
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDd2Cso0B8jB_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDd2Cso0B8jB",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQORdrjuHnKbPQaQK59LDPLQS1JNBwmsHTxdtesa0ngJ2hPSYepROOKo8uylZ3lD6n56XTphS5Ok-jcWQR3QJFEveCp5trGxttnBnFc.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=dukdPtEh8UgQ7kNvwFQ9XWu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTU3NDE1MzkwNzUwMzEyLCJhc3NldF9hZ2VfZGF5cyI6ODgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ee1d1007d65cff27&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNUZDRjAzMzJEQUQ0RkUzOTQ4MUU0RjNDMTU5OTE4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQwNjkyODg3Mjg2NDRFQjhBQjEzNTg4RDM3NzdENEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQmaXE9LCzAxUCKAJDMywXQDd64UeuFHsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-PuRw4NgdfSqmftGU6HHhUAj2unHfVMnmA5ib28kxfgK9aF16oh5LuKe0r_y_vvvvQKGeAmzE7TaRFmcBZUtY_vEYFiqgeqCj-hte0nZfbZms40GP8zIcL6eOY&oh=00_AQW3a1KMQ1TSiG4MHFtltiQ8V2B-tiQv-dK892jMW6zs_g&oe=6B319F68",
+    "start": 2.5,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 7,
+   "crop": [
+    0.36895833333333333,
+    0.0
+   ]
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/gal_2.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "fy": 0.5,
+   "line": 1,
+   "shows": "black G-Wagon in dealership",
+   "cam": null,
+   "look": "car showroom",
+   "end": true
+  }
+ ],
+ "stock_queries": [
+  "used car dealership lot daylight drone",
+  "modern clean car interior steering wheel dashboard",
+  "car keys hand over dealership exterior"
+ ],
+ "llm_usd": 0.0515,
+ "niche": "used car dealership",
+ "hookscore": 63.0,
+ "ideascore": 67,
+ "ideascore_first": 57,
+ "end_text": [
+  "Explore Current Inventor",
+  "Transparent Pricing Dail"
+ ],
+ "ad_end": true,
+ "end": "Explore Current Inventory · becksautogroup.com",
+ "palette": {
+  "key": "dc5f0d",
+  "band": "dc5f0d",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "dc5f0d",
+  "band": "dc5f0d"
+ },
+ "why": "Uses the viral dealership comparison format from Donor #2 (1.48M views) paired with Series #1 ('Lot Preview') to build direct trust by tackling hidden dealership fees and directing viewers to inventory.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "auto",
+  "grade": "cold"
+ },
+ "cut": [
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDdlz6nTB54s_0.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDdlz6nTB54s",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPXe45R-Ask3Ww-qnbmNoUWkvB8vov49Gyy7h43JML2fcdPBCVaE2LWRfKjH-uS_QM2L5N2N_uKKUMKXQ_byVyESFpAavYRfyZIEkE.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=mG9FslH5484Q7kNvwH4eucV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjEyNzY2Mzc5NzgzMTU5MiwiYXNzZXRfYWdlX2RheXMiOjk0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ab1b0f24e2e71290&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQjRDNzBFQTIxNDcwREVFNEVFNzQ2RTIzODJBQjRBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlGNEM1MkE2MTI5NDZDQzZENDgyQkZEM0EwNjE2NUI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQnvjNqsbHBxUCKAJDMywXQDgqfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UzsYH2zsOkJYiIXK9RgNy-I-cCxksIgNOFkS3eDxav30d5wRbG_-49KH6ZzFlxUUifuKxa4idw-WMMgAp4b740SC6ccMjG_kPgmSEV1Lh2MBYVC9GFeE8VDQxgA&oh=00_AQVs7uMLadouaNZD4x0cx9ruS7NfuNq2igeIkJ1w6pck6g&oe=6B316D9F",
+    "start": 8.24,
+    "dur": 1.69
+   },
+   "look": "driving",
+   "shows": "close-up hand on steering wheel"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDd_y4gXNYK5_0.mp4",
+   "dur": 1.1,
+   "speed": 1.7,
+   "own": true,
+   "donor": {
+    "id": "oiDd_y4gXNYK5",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNqu_h4tVwlNu_W_PK8wL41Z01nbumZ8Hui-9kjYyG96iO7EOtqt6QjKzIkeZ-uMoVpvEV-GZ3hiqiqnhsgFFkFXwFj-oMJy_6X3g4.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=RpkDj2CvcZ0Q7kNvwHiWoWY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjkyOTM5MzkwNDA5MTE0NiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=acf7f1dcbe7d6742&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83MUYxRDEwRThCRTM0Mjg0OEJDQjlBNDM5NDIxNUNCN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0RBNTI0OUNDOEJDNzQ4NDA4N0FGQTVFQzUyMjg1QjMwX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaUgPywlZG0ChUCKAJDMywXQECj1wo9cKQYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U5qz_YpfDzw5P1Spm6UCa3xFERfMaBPsrLopXHOmqDDYFGM4J-nngkb6_C2QYoaDkzzLzAKPcxZUYIX8iLnPJtZy322_5uzbW3T3e-VF7VouNQSgXe1Z6UfTQ8Q&oh=00_AQXSmEprfMrgMaf5qShWCBe8wTmv4STrtAt8imcsktlhVQ&oe=6B319E34",
+    "start": 0.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "car showroom",
+   "end": true,
+   "shows": "black Mercedes sedans in dealership"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDfp16OFJyZj_0.mp4",
+   "dur": 1.1,
+   "own": true,
+   "donor": {
+    "id": "oiDfp16OFJyZj",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t16/f2/m84/AQOPXk4KuIN4cYhnKctiMMLJq-JopakwofFzgIdFzB4YRzIicevcBId6nMq0XMja0d8DXqQosIFVV5gcXWAqcy9sC3-S9rzJpZo2xeE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=pzWWOcPRSxgQ7kNvwHJWuvk&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQzNzA5ODQ4NTI2NjU5OCwiYXNzZXRfYWdlX2RheXMiOjQzLCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6OCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=fd2e6f6778e7c537&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9EODMxNkI2NEZDNzg0NzU2OTFCMzI2NTRFQUJENjYzNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0EwODVEMTdENjNGRDRGNkZBQjlFRjUzRkUxRTY5MjZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbM4sWLksKNBRUCKAJDMywXQCGZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U3I-SQUpYk5IyN0KBBmyVZ9k1jvO6m7DiMcFvSOvbA0QBNjvIuUofvg_pyvvAheXiE_-Z_GdlipnqbJO00iKc07Cs_3QOMN6JCWIRJmyL6L4dqUWXcVZwblC5qQ&oh=00_AQUO5d_lqmR5ViSaCqvMQvDyXnXn4ck9XTTftd5t60ldSQ&oe=6B317AAD",
+    "start": 0.5,
+    "dur": 1.5,
+    "band": "bottom"
+   },
+   "look": "car interior",
+   "shows": "close-up sports car steering wheel"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDdlz6nTB54s_1.mp4",
+   "dur": 1.12,
+   "speed": 1.7,
+   "own": true,
+   "donor": {
+    "id": "oiDdlz6nTB54s",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPXe45R-Ask3Ww-qnbmNoUWkvB8vov49Gyy7h43JML2fcdPBCVaE2LWRfKjH-uS_QM2L5N2N_uKKUMKXQ_byVyESFpAavYRfyZIEkE.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=mG9FslH5484Q7kNvwH4eucV&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjEyNzY2Mzc5NzgzMTU5MiwiYXNzZXRfYWdlX2RheXMiOjk0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ab1b0f24e2e71290&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CQjRDNzBFQTIxNDcwREVFNEVFNzQ2RTIzODJBQjRBOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlGNEM1MkE2MTI5NDZDQzZENDgyQkZEM0EwNjE2NUI0X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQnvjNqsbHBxUCKAJDMywXQDgqfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=UzsYH2zsOkJYiIXK9RgNy-I-cCxksIgNOFkS3eDxav30d5wRbG_-49KH6ZzFlxUUifuKxa4idw-WMMgAp4b740SC6ccMjG_kPgmSEV1Lh2MBYVC9GFeE8VDQxgA&oh=00_AQVs7uMLadouaNZD4x0cx9ruS7NfuNq2igeIkJ1w6pck6g&oe=6B316D9F",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "look": "car showroom",
+   "end": true,
+   "shows": "white luxury SUV in showroom"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDeHev9WhUYP_1_c.mp4",
+   "dur": 1.0,
+   "own": true,
+   "donor": {
+    "id": "oiDeHev9WhUYP",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOIS2aXlBPhVtfne4ILDcyi44iuxnJd0yjXkozeNPw1-2Q_7s22of1VaKHKjzpodVzte2ZyObCCr9Mp3mpYJKQJgtPKxRur5jzKPs8.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=AA-pYy-bKsgQ7kNvwEmv1Rv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDYwMzAyMjc3NjYzOTk1NywiYXNzZXRfYWdlX2RheXMiOjgxLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=219554825405f510&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTk0QTcyNEY5ODk0RUEzQUU1M0I1QUU0QkJDOTZEQ192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q4NDNCMTYzRjlBMTRDMERBNERGM0FGNTIzODk1N0FBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaqh_WXmJutEBUCKAJDMywXQDfrhR64UewYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=U21_hpkZGf_Gpcx3ra2Z9xfbNeVKv7T4YnT7mXDwlnxi_eBMEvrSxVa7WSUmgglwoMGrn1LfQ6xdH78vfvwdp-OAUz4jlY4Nrx-xFL0QD_s2ItWTSeCy90cdkh0&oh=00_AQXsyjRslJDXxcSgoHBjOVGoUpVBBRsdFVTQSvT-Y8kaDA&oe=6B319D43",
+    "start": 5.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "car interior",
+   "shows": "luxurious interior of car cabin"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDf-KzMDhGC2_0_c.mp4",
+   "dur": 1.18,
+   "own": true,
+   "donor": {
+    "id": "oiDf-KzMDhGC2",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMzI5aQABo73QGwMmO-H7sTWC3Ze2bB8-ZrmR4eiyAAIeUZujv5F8J_HE42h-_ZHfIWIUHfb2pqzbFTp_1P7ZKq_iN4oSjgG8_39co.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=ebMOLXlySLgQ7kNvwFHMapA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTYxNDMzMTQ1MDQ0OTcwMywiYXNzZXRfYWdlX2RheXMiOjM1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=6fa35f0f26c3c30b&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xRUQ4OEZGRDdBRTg0OERCQkI2RUU3OTBGRDVFMDVFNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQ5NUI4QzBEQTcwQzQ3QkZCNERDMzIyOEIxRTJDNzhDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbO_LrKuo7eBRUCKAJDMywXQCuZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U4yQtEpnHxujBRlkPvjP3oWKTCmrKZ7uagCwRgJvJ7wsCQJJTSCe671IZ7YvnuL9c4GhAHwWR-3-WtIMnHOh4TQRNnOOD5o_gvxnMKlHNBugLA7Ura74e9FIeLo&oh=00_AQW5Qnn2WYdw8qFiLFgmb5-E3iTUVihK6T05SKWvBll_eg&oe=6B319138",
+    "start": 0.0,
+    "dur": 1.34
+   },
+   "look": "car grill",
+   "shows": "close-up front grill of BMW"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/donor_oiDd2Cso0B8jB_0_c.mp4",
+   "dur": 1.1,
+   "own": true,
+   "donor": {
+    "id": "oiDd2Cso0B8jB",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t2/f2/m86/AQORdrjuHnKbPQaQK59LDPLQS1JNBwmsHTxdtesa0ngJ2hPSYepROOKo8uylZ3lD6n56XTphS5Ok-jcWQR3QJFEveCp5trGxttnBnFc.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=dukdPtEh8UgQ7kNvwFQ9XWu&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTU3NDE1MzkwNzUwMzEyLCJhc3NldF9hZ2VfZGF5cyI6ODgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ee1d1007d65cff27&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNUZDRjAzMzJEQUQ0RkUzOTQ4MUU0RjNDMTU5OTE4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQwNjkyODg3Mjg2NDRFQjhBQjEzNTg4RDM3NzdENEU1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbQmaXE9LCzAxUCKAJDMywXQDd64UeuFHsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=iBK2AvcMpxeekUTf_l1OAg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=U-PuRw4NgdfSqmftGU6HHhUAj2unHfVMnmA5ib28kxfgK9aF16oh5LuKe0r_y_vvvvQKGeAmzE7TaRFmcBZUtY_vEYFiqgeqCj-hte0nZfbZms40GP8zIcL6eOY&oh=00_AQW3a1KMQ1TSiG4MHFtltiQ8V2B-tiQv-dK892jMW6zs_g&oe=6B319F68",
+    "start": 2.5,
+    "dur": 2.0
+   },
+   "look": "car exterior",
+   "end": true,
+   "shows": "white convertible sports car"
+  },
+  {
+   "src": "clients/ee82538b71ea33c1c202/gal_2.jpg",
+   "dur": 1.57,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "look": "car showroom",
+   "end": true,
+   "shows": "black G-Wagon in dealership"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 90,
+  "parts": {
+   "hook": 17,
+   "relevance": 18,
+   "alive": 18,
+   "text": 14,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Keep up the great quality and crisp pacing with dealership inventory.",
+  "attempts": 1,
+  "ladder": [
+   "base:90"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.062,
+  "calls": 32,
+  "parts": {
+   "clean_windows": 0.0128,
+   "script": 0.0097,
+   "fit_filter": 0.0096,
+   "_donor_clips": 0.0086,
+   "forbidden_drop": 0.006,
+   "storyboard_check": 0.004,
+   "idea_judge": 0.0038,
+   "edit_pass": 0.0026,
+   "judge_once": 0.002,
+   "place_of": 0.0018,
+   "viral": 0.0007,
+   "style_pick": 0.0003,
+   "style_judge": 0.0002
+  }
+ }
+}

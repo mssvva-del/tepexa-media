@@ -1,0 +1,181 @@
+{
+ "id": "c084248db2717f60a9b0",
+ "pv": "viral",
+ "plan_usd": 0.0369,
+ "company": "Pit Stop For Pets",
+ "lang": "en",
+ "hook": "Stop heavy shedding at home",
+ "lines": [
+  "Trapped dead undercoat causes heavy shedding across your home.",
+  "Assisted express washes deep-clean down to the skin.",
+  "High velocity blowouts strip loose fur before it sheds.",
+  "Book an appointment online at pitstopforpets.com today."
+ ],
+ "say": [
+  "Trapped dead undercoat causes heavy shedding across your home.",
+  "Assisted express washes deep-clean down to the skin.",
+  "High velocity blowouts strip loose fur before it sheds.",
+  "Book an appointment online at pit stop for pets dot com today."
+ ],
+ "shots": [
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDcsY_oGxj4a_0.mp4",
+   "ss": 0,
+   "dur": 2.15,
+   "donor": {
+    "id": "oiDcsY_oGxj4a",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOJE348tzZtcLXp7MLuT4Kgw3vOU4eUI30wfLp2foxQ47DPE4NDBmNHEe9tCXumho86NSiTxpVRVipXLU7S-EZY6cJMvtlSEQdZfDs.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=_yn9ovhWps0Q7kNvwFr0uj3&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjA5MjA0MTIxODA4MzAwNywiYXNzZXRfYWdlX2RheXMiOjExMiwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjIwLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=c693fce5fce92697&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82QTQ0NjM1QzJGRERDMjdERERBQjIxODJBMzYxOTVBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzhCNDY0NkJGQzQ4RTJERDE3NkM0QkFBREIzQjBCQjhDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb-osba6ay3BxUCKAJDMywXQDTVP3ztkWgYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=Y6GOM-K1R_iuHL5cwTpjlA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=UzVpGsWkOi0a2O0gmCoPbaniBWjT9mAFG9wl14IixOYDP2bxsNv_M-ddeL-tUwN75GqG6sEoGxxyCUbORa37k4JVOEJulsKVrB1K2hV7bcveoK0ZO266LrXuTHE&oh=00_AQX_vI0jSIgzdulRsxdKWLVssx0eH48AyrZl8_Br35Tvag&oe=6B2AB435",
+    "start": 7.0,
+    "dur": 2.2,
+    "band": "top"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 1,
+   "shows": "washing a dog in tub",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8498486.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_10914654.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "wet dog standing in shower",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_10914659.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "groomed poodle sitting near tub",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8498484.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "blow drying fluffy dog fur",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_6132703.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "groomer working at grooming station",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_8498746.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "brushing white dog shedding coat",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_10914655.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 1,
+   "shows": "wet dog wrapped in towel",
+   "cam": null
+  },
+  {
+   "src": "clients/c084248db2717f60a9b0/donor_oiDdwq4DsR03i_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDdwq4DsR03i",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m84/AQME65GfbxKyL_aKNFKZA4nOBz0PmjSH3M4LZnGg6DsOs0d8jXns3fkjIdS-GJ-NektXCbEvvMipbW10bv3-4z53x6P-6rfUl6u2caE.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=mhxshkfAjOQQ7kNvwG9TYNI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA0MjMyNjU1NTUwNDIyNCwiYXNzZXRfYWdlX2RheXMiOjg1LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6NTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=54476be05dec4145&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC9DRDQ3MURGOEY2QjZGNDdGQUNFMzU5ODJGOTEyNDQ4N192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0FBNDE1MTZFRTE1NUExQTcwNjM3NURDOUMzNEVGRkEzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbAuaWBsv_ZAxUCKAJDMywXQEuZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=Y6GOM-K1R_iuHL5cwTpjlA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=UydkB5OdBt0fxharTOT07V_mtLY0ncmAn5MgqAoO_eE3sOfH0XFexWA-6y0PatE6IH3AsrWp3myDbF9Io9dJZb8TjDuSgsQjWUWV8IZUtj5ZRykqDt8el_qBejk&oh=00_AQVtSsHKLTY6Rhm-xRJ3DDOJe0szDXCfIn5ZxW9ybcxzFg&oe=6B2AC51D",
+    "start": 30.5,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 1,
+   "line": 3,
+   "shows": "pet supply shop shelves",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "groomer washing dog in professional bath close up",
+  "high velocity dryer blowing water fur off dog",
+  "clean brushed dog coat fluffy healthy fur"
+ ],
+ "llm_usd": 0.0524,
+ "niche": "dog grooming",
+ "hookscore": 60.5,
+ "ideascore": 89,
+ "ideascore_first": 54,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Book your bath",
+  "pitstopforpets.com/appoi"
+ ],
+ "ad_end": true,
+ "end": "Book your bath · pitstopforpets.com",
+ "palette": {
+  "key": "c45c5d",
+  "band": "bd4a4b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "c45c5d",
+  "band": "bd4a4b"
+ },
+ "why": "Follows the transformation and problem-solution dynamic of donor 2 (26.8M views), focusing on educational undercoat removal and express wash routine without claiming stock footage as original salon footage.",
+ "rules": "The client's request for this video (must be visible on screen): SILENT REBUILD: на английском (язык сайта pitstopforpets.com): assisted grooming, self-wash, shedding. CTA: book at pitstopforpets.com/appointmentrequest\n\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «SILENT REBUILD: на английском (язык сайта pitstopforpets.com): assisted grooming, self-wash, shedding. CTA: book at pitstopforpets.com/appointmentrequest»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "vivid"
+ },
+ "qa": {
+  "score": 81,
+  "parts": {
+   "hook": 16,
+   "relevance": 14,
+   "alive": 16,
+   "text": 13,
+   "match": 14,
+   "cta": 7
+  },
+  "rule_break": false,
+  "problems": [
+   "CTA URL in voice and on screen does not match requested '/appointmentrequest' path"
+  ],
+  "fix": "Update the final screen text and voiceover to include the full CTA link pitstopforpets.com/appointmentrequest as requested.",
+  "attempts": 1,
+  "ladder": [
+   "base:81"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.048,
+  "calls": 9,
+  "by": {
+   "viral": 0.0006,
+   "place_of": 0.0002,
+   "script": 0.0048,
+   "create": 0.0424
+  }
+ }
+}

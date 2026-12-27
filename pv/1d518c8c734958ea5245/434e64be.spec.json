@@ -1,0 +1,115 @@
+{
+ "id": "1d518c8c734958ea5245",
+ "pv": "viral",
+ "plan_usd": 0.0052,
+ "company": "Assaia",
+ "lang": "en",
+ "hook": "Authentic Georgian dining in Brooklyn",
+ "lines": [
+  "Discover elevated Georgian dining right here in Brooklyn.",
+  "Indulge in piping hot cheese khachapuri baked fresh.",
+  "Savor traditional dishes paired with exquisite wines.",
+  "Reserve your evening table online at Assaia dot us."
+ ],
+ "say": [
+  "Discover elevated Georgian dining right here in Brooklyn.",
+  "Indulge in piping hot cheese khachapuri baked fresh.",
+  "Savor traditional dishes paired with exquisite wines.",
+  "Reserve your evening table online at Assaia dot us."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_34076264.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_38236559.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_34355148.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6421444.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_32592722.mp4",
+   "ss": 1,
+   "dur": 3
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Website header for Georgian dining",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "hot cheese khachapuri baked oven close up",
+  "pouring amber orange wine glass restaurant table",
+  "georgian food feast table dinner fine dining"
+ ],
+ "llm_usd": 0.0464,
+ "niche": "georgian restaurant",
+ "hookscore": 69.0,
+ "ideascore_first": 66,
+ "end_text": [
+  "Book your table",
+  "Assaia Brooklyn"
+ ],
+ "offer": "Reserve your table online",
+ "ad_end": true,
+ "end": "Book your table · Assaia.us",
+ "why": "Серия #1 (Знакомство с Assaia). Ролик опирается на вирусную механику гастрономического открытия и ASMR-подачи сырного хачапури (донор #0 с 18,2 млн просмотров), привлекая фуди Нью-Йорка на вечерние ужины.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "slam",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 6,
+   "alive": 11,
+   "text": 10,
+   "match": 10,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Stock footage of dishes presented as the restaurant's authentic food"
+  ],
+  "fix": "Replace all stock footage, fake chat interfaces, and website banner screenshots with authentic, high-quality video footage of Assaia's real interior, signature dishes, and table service.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "rule_break",
+   "foreign_footage"
+  ]
+ },
+ "cost": {
+  "usd": 0.005,
+  "calls": 3,
+  "by": {
+   "viral": 0.0009,
+   "script": 0.0043
+  }
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "b8cd1e137b146241e31a_s24",
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Por qué tu brocha pincha?",
+ "lines": [
+  "El corte mecánico con tijera destruye la punta natural del pelo.",
+  "Escribe RUTINA en comentarios para conocer las brochas manuales de ENCANTO."
+ ],
+ "say": [
+  "El corte mecánico con tijera destruye la punta natural del pelo.",
+  "Escribe RUTINA en comentarios para conocer las brochas manuales de ENCANTO."
+ ],
+ "shots": [
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7701788191367384352_1_c.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "ot7701788191367384352",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7701788191367384352.mp4",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 7,
+   "line": 0,
+   "shows": "palette and brush applying swatches",
+   "cam": null
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7708908167459114273_1_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7708908167459114273",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7708908167459114273.mp4",
+    "start": 4.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 7,
+   "line": 1,
+   "shows": "woman holding palette looking surprised",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7709650240025972000_0_c.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "ot7709650240025972000",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7709650240025972000.mp4",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "two women reacting with palette",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7708908167459114273_2_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7708908167459114273",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7708908167459114273.mp4",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 5,
+   "line": 1,
+   "shows": "woman speaking to the camera",
+   "cam": true
+  },
+  {
+   "src": "clients/b8cd1e137b146241e31a/donor_ot7709650240025972000_1_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "ot7709650240025972000",
+    "media": "https://raw.githubusercontent.com/mssvva-del/tepexa-media/main/own/b8cd1e137b146241e31a/ot7709650240025972000.mp4",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "woman talking to camera directly",
+   "cam": true
+  }
+ ],
+ "stock_queries": [
+  "macro shot soft synthetic makeup brush hair bristles touching skin",
+  "professional makeup artist hand inspecting soft eyeshadow brush bristles",
+  "applying loose mineral powder with ultra soft fluffy makeup brush"
+ ],
+ "paid": true,
+ "end": "Escribe RUTINA en comentarios",
+ "offer": "Tarjeta Club 20% descuento",
+ "caption": "El secreto de una aplicación sin rojeces está en el ensamblado manual de las cerdas. Escribe RUTINA y descubre la diferencia en tu piel. #brochasprofesionales #pincelesmaquillaje #encantoshop #pielsensible #belleza\n\n👉 reels.tepexa.com/w/b8cd1e137b146241e31a",
+ "end_site": "",
+ "series": "Анатомия инструмента",
+ "kind": "viral",
+ "engine": "fish",
+ "fish_voice": "a335d470fff248e8890dce6550a2874b",
+ "own_voice": false,
+ "why": "Серия «Анатомия инструмента», формула сравнения качества ворса из блока стратегии «Что залетает». Показывает экспертность бренда.",
+ "rules": "- Frame calls to action and product promotions as helpful advice or problem-solving solutions rather than direct, aggressive sales pitches.\n- 16.12 Sergey: first weeks = MAX VIRALITY to grow the accounts in all networks. Formats: humor/relatable makeup moments, surprising facts about brushes and makeup, unexpected brush tricks, mistake→fix, satisfying macro blending, before/after half face. Product shown in action, not catalogue slideshows.\n- End with a comment-bait CTA (question, \"¿equipo A o B?\", \"escribe X\"), soft.\n- Only MAKEUP BRUSHES / brows / eyeshadow topics. NO skincare (masks, toners, creams, face devices), NO other brands visible (Anua etc.), NO eyelash-extension footage.\n- NO donor clips with baked-in foreign stickers or text (TOQUES, DIFUMINA, MARCA, BANDEJA, VERDAD, numbered badges). Clean footage only.\n- Avoid the same template every time (chat-bubble screen + end card). Vary the hook and the edit.\n- 18.12 HIT FORMAT of their own accounts (TikTok @encanto_ctr 25-64k views): humor-meme about the club card «tarjeta club» 2,45 € (-95% on the shop) — relatable makeup-fan joke, club card price shown big, end CTA «Escribe RUTINA». Run one such video per batch; use their own TikTok/Instagram footage first, stock only fills gaps.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «это прямая реклама , без явной решения проблемы , и призыв к продаже должен быть не навязчивым а как помощь или одолжение»",
+ "hookscore": 73.0,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 70,
+  "parts": {
+   "hook": 14,
+   "relevance": 14,
+   "alive": 13,
+   "text": 12,
+   "match": 8,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Mismatch between visual and voiceover: voiceover talks about scissors cutting brush hairs vs handmade brushes, but the video shows people looking shocked at an eyeshadow palette"
+  ],
+  "fix": "Replace the footage of girls looking at an eyeshadow palette with macro video showing the cut bristles versus handcrafted soft brush tips to directly illustrate the voiceover.",
+  "attempts": 1,
+  "ladder": [
+   "base:70"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-25 10:07 UTC"
+}

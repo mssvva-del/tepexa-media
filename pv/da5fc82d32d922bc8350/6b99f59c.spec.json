@@ -1,0 +1,100 @@
+{
+ "id": "da5fc82d32d922bc8350_r",
+ "pv": "viral",
+ "plan_usd": 0.0,
+ "company": "Blue Bottle Coffee",
+ "lang": "en",
+ "hook": "Stop pouring boiling water on coffee",
+ "lines": [
+  "Boiling water burns delicate coffee beans and creates bitter notes.",
+  "Brew with fresh beans heated to exactly 92 degrees.",
+  "Artisanal single origins reveal naturally sweet floral flavor notes.",
+  "Order freshly roasted whole beans on our site today."
+ ],
+ "say": [
+  "Boiling water burns delicate coffee beans and creates bitter notes.",
+  "Brew with fresh beans heated to exactly ninety-two degrees.",
+  "Artisanal single origins reveal naturally sweet floral flavor notes.",
+  "Order freshly roasted whole beans on our site today."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_15033362.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/da5fc82d32d922bc8350/s1.png",
+   "dur": 1.5,
+   "fit": "pad"
+  },
+  {
+   "src": "stock/pexels_27738348.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/da5fc82d32d922bc8350/s0.png",
+   "dur": 1.5,
+   "fit": "pad"
+  },
+  {
+   "src": "stock/pexels_37857748.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/da5fc82d32d922bc8350/s2.png",
+   "dur": 3,
+   "fit": "pad"
+  }
+ ],
+ "stock_queries": [
+  "barista pour over coffee blooming kettle stream",
+  "specialty coffee beans roasting macro daylight",
+  "fresh espresso extraction bottomless portafilter slow motion"
+ ],
+ "llm_usd": 0.0223,
+ "niche": "specialty coffee",
+ "hookscore": 63.0,
+ "ideascore": 85,
+ "end_text": [
+  "Order on our site",
+  "Fresh specialty roast"
+ ],
+ "offer": "Fresh specialty roast beans",
+ "ad_end": true,
+ "end": "Order on our site · bluebottlecoffee.com",
+ "why": "Ролик опирается на Серию 1 и блок мифбастинга из стратегии («Перестаньте заливать спешелти-кофе крутым кипятком», ролики с разбором ошибок набирают до 11 млн просмотров). Цель — показать экспертный стандарт правильного заваривания и перевести зрителя на заказ свежей обжарки на сайте.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont"
+ },
+ "qa": {
+  "score": 76,
+  "parts": {
+   "hook": 14,
+   "relevance": 13,
+   "alive": 13,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Multiple static screen recordings/mockup animations cut pacing down",
+   "Repeated footage of coffee beans cooling tray reduces visual variety"
+  ],
+  "fix": "Replace the generic UI chat bubble and static website scrolls with macro b-roll of fresh pour-over extraction and steam.",
+  "attempts": 1,
+  "ladder": [
+   "base:76"
+  ],
+  "fails": []
+ }
+}

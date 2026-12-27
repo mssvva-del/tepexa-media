@@ -1,0 +1,162 @@
+{
+ "id": "c2a7e3787c424ffca8a3",
+ "pv": "viral",
+ "plan_usd": 0.0044,
+ "company": "Oumua",
+ "lang": "en",
+ "hook": "Ditch shallow breathing to boost stamina",
+ "lines": [
+  "Shallow chest breathing drains your stamina and endurance.",
+  "Oumua trains your respiratory muscles using smart resistance.",
+  "Our companion app guides every inhale and exhale live.",
+  "Comment BREATHE to try the guided drill today."
+ ],
+ "say": [
+  "Shallow chest breathing drains your stamina and endurance.",
+  "Oomua trains your respiratory muscles using smart resistance.",
+  "Our companion app guides every inhale and exhale live.",
+  "Comment BREATHE to try the guided drill today."
+ ],
+ "shots": [
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDWFFtt8MXQP_0.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "donor": {
+    "id": "oiDWFFtt8MXQP",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t16/f2/m266/AQOjSmoLQqzleZzw08MyqfXMnbeIrMo1X1inLRZLw0-7ope2MfeAf-vHRZ179UmZD7aggNO8wXjgOwgdnJbGWznfNUQBtarZQco.mp4?strext=1&_nc_cat=102&_nc_sid=8bf8fe&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=kvfAQ-SH8HwQ7kNvwE55Kom&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmNvbXByZXNzZWRfc291cmNlIiwieHB2X2Fzc2V0X2lkIjoxNDk0MDczMDI1Mzg5MzI2LCJhc3NldF9hZ2VfZGF5cyI6MjYzLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=3yDCX0XZ1DcdObRmIIO5-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U49FakVCW4nGVwrhds2N3dzIx1PHcaVZsUdj7__r0Ue5mhbtNoUGu2GQKrxVtHmMCOQttutz6zIjCpsIa9Pt02HFqa_4ORnCaBPiO3RgUw3dOu4ClrHcTDyA1Tw&oh=00_AQWdzf_QvnRJ6C4_HZLeCnF6e7R7srSBHc01I_F983jqMA&oe=6B1A0736",
+    "start": 13.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "shows": "Swimmer underwater doing strokes",
+   "cam": null
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDZdiHleNV3i_0_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Man holding Oumua device",
+   "cam": true
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDZN6QbhtTGq_0.mp4",
+   "ss": 0,
+   "dur": 1.95,
+   "donor": {
+    "id": "oiDZN6QbhtTGq",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m266/AQOIxir1iNzDvCCNpFejoPVTwXxwn7OZOFrBpUig3GeYLL11VcSXLxFu9IMetFoH0v48pUoRaOrBtWkgPhDjZz90tYofq8ldyAw.mp4?strext=1&_nc_cat=110&_nc_sid=8bf8fe&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=w8S9dj89rB0Q7kNvwE_WwTv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuMTA4MC5jb21wcmVzc2VkX3NvdXJjZSIsInhwdl9hc3NldF9pZCI6OTc5NTc2MTE0OTU2MDQ2LCJhc3NldF9hZ2VfZGF5cyI6MTg1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&_nc_gid=mfxQRKAaH4s2b6NN1Agwzw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U1Kmjv1tP-5eRsiivLpcW6t6trcVZPVjFXmuaw5Bdc1l8uM7mP89M0SpRWb0oNiydjnL768H9sSop7DGKjSlMP2nRBsS624un6uqcGrtlkHkOUusJDyJ6TWVw98&oh=00_AQWzUycbm7IAnM0Cc7gMWaPoZcTB9bovZ9kj2EIWkqOAIA&oe=6B1A2C7E",
+    "start": 3.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Hand holding Oumua breathing device",
+   "cam": null
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDZ08_9HsKjU_0_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Woman showing product packaging",
+   "cam": true
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDZsmILqNw15_0.mp4",
+   "ss": 0,
+   "dur": 1.45,
+   "donor": {
+    "id": "oiDZsmILqNw15",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPk-5af1WksxKR7LutWKSWwtwolW-nDD08xSj3syU6vvo2k6d4S4YdOUB56d476S8JwaxxNxlm9JHJHOIlpjVvbvnpFiGcw6G0ygOc.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=fnci1twQLAIQ7kNvwFlYhEh&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODkwMDI4MzAwNzk0OTI0LCJhc3NldF9hZ2VfZGF5cyI6MTczLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=a060067ec8acb866&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC80QjRGNzY2OUQ5NzNBOEI0QzY5MTQzMDNFMTVCOEM5Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MyNDdBQzM3RjlGN0FBNEZDNzg3NjI2OEFDODIzM0JCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbY8KvLu96UAxUCKAJDMywXQCOZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=mfxQRKAaH4s2b6NN1Agwzw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U-Qwz--sgMq3HoNS_sNTnrd9W-EegM1PFsLHKgG4y2wkLJ-Z9Ed3XUls8Z3sutFYcLMTRAZ0_8Pcye8p6kYb0Gygr06Dg_-FuOfjtmiCWgFUtGRE3bMNbOPnkbg&oh=00_AQXJO5MFEll_oJOv-cjQv123ShXTbLpHK5V0y9jS3lU2ew&oe=6B1A19F3",
+    "start": 4.0,
+    "dur": 1.5
+   },
+   "free": "top",
+   "own": true,
+   "shows": "Unboxing Oumua and app screen",
+   "cam": null
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/donor_oiDaQxngttM9b_1_still.jpg",
+   "dur": 1.5,
+   "own": true,
+   "shows": "Man using respiratory trainer device",
+   "cam": null
+  },
+  {
+   "src": "clients/c2a7e3787c424ffca8a3/igp_3.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Oumua product set overview",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "smartphone screen displaying biofeedback breathing graphics",
+  "compact handheld fitness device close up tabletop daylight",
+  "runner checking pulse and breathing outdoors daylight"
+ ],
+ "llm_usd": 0.0475,
+ "niche": "breathing trainer",
+ "hookscore": 69.2,
+ "ideascore_first": 69,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Comment BREATHE today",
+  "AI breathing trainer"
+ ],
+ "ad_end": true,
+ "end": "Comment BREATHE today",
+ "palette": {
+  "key": "0076fd",
+  "band": "0076fd",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "0076fd",
+  "band": "0076fd"
+ },
+ "why": "Following donor #9 (7.9M views) testing lung capacity, the hook targets the physiological cost of shallow breathing before demonstrating Oumua's dual-purpose AI-guided resistance training.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "pov",
+  "captions": "slam",
+  "transitions": "graphic",
+  "scenes": [
+   "phone"
+  ],
+  "ending": "logo",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 79,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 15,
+   "text": 10,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Hook text overlay overlaps with animated subtitles creating visual clutter",
+   "Repeated shot of the person breathing into device at 00:05 and 00:12"
+  ],
+  "fix": "Clean up overlapping text in the first 2 seconds and replace the duplicate end footage with a fresh user action.",
+  "attempts": 1,
+  "ladder": [
+   "base:79"
+  ],
+  "fails": []
+ },
+ "cost": {
+  "usd": 0.004,
+  "calls": 1,
+  "by": {
+   "script": 0.0044
+  }
+ }
+}

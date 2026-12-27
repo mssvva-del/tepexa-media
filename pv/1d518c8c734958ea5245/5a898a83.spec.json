@@ -1,0 +1,116 @@
+{
+ "id": "1d518c8c734958ea5245_r",
+ "pv": "viral",
+ "plan_usd": 0.0,
+ "company": "Assaia",
+ "lang": "en",
+ "hook": "Tired of ordinary Brooklyn dinner spots?",
+ "lines": [
+  "Most New York dinners feel ordinary, rushed, and predictable.",
+  "Experience rich gourmet specialties paired with fine vintage wines.",
+  "Discover exquisite Georgian flavors crafted with elevated banquet elegance.",
+  "Reserve your evening table online at Assaia dot us."
+ ],
+ "say": [
+  "Most New York dinners feel ordinary, rushed, and predictable.",
+  "Experience rich gourmet specialties paired with fine vintage wines.",
+  "Discover exquisite Georgian flavors crafted with elevated banquet elegance.",
+  "Reserve your evening table online at Uh-sigh-uh dot us."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_38236559.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_34076264.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_34228452.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_32589417.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_11618.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_35379569.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/1d518c8c734958ea5245/prod_0.jpg",
+   "dur": 3,
+   "own": true,
+   "shows": "Assaia restaurant website homepage",
+   "cam": null
+  }
+ ],
+ "stock_queries": [
+  "gourmet khachapuri cheese pull restaurant table close up",
+  "elegant fine dining table setting wine glasses luxury daylight",
+  "chef plating gourmet dish with tongs restaurant kitchen"
+ ],
+ "llm_usd": 0.0213,
+ "niche": "georgian restaurant",
+ "hookscore": 75.2,
+ "ideascore": 72,
+ "end_text": [
+  "Reserve your table",
+  "Georgian Fine Dining"
+ ],
+ "offer": "Authentic Georgian Fine Dining",
+ "ad_end": true,
+ "end": "Reserve your table · Assaia.us",
+ "why": "Ролик использует формулу сенсорного фуд-шоукейса премиум-кухни (донор на 5.6M просмотров) и серию №1 из стратегии, решая проблему скучного вечернего досуга в Бруклине через знакомство с fine dining подачей грузинских блюд.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "slam",
+  "transitions": "soft",
+  "scenes": [
+   "card3d"
+  ],
+  "ending": "logo",
+  "font": "anton-mont"
+ },
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 6,
+   "alive": 12,
+   "text": 13,
+   "match": 12,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Repeated footage clips make the video look lazy (shots repeat after the website screen)",
+   "Heavy reliance on generic stock food footage rather than showcasing the authentic fine dining interior and dishes of Assaia",
+   "Voiceover awkwardly spells out 'dot us' phonetically ('uh-sigh-uh dot us')"
+  ],
+  "fix": "Replace all generic stock clips with authentic high-quality footage of Assaia's real dishes, interior, and dining experience.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage",
+   "hook"
+  ]
+ }
+}

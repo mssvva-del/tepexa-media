@@ -1,0 +1,58 @@
+[
+ {
+  "id": "planned_kitchen_right",
+  "hook": "POV: you planned your kitchen right",
+  "lines": [
+   "Every drawer opens exactly where you need it.",
+   "Everything has its place, nothing gets in the way.",
+   "Plan it once, enjoy it every day.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "POV: ты правильно спланировал кухню",
+   "lines": [
+    "Каждый ящик открывается именно там, где нужно.",
+    "У всего есть своё место, и ничего не мешает.",
+    "Спланируй один раз и пользуйся каждый день.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "result",
+   "result",
+   "any"
+  ],
+  "source_text": "POV: you planned your kitchen right",
+  "src": "tt7695865097889074465",
+  "proof_views": 3930370,
+  "copy": "niche research 17.12"
+ },
+ {
+  "id": "wait_rewind_storage",
+  "hook": "Wait. Rewind it back.",
+  "lines": [
+   "Check this out: a cabinet that works harder.",
+   "Look at the storage, every inch put to use.",
+   "This is what planned storage looks like.",
+   "{cta}"
+  ],
+  "ru": {
+   "hook": "Стой. Перемотай назад.",
+   "lines": [
+    "Зацени: шкаф, который работает лучше.",
+    "Смотри на хранение: каждый сантиметр в деле.",
+    "Вот как выглядит продуманное хранение.",
+    "{cta}"
+   ]
+  },
+  "line_kinds": [
+   "any",
+   "result",
+   "result"
+  ],
+  "source_text": "Wait Rewind it back Check this out",
+  "src": "tt7717291488169807118",
+  "proof_views": 2647394,
+  "copy": "niche research 17.12"
+ }
+]

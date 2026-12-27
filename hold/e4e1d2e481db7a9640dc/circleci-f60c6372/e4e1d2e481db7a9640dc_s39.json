@@ -1,0 +1,95 @@
+{
+ "id": "e4e1d2e481db7a9640dc_s39",
+ "company": "Библия без мифов",
+ "lang": "ru",
+ "hook": "Ева точно сорвала яблоко?",
+ "lines": [
+  "Миф: Ева сорвала яблоко, хотя в тексте еврейское «при».",
+  "Слово «при» означает просто плод, а не конкретный фрукт.",
+  "В книге Бытие 3:6 сказано, что жена взяла плод.",
+  "Напиши ТЕКСТ в комментариях, и разберем вместе другие стихи без домыслов."
+ ],
+ "say": [
+  "Миф: Ева сорвала яблоко, хотя в тексте еврейское «при».",
+  "Слово «при» означает просто плод, а не конкретный фрукт.",
+  "В книге Бытие, три, шесть, сказано, что жена взяла плод.",
+  "Напиши ТЕКСТ в комментариях, и разберем вместе другие стихи без домыслов."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_6860804.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_5944927.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_6243989.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "hands turning pages of book",
+   "cam": null
+  },
+  {
+   "src": "stock/pexels_5527322.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "hands opening ancient book pages close up",
+  "young woman sitting outdoor reading Jerusalem view",
+  "group of friends talking laughing outdoor park Israel"
+ ],
+ "paid": true,
+ "end": "Напиши ТЕКСТ в комментариях",
+ "offer": "",
+ "caption": "Что на самом деле написано на страницах древнего текста? Открываем Писание честно. Напиши ТЕКСТ в комментариях! mdbaisrael.com #библиябезмифов #факты #израиль #текст\n\n🌐 mdbaisrael.com\nreels.tepexa.com/w/e4e1d2e481db7a9640dc",
+ "end_site": "mdbaisrael.com",
+ "series": "Миф или текст",
+ "kind": "work",
+ "engine": "fish",
+ "fish_voice": "6ada82e315e648b6a30a2e2210844cbf",
+ "own_voice": false,
+ "why": "Серия «Миф или текст». Вдохновлено донором 14 (1,06 млн просмотров) о проверке библейских отрывков через прямой текст.",
+ "rules": "Russian videos for a Jewish-Christian congregation in Israel (pastor Mikhail Karpovetsky, «Библия без мифов»). Audience: YOUTH 16–25, Russian-speaking in Israel. Hook 1–2 s (question, myth vs fact, «POV», a surprising Hebrew word); a cut every ≤1.5 s; 15–20 s; language simple, «ты», light humour, no preaching, no church jargon. Big text NEVER over faces.\nDEEPER + MORE VIRAL: every video = one real insight (Hebrew word / root → example → verse reference), not slogans. End: comment-bait CTA (write a WORD in the comments, own word per video). No phone numbers, no WhatsApp, no meeting ads in the voice.\nFootage: the community's OWN videos (services, youth, people) first; allowed: young people in Israel, Israel landscapes, Galilee, desert, sea, hands with a Bible (no cross), Hebrew letters.\nFORBIDDEN in any frame: Torah scrolls or synagogue objects, Torah case or mantle, talit, menorah, tefillin, crosses, icons, statues, images of Jesus, figures in clouds, churches, mosques or other temples, priests, ritual candles, watermarks, burned-in foreign text, stone gates/arches not in Israel, damaged / torn / cracked / burning Bibles or holy books, close-up faces of children, Christmas tree or New Year / winter holiday decorations, praying hands on church pews.\nSay «Иешуа» or «Иисус»; Jewish Christianity framing. No pressure, no promises, never «бесплатно», no gifts for coming, never address children directly.\n17.12 SITE: mdbaisrael.com (община «Луч Надежды», Бат-Ям). Put it in every caption and on the end card under the comment CTA. Stories CTA = the site.\nAVOID WORDS: ИМЯ, КИНЕРЕТ, ОЗЕРО, ПОКОЙ, ПРАВДА, СПИСОК, ХЕТ, КОРНИ, АМИНЬ, ШАЛОМ, НЕФЕШ, РУАХ, ХЕСЕД, ПАВЕЛ",
+ "hookscore": 62.8,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "qa": {
+  "score": 77,
+  "parts": {
+   "hook": 17,
+   "relevance": 11,
+   "alive": 13,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "В кадре 00:01, 00:06, 00:13 показана потрепанная/старая Библия «New World Translation» на английском языке с посторонним выбитым текстом, нарушая запрет на foreign text и damaged holy books",
+   "Использованы только зацикленные стоковые кадры без реальных материалов общины и молодежи",
+   "Кадры неестественно повторяются по кругу (яблоки, книга Свидетелей Иеговы, фрукты)"
+  ],
+  "fix": "Замените повторяющиеся зацикленные стоковые футажи во второй половине ролика на живые кадры молодежи общины и виды Израиля.",
+  "attempts": 1,
+  "ladder": [
+   "base:77"
+  ],
+  "fails": []
+ },
+ "date": "2026-12-22 09:17 UTC"
+}

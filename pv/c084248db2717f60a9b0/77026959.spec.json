@@ -1,0 +1,124 @@
+{
+ "id": "c084248db2717f60a9b0_s2_v3",
+ "company": "Pit Stop For Pets",
+ "lang": "en",
+ "hook": "Home dog blowouts ruin your bathroom",
+ "lines": [
+  "Washing a big dog at home means wet fur everywhere.",
+  "A professional bath and blow-dry takes about ninety minutes.",
+  "Your dog comes home clean, dry and fluffy. From $40.",
+  "Book online. The link is on your screen."
+ ],
+ "say": [
+  "Washing a big dog at home means wet fur everywhere.",
+  "A professional bath and blow-dry takes about ninety minutes.",
+  "Your dog comes home clean, dry and fluffy. From forty dollars.",
+  "Book online. The link is on your screen."
+ ],
+ "shots": [
+  {
+   "src": "clients/fix/pit2_00.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit2_01.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/own_f.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/pit2_03.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/own_g.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/pit2_04.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit2_05.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit2_06.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit2_07.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit2_09.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit2_10.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit2_11.mp4",
+   "ss": 0,
+   "dur": 1.4
+  }
+ ],
+ "stock_queries": [
+  "professional dog grooming bath washing fur",
+  "high velocity dog dryer blowout fur flying",
+  "clean fluffy golden retriever happy dog grooming"
+ ],
+ "niche": "dog grooming",
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "pitstopforpets.com/",
+  "appointmentrequest"
+ ],
+ "ad_end": true,
+ "end": "pitstopforpets.com/ · appointmentrequest",
+ "palette": {
+  "key": "c45c5d",
+  "band": "bd4a4b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "c45c5d",
+  "band": "bd4a4b"
+ },
+ "why": "New version: your own salon shots and a professional blowout from the first second, the price from your site, your booking link.",
+ "style": {
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "anton-mont",
+  "grade": "vivid"
+ },
+ "version": 3,
+ "offer": "Bath & Blow Dry from $40",
+ "caption": "Home dog blowouts ruin your bathroom\n\nLeave the wet fur to us. Bath & Blow Dry takes about 90 minutes, from $40, and your dog comes home clean, dry and fluffy. Alpharetta, Milton and Roswell. Book: pitstopforpets.com/appointmentrequest",
+ "live_end": true,
+ "qa": {
+  "pass": true,
+  "score": 89
+ },
+ "date": "2026-12-28"
+}

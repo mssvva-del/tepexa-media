@@ -1,0 +1,222 @@
+{
+ "id": "c94efcf2ab51bd301aea_own",
+ "pv": "own",
+ "plan_usd": 0.025,
+ "company": "chin.chin.wow",
+ "lang": "ru",
+ "hook": "Подруга опять подарит банальную ерунду?",
+ "lines": [
+  "Обычные подарки пылятся на полках без ярких эмоций.",
+  "Напишите нам в WhatsApp и заберите артикул."
+ ],
+ "say": [
+  "Обычные подарки пылятся на полках без ярких эмоций.",
+  "Напишите нам в вотсап и заберите артикул."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "shows": "close-up hands unboxing gift package",
+   "cam": null,
+   "look": "unboxing",
+   "end": true,
+   "src": "stock/pexels_6612519.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 0,
+   "shows": "close-up hand rotating empty glass",
+   "cam": null,
+   "look": "glass holding",
+   "end": true,
+   "src": "clients/c94efcf2ab51bd301aea/donor_oiDaTQL5IMLOr_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDaTQL5IMLOr",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMfEsXiOL-hDV1pD56iprPjWEzlAdIuIJ5YQSV7yEIFJN5-QPYFQFWhgqiM5jELPy9ZU3sopSm45ElSBMsoTM-dJOj2RzT0ampkyWA.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=SlZkCEHHsQ4Q7kNvwEHMueJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM1NTA4ODY0ODM1NDc4NSwiYXNzZXRfYWdlX2RheXMiOjE3OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3393bcfd80464fb5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTRFMERGRDczNDEzNTY0MjAxMTg0REZCRjA5NTdCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDNDE3N0RBQkM4NUEwMDFEMzU3NTkzOUJEOUU3N0I5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC7-XkmfyuCBUCKAJDMywXQB7MzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IYxynE4zVq1uNHhuamtP9g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCSrd628oEyvgSOd5obEi38UgSF8rOqE50JaA3bznVCBdS-t83UaSLjKjbexwa4iTAa6MQL_-Vpdiq6AxY6odDIH-FGB8o3oGyUTZtSo4F1yePLr_NtirrhiCPg&oh=00_AQZ7LimDjfFO26GTwt9zMl6gDjTcdskbMc_Y8DT8f--fOQ&oe=6B341E4A",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 0,
+   "shows": "close-up hand holding wine glass",
+   "cam": null,
+   "look": "glass holding",
+   "end": true,
+   "src": "clients/c94efcf2ab51bd301aea/donor_oiDaTQL5IMLOr_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDaTQL5IMLOr",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMfEsXiOL-hDV1pD56iprPjWEzlAdIuIJ5YQSV7yEIFJN5-QPYFQFWhgqiM5jELPy9ZU3sopSm45ElSBMsoTM-dJOj2RzT0ampkyWA.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=SlZkCEHHsQ4Q7kNvwEHMueJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM1NTA4ODY0ODM1NDc4NSwiYXNzZXRfYWdlX2RheXMiOjE3OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3393bcfd80464fb5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTRFMERGRDczNDEzNTY0MjAxMTg0REZCRjA5NTdCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDNDE3N0RBQkM4NUEwMDFEMzU3NTkzOUJEOUU3N0I5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC7-XkmfyuCBUCKAJDMywXQB7MzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IYxynE4zVq1uNHhuamtP9g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCSrd628oEyvgSOd5obEi38UgSF8rOqE50JaA3bznVCBdS-t83UaSLjKjbexwa4iTAa6MQL_-Vpdiq6AxY6odDIH-FGB8o3oGyUTZtSo4F1yePLr_NtirrhiCPg&oh=00_AQZ7LimDjfFO26GTwt9zMl6gDjTcdskbMc_Y8DT8f--fOQ&oe=6B341E4A",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 0,
+   "shows": "wine glasses lying on sand",
+   "cam": null,
+   "look": "glasses in sand",
+   "end": true,
+   "src": "clients/c94efcf2ab51bd301aea/igp_1.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 7
+  }
+ ],
+ "stock_queries": [
+  "unpacking gift box hands wine glass daylight",
+  "wine glass with inscription table daylight",
+  "pouring red wine into glass aesthetic close up"
+ ],
+ "llm_usd": 0.0527,
+ "niche": "gift shop",
+ "hookscore": 63.0,
+ "ideascore": 66,
+ "ideascore_first": 55,
+ "end_text": [
+  "Напишите в WhatsApp",
+  "Бокалы с надписями"
+ ],
+ "ad_end": true,
+ "end": "Напишите в WhatsApp · @chin.chin.wow",
+ "palette": {
+  "key": "fd4503",
+  "band": "fd4503",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "fd4503",
+  "band": "fd4503"
+ },
+ "why": "Серия 'Отправь подруге' с вирусным хуком на базе видео-донора 0 (3 286 просмотров). Ролик бьет в проблему банальных подарков и мотивирует запросить артикул бокала в WhatsApp.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "edu2",
+  "grade": "neutral"
+ },
+ "spare": [
+  {
+   "src": "stock/pexels_6612519.mp4",
+   "ss": 4.0,
+   "dur": 1.5,
+   "line": 0,
+   "shows": "people unboxing gift packaging",
+   "cam": null,
+   "look": "unboxing",
+   "end": false
+  }
+ ],
+ "cut": [
+  {
+   "src": "clients/c94efcf2ab51bd301aea/donor_oiDaTQL5IMLOr_2.mp4",
+   "dur": 1.5,
+   "own": true,
+   "donor": {
+    "id": "oiDaTQL5IMLOr",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMfEsXiOL-hDV1pD56iprPjWEzlAdIuIJ5YQSV7yEIFJN5-QPYFQFWhgqiM5jELPy9ZU3sopSm45ElSBMsoTM-dJOj2RzT0ampkyWA.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=SlZkCEHHsQ4Q7kNvwEHMueJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM1NTA4ODY0ODM1NDc4NSwiYXNzZXRfYWdlX2RheXMiOjE3OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3393bcfd80464fb5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTRFMERGRDczNDEzNTY0MjAxMTg0REZCRjA5NTdCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDNDE3N0RBQkM4NUEwMDFEMzU3NTkzOUJEOUU3N0I5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC7-XkmfyuCBUCKAJDMywXQB7MzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IYxynE4zVq1uNHhuamtP9g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCSrd628oEyvgSOd5obEi38UgSF8rOqE50JaA3bznVCBdS-t83UaSLjKjbexwa4iTAa6MQL_-Vpdiq6AxY6odDIH-FGB8o3oGyUTZtSo4F1yePLr_NtirrhiCPg&oh=00_AQZ7LimDjfFO26GTwt9zMl6gDjTcdskbMc_Y8DT8f--fOQ&oe=6B341E4A",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "look": "glass holding",
+   "end": true,
+   "shows": "close-up hand rotating empty glass"
+  },
+  {
+   "src": "stock/pexels_6612519.mp4",
+   "ss": 1,
+   "dur": 1.54,
+   "look": "unboxing",
+   "end": true,
+   "shows": "close-up hands unboxing gift package"
+  },
+  {
+   "src": "clients/c94efcf2ab51bd301aea/donor_oiDaTQL5IMLOr_0.mp4",
+   "dur": 1.48,
+   "own": true,
+   "donor": {
+    "id": "oiDaTQL5IMLOr",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMfEsXiOL-hDV1pD56iprPjWEzlAdIuIJ5YQSV7yEIFJN5-QPYFQFWhgqiM5jELPy9ZU3sopSm45ElSBMsoTM-dJOj2RzT0ampkyWA.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=SlZkCEHHsQ4Q7kNvwEHMueJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjM1NTA4ODY0ODM1NDc4NSwiYXNzZXRfYWdlX2RheXMiOjE3OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjcsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3393bcfd80464fb5&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNTRFMERGRDczNDEzNTY0MjAxMTg0REZCRjA5NTdCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDNDE3N0RBQkM4NUEwMDFEMzU3NTkzOUJEOUU3N0I5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC7-XkmfyuCBUCKAJDMywXQB7MzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=IYxynE4zVq1uNHhuamtP9g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCSrd628oEyvgSOd5obEi38UgSF8rOqE50JaA3bznVCBdS-t83UaSLjKjbexwa4iTAa6MQL_-Vpdiq6AxY6odDIH-FGB8o3oGyUTZtSo4F1yePLr_NtirrhiCPg&oh=00_AQZ7LimDjfFO26GTwt9zMl6gDjTcdskbMc_Y8DT8f--fOQ&oe=6B341E4A",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "look": "glass holding",
+   "end": true,
+   "shows": "close-up hand holding wine glass"
+  },
+  {
+   "src": "stock/pexels_6612519.mp4",
+   "ss": 4.0,
+   "dur": 1.5,
+   "look": "unboxing",
+   "shows": "people unboxing gift packaging"
+  },
+  {
+   "src": "clients/c94efcf2ab51bd301aea/igp_1.jpg",
+   "dur": 2.48,
+   "own": true,
+   "zoom": 1.3,
+   "look": "glasses in sand",
+   "end": true,
+   "shows": "wine glasses lying on sand"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 74,
+  "parts": {
+   "hook": 14,
+   "relevance": 15,
+   "alive": 12,
+   "text": 13,
+   "match": 12,
+   "cta": 8
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадр с бокалами в песке в конце видео статичен и плохо читается"
+  ],
+  "fix": "Покажите бокал с надписью крупным планом при хорошем свете с налитым напитком, чтобы текст легко читался.",
+  "attempts": 1,
+  "ladder": [
+   "base:74"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0361,
+  "calls": 18,
+  "parts": {
+   "script": 0.0099,
+   "fit_filter": 0.0064,
+   "judge_once": 0.005,
+   "idea_judge": 0.0049,
+   "storyboard_check": 0.0036,
+   "edit_pass": 0.0028,
+   "forbidden_drop": 0.0015,
+   "_clean_windows": 0.0011,
+   "style_pick": 0.0004,
+   "brand_latin": 0.0002,
+   "style_judge": 0.0002
+  }
+ }
+}

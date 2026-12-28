@@ -1,0 +1,135 @@
+{
+ "id": "33ae6a0060417f48fb6f_s1_v2",
+ "pv": "own",
+ "company": "Sauna Custom",
+ "lang": "en",
+ "hook": "A real sauna in 4x4 feet",
+ "lines": [
+  "This sauna fits on four by four feet of your patio.",
+  "Real wood inside, full glass doors, a bench and a heater.",
+  "Built by hand in Sarasota, installed anywhere in Florida.",
+  "Enter your size and see your price online."
+ ],
+ "say": [
+  "This sauna fits on four by four feet of your patio.",
+  "Real wood inside, full glass doors, a bench and a heater.",
+  "Built by hand in Sarasota, installed anywhere in Florida.",
+  "Enter your size and see your price online."
+ ],
+ "shots": [
+  {
+   "src": "clients/fix/sauna_00.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_01.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_02.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_03.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_04.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_05.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_06.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_07.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_08.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_09.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_10.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/sauna_11.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "cedar wood sauna interior warm lighting",
+  "water splashing on hot sauna stones steam",
+  "modern outdoor patio with sauna daylight"
+ ],
+ "niche": "custom saunas",
+ "end_text": [
+  "See your price",
+  "Saunacustom.com"
+ ],
+ "ad_end": true,
+ "end": "See your price · Saunacustom.com",
+ "why": "New version: your own videos of the 4x4 ft model and other builds, the size and the price from your site.",
+ "version": 2,
+ "offer": "4x4 ft from $4,000 + heater",
+ "fish_voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+ "palette": {
+  "key": "c98a4b",
+  "band": "8f5a2b",
+  "from": "site"
+ },
+ "caption_style": {
+  "key": "c98a4b",
+  "band": "8f5a2b"
+ },
+ "style": {
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "ending": "logo",
+  "font": "mont",
+  "grade": "film",
+  "scenes": []
+ },
+ "caption": "A real sauna in 4x4 feet\n\nShort on patio space? This cabin takes four by four feet: real wood inside, full glass doors, a bench and an electric heater. Built by hand in Sarasota, delivered and installed anywhere in Florida. From $4,000 for 4 ft x 4 ft, heater chosen separately. Enter your size at Saunacustom.com and see the price.",
+ "engine": "fish",
+ "live_end": true,
+ "qa": {
+  "pass": true,
+  "score": 97
+ },
+ "date": "2026-12-28"
+}

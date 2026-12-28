@@ -1,0 +1,231 @@
+{
+ "id": "e4fd4c589533d1a76a05",
+ "plan_usd": 0.018,
+ "company": "Art Novel Studio",
+ "lang": "en",
+ "hook": "Stop leaving blank walls above sofas",
+ "lines": [
+  "Empty white walls leave rooms feeling completely bare.",
+  "Bold neo expressionist canvas prints transform your room.",
+  "Explore our collection with free shipping on website orders."
+ ],
+ "say": [
+  "Empty white walls leave rooms feeling completely bare.",
+  "Bold neo expressionist canvas prints transform your room.",
+  "Explore our collection with free shipping on website orders."
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "shows": "woman holding blank black frame",
+   "cam": true,
+   "look": "room",
+   "end": false,
+   "src": "stock/pexels_4065233.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 0,
+   "shows": "pillows tossing onto neutral sofa",
+   "cam": null,
+   "look": "room",
+   "end": false,
+   "src": "stock/pexels_6801512.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "close-up abstract colorful spray paint",
+   "cam": null,
+   "look": "art print",
+   "end": false,
+   "src": "stock/pexels_7950028.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 0,
+   "shows": "modern gray living room space",
+   "cam": null,
+   "look": "room",
+   "end": false,
+   "src": "stock/pexels_34154107.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "colorful modern portrait canvas art",
+   "cam": null,
+   "look": "art print",
+   "end": true,
+   "src": "clients/e4fd4c589533d1a76a05/prod_9.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true
+  },
+  {
+   "line": 3,
+   "shows": "vibrant street art canvas print",
+   "cam": null,
+   "look": "art print",
+   "end": true,
+   "src": "stock/pexels_7950037.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "modern living room blank wall hanging large canvas",
+  "minimalist apartment interior wall art living room daylight",
+  "large contemporary abstract painting hanging on living room wall"
+ ],
+ "llm_usd": 0.0306,
+ "niche": "wall art",
+ "hookscore": 63.0,
+ "ideascore": 70,
+ "end_text": [
+  "Explore our collection",
+  "Statement canvas art"
+ ],
+ "offer": "Free shipping on canvas orders",
+ "ad_end": true,
+ "end": "Explore our collection · Artnovel.studio",
+ "why": "Series 1 focuses on transforming sterile rooms into character-rich spaces using bold Basquiat-inspired canvas wall art. It uses the viral pattern of interior makeover and styling tips that gained over 370k views in the niche.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "d3",
+  "captions": "scribble",
+  "transitions": "graphic",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "spare": [
+  {
+   "line": 0,
+   "shows": "bright minimalist vanity dressing room",
+   "cam": null,
+   "look": "room",
+   "end": false,
+   "src": "stock/pexels_7749263.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "line": 2,
+   "shows": "cozy living room with fireplace",
+   "cam": null,
+   "look": "room",
+   "end": false,
+   "src": "stock/pexels_13582933.mp4",
+   "ss": 1,
+   "dur": 1.5
+  }
+ ],
+ "cut": [
+  {
+   "src": "stock/pexels_7950028.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "art print",
+   "shows": "close-up abstract colorful spray paint"
+  },
+  {
+   "src": "stock/pexels_4065233.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "room",
+   "shows": "woman holding blank black frame"
+  },
+  {
+   "src": "stock/pexels_6801512.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "room",
+   "shows": "pillows tossing onto neutral sofa"
+  },
+  {
+   "src": "clients/e4fd4c589533d1a76a05/prod_9.jpg",
+   "dur": 1.45,
+   "own": true,
+   "fit": "pad",
+   "zoom": 1.25,
+   "look": "art print",
+   "end": true,
+   "shows": "colorful modern portrait canvas art"
+  },
+  {
+   "src": "stock/pexels_34154107.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "room",
+   "shows": "modern gray living room space"
+  },
+  {
+   "src": "stock/pexels_7749263.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "speed": 1.7,
+   "look": "room",
+   "shows": "bright minimalist vanity dressing room"
+  },
+  {
+   "src": "stock/pexels_7950037.mp4",
+   "ss": 1,
+   "dur": 1.94,
+   "look": "art print",
+   "end": true,
+   "shows": "vibrant street art canvas print"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 74,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 13,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Most of the video consists of generic stock footage instead of showcasing the actual art prints in beautifully styled interiors",
+   "Shot at 00:03 is a static photo with minimal visual energy"
+  ],
+  "fix": "Replace generic stock clips and blank walls with real video footage showing your neo-expressionist canvases hung above stylish living room sofas.",
+  "attempts": 1,
+  "ladder": [
+   "base:74"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0251,
+  "calls": 18,
+  "parts": {
+   "fit_filter": 0.0061,
+   "script": 0.0057,
+   "storyboard_check": 0.0029,
+   "edit_pass": 0.0026,
+   "judge_once": 0.0025,
+   "idea_judge": 0.0021,
+   "forbidden_drop": 0.0014,
+   "_donor_clips": 0.0008,
+   "text_odds": 0.0004,
+   "viral": 0.0003,
+   "place_of": 0.0002,
+   "style_pick": 0.0002,
+   "style_judge": 0.0001
+  }
+ }
+}

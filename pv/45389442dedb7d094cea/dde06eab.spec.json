@@ -1,0 +1,298 @@
+{
+ "id": "45389442dedb7d094cea",
+ "plan_usd": 0.0258,
+ "company": "Aqua Life USA",
+ "lang": "en",
+ "hook": "Clean water for your daily life",
+ "lines": [
+  "Fresh filtered water keeps your skin and body healthy.",
+  "Book a free water test on our website today."
+ ],
+ "say": [
+  "Fresh filtered water keeps your skin and body healthy.",
+  "Book a free water test on our website today."
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "faucet filling glass held by hands",
+   "cam": null,
+   "look": "pouring",
+   "end": true,
+   "src": "clients/45389442dedb7d094cea/donor_oiDZGR6jEtn8C_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDZGR6jEtn8C",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPLvFihp5nJJNcgVGjlHEzhTCDZHYTBQFzlEVCAZeoY4NSikMLOrh2RRQnqokUI-KyhID2Kf9cjC5EBOVMP4yBwDcEIXZNQKz8ze_I.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=3dfG-OygxJwQ7kNvwFZJig2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODMzNDY5OTQyODI4NTE3LCJhc3NldF9hZ2VfZGF5cyI6MjA5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDQsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiXX0%3D&ccb=17-1&vs=5a3081978d865805&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81RDQxNjNERTAwRUU0MjZCNDZDRTE5RkZBODYyMTM4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q0NEY5ODAyMkI1QjJCMkFGRDg3RjIzQjg2NzZDQTk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKt_z9qoL7AhUCKAJDMywXQEYu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VOKohl5RIY2eHgT4i1NpDQc3u1e6jenVloCrFjiUYwlwmaoUgOOkOW89olkVu2o1J1xUKiLKzVWwPsz6c0pncSJ9f5jqxiEuaoHNUt3YA-_8C0aZBzHtWmxo4DA&oh=00_AQZOIMLO1fijC_PTWb71eZYZMZ73HuAqRR3_-DoH94nmCQ&oe=6B34BBA7",
+    "start": 41.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 9
+  },
+  {
+   "line": 2,
+   "shows": "white water dispenser machine in store",
+   "cam": null,
+   "look": "machine",
+   "end": true,
+   "src": "clients/45389442dedb7d094cea/donor_oiDLIdkbcAuKO_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDLIdkbcAuKO",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPd7Sg3EMS1HEB-110myxn0V3dsmjxJ-8esFyh5cGJbNF6B4zLcZdI4xhMF0nYjxXTy9jC3APw5AtppNTE9K7sv9nUTRO_su00d4nk.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=dU0IogE78sIQ7kNvwGmjhuY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcxMzI2MTA2NjA2MDQ5NSwiYXNzZXRfYWdlX2RheXMiOjU1NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9zIl19&ccb=17-1&vs=79731dc9a7bd0248&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wREM2RjFEMEE4RkU0M0YyQjU5QzRGOEFDQ0UyOUYyMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYSGlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yNDgwMDczODk4OTUxNjc4OF8xODE4NjYwNjk3NDc2NjAxOTAzLm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaei4DU9YyLBhUCKAJDMywXQEL5eNT987YYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VE45D9YtP5VKBH5VudOmbixqWi-8MNKbAFruVPx5UcUWU9D1xkmfZmcECXbRzMgDj9uz1I2M6lJ11y1i9aJ71acUgHuwU2i5RaNdXV--cgSolcjTmbfGdEnYo54&oh=00_AQYSrBfOf8sBsDazt1l0-dQUp70UuqIf7uvfLA1_1pZ92g&oe=6B389F84",
+    "start": 21.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 7
+  },
+  {
+   "line": 2,
+   "shows": "water pouring into glass dispenser",
+   "cam": null,
+   "look": "pouring",
+   "end": true,
+   "src": "clients/45389442dedb7d094cea/donor_oiDKseTCix_mp_0.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDKseTCix_mp",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQOg5WVAm3FtJu2Dt7DJXlGLzCmGSu4XV3YQv-CxODc5YBLKc2iHYRs-XKYXMU6ol84QL9IQ-Mnc0IZiTOLVaENVMexonGIT0qUtpu4.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=DksDfWlRSzkQ7kNvwGktaHs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NzEzNzg1MTQ4MjY3OTM2LCJhc3NldF9hZ2VfZGF5cyI6NTY3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyIsInFlX2dyb3VwcyI6WyJvaWxfcyJdfQ%3D%3D&ccb=17-1&vs=90c0535e62f42dd8&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9DOTRBRkFGOEM0MzY0RkY4QjQ0NTg3QjEyRTQ0NjEyRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82ODMxMjI1NTQ1Mzk5NjBfNzY0MjkwMjgxODM3MzY0NDc0My5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmwPaq4-HLxAIVAigCQzMsF0AiVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBzPVS3eJn7Bns1FT_epC_qy19jEUACh52tHQ-rEljKRW6hyFkDuGEIn4oy6gA5UWRR-lCtIrqGHOdmOyX2Dkvf3HcJNn9kbkIQ9oS6XsQnKjrKHm2rVWIBaP4I&oh=00_AQbRIIfnnbjhzpNIaxCWzeqakWNSPbVzOy3JykyXC5L4-A&oe=6B389E5A",
+    "start": 0.74,
+    "dur": 1.35
+   },
+   "own": true,
+   "strength": 5
+  },
+  {
+   "line": 0,
+   "shows": "close-up hands holding water droplets",
+   "cam": null,
+   "look": "hands",
+   "end": false,
+   "src": "clients/45389442dedb7d094cea/gal_9.jpg",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "line": 2,
+   "shows": "empty kitchen wall with faucet area",
+   "cam": null,
+   "look": "room",
+   "end": false,
+   "src": "clients/45389442dedb7d094cea/donor_oiDZGR6jEtn8C_0_c.mp4",
+   "ss": 0,
+   "dur": 1.49,
+   "donor": {
+    "id": "oiDZGR6jEtn8C",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPLvFihp5nJJNcgVGjlHEzhTCDZHYTBQFzlEVCAZeoY4NSikMLOrh2RRQnqokUI-KyhID2Kf9cjC5EBOVMP4yBwDcEIXZNQKz8ze_I.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=3dfG-OygxJwQ7kNvwFZJig2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODMzNDY5OTQyODI4NTE3LCJhc3NldF9hZ2VfZGF5cyI6MjA5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDQsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiXX0%3D&ccb=17-1&vs=5a3081978d865805&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81RDQxNjNERTAwRUU0MjZCNDZDRTE5RkZBODYyMTM4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q0NEY5ODAyMkI1QjJCMkFGRDg3RjIzQjg2NzZDQTk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKt_z9qoL7AhUCKAJDMywXQEYu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VOKohl5RIY2eHgT4i1NpDQc3u1e6jenVloCrFjiUYwlwmaoUgOOkOW89olkVu2o1J1xUKiLKzVWwPsz6c0pncSJ9f5jqxiEuaoHNUt3YA-_8C0aZBzHtWmxo4DA&oh=00_AQZOIMLO1fijC_PTWb71eZYZMZ73HuAqRR3_-DoH94nmCQ&oe=6B34BBA7",
+    "start": 21.5,
+    "dur": 1.54,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 8,
+   "crop": [
+    0.0,
+    0.3153125
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "close-up of aqualife control panel",
+   "cam": null,
+   "look": "machine",
+   "end": true,
+   "src": "clients/45389442dedb7d094cea/donor_oiDLIdkbcAuKO_3.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDLIdkbcAuKO",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPd7Sg3EMS1HEB-110myxn0V3dsmjxJ-8esFyh5cGJbNF6B4zLcZdI4xhMF0nYjxXTy9jC3APw5AtppNTE9K7sv9nUTRO_su00d4nk.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=dU0IogE78sIQ7kNvwGmjhuY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcxMzI2MTA2NjA2MDQ5NSwiYXNzZXRfYWdlX2RheXMiOjU1NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9zIl19&ccb=17-1&vs=79731dc9a7bd0248&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wREM2RjFEMEE4RkU0M0YyQjU5QzRGOEFDQ0UyOUYyMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYSGlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yNDgwMDczODk4OTUxNjc4OF8xODE4NjYwNjk3NDc2NjAxOTAzLm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaei4DU9YyLBhUCKAJDMywXQEL5eNT987YYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VE45D9YtP5VKBH5VudOmbixqWi-8MNKbAFruVPx5UcUWU9D1xkmfZmcECXbRzMgDj9uz1I2M6lJ11y1i9aJ71acUgHuwU2i5RaNdXV--cgSolcjTmbfGdEnYo54&oh=00_AQYSrBfOf8sBsDazt1l0-dQUp70UuqIf7uvfLA1_1pZ92g&oe=6B389F84",
+    "start": 36.5,
+    "dur": 1.55,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 7
+  }
+ ],
+ "stock_queries": [
+  "limescale build up faucet bathroom close up",
+  "clear pure water pouring glass kitchen daylight",
+  "modern clean water filter system under sink"
+ ],
+ "llm_usd": 0.0519,
+ "niche": "water filtration",
+ "hookscore": 60.5,
+ "ideascore": 85,
+ "ideascore_first": 49,
+ "end_text": [
+  "Book your water test",
+  "Pure water at home"
+ ],
+ "offer": "Free water test",
+ "ad_end": true,
+ "end": "Book your water test · AqualifeUSA.com",
+ "palette": {
+  "key": "79869e",
+  "band": "1f355d",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "79869e",
+  "band": "1f355d"
+ },
+ "why": "Series 1 focuses on water purity and testing. Using the high-performing hard water comparison formula (1.9M views), the video hooks with the physical toll tap water takes on skin and plumbing, driving sign-ups for a water test.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "logo",
+  "font": "edu2",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "clients/45389442dedb7d094cea/donor_oiDZGR6jEtn8C_3.mp4",
+   "dur": 1.45,
+   "own": true,
+   "donor": {
+    "id": "oiDZGR6jEtn8C",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPLvFihp5nJJNcgVGjlHEzhTCDZHYTBQFzlEVCAZeoY4NSikMLOrh2RRQnqokUI-KyhID2Kf9cjC5EBOVMP4yBwDcEIXZNQKz8ze_I.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=3dfG-OygxJwQ7kNvwFZJig2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODMzNDY5OTQyODI4NTE3LCJhc3NldF9hZ2VfZGF5cyI6MjA5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDQsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiXX0%3D&ccb=17-1&vs=5a3081978d865805&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81RDQxNjNERTAwRUU0MjZCNDZDRTE5RkZBODYyMTM4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q0NEY5ODAyMkI1QjJCMkFGRDg3RjIzQjg2NzZDQTk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKt_z9qoL7AhUCKAJDMywXQEYu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VOKohl5RIY2eHgT4i1NpDQc3u1e6jenVloCrFjiUYwlwmaoUgOOkOW89olkVu2o1J1xUKiLKzVWwPsz6c0pncSJ9f5jqxiEuaoHNUt3YA-_8C0aZBzHtWmxo4DA&oh=00_AQZOIMLO1fijC_PTWb71eZYZMZ73HuAqRR3_-DoH94nmCQ&oe=6B34BBA7",
+    "start": 41.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "pouring",
+   "end": true,
+   "shows": "faucet filling glass held by hands"
+  },
+  {
+   "src": "clients/45389442dedb7d094cea/donor_oiDLIdkbcAuKO_0.mp4",
+   "dur": 1.45,
+   "own": true,
+   "donor": {
+    "id": "oiDLIdkbcAuKO",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPd7Sg3EMS1HEB-110myxn0V3dsmjxJ-8esFyh5cGJbNF6B4zLcZdI4xhMF0nYjxXTy9jC3APw5AtppNTE9K7sv9nUTRO_su00d4nk.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=dU0IogE78sIQ7kNvwGmjhuY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcxMzI2MTA2NjA2MDQ5NSwiYXNzZXRfYWdlX2RheXMiOjU1NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9zIl19&ccb=17-1&vs=79731dc9a7bd0248&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wREM2RjFEMEE4RkU0M0YyQjU5QzRGOEFDQ0UyOUYyMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYSGlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yNDgwMDczODk4OTUxNjc4OF8xODE4NjYwNjk3NDc2NjAxOTAzLm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaei4DU9YyLBhUCKAJDMywXQEL5eNT987YYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VE45D9YtP5VKBH5VudOmbixqWi-8MNKbAFruVPx5UcUWU9D1xkmfZmcECXbRzMgDj9uz1I2M6lJ11y1i9aJ71acUgHuwU2i5RaNdXV--cgSolcjTmbfGdEnYo54&oh=00_AQYSrBfOf8sBsDazt1l0-dQUp70UuqIf7uvfLA1_1pZ92g&oe=6B389F84",
+    "start": 21.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "machine",
+   "end": true,
+   "shows": "white water dispenser machine in store"
+  },
+  {
+   "src": "clients/45389442dedb7d094cea/donor_oiDKseTCix_mp_0.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDKseTCix_mp",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQOg5WVAm3FtJu2Dt7DJXlGLzCmGSu4XV3YQv-CxODc5YBLKc2iHYRs-XKYXMU6ol84QL9IQ-Mnc0IZiTOLVaENVMexonGIT0qUtpu4.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=DksDfWlRSzkQ7kNvwGktaHs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NzEzNzg1MTQ4MjY3OTM2LCJhc3NldF9hZ2VfZGF5cyI6NTY3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyIsInFlX2dyb3VwcyI6WyJvaWxfcyJdfQ%3D%3D&ccb=17-1&vs=90c0535e62f42dd8&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9DOTRBRkFGOEM0MzY0RkY4QjQ0NTg3QjEyRTQ0NjEyRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC82ODMxMjI1NTQ1Mzk5NjBfNzY0MjkwMjgxODM3MzY0NDc0My5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmwPaq4-HLxAIVAigCQzMsF0AiVP3ztkWiGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBzPVS3eJn7Bns1FT_epC_qy19jEUACh52tHQ-rEljKRW6hyFkDuGEIn4oy6gA5UWRR-lCtIrqGHOdmOyX2Dkvf3HcJNn9kbkIQ9oS6XsQnKjrKHm2rVWIBaP4I&oh=00_AQbRIIfnnbjhzpNIaxCWzeqakWNSPbVzOy3JykyXC5L4-A&oe=6B389E5A",
+    "start": 0.74,
+    "dur": 1.35
+   },
+   "look": "pouring",
+   "end": true,
+   "shows": "water pouring into glass dispenser"
+  },
+  {
+   "src": "clients/45389442dedb7d094cea/gal_9.jpg",
+   "dur": 1.45,
+   "own": true,
+   "zoom": 1.25,
+   "look": "hands",
+   "shows": "close-up hands holding water droplets"
+  },
+  {
+   "src": "clients/45389442dedb7d094cea/donor_oiDZGR6jEtn8C_0_c.mp4",
+   "dur": 1.45,
+   "own": true,
+   "donor": {
+    "id": "oiDZGR6jEtn8C",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPLvFihp5nJJNcgVGjlHEzhTCDZHYTBQFzlEVCAZeoY4NSikMLOrh2RRQnqokUI-KyhID2Kf9cjC5EBOVMP4yBwDcEIXZNQKz8ze_I.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=3dfG-OygxJwQ7kNvwFZJig2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODMzNDY5OTQyODI4NTE3LCJhc3NldF9hZ2VfZGF5cyI6MjA5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDQsInVybGdlbl9zb3VyY2UiOiJ3d3ciLCJxZV9ncm91cHMiOlsib2lsX3MiXX0%3D&ccb=17-1&vs=5a3081978d865805&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81RDQxNjNERTAwRUU0MjZCNDZDRTE5RkZBODYyMTM4Rl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Q0NEY5ODAyMkI1QjJCMkFGRDg3RjIzQjg2NzZDQTk5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbKt_z9qoL7AhUCKAJDMywXQEYu2RaHKwIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VOKohl5RIY2eHgT4i1NpDQc3u1e6jenVloCrFjiUYwlwmaoUgOOkOW89olkVu2o1J1xUKiLKzVWwPsz6c0pncSJ9f5jqxiEuaoHNUt3YA-_8C0aZBzHtWmxo4DA&oh=00_AQZOIMLO1fijC_PTWb71eZYZMZ73HuAqRR3_-DoH94nmCQ&oe=6B34BBA7",
+    "start": 21.5,
+    "dur": 1.54,
+    "band": "bottom"
+   },
+   "look": "room",
+   "shows": "empty kitchen wall with faucet area"
+  },
+  {
+   "src": "clients/45389442dedb7d094cea/donor_oiDLIdkbcAuKO_3.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDLIdkbcAuKO",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPd7Sg3EMS1HEB-110myxn0V3dsmjxJ-8esFyh5cGJbNF6B4zLcZdI4xhMF0nYjxXTy9jC3APw5AtppNTE9K7sv9nUTRO_su00d4nk.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=dU0IogE78sIQ7kNvwGmjhuY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcxMzI2MTA2NjA2MDQ5NSwiYXNzZXRfYWdlX2RheXMiOjU1NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9zIl19&ccb=17-1&vs=79731dc9a7bd0248&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wREM2RjFEMEE4RkU0M0YyQjU5QzRGOEFDQ0UyOUYyMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYSGlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yNDgwMDczODk4OTUxNjc4OF8xODE4NjYwNjk3NDc2NjAxOTAzLm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaei4DU9YyLBhUCKAJDMywXQEL5eNT987YYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vffdJlkZrUYifecKlb8BQg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VE45D9YtP5VKBH5VudOmbixqWi-8MNKbAFruVPx5UcUWU9D1xkmfZmcECXbRzMgDj9uz1I2M6lJ11y1i9aJ71acUgHuwU2i5RaNdXV--cgSolcjTmbfGdEnYo54&oh=00_AQYSrBfOf8sBsDazt1l0-dQUp70UuqIf7uvfLA1_1pZ92g&oe=6B389F84",
+    "start": 36.5,
+    "dur": 1.55,
+    "band": "bottom"
+   },
+   "look": "machine",
+   "end": true,
+   "shows": "close-up of aqualife control panel"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 81,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 14,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Shot at 4.2-5.7s is a static stock-style photo of a face interrupting the product flow",
+   "Hook text 'Clean water for your daily life' is generic and lacks a strong emotional hook or clear problem statement"
+  ],
+  "fix": "Replace the static face photo at 4.2s with video of purified water pouring or an actual water test demonstration to keep the visual flow dynamic.",
+  "attempts": 1,
+  "ladder": [
+   "base:81"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0397,
+  "calls": 26,
+  "parts": {
+   "script": 0.0097,
+   "edit_pass": 0.0051,
+   "forbidden_drop": 0.0044,
+   "idea_judge": 0.0042,
+   "storyboard_check": 0.0038,
+   "_clean_windows": 0.0037,
+   "_donor_clips": 0.0025,
+   "judge_once": 0.0023,
+   "fit_filter": 0.0021,
+   "viral": 0.0007,
+   "seat_scores": 0.0005,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002
+  }
+ }
+}

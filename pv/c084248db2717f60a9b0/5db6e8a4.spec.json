@@ -1,0 +1,126 @@
+{
+ "id": "c084248db2717f60a9b0_s1_v3",
+ "company": "Pit Stop For Pets",
+ "lang": "en",
+ "hook": "Stop heavy shedding at home",
+ "lines": [
+  "Fur on the couch again? That is dead undercoat.",
+  "A bath and twenty minutes of undercoat removal lift it out.",
+  "Plus a blow-dry, nails and ears. From $65.",
+  "Book online. The link is on your screen."
+ ],
+ "say": [
+  "Fur on the couch again? That is dead undercoat.",
+  "A bath and twenty minutes of undercoat removal lift it out.",
+  "Plus a blow-dry, nails and ears. From sixty-five dollars.",
+  "Book online. The link is on your screen."
+ ],
+ "shots": [
+  {
+   "src": "clients/fix/pit1_00.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/own_b.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/pit1_01.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/own_a.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/pit1_03.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/own_h.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/pit1_10.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit1_06.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit1_07.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/pit1_09.mp4",
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/own_e.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/pit1_11.mp4",
+   "ss": 0,
+   "dur": 1.4
+  }
+ ],
+ "stock_queries": [
+  "groomer washing dog in professional bath close up",
+  "high velocity dryer blowing water fur off dog",
+  "clean brushed dog coat fluffy healthy fur"
+ ],
+ "niche": "dog grooming",
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "pitstopforpets.com/",
+  "appointmentrequest"
+ ],
+ "ad_end": true,
+ "end": "pitstopforpets.com/ · appointmentrequest",
+ "palette": {
+  "key": "c45c5d",
+  "band": "bd4a4b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "c45c5d",
+  "band": "bd4a4b"
+ },
+ "why": "New version: your own salon shots plus brushing and drying, the service and price from your site, your booking link.",
+ "style": {
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "vivid"
+ },
+ "version": 3,
+ "offer": "Coat Health Treatment from $65",
+ "caption": "Stop heavy shedding at home\n\nThe fur on your couch is dead undercoat. Coat Health Treatment: a bath, about 20 minutes of undercoat removal, a professional blow-dry, nails and ears. From $65. Alpharetta, Milton and Roswell. Book: pitstopforpets.com/appointmentrequest",
+ "live_end": true,
+ "qa": {
+  "pass": true,
+  "score": 89
+ },
+ "date": "2026-12-28"
+}

@@ -1,0 +1,141 @@
+{
+ "id": "b7fd353332314450f16f_s1_v6",
+ "pv": "own",
+ "company": "Alena Body Lounge",
+ "lang": "en",
+ "hook": "Heavy, puffy legs?",
+ "lines": [
+  "Legs feel heavy and puffy by the evening?",
+  "A rotating roller with soft spheres works the tissue in a steady rhythm.",
+  "One hour for smoother, firmer-looking skin and a lighter feeling.",
+  "Your first visit is $99. Book online."
+ ],
+ "say": [
+  "Legs feel heavy and puffy by the evening?",
+  "A rotating roller with soft spheres works the tissue in a steady rhythm.",
+  "One hour for smoother, firmer-looking skin and a lighter feeling.",
+  "Your first visit is ninety-nine dollars. Book online."
+ ],
+ "shots": [
+  {
+   "src": "clients/fix/alena_00.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_01.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_02.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_03.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_04.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_05.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_06.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_ba.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_07.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_08.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_09.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_10.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  },
+  {
+   "src": "clients/fix/alena_11.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "roller massage hardware treatment on thighs close up",
+  "lymphatic drainage body sculpting device operating smooth daylight",
+  "aesthetic modern spa treatment room massage table"
+ ],
+ "niche": "body contouring",
+ "end_text": [
+  "Book online",
+  "alenabodylounge.com"
+ ],
+ "ad_end": true,
+ "end": "Book online · alenabodylounge.com",
+ "palette": {
+  "key": "a17759",
+  "band": "976847",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "a17759",
+  "band": "976847"
+ },
+ "why": "New version: four different scenes of your own procedures, one before and after, your first-visit price.",
+ "style": {
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "film"
+ },
+ "version": 6,
+ "offer": "First visit $99 · 60 min",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "caption": "Heavy, puffy legs?\n\nEndomassage on the Zemits QuMotion device: a rotating roller with soft spheres, rhythmic compression and gentle vibration. 60 minutes for smoother, firmer-looking skin and a lighter feeling. First visit $99. Private studio in Winnetka, CA. Book online at alenabodylounge.com.",
+ "engine": "fish",
+ "live_end": true,
+ "qa": {
+  "pass": true,
+  "score": 92
+ },
+ "date": "2026-12-28"
+}

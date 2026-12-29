@@ -1,0 +1,123 @@
+{
+ "id": "e4fd4c589533d1a76a05_s1_v2",
+ "company": "Art Novel Studio",
+ "lang": "en",
+ "hook": "Nobody asks about your sofa",
+ "lines": [
+  "Guests never ask about the sofa.",
+  "They ask about this.",
+  "Bold canvas art nobody can walk past.",
+  "This guy even left the diamonds.",
+  "Ready to hang. Free shipping across the US."
+ ],
+ "shots": [
+  {
+   "src": "clients/fix/n_woman.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/n_frown.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/n_macro.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/n_reveal.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/n_p37.jpg",
+   "own": true,
+   "dur": 1.4,
+   "zoom": 1.35
+  },
+  {
+   "src": "clients/fix/n_wall.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/n_thief.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/n_shock.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/n_carry.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/n_p40.jpg",
+   "own": true,
+   "dur": 1.4,
+   "zoom": 1.35
+  }
+ ],
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "niche": "wall art",
+ "end_text": [
+  "1,700+ designs",
+  "Artnovel.studio"
+ ],
+ "end": "Shop canvas art · Artnovel.studio",
+ "offer": "Free US shipping",
+ "palette": {
+  "key": "d7263d",
+  "band": "d7263d"
+ },
+ "caption_style": {
+  "key": "d7263d",
+  "band": "d7263d"
+ },
+ "style": {
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "caption": "Nobody asks about your sofa\n\nThey ask about the canvas above it. Bold wall art, ready to hang, with free shipping across the US. Artnovel.studio",
+ "why": "New version built from your own films and canvases: the guest, the painting, the thief who left the diamonds.",
+ "say": [
+  "Guests never ask about the sofa.",
+  "They ask about this.",
+  "Bold canvas art nobody can walk past.",
+  "This guy even left the diamonds.",
+  "Ready to hang. Free shipping across the US."
+ ],
+ "ad_end": true,
+ "version": 2,
+ "no_talk": true,
+ "qa": {
+  "score": 90,
+  "pass": true,
+  "problems": [
+   "Text plate at 0:00-0:02 partially obscures the actor's face and tea cup"
+  ],
+  "fix": "",
+  "hard": [],
+  "by": "gate"
+ }
+}

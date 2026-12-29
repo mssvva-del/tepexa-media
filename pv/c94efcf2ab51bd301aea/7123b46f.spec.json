@@ -1,0 +1,107 @@
+{
+ "id": "c94efcf2ab51bd301aea_s1_v2",
+ "company": "chin.chin.wow",
+ "lang": "ru",
+ "hook": "Этот бокал спасёт твой вечер",
+ "lines": [
+  "Распаковываем тот самый бокал с дерзкой надписью.",
+  "На коробке можно отметить свои пожелания.",
+  "Такой подарок точно запомнят.",
+  "Артикул ищи в профиле."
+ ],
+ "shots": [
+  {
+   "src": "clients/fix/k_unbox.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/k_win.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/k_open.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/k_wish.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/k_boxed.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/k_txt.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/k_wash.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/k_win2.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  }
+ ],
+ "niche": "gifts marketplace",
+ "end_text": [
+  "Артикул в профиле",
+  "@chin.chin.wow"
+ ],
+ "end": "Артикул в профиле · @chin.chin.wow",
+ "palette": {
+  "key": "fd4503",
+  "band": "fd4503"
+ },
+ "caption_style": {
+  "key": "fd4503",
+  "band": "fd4503"
+ },
+ "style": {
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "voice_gender": "female",
+ "caption": "Этот бокал спасёт твой вечер\n\nБокал с дерзкой надписью в коробке, на которой можно отметить свои пожелания. Артикул в профиле.",
+ "why": "Новая версия: все кадры ваши, в конце ведём к артикулу в профиле.",
+ "say": [
+  "Распаковываем тот самый бокал с дерзкой надписью.",
+  "На коробке можно отметить свои пожелания.",
+  "Такой подарок точно запомнят.",
+  "Артикул ищи в профиле."
+ ],
+ "ad_end": true,
+ "version": 2,
+ "no_talk": true,
+ "qa": {
+  "score": 94,
+  "pass": true,
+  "problems": [
+   "Плашка начального хука перекрывает распаковку до 3-й секунды"
+  ],
+  "fix": "",
+  "hard": [],
+  "by": "gate"
+ }
+}

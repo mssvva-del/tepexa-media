@@ -1,0 +1,106 @@
+{
+ "id": "c94efcf2ab51bd301aea_own_v6",
+ "pv": "own",
+ "company": "chin.chin.wow",
+ "lang": "ru",
+ "hook": "Опять гель для душа подруге?",
+ "lines": [
+  "Гель для душа она забудет уже завтра.",
+  "А этот бокал «Синяя и независимая» точно нет.",
+  "На коробке отметь, чего ей пожелать.",
+  "Отправь той самой. Артикул в профиле."
+ ],
+ "shots": [
+  {
+   "src": "clients/fix/g_gel.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/g_turn.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/g_wine.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/g_close.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/b_check.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/g_hold.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/b_cal.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/g_toast.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  }
+ ],
+ "niche": "gift shop",
+ "end_text": [
+  "Артикул в профиле",
+  "@chin.chin.wow"
+ ],
+ "end": "Артикул в профиле · @chin.chin.wow",
+ "palette": {
+  "key": "fd4503",
+  "band": "fd4503"
+ },
+ "caption_style": {
+  "key": "fd4503",
+  "band": "fd4503"
+ },
+ "style": {
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "comment",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "voice_gender": "female",
+ "caption": "Опять гель для душа подруге?\n\nБокал «Синяя и независимая» она точно не забудет. Отправь той самой. Артикул в профиле.",
+ "why": "Новая версия на ваших кадрах: узнаваемая ситуация, надпись видно крупно, в конце просьба отправить подруге.",
+ "say": [
+  "Гель для душа она забудет уже завтра.",
+  "А этот бокал «Синяя и независимая» точно нет.",
+  "На коробке отметь, чего ей пожелать.",
+  "Отправь той самой. Артикул в профиле."
+ ],
+ "ad_end": true,
+ "version": 2,
+ "no_talk": true,
+ "qa": {
+  "score": 92,
+  "pass": true,
+  "problems": [],
+  "fix": "",
+  "hard": [],
+  "by": "gate"
+ }
+}

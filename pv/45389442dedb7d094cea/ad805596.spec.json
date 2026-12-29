@@ -1,0 +1,116 @@
+{
+ "id": "45389442dedb7d094cea_own_v3",
+ "pv": "own",
+ "company": "Aqua Life USA",
+ "lang": "en",
+ "hook": "Still hauling water jugs?",
+ "lines": [
+  "Stop lifting heavy jugs every week.",
+  "One tap pours hot, ice-cold and sparkling water.",
+  "The whole system hides under your sink.",
+  "Book your free water test at AqualifeUSA.com."
+ ],
+ "say": [
+  "Stop lifting heavy jugs every week.",
+  "One tap pours hot, ice-cold and sparkling water.",
+  "The whole system hides under your sink.",
+  "Book your free water test at Aqua life U S A dot com."
+ ],
+ "shots": [
+  {
+   "src": "clients/fix/w_jug.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/w_hand.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/w_cold.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/w_pour.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/w_box2.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/w_tap.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/w_press.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/w_hot.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/fix/w_cup.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.4
+  }
+ ],
+ "engine": "fish",
+ "fish_voice": "802e3bc2b27e49c2995d23ef70e6ac89",
+ "niche": "water filtration",
+ "end_text": [
+  "Free water test",
+  "AqualifeUSA.com"
+ ],
+ "end": "Free water test · AqualifeUSA.com",
+ "palette": {
+  "key": "79869e",
+  "band": "1f355d"
+ },
+ "caption_style": {
+  "key": "79869e",
+  "band": "1f355d"
+ },
+ "style": {
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "caption": "Still hauling water jugs?\n\nOne tap pours hot, ice-cold and sparkling filtered water, and the system hides under your sink. Book your free water test at AqualifeUSA.com.",
+ "why": "New version: starts from the heavy jugs, shows your tap and your system, no extra cards over the product.",
+ "ad_end": true,
+ "version": 2,
+ "no_talk": true,
+ "qa": {
+  "score": 87,
+  "pass": true,
+  "problems": [
+   "At 00:07-00:08 the shot is a near-duplicate static view of the faucet before cutting to the countertop dispenser, causing pacing to drag momentarily",
+   "Voice mentions sparkling water while showing standard water dispensing"
+  ],
+  "fix": "",
+  "hard": [],
+  "by": "gate"
+ }
+}

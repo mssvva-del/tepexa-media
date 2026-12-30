@@ -1,0 +1,293 @@
+{
+ "id": "f77471f134fa5c509e1d",
+ "plan_usd": 0.0373,
+ "company": "Redkon Team",
+ "lang": "ru",
+ "hook": "Квартира в Нью-Йорке из другой страны",
+ "lines": [
+  "Правила покупки жилья здесь совсем другие и непривычные.",
+  "Разбираться в юридических нюансах на чужом языке сложно.",
+  "Напишите Константину, ответит по-русски"
+ ],
+ "say": [
+  "Правила покупки жилья здесь совсем другие и непривычные.",
+  "Разбираться в юридических нюансах на чужом языке сложно.",
+  "Напишите Константину, ответит по-русски"
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "living room with city windows",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwFn8ZXD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=g0fX0sPvZ2rJpr3w3oKmoQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VEGaOhXFz9UcgY_YZOmQ-eVhgpuHbICt6bbcqeb5lOkVDHNjJXICRAmBYI31Ji4ZsY95Sme3BbaQ1mvPHP2nVyANIgnTZzu3vU3FHEoC8IC64RTHvXro2QHBT-Q&oh=00_AQb6Pr3BWCoIA9uUv3PjwgC0K7piCvt9ijJS9W55UAUcng&oe=6B3AE12C",
+    "start": 5.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDAjlG-KRhkq_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDAjlG-KRhkq",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNU9lJZk2olAQTNDSw7GUkZvXTdbFO5s8iFzL9HJzMVRQOoLmLe917ua1TDMevBymB0raeE2f1QZdJYKKRpxRy334fQ8aPfpj_bJW8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=6kQp7O8HxWoQ7kNvwFMsFgz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDUxNDM1MzEwNjUxODg4LCJhc3NldF9hZ2VfZGF5cyI6ODIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=45f59bbf99f37e21&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC82MThGODA4NEI2RTQ0QUMyOUU5NEIyQjUwQ0JBMzc2OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMDU4NzY4MzcxOTY0ODc0XzQ4NzQ1NTc1MDgzNDI5NTk3MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuDnpJX_pM0BFQIoAkMzLBdAKt2yLQ5WBBgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=g0fX0sPvZ2rJpr3w3oKmoQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VKs_fY8cT0zzgHXwQwdJeEGJkPoBFyR76qRgk8-KX12z8OUc_C5nRVCL0oMeDQMspnfxtnajRud_kFllLYcjmqK_ndtuNhx1zNUko3Q0_hGIjvsCGAK8GCEh1Os&oh=00_AQa6wv4OY41affcL4tK-ijsXxKYiiuAAzn2IXgTaDaFNkA&oe=6B3AE429",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 2,
+   "line": 1,
+   "shows": "aerial park and city under clouds",
+   "cam": null,
+   "look": "aerial",
+   "end": false
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_3_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwFn8ZXD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=g0fX0sPvZ2rJpr3w3oKmoQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VEGaOhXFz9UcgY_YZOmQ-eVhgpuHbICt6bbcqeb5lOkVDHNjJXICRAmBYI31Ji4ZsY95Sme3BbaQ1mvPHP2nVyANIgnTZzu3vU3FHEoC8IC64RTHvXro2QHBT-Q&oh=00_AQb6Pr3BWCoIA9uUv3PjwgC0K7piCvt9ijJS9W55UAUcng&oe=6B3AE12C",
+    "start": 10.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.0,
+    0.21791666666666662
+   ],
+   "line": 1,
+   "shows": "ceiling and city view through glass",
+   "cam": null,
+   "look": "window view",
+   "end": false
+  },
+  {
+   "line": 0,
+   "shows": "wood-ceiling lounge with dining chairs",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "stock/pexels_38413564.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pixabay_198890.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "desk",
+   "end": false,
+   "shows": "lawyer writing with gavel on desk"
+  },
+  {
+   "line": 1,
+   "shows": "river bend with towers and clouds",
+   "cam": null,
+   "look": "river",
+   "end": true,
+   "src": "stock/pexels_35419124.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "Lower Manhattan skyline from rooftops",
+   "cam": null,
+   "look": "skyline",
+   "end": true,
+   "src": "stock/pexels_7068579.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "Brooklyn Bridge cables and arches",
+   "cam": null,
+   "look": "bridge",
+   "end": true,
+   "src": "stock/pexels_38346705.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "luxury manhattan apartment interior floor to ceiling windows daylight",
+  "brooklyn heights brownstone residential street sunny day",
+  "modern new york condominium living room panoramic city view"
+ ],
+ "llm_usd": 0.0695,
+ "niche": "real estate",
+ "hookscore": 46.8,
+ "ideascore": 60,
+ "ideascore_first": 60,
+ "engine": "fish",
+ "fish_voice": "48ec28a45588422b977a86460c11977f",
+ "end_text": [
+  "Напишите Константину, от",
+  "Более 15 лет опыта"
+ ],
+ "ad_end": true,
+ "end": "Напишите Константину, ответит по-русски · redkonteam.com",
+ "palette": {
+  "key": "b07854",
+  "band": "a76941",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "b07854",
+  "band": "a76941"
+ },
+ "why": "Серия «Нью-Йорк без страха»: формат прямого обращения и разбора барьеров для зарубежных покупателей. Видео снимает страх перед жесткими регламентами Манхэттена и направляет клиента на консультацию.",
+ "rules": "The client's request for this video (must be visible on screen): Кадры и хук оставить. Не говорить, что квартиры ждут или доступны. Текст: Правила покупки здесь другие, и разбираться в них на чужом языке трудно. Константин объяснит всё по-русски. Затем призыв из правил.\nЯзык голоса и всех надписей: русский. Призыв: «Напишите Константину, ответит по-русски». Первый титр дословно: Квартира в Нью-Йорке из другой страны. Без мемов, наклеек, животных и знаменитостей. Не брать кадры с клиентами компании и отзывы. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Интервью RTVI это материал телеканала: права не проверены, лучше брать показы квартир и свои обращения. Квартиры из старых роликов и из MLS не выдавать за доступные и за свои. Без цен, ставки по ипотеке, обещаний доходности и одобрения. Fair Housing: ничего о жителях района. Опыт на русской странице более 15 лет, на английской over 14 years. Не говорить, что показанные квартиры доступны или ждут покупателя.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «Кадры и хук оставить. Не говорить, что квартиры ждут или доступны. Текст: Правила покупки здесь другие, и разбираться в них на чужом языке трудно. Константин объяснит всё по-русски. Затем призыв из правил.»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "realty2",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_2.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwFn8ZXD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=g0fX0sPvZ2rJpr3w3oKmoQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VEGaOhXFz9UcgY_YZOmQ-eVhgpuHbICt6bbcqeb5lOkVDHNjJXICRAmBYI31Ji4ZsY95Sme3BbaQ1mvPHP2nVyANIgnTZzu3vU3FHEoC8IC64RTHvXro2QHBT-Q&oh=00_AQb6Pr3BWCoIA9uUv3PjwgC0K7piCvt9ijJS9W55UAUcng&oe=6B3AE12C",
+    "start": 5.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "room",
+   "end": true,
+   "shows": "living room with city windows"
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDAjlG-KRhkq_0.mp4",
+   "dur": 1.15,
+   "own": true,
+   "donor": {
+    "id": "oiDAjlG-KRhkq",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNU9lJZk2olAQTNDSw7GUkZvXTdbFO5s8iFzL9HJzMVRQOoLmLe917ua1TDMevBymB0raeE2f1QZdJYKKRpxRy334fQ8aPfpj_bJW8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=6kQp7O8HxWoQ7kNvwFMsFgz&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDUxNDM1MzEwNjUxODg4LCJhc3NldF9hZ2VfZGF5cyI6ODIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=45f59bbf99f37e21&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC82MThGODA4NEI2RTQ0QUMyOUU5NEIyQjUwQ0JBMzc2OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMDU4NzY4MzcxOTY0ODc0XzQ4NzQ1NTc1MDgzNDI5NTk3MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuDnpJX_pM0BFQIoAkMzLBdAKt2yLQ5WBBgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=g0fX0sPvZ2rJpr3w3oKmoQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VKs_fY8cT0zzgHXwQwdJeEGJkPoBFyR76qRgk8-KX12z8OUc_C5nRVCL0oMeDQMspnfxtnajRud_kFllLYcjmqK_ndtuNhx1zNUko3Q0_hGIjvsCGAK8GCEh1Os&oh=00_AQa6wv4OY41affcL4tK-ijsXxKYiiuAAzn2IXgTaDaFNkA&oe=6B3AE429",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "aerial",
+   "shows": "aerial park and city under clouds"
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_3_c.mp4",
+   "dur": 1.19,
+   "own": true,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwFn8ZXD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=g0fX0sPvZ2rJpr3w3oKmoQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VEGaOhXFz9UcgY_YZOmQ-eVhgpuHbICt6bbcqeb5lOkVDHNjJXICRAmBYI31Ji4ZsY95Sme3BbaQ1mvPHP2nVyANIgnTZzu3vU3FHEoC8IC64RTHvXro2QHBT-Q&oh=00_AQb6Pr3BWCoIA9uUv3PjwgC0K7piCvt9ijJS9W55UAUcng&oe=6B3AE12C",
+    "start": 10.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "window view",
+   "shows": "ceiling and city view through glass"
+  },
+  {
+   "src": "stock/pexels_38413564.mp4",
+   "ss": 1,
+   "dur": 1.11,
+   "speed": 1.7,
+   "look": "room",
+   "end": true,
+   "shows": "wood-ceiling lounge with dining chairs"
+  },
+  {
+   "src": "stock/pixabay_198890.mp4",
+   "ss": 1,
+   "dur": 1.15,
+   "look": "desk",
+   "shows": "lawyer writing with gavel on desk"
+  },
+  {
+   "src": "stock/pexels_35419124.mp4",
+   "ss": 1,
+   "dur": 1.22,
+   "speed": 1.7,
+   "look": "river",
+   "end": true,
+   "shows": "river bend with towers and clouds"
+  },
+  {
+   "src": "stock/pexels_38346705.mp4",
+   "ss": 1,
+   "dur": 1.48,
+   "look": "bridge",
+   "end": true,
+   "shows": "Brooklyn Bridge cables and arches"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 92,
+  "parts": {
+   "hook": 18,
+   "relevance": 18,
+   "alive": 18,
+   "text": 14,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Ролик полностью соответствует брифу и требованиям клиента, правок не требуется.",
+  "attempts": 1,
+  "ladder": [
+   "base:92"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0555,
+  "calls": 31,
+  "parts": {
+   "script": 0.013,
+   "storyboard_check": 0.0074,
+   "edit_pass": 0.0062,
+   "_clean_windows": 0.0056,
+   "idea_judge": 0.0046,
+   "person_check": 0.0038,
+   "_donor_clips": 0.0037,
+   "forbidden_drop": 0.0033,
+   "judge_once": 0.0025,
+   "fit_filter": 0.0022,
+   "seat_scores": 0.0013,
+   "viral": 0.0008,
+   "style_pick": 0.0004,
+   "place_of": 0.0002,
+   "brand_latin": 0.0002,
+   "style_judge": 0.0002,
+   "stress": 0.0001
+  }
+ }
+}

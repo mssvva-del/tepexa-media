@@ -1,0 +1,355 @@
+{
+ "id": "2c98c6629eef952daa79",
+ "plan_usd": 0.0469,
+ "company": "Bogatov Realty",
+ "lang": "ru",
+ "hook": "Сначала дом, потом квартира",
+ "lines": [
+  "Искать квартиру в Майами без выбора района большая ошибка.",
+  "В каталоге Bogatov Realty здания разложены по разным районам.",
+  "надёжный"
+ ],
+ "say": [
+  "Искать квартиру в Майами без выбора района большая ошибка.",
+  "В каталоге Богат ов Риэлти здания разложены по разным районам.",
+  "надёжный"
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "urban view of condo buildings",
+   "cam": null,
+   "look": "city view",
+   "end": false,
+   "src": "clients/2c98c6629eef952daa79/donor_oiDhLTy52PvLX_0_c.mp4",
+   "ss": 0,
+   "dur": 1.37,
+   "donor": {
+    "id": "oiDhLTy52PvLX",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQMjCXmx-iuRlQBdcXu4uoj8BunB0enJ44bb7K3cPyfFqSlvSG3mBkTjGpgJvmtcX-roUgkGpxPd1sXGyv7LEsVW-ZD5p8f7Qi_wojY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=y0Njqq-Y1PMQ7kNvwHauBLO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzEwMjUxNzg2MzQxOTA3OSwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=49ec7e29cbca5454&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wRkUyQUVBMjQ2RjY0NzAwQjI3OTNGOEQ2NjcxMEUyRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VBRTIxMENENDU1ODQ3Rjc5ODk2N0ZCRUU3NDM5QzFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOs8Syp-6CCxUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VC0DUYmN-uGdiw18wcw8Ed1tA2DSjbO6mCiL3Bxk3L_4d4LLVK1Lbzo3K7DLjKFHbgsuTHFyXjqSl1ed7U4mwXaXxcaoMrYS-kuciETifPE0lHtFLR9Fkah-CPw&oh=00_AQbC1fE1xXlhhSFWDYBaWfp36VCdtXcbi5phgn95B7HBbw&oe=6B36E3C0",
+    "start": 2.54,
+    "dur": 1.42,
+    "band": "top"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 6,
+   "crop": [
+    0.0,
+    0.12833333333333327
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "luxurious open plan living area",
+   "cam": null,
+   "look": "living room",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgA7-HQvS3E_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgA7-HQvS3E",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQM4oyK0Ca5ElXcV3F2Iqir08uLJpel4T8rkxUydGdph7Aa0RXxW1rEA37ot4fLJW84lZfx1sLu4yyV3o7SWqBJ7QBsWOj1uH-XZqdY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=P9QonfNu8mUQ7kNvwHhms6h&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjc4ODU3NDkwMTYwMDQwMiwiYXNzZXRfYWdlX2RheXMiOjM4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=fe54fb466c1eded9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNkVGMzczRURFRjU0OUUwQjQ4OEI0REUzRkM5NzM2Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVBOEM2NzFCNjcyNDQ2OTBCNDBENjE2NzUzQkZGQzYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACakgoSHtoz0CRUCKAJDMywXQEnIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMVbEc3DmaYyqwQjm4rVM7f6X_HOWj_ebLQo1MyRWz5d-Hqwu2Ix7_8oZFlRkIPp9yit2QqFCZ47944NjWS9G8Mf8V_01yQgP30Kq0SrTvDkF_fVFQbSgeyvGZY&oh=00_AQa14nWeWlZzusENuLYEwtf9pRe43g2yBoDVaf5Gbnt6hA&oe=6B36F091",
+    "start": 12.0,
+    "dur": 1.67
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 9
+  },
+  {
+   "line": 2,
+   "shows": "cozy furnished luxury living room",
+   "cam": null,
+   "look": "living room",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgvA5E8RUty_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgvA5E8RUty",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQO-a6vlaF9p7Ql5LhWsPsn3sU6caP0d691dvCGPrWZyC6oFcYFmibL7WRjqiCyVbhfwD3AFaJTQoqs1a7lkVHdjne1sOLOYd7QPRo8.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=pKNSXXK-EBkQ7kNvwEdM1su&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE2ODQ1ODM4NjAzOTUwNywiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4b4f979afa75036d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wNUNDNTI3QTlGNjM0OUI2OUQ3QTBFQzNCOTJEQkIyRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDMThGNUEwMkZCNDQ3MkRBQ0RDNTEyNzFEOENFRjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwSIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRhpcHRjX2RpZ2l0YWxfc291cmNlX3R5cGVGaHR0cDovL2N2LmlwdGMub3JnL25ld3Njb2Rlcy9kaWdpdGFsc291cmNldHlwZS90cmFpbmVkQWxnb3JpdGhtaWNNZWRpYRUAACami8ewna2TBBUCKAJDMywXQFAEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNN0s53-G5hlox-li9oQAR_jTrKveQq5s8Vxsg56a07OBOjBorscfLh-i73_27jLUl0pTSI4R7n6ZMJgl3dr6RKrO7n-3ifdiMHh7fR4zgTG4Gbg6R635Hucbfw&oh=00_AQYm5Fw5S2VRMruS0v52Q4oDjLub5g1Db0z7iwCBkvT3ng&oe=6B36E3C0",
+    "start": 20.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgvA5E8RUty_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgvA5E8RUty",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQO-a6vlaF9p7Ql5LhWsPsn3sU6caP0d691dvCGPrWZyC6oFcYFmibL7WRjqiCyVbhfwD3AFaJTQoqs1a7lkVHdjne1sOLOYd7QPRo8.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=pKNSXXK-EBkQ7kNvwEdM1su&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE2ODQ1ODM4NjAzOTUwNywiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4b4f979afa75036d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wNUNDNTI3QTlGNjM0OUI2OUQ3QTBFQzNCOTJEQkIyRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDMThGNUEwMkZCNDQ3MkRBQ0RDNTEyNzFEOENFRjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwSIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRhpcHRjX2RpZ2l0YWxfc291cmNlX3R5cGVGaHR0cDovL2N2LmlwdGMub3JnL25ld3Njb2Rlcy9kaWdpdGFsc291cmNldHlwZS90cmFpbmVkQWxnb3JpdGhtaWNNZWRpYRUAACami8ewna2TBBUCKAJDMywXQFAEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNN0s53-G5hlox-li9oQAR_jTrKveQq5s8Vxsg56a07OBOjBorscfLh-i73_27jLUl0pTSI4R7n6ZMJgl3dr6RKrO7n-3ifdiMHh7fR4zgTG4Gbg6R635Hucbfw&oh=00_AQYm5Fw5S2VRMruS0v52Q4oDjLub5g1Db0z7iwCBkvT3ng&oe=6B36E3C0",
+    "start": 28.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 4,
+   "line": 2,
+   "shows": "empty penthouse room with view",
+   "cam": null,
+   "look": "empty room",
+   "end": true
+  },
+  {
+   "line": 2,
+   "shows": "condo balcony with seating area",
+   "cam": null,
+   "look": "balcony",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgxO_bAxpiE_3_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgxO_bAxpiE",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPR57ZamTF_BV6NmHL-yvQy4WAlKYSRKQb07V-hK6UebgPzpIVk7gM2XzeT_j1FRCR3nKNgaHDJTHtdbIRj2L_kCejc34lcTejXPSk.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=a0YllO0Q17UQ7kNvwFE6UPK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjY3MzExMzc0OTg3MjExNSwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c739bfb8f0b8130e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNjE2QzU0QjI2RkE0NTU2QkRGMTBBRDVDNzQ4QjYxRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU0QTZCRkRDRkE4QjRGQTFBMzE5OThGRjg3REFDRTZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbm94q42cu_CRUCKAJDMywXQEXRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKZuW4qc0rvLKxGpLZAcowuqWO93JDqofc2lGVJ1SnNhHO5YtJDo0LiuVduGjTlNj9llydJX5s-n23pBERC8-t8wjmrIo-SqOkoLA_qplkbEG2dAS4aNFf_YAr8&oh=00_AQbAkp6IydAE-W986iI71EydIbMHjl0c9xNhPVdeiNeFjQ&oe=6B36DFB0",
+    "start": 38.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 7,
+   "crop": [
+    0.13666666666666666,
+    0.0
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "modern beachfront condo highrises rendering",
+   "cam": null,
+   "look": "architecture",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/prod_1.jpg",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "line": 0,
+   "shows": "balcony walkway between modern apartments",
+   "cam": null,
+   "look": "balcony",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgA7-HQvS3E_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDgA7-HQvS3E",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQM4oyK0Ca5ElXcV3F2Iqir08uLJpel4T8rkxUydGdph7Aa0RXxW1rEA37ot4fLJW84lZfx1sLu4yyV3o7SWqBJ7QBsWOj1uH-XZqdY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=P9QonfNu8mUQ7kNvwHhms6h&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjc4ODU3NDkwMTYwMDQwMiwiYXNzZXRfYWdlX2RheXMiOjM4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=fe54fb466c1eded9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNkVGMzczRURFRjU0OUUwQjQ4OEI0REUzRkM5NzM2Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVBOEM2NzFCNjcyNDQ2OTBCNDBENjE2NzUzQkZGQzYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACakgoSHtoz0CRUCKAJDMywXQEnIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMVbEc3DmaYyqwQjm4rVM7f6X_HOWj_ebLQo1MyRWz5d-Hqwu2Ix7_8oZFlRkIPp9yit2QqFCZ47944NjWS9G8Mf8V_01yQgP30Kq0SrTvDkF_fVFQbSgeyvGZY&oh=00_AQa14nWeWlZzusENuLYEwtf9pRe43g2yBoDVaf5Gbnt6hA&oe=6B36F091",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "spacious outdoor terrace with trees",
+   "cam": null,
+   "look": "terrace",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgA7-HQvS3E_2.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDgA7-HQvS3E",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQM4oyK0Ca5ElXcV3F2Iqir08uLJpel4T8rkxUydGdph7Aa0RXxW1rEA37ot4fLJW84lZfx1sLu4yyV3o7SWqBJ7QBsWOj1uH-XZqdY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=P9QonfNu8mUQ7kNvwHhms6h&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjc4ODU3NDkwMTYwMDQwMiwiYXNzZXRfYWdlX2RheXMiOjM4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=fe54fb466c1eded9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNkVGMzczRURFRjU0OUUwQjQ4OEI0REUzRkM5NzM2Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVBOEM2NzFCNjcyNDQ2OTBCNDBENjE2NzUzQkZGQzYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACakgoSHtoz0CRUCKAJDMywXQEnIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMVbEc3DmaYyqwQjm4rVM7f6X_HOWj_ebLQo1MyRWz5d-Hqwu2Ix7_8oZFlRkIPp9yit2QqFCZ47944NjWS9G8Mf8V_01yQgP30Kq0SrTvDkF_fVFQbSgeyvGZY&oh=00_AQa14nWeWlZzusENuLYEwtf9pRe43g2yBoDVaf5Gbnt6hA&oe=6B36F091",
+    "start": 21.0,
+    "dur": 1.84
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  }
+ ],
+ "stock_queries": [
+  "miami luxury high rise condo balcony daylight",
+  "modern luxury apartment interior floor plan sunlight",
+  "sunny isles beach miami architecture aerial daylight"
+ ],
+ "llm_usd": 0.06,
+ "niche": "real estate",
+ "hookscore": 69.2,
+ "ideascore": 51,
+ "ideascore_first": 43,
+ "end_text": [
+  "надёжный",
+  "Каталог по районам"
+ ],
+ "ad_end": true,
+ "end": "надёжный · bogatovrealty.com",
+ "palette": {
+  "key": "cf5d5d",
+  "band": "c33434",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "cf5d5d",
+  "band": "c33434"
+ },
+ "why": "Серия 'Каталог районов и зданий'. Хук использует механику ошибки покупателя в Майами (формат вирусных разборов с миллионными просмотрами, как в доноре #3 с 1 млн просмотров), удерживая внимание аудитории и направляя изучить структурированный каталог зданий Bogatov Realty.",
+ "rules": "Язык голоса и всех надписей: русский. Первый титр (хук) дословно: «Сначала дом, потом квартира». Без мемов, наклеек, животных и знаменитостей. Не брать кадры с клиентами компании, отзывы и людей, говорящих в камеру. Одна мысль от хука до призыва, живой разговорный текст без общих слов вроде «надёжный», «качественный». Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Не повторять «низкие цены» из описания сайта. Не называть цены, доходность, наличие квартир (каталог старый, файлы фото 2015 года по ссылкам похожи на архив). Не выдавать здания за объекты, которые агентство сейчас продаёт. Число лет опыта на сайте не названо.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "realty",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgA7-HQvS3E_1.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDgA7-HQvS3E",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQM4oyK0Ca5ElXcV3F2Iqir08uLJpel4T8rkxUydGdph7Aa0RXxW1rEA37ot4fLJW84lZfx1sLu4yyV3o7SWqBJ7QBsWOj1uH-XZqdY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=P9QonfNu8mUQ7kNvwHhms6h&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjc4ODU3NDkwMTYwMDQwMiwiYXNzZXRfYWdlX2RheXMiOjM4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=fe54fb466c1eded9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNkVGMzczRURFRjU0OUUwQjQ4OEI0REUzRkM5NzM2Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVBOEM2NzFCNjcyNDQ2OTBCNDBENjE2NzUzQkZGQzYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACakgoSHtoz0CRUCKAJDMywXQEnIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMVbEc3DmaYyqwQjm4rVM7f6X_HOWj_ebLQo1MyRWz5d-Hqwu2Ix7_8oZFlRkIPp9yit2QqFCZ47944NjWS9G8Mf8V_01yQgP30Kq0SrTvDkF_fVFQbSgeyvGZY&oh=00_AQa14nWeWlZzusENuLYEwtf9pRe43g2yBoDVaf5Gbnt6hA&oe=6B36F091",
+    "start": 12.0,
+    "dur": 1.67
+   },
+   "look": "living room",
+   "end": true,
+   "shows": "luxurious open plan living area"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiDhLTy52PvLX_0_c.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDhLTy52PvLX",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQMjCXmx-iuRlQBdcXu4uoj8BunB0enJ44bb7K3cPyfFqSlvSG3mBkTjGpgJvmtcX-roUgkGpxPd1sXGyv7LEsVW-ZD5p8f7Qi_wojY.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=y0Njqq-Y1PMQ7kNvwHauBLO&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzEwMjUxNzg2MzQxOTA3OSwiYXNzZXRfYWdlX2RheXMiOjksInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjozMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=49ec7e29cbca5454&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wRkUyQUVBMjQ2RjY0NzAwQjI3OTNGOEQ2NjcxMEUyRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VBRTIxMENENDU1ODQ3Rjc5ODk2N0ZCRUU3NDM5QzFEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaOs8Syp-6CCxUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VC0DUYmN-uGdiw18wcw8Ed1tA2DSjbO6mCiL3Bxk3L_4d4LLVK1Lbzo3K7DLjKFHbgsuTHFyXjqSl1ed7U4mwXaXxcaoMrYS-kuciETifPE0lHtFLR9Fkah-CPw&oh=00_AQbC1fE1xXlhhSFWDYBaWfp36VCdtXcbi5phgn95B7HBbw&oe=6B36E3C0",
+    "start": 2.54,
+    "dur": 1.42,
+    "band": "top"
+   },
+   "look": "city view",
+   "shows": "urban view of condo buildings"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgvA5E8RUty_1.mp4",
+   "dur": 1.14,
+   "own": true,
+   "donor": {
+    "id": "oiDgvA5E8RUty",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQO-a6vlaF9p7Ql5LhWsPsn3sU6caP0d691dvCGPrWZyC6oFcYFmibL7WRjqiCyVbhfwD3AFaJTQoqs1a7lkVHdjne1sOLOYd7QPRo8.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=pKNSXXK-EBkQ7kNvwEdM1su&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE2ODQ1ODM4NjAzOTUwNywiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4b4f979afa75036d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wNUNDNTI3QTlGNjM0OUI2OUQ3QTBFQzNCOTJEQkIyRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDMThGNUEwMkZCNDQ3MkRBQ0RDNTEyNzFEOENFRjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwSIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRhpcHRjX2RpZ2l0YWxfc291cmNlX3R5cGVGaHR0cDovL2N2LmlwdGMub3JnL25ld3Njb2Rlcy9kaWdpdGFsc291cmNldHlwZS90cmFpbmVkQWxnb3JpdGhtaWNNZWRpYRUAACami8ewna2TBBUCKAJDMywXQFAEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNN0s53-G5hlox-li9oQAR_jTrKveQq5s8Vxsg56a07OBOjBorscfLh-i73_27jLUl0pTSI4R7n6ZMJgl3dr6RKrO7n-3ifdiMHh7fR4zgTG4Gbg6R635Hucbfw&oh=00_AQYm5Fw5S2VRMruS0v52Q4oDjLub5g1Db0z7iwCBkvT3ng&oe=6B36E3C0",
+    "start": 20.0,
+    "dur": 2.0
+   },
+   "look": "living room",
+   "end": true,
+   "shows": "cozy furnished luxury living room"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgvA5E8RUty_2.mp4",
+   "dur": 1.26,
+   "own": true,
+   "donor": {
+    "id": "oiDgvA5E8RUty",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQO-a6vlaF9p7Ql5LhWsPsn3sU6caP0d691dvCGPrWZyC6oFcYFmibL7WRjqiCyVbhfwD3AFaJTQoqs1a7lkVHdjne1sOLOYd7QPRo8.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=pKNSXXK-EBkQ7kNvwEdM1su&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE2ODQ1ODM4NjAzOTUwNywiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NjQsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=4b4f979afa75036d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wNUNDNTI3QTlGNjM0OUI2OUQ3QTBFQzNCOTJEQkIyRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNDMThGNUEwMkZCNDQ3MkRBQ0RDNTEyNzFEOENFRjQ5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwSIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRhpcHRjX2RpZ2l0YWxfc291cmNlX3R5cGVGaHR0cDovL2N2LmlwdGMub3JnL25ld3Njb2Rlcy9kaWdpdGFsc291cmNldHlwZS90cmFpbmVkQWxnb3JpdGhtaWNNZWRpYRUAACami8ewna2TBBUCKAJDMywXQFAEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNN0s53-G5hlox-li9oQAR_jTrKveQq5s8Vxsg56a07OBOjBorscfLh-i73_27jLUl0pTSI4R7n6ZMJgl3dr6RKrO7n-3ifdiMHh7fR4zgTG4Gbg6R635Hucbfw&oh=00_AQYm5Fw5S2VRMruS0v52Q4oDjLub5g1Db0z7iwCBkvT3ng&oe=6B36E3C0",
+    "start": 28.0,
+    "dur": 2.0
+   },
+   "look": "empty room",
+   "end": true,
+   "shows": "empty penthouse room with view"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgxO_bAxpiE_3_c.mp4",
+   "dur": 1.22,
+   "own": true,
+   "donor": {
+    "id": "oiDgxO_bAxpiE",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPR57ZamTF_BV6NmHL-yvQy4WAlKYSRKQb07V-hK6UebgPzpIVk7gM2XzeT_j1FRCR3nKNgaHDJTHtdbIRj2L_kCejc34lcTejXPSk.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=a0YllO0Q17UQ7kNvwFE6UPK&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjY3MzExMzc0OTg3MjExNSwiYXNzZXRfYWdlX2RheXMiOjIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=c739bfb8f0b8130e&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNjE2QzU0QjI2RkE0NTU2QkRGMTBBRDVDNzQ4QjYxRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzU0QTZCRkRDRkE4QjRGQTFBMzE5OThGRjg3REFDRTZGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbm94q42cu_CRUCKAJDMywXQEXRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKZuW4qc0rvLKxGpLZAcowuqWO93JDqofc2lGVJ1SnNhHO5YtJDo0LiuVduGjTlNj9llydJX5s-n23pBERC8-t8wjmrIo-SqOkoLA_qplkbEG2dAS4aNFf_YAr8&oh=00_AQbAkp6IydAE-W986iI71EydIbMHjl0c9xNhPVdeiNeFjQ&oe=6B36DFB0",
+    "start": 38.5,
+    "dur": 2.0
+   },
+   "look": "balcony",
+   "end": true,
+   "shows": "condo balcony with seating area"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/prod_1.jpg",
+   "dur": 1.18,
+   "own": true,
+   "zoom": 1.35,
+   "look": "architecture",
+   "end": true,
+   "shows": "modern beachfront condo highrises rendering"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiDgA7-HQvS3E_2.mp4",
+   "dur": 1.34,
+   "own": true,
+   "donor": {
+    "id": "oiDgA7-HQvS3E",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQM4oyK0Ca5ElXcV3F2Iqir08uLJpel4T8rkxUydGdph7Aa0RXxW1rEA37ot4fLJW84lZfx1sLu4yyV3o7SWqBJ7QBsWOj1uH-XZqdY.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=P9QonfNu8mUQ7kNvwHhms6h&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNTc2LmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mjc4ODU3NDkwMTYwMDQwMiwiYXNzZXRfYWdlX2RheXMiOjM4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=fe54fb466c1eded9&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FNkVGMzczRURFRjU0OUUwQjQ4OEI0REUzRkM5NzM2Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzVBOEM2NzFCNjcyNDQ2OTBCNDBENjE2NzUzQkZGQzYyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACakgoSHtoz0CRUCKAJDMywXQEnIcrAgxJwYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=B89QgE5q7Xl8D-QLzaFD-Q&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMVbEc3DmaYyqwQjm4rVM7f6X_HOWj_ebLQo1MyRWz5d-Hqwu2Ix7_8oZFlRkIPp9yit2QqFCZ47944NjWS9G8Mf8V_01yQgP30Kq0SrTvDkF_fVFQbSgeyvGZY&oh=00_AQa14nWeWlZzusENuLYEwtf9pRe43g2yBoDVaf5Gbnt6hA&oe=6B36F091",
+    "start": 21.0,
+    "dur": 1.84
+   },
+   "look": "terrace",
+   "end": true,
+   "shows": "spacious outdoor terrace with trees"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 15,
+   "relevance": 12,
+   "alive": 14,
+   "text": 8,
+   "match": 9,
+   "cta": 6
+  },
+  "rule_break": true,
+  "problems": [
+   "Нарушено прямое правило: запрещены общие оценочные слова вроде «надёжный», при этом в конце голосом и титром появляется слово «надёжный»",
+   "Текст и озвучка обрываются на полуслове в финале без законченной мысли и полноценного призыва",
+   "Титры разбиты на мелкие обрывки слов («Realty здания», «разным районам.») и закрывают центр кадра"
+  ],
+  "fix": "Уберите запрещённое слово «надёжный», озвучьте полноценный призыв перейти в каталог на сайте и объедините титры в цельные понятные фразы.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "text",
+   "rule_break",
+   "cta"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0723,
+  "calls": 46,
+  "parts": {
+   "script": 0.0113,
+   "judge_once": 0.0111,
+   "_clean_windows": 0.0097,
+   "_donor_clips": 0.0089,
+   "fit_filter": 0.0084,
+   "edit_pass": 0.0057,
+   "forbidden_drop": 0.0055,
+   "idea_judge": 0.0047,
+   "storyboard_check": 0.0036,
+   "seat_scores": 0.0018,
+   "viral": 0.0005,
+   "style_pick": 0.0004,
+   "place_of": 0.0002,
+   "brand_latin": 0.0002,
+   "style_judge": 0.0002,
+   "stress": 0.0001
+  }
+ }
+}

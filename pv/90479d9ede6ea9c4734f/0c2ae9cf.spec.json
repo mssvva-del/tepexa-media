@@ -1,0 +1,256 @@
+{
+ "id": "90479d9ede6ea9c4734f",
+ "plan_usd": 0.0379,
+ "company": "Олег Устинов",
+ "lang": "ru",
+ "hook": "Квартира в Майами с чужим долгом",
+ "lines": [
+  "После покупки кондо можно внезапно получить огромный спецналог.",
+  "Неожиданные сборы ассоциации способны испортить радость от сделки.",
+  "надёжный"
+ ],
+ "say": [
+  "После покупки кондо можно внезапно получить огромный спецналог.",
+  "Неожиданные сборы ассоциации способны испортить радость от сделки.",
+  "надёжный"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "shows": "facade of modern highrise building",
+   "cam": null,
+   "look": "buildings",
+   "end": false,
+   "src": "stock/pexels_34641784.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7247831.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "desk",
+   "end": false,
+   "shows": "calculating tax documents on desk",
+   "line": 0
+  },
+  {
+   "line": 0,
+   "shows": "modern luxury apartment kitchen interior",
+   "cam": null,
+   "look": "kitchen",
+   "end": true,
+   "src": "clients/90479d9ede6ea9c4734f/donor_oiDNg35D1yBAw_2_c.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "donor": {
+    "id": "oiDNg35D1yBAw",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMjGCbUhpNtoFmDexsKhk61kGVHanyJ_6ILA0Ttr22OEaOB0WbF4YvaN9yfZycPNjqlC14r-LRD0XkAH1NMMxKu7KbSzbCbvVcRvtE.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=0DWhDGyeeWoQ7kNvwGTaxK5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcyNDgyOTMyNDg5MDI4MiwiYXNzZXRfYWdlX2RheXMiOjQ5OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQzLCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9tYyJdfQ%3D%3D&ccb=17-1&vs=f275949b1a4d70af&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81MTQ2MThDRTE3Mjk1NDVFQkJDMEU5QUU1NkU5RjU4Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yNTkzNjQ1MjEwOTc3MDA0XzQ1OTA2MjY5ODg1NjAyNTQyNDAubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtTCqvOjrpAGFQIoAkMzLBdARbdsi0OVgRgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=kLmTP0mAzXXDzGRJlLC7kw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VOh7A_la64kH9MyzkBhFKXJOl23OFntUfnxuPFIxq_fBEJ3lSurMJ51SmBQKAbXV8IiLZtrKwsa_SX2sDw7XQk0PsLLzQu6oXImRXWQ_JoXq3DOPysgCrqtgX88&oh=00_AQY783aftVDP0i7Jcyod3uPGviPjh1ZFTkB50JgKwde_0Q&oe=6B36F0C9",
+    "start": 28.51,
+    "dur": 1.35
+   },
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.24395833333333333,
+    0.0
+   ]
+  },
+  {
+   "src": "stock/pexels_6964001.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "desk",
+   "end": false,
+   "shows": "person typing on calculator"
+  },
+  {
+   "src": "stock/pexels_7247861.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "desk",
+   "end": false,
+   "shows": "person checking taxes and bills"
+  },
+  {
+   "src": "stock/pexels_7646610.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "kitchen",
+   "end": true,
+   "shows": "realtor assisting couple signing papers"
+  },
+  {
+   "src": "stock/pexels_7924477.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "portrait",
+   "end": false,
+   "shows": "man stressed holding past due"
+  },
+  {
+   "line": 2,
+   "shows": "man in sunglasses looking sideways",
+   "cam": null,
+   "look": "portrait",
+   "end": true,
+   "src": "clients/90479d9ede6ea9c4734f/gal_0.jpg",
+   "dur": 3,
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "Miami condominium towers sunny day aerial",
+  "modern luxury condo living room balcony ocean view daylight",
+  "real estate documents contract on desk close up daylight"
+ ],
+ "llm_usd": 0.064,
+ "niche": "real estate",
+ "hookscore": 56.8,
+ "ideascore": 73,
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "disc": "Информация носит ознакомительный характер.",
+ "end_text": [
+  "надёжный",
+  "Проверка HOA до сделки"
+ ],
+ "ad_end": true,
+ "end": "надёжный · oleh.miami",
+ "why": "Серия «Скрытые угрозы HOA» по брифу и стратегии. Опирается на популярный формат предостережения от скрытых ошибок при покупке недвижимости (Tatiana Londono, до 11,7 млн просмотров) для привлечения осторожных покупателей жилья во Флориде.",
+ "rules": "Язык голоса и всех надписей: русский. Первый титр (хук) дословно: «Квартира в Майами с чужим долгом». Без мемов, наклеек, животных и знаменитостей. Не брать кадры с клиентами компании, отзывы и людей, говорящих в камеру. Одна мысль от хука до призыва, живой разговорный текст без общих слов вроде «надёжный», «качественный». Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Счётчики на сайте показывают 0 сделок и 0 отзывов: цифры сделок и опыта не называть («сотни клиентов» есть только на англ. странице about, не проверено). Не обещать выгоду, рост цен, одобрение кредита. Не писать «без комиссии» для покупателей. Fair Housing: не говорить, кому какой район «подходит» по составу семьи или национальности.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "beauty2",
+  "grade": "pastel"
+ },
+ "cut": [
+  {
+   "src": "clients/90479d9ede6ea9c4734f/donor_oiDNg35D1yBAw_2_c.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDNg35D1yBAw",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMjGCbUhpNtoFmDexsKhk61kGVHanyJ_6ILA0Ttr22OEaOB0WbF4YvaN9yfZycPNjqlC14r-LRD0XkAH1NMMxKu7KbSzbCbvVcRvtE.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=0DWhDGyeeWoQ7kNvwGTaxK5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTcyNDgyOTMyNDg5MDI4MiwiYXNzZXRfYWdlX2RheXMiOjQ5OCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQzLCJ1cmxnZW5fc291cmNlIjoid3d3IiwicWVfZ3JvdXBzIjpbIm9pbF9tYyJdfQ%3D%3D&ccb=17-1&vs=f275949b1a4d70af&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC81MTQ2MThDRTE3Mjk1NDVFQkJDMEU5QUU1NkU5RjU4Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yNTkzNjQ1MjEwOTc3MDA0XzQ1OTA2MjY5ODg1NjAyNTQyNDAubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJtTCqvOjrpAGFQIoAkMzLBdARbdsi0OVgRgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=kLmTP0mAzXXDzGRJlLC7kw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VOh7A_la64kH9MyzkBhFKXJOl23OFntUfnxuPFIxq_fBEJ3lSurMJ51SmBQKAbXV8IiLZtrKwsa_SX2sDw7XQk0PsLLzQu6oXImRXWQ_JoXq3DOPysgCrqtgX88&oh=00_AQY783aftVDP0i7Jcyod3uPGviPjh1ZFTkB50JgKwde_0Q&oe=6B36F0C9",
+    "start": 28.51,
+    "dur": 1.35
+   },
+   "look": "kitchen",
+   "end": true,
+   "shows": "modern luxury apartment kitchen interior"
+  },
+  {
+   "src": "stock/pexels_34641784.mp4",
+   "ss": 1,
+   "dur": 1.1,
+   "speed": 1.7,
+   "look": "buildings",
+   "shows": "facade of modern highrise building"
+  },
+  {
+   "src": "stock/pexels_7247831.mp4",
+   "ss": 1,
+   "dur": 1.1,
+   "look": "desk",
+   "shows": "calculating tax documents on desk"
+  },
+  {
+   "src": "stock/pexels_6964001.mp4",
+   "ss": 1,
+   "dur": 1.12,
+   "look": "desk",
+   "shows": "person typing on calculator"
+  },
+  {
+   "src": "stock/pexels_7646610.mp4",
+   "ss": 1,
+   "dur": 1.0,
+   "look": "kitchen",
+   "end": true,
+   "shows": "realtor assisting couple signing papers"
+  },
+  {
+   "src": "stock/pexels_7247861.mp4",
+   "ss": 1,
+   "dur": 1.18,
+   "look": "desk",
+   "shows": "person checking taxes and bills"
+  },
+  {
+   "src": "stock/pexels_7924477.mp4",
+   "ss": 1,
+   "dur": 1.1,
+   "look": "portrait",
+   "shows": "man stressed holding past due"
+  },
+  {
+   "src": "clients/90479d9ede6ea9c4734f/gal_0.jpg",
+   "dur": 1.45,
+   "own": true,
+   "zoom": 1.3,
+   "look": "portrait",
+   "end": true,
+   "shows": "man in sunglasses looking sideways"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 12,
+   "text": 10,
+   "match": 9,
+   "cta": 3
+  },
+  "rule_break": true,
+  "problems": [
+   "Нарушено правило клиента: использованы лица чужих людей и кадры с чужими людьми (04.5–07.8 с)",
+   "Голосовая дорожка обрывается словом «надёжный», призыв к действию не сформулирован"
+  ],
+  "fix": "Убрать запрещенное слово «надёжный», удалить кадры с лицами чужих людей и записать понятный завершенный призыв к действию.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "nostock:46"
+  ],
+  "fails": [
+   "relevance",
+   "cta",
+   "rule_break",
+   "foreign_footage",
+   "hook",
+   "match"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0793,
+  "calls": 45,
+  "parts": {
+   "script": 0.012,
+   "fit_filter": 0.0118,
+   "judge_once": 0.0116,
+   "storyboard_check": 0.0098,
+   "edit_pass": 0.0087,
+   "_donor_clips": 0.0075,
+   "_clean_windows": 0.0055,
+   "idea_judge": 0.005,
+   "forbidden_drop": 0.0034,
+   "seat_scores": 0.002,
+   "viral": 0.0008,
+   "style_pick": 0.0004,
+   "place_of": 0.0002,
+   "brand_latin": 0.0002,
+   "style_judge": 0.0002,
+   "stress": 0.0001
+  }
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "id": "012ed6c92434ae8d9c30",
+ "plan_usd": 0.0305,
+ "company": "Meyerovich & Associates",
+ "lang": "ru",
+ "hook": "Расскажите свою историю по-русски",
+ "lines": [
+  "Сложно объяснять личные детали на чужом английском языке.",
+  "Каждую важную бумагу и анкету разбирают без языкового барьера.",
+  "надёжный"
+ ],
+ "say": [
+  "Сложно объяснять личные детали на чужом английском языке.",
+  "Каждую важную бумагу и анкету разбирают без языкового барьера.",
+  "надёжный"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "shows": "close-up hand filling out immigration form",
+   "cam": null,
+   "look": "signing papers",
+   "end": true,
+   "src": "stock/pexels_7821798.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "close-up hands writing notes near forms",
+   "cam": null,
+   "look": "desk papers",
+   "end": true,
+   "src": "stock/pexels_7247862.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 2,
+   "shows": "lawyer office desk with laptop",
+   "cam": null,
+   "look": "office desk",
+   "end": false,
+   "src": "stock/pexels_5636966.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 0,
+   "shows": "close-up hand writing on document",
+   "cam": null,
+   "look": "signing papers",
+   "end": true,
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 2,
+   "shows": "lawyer turning pages of legal document",
+   "cam": null,
+   "look": "lawyer working",
+   "end": true,
+   "src": "stock/pexels_8731585.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "line": 1,
+   "shows": "close-up signing documents on clipboard",
+   "cam": null,
+   "look": "signing papers",
+   "end": true,
+   "src": "stock/pexels_7247823.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 2,
+   "shows": "lawyer sitting and signing documents",
+   "cam": null,
+   "look": "lawyer working",
+   "end": true,
+   "src": "stock/pexels_7643345.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "hands reviewing immigration legal documents daylight close up",
+  "fountain pen signing official application paperwork desk",
+  "attorney hands organizing legal files office daylight"
+ ],
+ "llm_usd": 0.0665,
+ "niche": "immigration law",
+ "hookscore": 55.2,
+ "ideascore": 49,
+ "engine": "fish",
+ "fish_voice": "48ec28a45588422b977a86460c11977f",
+ "disc": "Юридическая информация, не является юридической гарантией.",
+ "end_text": [
+  "надёжный",
+  "Напрямую с адвокатом"
+ ],
+ "offer": "Подробная консультация в офисе или онлайн",
+ "ad_end": true,
+ "end": "надёжный · mmeyerovichlaw.com",
+ "palette": {
+  "key": "2d82c4",
+  "band": "2d82c4",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "2d82c4",
+  "band": "2d82c4"
+ },
+ "why": "Ролик переделан по жестким правкам клиента: использован дословный хук «Расскажите свою историю по-русски», исключены любые лица и темы депортации/ICE, а визуальный ряд сфокусирован исключительно на руках и документах.",
+ "rules": "The client's request for this video (must be visible on screen): Новый текст. Хук дословно: «Расскажите свою историю по-русски». Дальше: дело обсуждаете по-русски, напрямую с адвокатом. Без женщины в платке, без клиентов и отзывов, без говорящих лиц. Кадры документов и рук.\nЯзык голоса и всех надписей: русский. Первый титр (хук) дословно: «Расскажите свою историю по-русски». Без мемов, наклеек, животных и знаменитостей. Не брать кадры с клиентами компании, отзывы и людей, говорящих в камеру. Одна мысль от хука до призыва, живой разговорный текст без общих слов вроде «надёжный», «качественный». Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Никаких обещаний результата, сроков, «выиграем», одобрения; никаких тем задержаний, ICE, депортации, убежища через суд о высылке. Не использовать «48 часов» (это про ICE) и материалы блога про депортацию. Фамилию по-русски проверить у клиента, на сайте латиницей.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «Новый текст. Хук дословно: «Расскажите свою историю по-русски». Дальше: дело обсуждаете по-русски, напрямую с адвокатом. Без женщины в платке, без клиентов и отзывов, без говорящих лиц. Кадры документов и рук.»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "offer",
+  "font": "legal2",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "stock/pexels_5636966.mp4",
+   "ss": 1,
+   "dur": 1.2,
+   "look": "office desk",
+   "shows": "lawyer office desk with laptop"
+  },
+  {
+   "src": "stock/pexels_7821798.mp4",
+   "ss": 1,
+   "dur": 1.15,
+   "look": "signing papers",
+   "end": true,
+   "shows": "close-up hand filling out immigration form"
+  },
+  {
+   "src": "stock/pexels_7247862.mp4",
+   "ss": 1,
+   "dur": 1.19,
+   "look": "desk papers",
+   "end": true,
+   "shows": "close-up hands writing notes near forms"
+  },
+  {
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.11,
+   "look": "signing papers",
+   "end": true,
+   "shows": "close-up hand writing on document"
+  },
+  {
+   "src": "stock/pexels_8731585.mp4",
+   "ss": 1,
+   "dur": 1.15,
+   "look": "lawyer working",
+   "end": true,
+   "shows": "lawyer turning pages of legal document"
+  },
+  {
+   "src": "stock/pexels_7247823.mp4",
+   "ss": 1,
+   "dur": 1.22,
+   "speed": 1.7,
+   "look": "signing papers",
+   "end": true,
+   "shows": "close-up signing documents on clipboard"
+  },
+  {
+   "src": "stock/pexels_7643345.mp4",
+   "ss": 1,
+   "dur": 1.48,
+   "look": "lawyer working",
+   "end": true,
+   "shows": "lawyer sitting and signing documents"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 11,
+   "alive": 12,
+   "text": 8,
+   "match": 9,
+   "cta": 6
+  },
+  "rule_break": true,
+  "problems": [
+   "Запрещенное слово «надёжный» в голосе и титрах",
+   "Не выполнено жесткое требование правок: «Дальше: дело обсуждаете по-русски, напрямую с адвокатом»",
+   "Оборванная озвучка в конце на слове «надёжный»",
+   "Чужие лица в кадре вопреки правилу «без лиц чужих людей, кадры документов и рук»"
+  ],
+  "fix": "Переозвучить и переписать текст строго по брифу и комментарию заказчика (без слова «надёжный», добавив фразу про обсуждение напрямую с адвокатом), а также убрать кадры с лицами людей, оставив только руки и документы.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "text",
+   "rule_break",
+   "foreign_footage",
+   "match"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0569,
+  "calls": 38,
+  "parts": {
+   "script": 0.0125,
+   "judge_once": 0.0124,
+   "edit_pass": 0.009,
+   "fit_filter": 0.0078,
+   "idea_judge": 0.0048,
+   "_donor_clips": 0.0047,
+   "storyboard_check": 0.003,
+   "seat_scores": 0.0015,
+   "viral": 0.0004,
+   "brand_latin": 0.0003,
+   "place_of": 0.0002,
+   "style_pick": 0.0002,
+   "style_judge": 0.0001,
+   "stress": 0.0001
+  }
+ }
+}

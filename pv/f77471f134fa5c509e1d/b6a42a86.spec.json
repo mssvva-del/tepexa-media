@@ -1,0 +1,362 @@
+{
+ "id": "f77471f134fa5c509e1d",
+ "plan_usd": 0.0367,
+ "company": "Redkon Team",
+ "lang": "ru",
+ "hook": "Квартира в Нью-Йорке из другой страны",
+ "lines": [
+  "Вид на Манхэттен открывается из окон просторных апартаментов.",
+  "Светлые гостиные и столовые с панорамным остеклением ждут вас.",
+  "Напишите Константину, ответит по-русски"
+ ],
+ "say": [
+  "Вид на Манхэттен открывается из окон просторных апартаментов.",
+  "Светлые гостиные и столовые с панорамным остеклением ждут вас.",
+  "Напишите Константину, ответит по-русски"
+ ],
+ "shots": [
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwF3J6Vf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VGciMSP3iVu5SJq0YE54u5jiLcclH6WUDByjijnVtFWhkWx2KsnBtFwHILhe22t0aFIEZWsJhXLe8XV7DKRJLRDVj5l8XDZIuafY0Bxu-lAK5yeUYuIXnuoklg4&oh=00_AQZwZc-QbTM1hpz2ZqK4RMERCh-HN8duZtVFWVTqnC-obw&oe=6B3AE12C",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "line": 1,
+   "shows": "Living room with city view",
+   "cam": null,
+   "look": "living room",
+   "end": true
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDAjlG-KRhkq_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDAjlG-KRhkq",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNU9lJZk2olAQTNDSw7GUkZvXTdbFO5s8iFzL9HJzMVRQOoLmLe917ua1TDMevBymB0raeE2f1QZdJYKKRpxRy334fQ8aPfpj_bJW8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=6kQp7O8HxWoQ7kNvwGiDuqD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDUxNDM1MzEwNjUxODg4LCJhc3NldF9hZ2VfZGF5cyI6ODIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=45f59bbf99f37e21&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC82MThGODA4NEI2RTQ0QUMyOUU5NEIyQjUwQ0JBMzc2OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMDU4NzY4MzcxOTY0ODc0XzQ4NzQ1NTc1MDgzNDI5NTk3MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuDnpJX_pM0BFQIoAkMzLBdAKt2yLQ5WBBgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VBsPMsDlhO9ZiLOG5MiUhegZQUBvG27PgCNkfmGiMsOqQVu2koelowz21ClyCZLwXXBVTNvksVunCcnvKS5KrKm90lDT8FNpa-U0TUSzZnvmcB8-unzJ0W5H6ig&oh=00_AQZJOvK6MCMRQCNcYNoAGTkKlSjOTyLbRIMPIspdjAHLnA&oe=6B3AE429",
+    "start": 3.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8,
+   "shows": "Aerial view of Central Park",
+   "cam": null,
+   "look": "aerial park",
+   "end": false
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwF3J6Vf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VGciMSP3iVu5SJq0YE54u5jiLcclH6WUDByjijnVtFWhkWx2KsnBtFwHILhe22t0aFIEZWsJhXLe8XV7DKRJLRDVj5l8XDZIuafY0Bxu-lAK5yeUYuIXnuoklg4&oh=00_AQZwZc-QbTM1hpz2ZqK4RMERCh-HN8duZtVFWVTqnC-obw&oe=6B3AE12C",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "shows": "Kitchen cabinets beside city window",
+   "cam": null,
+   "look": "kitchen",
+   "end": true
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiC-YvMsJsA_K_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiC-YvMsJsA_K",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPQ-2TSsEbXd2fozcC1l3TMzXdaLlaPQMN-HERdw5FYbDsCKM8XC-KXalr0072WyqTYPuf88VZZsELf4Nes2P2bS89U3af5GZzewFo.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=XJyqwQcpL5EQ7kNvwFQxPt2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODI0OTE3OTY3ODQ3NTE4NywiYXNzZXRfYWdlX2RheXMiOjg3NCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a54844be8f54a2dc&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9GRDRBM0JFOTFGN0UxQkQzNDEzRjgzMTU1NDRBNjM5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84MjMxMDMwNDA2OTU2NzkzXzIyMjY0OTUzMTc4NDE3NzA5OTEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuaO5Ia6pacdFQIoAkMzLBdAOYhysCDEnBgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBVwok_tzsd9T-IQ-EbM_uD4fyQb-O6h0yUmU_vAsXij-sXiuH9DLg-6eSyLfpDFwyllc4L3f2MKDnQakZ8YbEWm8hvSP_828oHP6tXVOqC0U-s5Fe53NDNrg80&oh=00_AQbkIumjlTsnkTo7Y0oZ16wvoNHjj5H9Gh56lDfkq6NOfg&oe=6B3B0BC8",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "shows": "Bedroom and living room with rug",
+   "cam": null,
+   "look": "room",
+   "end": true
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwF3J6Vf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VGciMSP3iVu5SJq0YE54u5jiLcclH6WUDByjijnVtFWhkWx2KsnBtFwHILhe22t0aFIEZWsJhXLe8XV7DKRJLRDVj5l8XDZIuafY0Bxu-lAK5yeUYuIXnuoklg4&oh=00_AQZwZc-QbTM1hpz2ZqK4RMERCh-HN8duZtVFWVTqnC-obw&oe=6B3AE12C",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "shows": "Dining area by floor-to-ceiling windows",
+   "cam": null,
+   "look": "dining room",
+   "end": true
+  },
+  {
+   "line": 0,
+   "shows": "Window view of skyline",
+   "cam": null,
+   "look": "skyline",
+   "end": false,
+   "src": "clients/f77471f134fa5c509e1d/gal_10.jpg",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiC-YvMsJsA_K_2_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiC-YvMsJsA_K",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPQ-2TSsEbXd2fozcC1l3TMzXdaLlaPQMN-HERdw5FYbDsCKM8XC-KXalr0072WyqTYPuf88VZZsELf4Nes2P2bS89U3af5GZzewFo.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=XJyqwQcpL5EQ7kNvwFQxPt2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODI0OTE3OTY3ODQ3NTE4NywiYXNzZXRfYWdlX2RheXMiOjg3NCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a54844be8f54a2dc&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9GRDRBM0JFOTFGN0UxQkQzNDEzRjgzMTU1NDRBNjM5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84MjMxMDMwNDA2OTU2NzkzXzIyMjY0OTUzMTc4NDE3NzA5OTEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuaO5Ia6pacdFQIoAkMzLBdAOYhysCDEnBgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBVwok_tzsd9T-IQ-EbM_uD4fyQb-O6h0yUmU_vAsXij-sXiuH9DLg-6eSyLfpDFwyllc4L3f2MKDnQakZ8YbEWm8hvSP_828oHP6tXVOqC0U-s5Fe53NDNrg80&oh=00_AQbkIumjlTsnkTo7Y0oZ16wvoNHjj5H9Gh56lDfkq6NOfg&oe=6B3B0BC8",
+    "start": 13.0,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.0,
+    0.26375000000000004
+   ],
+   "shows": "Bedroom with white bed",
+   "cam": null,
+   "look": "bedroom",
+   "end": true
+  }
+ ],
+ "stock_queries": [
+  "luxury manhattan penthouse living room daylight",
+  "brooklyn apartment modern interior daylight",
+  "manhattan skyline view from high floor window"
+ ],
+ "llm_usd": 0.0684,
+ "niche": "real estate",
+ "hookscore": 63.0,
+ "ideascore": 68,
+ "ideascore_first": 52,
+ "disc": "Информационный материал, не является юридической консультацией.",
+ "end_text": [
+  "Напишите Константину, от",
+  "Ответит по-русски"
+ ],
+ "offer": "Персональная консультация по покупке и аренде",
+ "ad_end": true,
+ "end": "Напишите Константину, ответит по-русски · redkonteam.com",
+ "palette": {
+  "key": "b07854",
+  "band": "a76941",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "b07854",
+  "band": "a76941"
+ },
+ "why": "Серия «Нью-Йорк без страха». Использована формула вовлекающего вопроса с острой болью и реальным риском отказа совета дома (механика разбора закулисья Glennda Baker с миллионными просмотрами), чтобы стимулировать обращение за экспертной консультацией.",
+ "rules": "Язык голоса и всех надписей: русский. Призыв: «Напишите Константину, ответит по-русски». Первый титр дословно: Квартира в Нью-Йорке из другой страны. Без мемов, наклеек, животных и знаменитостей. Не брать кадры с клиентами компании и отзывы. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Интервью RTVI это материал телеканала: права не проверены, лучше брать показы квартир и свои обращения. Квартиры из старых роликов и из MLS не выдавать за доступные и за свои. Без цен, ставки по ипотеке, обещаний доходности и одобрения. Fair Housing: ничего о жителях района. Опыт на русской странице более 15 лет, на английской over 14 years.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "sharp",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "realty",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_2.mp4",
+   "dur": 1.5,
+   "own": true,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwF3J6Vf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VGciMSP3iVu5SJq0YE54u5jiLcclH6WUDByjijnVtFWhkWx2KsnBtFwHILhe22t0aFIEZWsJhXLe8XV7DKRJLRDVj5l8XDZIuafY0Bxu-lAK5yeUYuIXnuoklg4&oh=00_AQZwZc-QbTM1hpz2ZqK4RMERCh-HN8duZtVFWVTqnC-obw&oe=6B3AE12C",
+    "start": 5.5,
+    "dur": 2.0
+   },
+   "look": "living room",
+   "end": true,
+   "shows": "Living room with city view"
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDAjlG-KRhkq_1.mp4",
+   "dur": 1.54,
+   "own": true,
+   "donor": {
+    "id": "oiDAjlG-KRhkq",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNU9lJZk2olAQTNDSw7GUkZvXTdbFO5s8iFzL9HJzMVRQOoLmLe917ua1TDMevBymB0raeE2f1QZdJYKKRpxRy334fQ8aPfpj_bJW8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=6kQp7O8HxWoQ7kNvwGiDuqD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDUxNDM1MzEwNjUxODg4LCJhc3NldF9hZ2VfZGF5cyI6ODIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=45f59bbf99f37e21&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC82MThGODA4NEI2RTQ0QUMyOUU5NEIyQjUwQ0JBMzc2OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMDU4NzY4MzcxOTY0ODc0XzQ4NzQ1NTc1MDgzNDI5NTk3MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuDnpJX_pM0BFQIoAkMzLBdAKt2yLQ5WBBgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VBsPMsDlhO9ZiLOG5MiUhegZQUBvG27PgCNkfmGiMsOqQVu2koelowz21ClyCZLwXXBVTNvksVunCcnvKS5KrKm90lDT8FNpa-U0TUSzZnvmcB8-unzJ0W5H6ig&oh=00_AQZJOvK6MCMRQCNcYNoAGTkKlSjOTyLbRIMPIspdjAHLnA&oe=6B3AE429",
+    "start": 3.0,
+    "dur": 2.0
+   },
+   "look": "aerial park",
+   "shows": "Aerial view of Central Park"
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_0.mp4",
+   "dur": 1.48,
+   "own": true,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwF3J6Vf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VGciMSP3iVu5SJq0YE54u5jiLcclH6WUDByjijnVtFWhkWx2KsnBtFwHILhe22t0aFIEZWsJhXLe8XV7DKRJLRDVj5l8XDZIuafY0Bxu-lAK5yeUYuIXnuoklg4&oh=00_AQZwZc-QbTM1hpz2ZqK4RMERCh-HN8duZtVFWVTqnC-obw&oe=6B3AE12C",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "look": "kitchen",
+   "end": true,
+   "shows": "Kitchen cabinets beside city window"
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiC-YvMsJsA_K_1.mp4",
+   "dur": 1.5,
+   "own": true,
+   "donor": {
+    "id": "oiC-YvMsJsA_K",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPQ-2TSsEbXd2fozcC1l3TMzXdaLlaPQMN-HERdw5FYbDsCKM8XC-KXalr0072WyqTYPuf88VZZsELf4Nes2P2bS89U3af5GZzewFo.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=XJyqwQcpL5EQ7kNvwFQxPt2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODI0OTE3OTY3ODQ3NTE4NywiYXNzZXRfYWdlX2RheXMiOjg3NCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a54844be8f54a2dc&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9GRDRBM0JFOTFGN0UxQkQzNDEzRjgzMTU1NDRBNjM5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84MjMxMDMwNDA2OTU2NzkzXzIyMjY0OTUzMTc4NDE3NzA5OTEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuaO5Ia6pacdFQIoAkMzLBdAOYhysCDEnBgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBVwok_tzsd9T-IQ-EbM_uD4fyQb-O6h0yUmU_vAsXij-sXiuH9DLg-6eSyLfpDFwyllc4L3f2MKDnQakZ8YbEWm8hvSP_828oHP6tXVOqC0U-s5Fe53NDNrg80&oh=00_AQbkIumjlTsnkTo7Y0oZ16wvoNHjj5H9Gh56lDfkq6NOfg&oe=6B3B0BC8",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "look": "room",
+   "end": true,
+   "shows": "Bedroom and living room with rug"
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDChNPyYxUbU_3.mp4",
+   "dur": 1.48,
+   "own": true,
+   "donor": {
+    "id": "oiDChNPyYxUbU",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNfg1ZbkXyZNrvb0U75uIkw-xoQp6a6cu7zVohHZJ757Uo94zifiTYJHt3cLk19A1CIaooVt9Ci8cvKWsiG8joG9B8bhfMlxGpJ-yM.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=-Z7ILQigZ7kQ7kNvwF3J6Vf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDQzNTExNzMyMTAyNTg5LCJhc3NldF9hZ2VfZGF5cyI6NzcxLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=9118963f9e4de317&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83MDQ4MDZCNjAyNjk0RDJFQjQ5QzIwRjYwOUYyMjhFQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMDg1NDUxMzg1MjMyNTY1Xzg4NjM1OTY1NTY0NDM3MjEzNzMubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJvqW9_Pj18kBFQIoAkMzLBdAMOZmZmZmZhgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VGciMSP3iVu5SJq0YE54u5jiLcclH6WUDByjijnVtFWhkWx2KsnBtFwHILhe22t0aFIEZWsJhXLe8XV7DKRJLRDVj5l8XDZIuafY0Bxu-lAK5yeUYuIXnuoklg4&oh=00_AQZwZc-QbTM1hpz2ZqK4RMERCh-HN8duZtVFWVTqnC-obw&oe=6B3AE12C",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "look": "dining room",
+   "end": true,
+   "shows": "Dining area by floor-to-ceiling windows"
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/gal_10.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.35,
+   "look": "skyline",
+   "shows": "Window view of skyline"
+  },
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiC-YvMsJsA_K_2_c.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiC-YvMsJsA_K",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPQ-2TSsEbXd2fozcC1l3TMzXdaLlaPQMN-HERdw5FYbDsCKM8XC-KXalr0072WyqTYPuf88VZZsELf4Nes2P2bS89U3af5GZzewFo.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=XJyqwQcpL5EQ7kNvwFQxPt2&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6ODI0OTE3OTY3ODQ3NTE4NywiYXNzZXRfYWdlX2RheXMiOjg3NCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI1LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=a54844be8f54a2dc&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9GRDRBM0JFOTFGN0UxQkQzNDEzRjgzMTU1NDRBNjM5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84MjMxMDMwNDA2OTU2NzkzXzIyMjY0OTUzMTc4NDE3NzA5OTEubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuaO5Ia6pacdFQIoAkMzLBdAOYhysCDEnBgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBVwok_tzsd9T-IQ-EbM_uD4fyQb-O6h0yUmU_vAsXij-sXiuH9DLg-6eSyLfpDFwyllc4L3f2MKDnQakZ8YbEWm8hvSP_828oHP6tXVOqC0U-s5Fe53NDNrg80&oh=00_AQbkIumjlTsnkTo7Y0oZ16wvoNHjj5H9Gh56lDfkq6NOfg&oe=6B3B0BC8",
+    "start": 13.0,
+    "dur": 2.0
+   },
+   "look": "bedroom",
+   "end": true,
+   "shows": "Bedroom with white bed"
+  }
+ ],
+ "rule_stops": [],
+ "spare": [
+  {
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDAjlG-KRhkq_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDAjlG-KRhkq",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNU9lJZk2olAQTNDSw7GUkZvXTdbFO5s8iFzL9HJzMVRQOoLmLe917ua1TDMevBymB0raeE2f1QZdJYKKRpxRy334fQ8aPfpj_bJW8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=6kQp7O8HxWoQ7kNvwGiDuqD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDUxNDM1MzEwNjUxODg4LCJhc3NldF9hZ2VfZGF5cyI6ODIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=45f59bbf99f37e21&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC82MThGODA4NEI2RTQ0QUMyOUU5NEIyQjUwQ0JBMzc2OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMDU4NzY4MzcxOTY0ODc0XzQ4NzQ1NTc1MDgzNDI5NTk3MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuDnpJX_pM0BFQIoAkMzLBdAKt2yLQ5WBBgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VBsPMsDlhO9ZiLOG5MiUhegZQUBvG27PgCNkfmGiMsOqQVu2koelowz21ClyCZLwXXBVTNvksVunCcnvKS5KrKm90lDT8FNpa-U0TUSzZnvmcB8-unzJ0W5H6ig&oh=00_AQZJOvK6MCMRQCNcYNoAGTkKlSjOTyLbRIMPIspdjAHLnA&oe=6B3AE429",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8,
+   "shows": "Aerial view of Central Park",
+   "cam": null,
+   "look": "aerial park",
+   "end": false
+  },
+  {
+   "line": 0,
+   "shows": "Aerial view of Central Park",
+   "cam": null,
+   "look": "aerial park",
+   "end": false,
+   "src": "clients/f77471f134fa5c509e1d/donor_oiDAjlG-KRhkq_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDAjlG-KRhkq",
+    "media": "https://scontent-arn2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNU9lJZk2olAQTNDSw7GUkZvXTdbFO5s8iFzL9HJzMVRQOoLmLe917ua1TDMevBymB0raeE2f1QZdJYKKRpxRy334fQ8aPfpj_bJW8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-arn2-1.cdninstagram.com&_nc_ohc=6kQp7O8HxWoQ7kNvwGiDuqD&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6NDUxNDM1MzEwNjUxODg4LCJhc3NldF9hZ2VfZGF5cyI6ODIwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=45f59bbf99f37e21&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC82MThGODA4NEI2RTQ0QUMyOUU5NEIyQjUwQ0JBMzc2OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMDU4NzY4MzcxOTY0ODc0XzQ4NzQ1NTc1MDgzNDI5NTk3MjcubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJuDnpJX_pM0BFQIoAkMzLBdAKt2yLQ5WBBgSZGFzaF9iYXNlbGluZV8xX3YxEQB18Adl5p0BAA&_nc_gid=54T5cwmrbpCaLHEd6ZtGww&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VBsPMsDlhO9ZiLOG5MiUhegZQUBvG27PgCNkfmGiMsOqQVu2koelowz21ClyCZLwXXBVTNvksVunCcnvKS5KrKm90lDT8FNpa-U0TUSzZnvmcB8-unzJ0W5H6ig&oh=00_AQZJOvK6MCMRQCNcYNoAGTkKlSjOTyLbRIMPIspdjAHLnA&oe=6B3AE429",
+    "start": 6.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8
+  }
+ ],
+ "qa": {
+  "score": 88,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 16,
+   "text": 14,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Ролик полностью соответствует брифу и правилам: качественный видеоряд недвижимости в Нью-Йорке и четкий призыв к действию.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "nostock:88"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0774,
+  "calls": 44,
+  "parts": {
+   "script": 0.0128,
+   "judge_once": 0.011,
+   "edit_pass": 0.0089,
+   "storyboard_check": 0.0087,
+   "_clean_windows": 0.0083,
+   "forbidden_drop": 0.0083,
+   "idea_judge": 0.0047,
+   "fit_filter": 0.0038,
+   "person_check": 0.0038,
+   "_donor_clips": 0.0033,
+   "seat_scores": 0.0021,
+   "viral": 0.0006,
+   "style_pick": 0.0004,
+   "brand_latin": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002,
+   "stress": 0.0001
+  }
+ }
+}

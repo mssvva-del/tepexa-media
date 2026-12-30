@@ -1,0 +1,299 @@
+{
+ "id": "74900e5dc09996aab683_own",
+ "pv": "own",
+ "plan_usd": 0.0233,
+ "company": "CaliHome Kitchen",
+ "lang": "ru",
+ "hook": "Минус два выходных на мебельные салоны",
+ "lines": [
+  "Не стойте в пробках ради пяти образцов фасадов.",
+  "Запишитесь на замер бесплатно и без обязательств прямо сейчас."
+ ],
+ "say": [
+  "Не стойте в пробках ради пяти образцов фасадов.",
+  "Запишитесь на замер бесплатно и без обязательств прямо сейчас."
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "кухня с деревянными шкафами и микроволновкой",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDYF07S-x2Zs_2_c.mp4",
+   "ss": 0,
+   "dur": 1.49,
+   "donor": {
+    "id": "oiDYF07S-x2Zs",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPsWKW_QsgL7NLNFuiYN5Fv4nuE-1B8gJwXkpdhfnd_sOikVWfqQkJ1f9SObXTu2oZWxQdkZE7ANEOmUvLeYmKdFENs3JdRgkY1tuY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=ESrYcmjoIfMQ7kNvwEpCQgj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUxNzYxMTk1MzMwMDg2NywiYXNzZXRfYWdlX2RheXMiOjIzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9b23dbebaffe00ff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjQ3NjNBMkQ1NDUwNzU5MEYzMDFDNkY0NDI2QUY4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlBNDI5MjQxM0ZBOUNCNDMyOUU1MThFNkJBNzIxOTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGlpGW0pCyBRUCKAJDMywXQDvMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VIS_5NDSXJKqPzDkFwjLUq0uc_f5-HEnKzN8j8GnDB9LnNXWEZ5u1YpZy32lokBK_0pkaeLP4SAVdbD2PACjNSN1GyKue8y4zbFxgPVFppQ7SBfgwNn039gxuNM&oh=00_AQZTstponW5gM7nQJ2oaROA3EfTGixbC8DiyYmFjes-fHQ&oe=6B36EF22",
+    "start": 12.0,
+    "dur": 1.54,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.0,
+    0.2778125
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "ванная с тумбой и зеркалом",
+   "cam": null,
+   "look": "bathroom vanity",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDhJJM5toDhg_2_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhJJM5toDhg",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOGOeuCjpBoq_uR2pWEY-6ngdcZiWk6aNaOOthBJiB3ElE2EDlSMGpFMb497WIs11MdX2cu4Qos2Spx59TJT1ykg8I5356QepWdZFg.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=Ira_4VE_tAAQ7kNvwEEOgGe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ5NDM1NzY5MjkwNDkxNywiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a19a465fb4b0cd88&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMjRCRDNENTY5NTA0Njg0ODBDQzE3NjI1ODY4NzRDNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzZENDkwMERCRjZGRTRCRDY5OTAwRDhFRDM4QjAxNjM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq15-3iMenBRUCKAJDMywXQEBZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMyeD_pj-nYQ8M4Ei4Bo58BmE8arta2rgRg8u4cCeWkQnR-dvMCI-LDbSYmt89rlb-fBgaZ9wP_9E61bqm2tTLll8cMdMYObKUG-wUrwIccbz_TTXv4hMe_ekME&oh=00_AQZAiFS8a1hNKM8sPPjExN-aVDXocV8c25PKiatWLvFmKw&oe=6B370190",
+    "start": 17.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "slide": true,
+   "strength": 4,
+   "crop": [
+    0.0,
+    0.0819791666666667
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "кухня с белыми фасадами и плитой",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDYF07S-x2Zs_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDYF07S-x2Zs",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPsWKW_QsgL7NLNFuiYN5Fv4nuE-1B8gJwXkpdhfnd_sOikVWfqQkJ1f9SObXTu2oZWxQdkZE7ANEOmUvLeYmKdFENs3JdRgkY1tuY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=ESrYcmjoIfMQ7kNvwEpCQgj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUxNzYxMTk1MzMwMDg2NywiYXNzZXRfYWdlX2RheXMiOjIzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9b23dbebaffe00ff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjQ3NjNBMkQ1NDUwNzU5MEYzMDFDNkY0NDI2QUY4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlBNDI5MjQxM0ZBOUNCNDMyOUU1MThFNkJBNzIxOTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGlpGW0pCyBRUCKAJDMywXQDvMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VIS_5NDSXJKqPzDkFwjLUq0uc_f5-HEnKzN8j8GnDB9LnNXWEZ5u1YpZy32lokBK_0pkaeLP4SAVdbD2PACjNSN1GyKue8y4zbFxgPVFppQ7SBfgwNn039gxuNM&oh=00_AQZTstponW5gM7nQJ2oaROA3EfTGixbC8DiyYmFjes-fHQ&oe=6B36EF22",
+    "start": 23.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 1,
+   "shows": "раздвижные матовые двери шкафа",
+   "cam": null,
+   "look": "sliding doors",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/gal_4.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.15,
+   "fy": 0.5
+  },
+  {
+   "line": 2,
+   "shows": "walk-in closet with wood shelving and island",
+   "cam": null,
+   "look": "closet",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDhJJM5toDhg_3_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhJJM5toDhg",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOGOeuCjpBoq_uR2pWEY-6ngdcZiWk6aNaOOthBJiB3ElE2EDlSMGpFMb497WIs11MdX2cu4Qos2Spx59TJT1ykg8I5356QepWdZFg.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=Ira_4VE_tAAQ7kNvwEEOgGe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ5NDM1NzY5MjkwNDkxNywiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a19a465fb4b0cd88&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMjRCRDNENTY5NTA0Njg0ODBDQzE3NjI1ODY4NzRDNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzZENDkwMERCRjZGRTRCRDY5OTAwRDhFRDM4QjAxNjM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq15-3iMenBRUCKAJDMywXQEBZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMyeD_pj-nYQ8M4Ei4Bo58BmE8arta2rgRg8u4cCeWkQnR-dvMCI-LDbSYmt89rlb-fBgaZ9wP_9E61bqm2tTLll8cMdMYObKUG-wUrwIccbz_TTXv4hMe_ekME&oh=00_AQZAiFS8a1hNKM8sPPjExN-aVDXocV8c25PKiatWLvFmKw&oe=6B370190",
+    "start": 27.5,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "slide": true,
+   "strength": 4,
+   "crop": [
+    0.0,
+    0.08093749999999998
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "светлая кухня с белыми фасадами",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/gal_3.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.5,
+   "fy": 0.5
+  }
+ ],
+ "stock_queries": [
+  "modern luxury kitchen cabinets daylight detail close up",
+  "cabinet hardware fluted glass door smooth sliding mechanism",
+  "interior designer color material samples on table sunlight"
+ ],
+ "llm_usd": 0.067,
+ "niche": "custom cabinetry",
+ "hookscore": 64.2,
+ "ideascore": 93,
+ "ideascore_first": 51,
+ "end_text": [
+  "Запишитесь на замер",
+  "Выезд с образцами"
+ ],
+ "offer": "Замер бесплатно и без обязательств",
+ "ad_end": true,
+ "end": "Запишитесь на замер · calihomekitchen.com",
+ "palette": {
+  "key": "c9944b",
+  "band": "b58544",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "c9944b",
+  "band": "b58544"
+ },
+ "why": "Серия 1 (Шоурум дома). Конфликтный хук на боли потери двух выходных в пробках мегаполиса взамен шаблонного слогана, ведущий к ключевому офферу мобильного шоурума и замера без обязательств.",
+ "rules": "Язык голоса и всех надписей: русский. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Стоковые фото (iStock в имени файла) и рендеры не выдавать за работы CaliHome. Не называть цены и сроки, их на открытых страницах нет. Сама галерея описана как проекты, которые «готовы реализовать», а не выполненные.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "offer",
+  "font": "food2",
+  "grade": "warm"
+ },
+ "cut": [
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDYF07S-x2Zs_2_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDYF07S-x2Zs",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPsWKW_QsgL7NLNFuiYN5Fv4nuE-1B8gJwXkpdhfnd_sOikVWfqQkJ1f9SObXTu2oZWxQdkZE7ANEOmUvLeYmKdFENs3JdRgkY1tuY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=ESrYcmjoIfMQ7kNvwEpCQgj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUxNzYxMTk1MzMwMDg2NywiYXNzZXRfYWdlX2RheXMiOjIzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9b23dbebaffe00ff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjQ3NjNBMkQ1NDUwNzU5MEYzMDFDNkY0NDI2QUY4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlBNDI5MjQxM0ZBOUNCNDMyOUU1MThFNkJBNzIxOTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGlpGW0pCyBRUCKAJDMywXQDvMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VIS_5NDSXJKqPzDkFwjLUq0uc_f5-HEnKzN8j8GnDB9LnNXWEZ5u1YpZy32lokBK_0pkaeLP4SAVdbD2PACjNSN1GyKue8y4zbFxgPVFppQ7SBfgwNn039gxuNM&oh=00_AQZTstponW5gM7nQJ2oaROA3EfTGixbC8DiyYmFjes-fHQ&oe=6B36EF22",
+    "start": 12.0,
+    "dur": 1.54,
+    "band": "bottom"
+   },
+   "look": "room",
+   "end": true,
+   "shows": "кухня с деревянными шкафами и микроволновкой"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDhJJM5toDhg_2_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDhJJM5toDhg",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOGOeuCjpBoq_uR2pWEY-6ngdcZiWk6aNaOOthBJiB3ElE2EDlSMGpFMb497WIs11MdX2cu4Qos2Spx59TJT1ykg8I5356QepWdZFg.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=Ira_4VE_tAAQ7kNvwEEOgGe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ5NDM1NzY5MjkwNDkxNywiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a19a465fb4b0cd88&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMjRCRDNENTY5NTA0Njg0ODBDQzE3NjI1ODY4NzRDNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzZENDkwMERCRjZGRTRCRDY5OTAwRDhFRDM4QjAxNjM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq15-3iMenBRUCKAJDMywXQEBZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMyeD_pj-nYQ8M4Ei4Bo58BmE8arta2rgRg8u4cCeWkQnR-dvMCI-LDbSYmt89rlb-fBgaZ9wP_9E61bqm2tTLll8cMdMYObKUG-wUrwIccbz_TTXv4hMe_ekME&oh=00_AQZAiFS8a1hNKM8sPPjExN-aVDXocV8c25PKiatWLvFmKw&oe=6B370190",
+    "start": 17.5,
+    "dur": 2.0
+   },
+   "look": "bathroom vanity",
+   "end": true,
+   "shows": "ванная с тумбой и зеркалом"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDYF07S-x2Zs_3.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDYF07S-x2Zs",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPsWKW_QsgL7NLNFuiYN5Fv4nuE-1B8gJwXkpdhfnd_sOikVWfqQkJ1f9SObXTu2oZWxQdkZE7ANEOmUvLeYmKdFENs3JdRgkY1tuY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=ESrYcmjoIfMQ7kNvwEpCQgj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUxNzYxMTk1MzMwMDg2NywiYXNzZXRfYWdlX2RheXMiOjIzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9b23dbebaffe00ff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjQ3NjNBMkQ1NDUwNzU5MEYzMDFDNkY0NDI2QUY4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlBNDI5MjQxM0ZBOUNCNDMyOUU1MThFNkJBNzIxOTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGlpGW0pCyBRUCKAJDMywXQDvMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VIS_5NDSXJKqPzDkFwjLUq0uc_f5-HEnKzN8j8GnDB9LnNXWEZ5u1YpZy32lokBK_0pkaeLP4SAVdbD2PACjNSN1GyKue8y4zbFxgPVFppQ7SBfgwNn039gxuNM&oh=00_AQZTstponW5gM7nQJ2oaROA3EfTGixbC8DiyYmFjes-fHQ&oe=6B36EF22",
+    "start": 23.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "room",
+   "end": true,
+   "shows": "кухня с белыми фасадами и плитой"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/gal_4.jpg",
+   "dur": 1.35,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.15,
+   "look": "sliding doors",
+   "end": true,
+   "shows": "раздвижные матовые двери шкафа"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDhJJM5toDhg_3_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDhJJM5toDhg",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOGOeuCjpBoq_uR2pWEY-6ngdcZiWk6aNaOOthBJiB3ElE2EDlSMGpFMb497WIs11MdX2cu4Qos2Spx59TJT1ykg8I5356QepWdZFg.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=Ira_4VE_tAAQ7kNvwEEOgGe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ5NDM1NzY5MjkwNDkxNywiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a19a465fb4b0cd88&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMjRCRDNENTY5NTA0Njg0ODBDQzE3NjI1ODY4NzRDNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzZENDkwMERCRjZGRTRCRDY5OTAwRDhFRDM4QjAxNjM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq15-3iMenBRUCKAJDMywXQEBZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMyeD_pj-nYQ8M4Ei4Bo58BmE8arta2rgRg8u4cCeWkQnR-dvMCI-LDbSYmt89rlb-fBgaZ9wP_9E61bqm2tTLll8cMdMYObKUG-wUrwIccbz_TTXv4hMe_ekME&oh=00_AQZAiFS8a1hNKM8sPPjExN-aVDXocV8c25PKiatWLvFmKw&oe=6B370190",
+    "start": 27.5,
+    "dur": 2.0
+   },
+   "look": "closet",
+   "end": true,
+   "shows": "walk-in closet with wood shelving and island"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/gal_3.jpg",
+   "dur": 1.75,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.5,
+   "look": "room",
+   "end": true,
+   "shows": "светлая кухня с белыми фасадами"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 87,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 15,
+   "text": 14,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [
+   "В нарезке присутствуют статичные фотографии шкафов и интерьеров вместо динамичного живого видео процесса установки или замера."
+  ],
+  "fix": "Замените статичные кадры готовых шкафов на живые видеофрагменты с демонстрацией образцов материалов и замеров на объекте.",
+  "attempts": 1,
+  "ladder": [
+   "base:87"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0334,
+  "calls": 17,
+  "parts": {
+   "script": 0.0126,
+   "edit_pass": 0.0057,
+   "idea_judge": 0.0046,
+   "storyboard_check": 0.0036,
+   "judge_once": 0.0024,
+   "forbidden_drop": 0.0022,
+   "seat_scores": 0.0008,
+   "fit_filter": 0.0007,
+   "style_pick": 0.0004,
+   "brand_latin": 0.0003,
+   "style_judge": 0.0002
+  }
+ }
+}

@@ -1,0 +1,304 @@
+{
+ "id": "2bb37c98258d6ee889aa",
+ "plan_usd": 0.0279,
+ "company": "basa.beauty.lab",
+ "lang": "ru",
+ "hook": "Спасаем волосы бережным уходом",
+ "lines": [
+  "Возвращаем волосам плотность бережной холодной реконструкцией.",
+  "Напишите нам в Direct для подбора удобного времени визита."
+ ],
+ "say": [
+  "Возвращаем волосам плотность бережной холодной реконструкцией.",
+  "Напишите нам в директ для подбора удобного времени визита."
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "finished straight dark hair, front view",
+   "cam": null,
+   "look": "hair display",
+   "end": true,
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDTf8YX4Djd__0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDTf8YX4Djd_",
+    "media": "https://scontent-ams4-1.cdninstagram.com/o1/v/t2/f2/m367/AQONtVJjqqYU0weHLQQoSNcRxNESdQuAoitw1jg7eOtaG51_XRzt1X4gBx0C5UVSP-4_zq3JPgxqfXMTHPUnlVFIU9oVRNR5r1AHG3w.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-ams4-1.cdninstagram.com&_nc_ohc=4_oOAVJKKx4Q7kNvwE3rEpX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg0NjE2ODczMjczMzc1NSwiYXNzZXRfYWdlX2RheXMiOjM1MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5659fa000576ddf8&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9BNDQwNjk2MjZDMUNGQkRGNjc2RjYwQUJCMTE2N0ZCN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84NjIxNDA5MzAwNzU5NjBfNjM0NTA1MjczMjE5MjYwNDE3MC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm9sSU-JTFxwYVAigCQzMsF0AwxBiTdLxqGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VI2g8n7VrDrsCqKMrJIck6B41hkSfG8mdlvCiJxeb82iziZw8b25qugIaEg0eYynisFG8RId6sORGC4e3v40Jp3aDrcNuKi6j7dYt2ydzj8kqBma5eS0Ou5dStM&oh=00_AQZS3eE33JvZrSh5cXsQu7Qk8zOm_7l46cgdmkuh0-dtcw&oe=6B3B3A78",
+    "start": 4.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 0,
+   "shows": "dark color applied to hair sections",
+   "cam": null,
+   "look": "hair coloring",
+   "end": false,
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDU95kQhDlpm_1_c.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDU95kQhDlpm",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPTtG3rXwtQ8Gllz5jtSadkG-NuNi4PzgPfF5HaRD5yAu_Q3JUtDI8ZPITbpCV-FPO1OPNjtLgaYrn45eXgU-TyHIndvltEQhYCGKo.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=eho-snBUCDUQ7kNvwFdSzhf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MDYzMzg5OTIzNjA4MjAsImFzc2V0X2FnZV9kYXlzIjozMTMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=798aa5d1b83c776f&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FMTlGODgzREM4NDA0MDE1QjlFN0MzN0IyQkU0QTY1Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0QyNENDOEY5OTgzM0YxNUY5NUU3RTRFMEM2RkQ5RDhFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbotfDtje7OPxUCKAJDMywXQEdEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VFNF3fCiM2XJuO5gUIjObX5Dn8SQYHFtRKEqPIg-SW2RmiXTNUdD-scM6HVq3RgJ_Dp6DOFajF5ovLWRQnKJautG_YhSRLnxk85WDmAGWZUcUF8xKT3L-MBdK_Q&oh=00_AQYr_8iLLcQE81fWHnPHO8Izei0sKRSFgV8_Z2eTQeQe8Q&oe=6B3B55DA",
+    "start": 9.51,
+    "dur": 1.35
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 5,
+   "crop": [
+    0.31583333333333335,
+    0.0
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "dark hair roots and strands close-up",
+   "cam": null,
+   "look": "hair close-up",
+   "end": false,
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDU95kQhDlpm_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDU95kQhDlpm",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPTtG3rXwtQ8Gllz5jtSadkG-NuNi4PzgPfF5HaRD5yAu_Q3JUtDI8ZPITbpCV-FPO1OPNjtLgaYrn45eXgU-TyHIndvltEQhYCGKo.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=eho-snBUCDUQ7kNvwFdSzhf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MDYzMzg5OTIzNjA4MjAsImFzc2V0X2FnZV9kYXlzIjozMTMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=798aa5d1b83c776f&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FMTlGODgzREM4NDA0MDE1QjlFN0MzN0IyQkU0QTY1Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0QyNENDOEY5OTgzM0YxNUY5NUU3RTRFMEM2RkQ5RDhFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbotfDtje7OPxUCKAJDMywXQEdEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VFNF3fCiM2XJuO5gUIjObX5Dn8SQYHFtRKEqPIg-SW2RmiXTNUdD-scM6HVq3RgJ_Dp6DOFajF5ovLWRQnKJautG_YhSRLnxk85WDmAGWZUcUF8xKT3L-MBdK_Q&oh=00_AQYr_8iLLcQE81fWHnPHO8Izei0sKRSFgV8_Z2eTQeQe8Q&oe=6B3B55DA",
+    "start": 36.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 9
+  },
+  {
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDQO2zl3Dv9o_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDQO2zl3Dv9o",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMLedb819t9GPDf7aW3w4Respw83q1rNrUVG0Q0vDYpwjiB2jX6rQzW8mjQvl5S6c4xFpHSKHpmxzokWe9A3LKGCz0aNlK78wBh_Dw.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=a5JXbg_By34Q7kNvwEKkUII&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzE4NzQwODczMTQyMDA4NCwiYXNzZXRfYWdlX2RheXMiOjQzMSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3d40c5c499daae4f&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83QTUzREUzMTY1RTk0MUQzQkVDNzZDNjg2RkQ0NTNEN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTA4NzgzNTYxMzM2NjQ0Xzc0MzE2MTczNTMzMzYwMDY1MjgubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJujWhdPNu6kLFQIoAkMzLBdAO6IMSbpeNRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VE6ZJga8LiEn8y8c4QV_032SZncN3rz8BtBIADejv4a0vWw7W_y7lh7TDwP1hQKDlENg-NrlmOEY5wTtL26CWfPFyehSKUU2DUFurXbjwJGQwUdTdH-E_ufTb4k&oh=00_AQbthU7Xi8lpS0ZFimdgkA1XwoXk-Wh6-AGF9DdEJsq1_A&oe=6B3B617D",
+    "start": 13.14,
+    "dur": 1.35
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 5,
+   "line": 2,
+   "shows": "woman with towel during face treatment",
+   "cam": null,
+   "look": "facial treatment",
+   "end": true
+  },
+  {
+   "line": 0,
+   "shows": "gloved hands applying color to hair",
+   "cam": null,
+   "look": "hair coloring",
+   "end": true,
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDU95kQhDlpm_0.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDU95kQhDlpm",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPTtG3rXwtQ8Gllz5jtSadkG-NuNi4PzgPfF5HaRD5yAu_Q3JUtDI8ZPITbpCV-FPO1OPNjtLgaYrn45eXgU-TyHIndvltEQhYCGKo.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=eho-snBUCDUQ7kNvwFdSzhf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MDYzMzg5OTIzNjA4MjAsImFzc2V0X2FnZV9kYXlzIjozMTMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=798aa5d1b83c776f&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FMTlGODgzREM4NDA0MDE1QjlFN0MzN0IyQkU0QTY1Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0QyNENDOEY5OTgzM0YxNUY5NUU3RTRFMEM2RkQ5RDhFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbotfDtje7OPxUCKAJDMywXQEdEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VFNF3fCiM2XJuO5gUIjObX5Dn8SQYHFtRKEqPIg-SW2RmiXTNUdD-scM6HVq3RgJ_Dp6DOFajF5ovLWRQnKJautG_YhSRLnxk85WDmAGWZUcUF8xKT3L-MBdK_Q&oh=00_AQYr_8iLLcQE81fWHnPHO8Izei0sKRSFgV8_Z2eTQeQe8Q&oe=6B3B55DA",
+    "start": 2.61,
+    "dur": 1.35
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "line": 2,
+   "shows": "finished shiny brown hair, back view",
+   "cam": null,
+   "look": "hair display",
+   "end": true,
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDTf8YX4Djd__1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDTf8YX4Djd_",
+    "media": "https://scontent-ams4-1.cdninstagram.com/o1/v/t2/f2/m367/AQONtVJjqqYU0weHLQQoSNcRxNESdQuAoitw1jg7eOtaG51_XRzt1X4gBx0C5UVSP-4_zq3JPgxqfXMTHPUnlVFIU9oVRNR5r1AHG3w.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-ams4-1.cdninstagram.com&_nc_ohc=4_oOAVJKKx4Q7kNvwE3rEpX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg0NjE2ODczMjczMzc1NSwiYXNzZXRfYWdlX2RheXMiOjM1MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5659fa000576ddf8&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9BNDQwNjk2MjZDMUNGQkRGNjc2RjYwQUJCMTE2N0ZCN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84NjIxNDA5MzAwNzU5NjBfNjM0NTA1MjczMjE5MjYwNDE3MC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm9sSU-JTFxwYVAigCQzMsF0AwxBiTdLxqGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VI2g8n7VrDrsCqKMrJIck6B41hkSfG8mdlvCiJxeb82iziZw8b25qugIaEg0eYynisFG8RId6sORGC4e3v40Jp3aDrcNuKi6j7dYt2ydzj8kqBma5eS0Ou5dStM&oh=00_AQZS3eE33JvZrSh5cXsQu7Qk8zOm_7l46cgdmkuh0-dtcw&oe=6B3B3A78",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 9
+  }
+ ],
+ "stock_queries": [
+  "hairdresser washing hair salon sink close up",
+  "applying hair mask treatment strands hands close up",
+  "shiny healthy smooth hair movement daylight back view"
+ ],
+ "llm_usd": 0.0545,
+ "niche": "hair salon",
+ "hookscore": 56.8,
+ "ideascore": 88,
+ "ideascore_first": 68,
+ "voice_gender": "female",
+ "eleven_voice": "ymDCYd8puC7gYjxIamPt",
+ "end_text": [
+  "Напишите в Direct",
+  "Холодная реконструкция в"
+ ],
+ "ad_end": true,
+ "end": "Напишите в Direct · @basa.beauty.lab",
+ "why": "Серия 1. Формула контраста и спасения поврежденного блонда на основе вирусного тренда трансформации волос (донор №5, 10 млн просмотров) для привлечения записей в салон.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "beauty",
+  "grade": "pastel"
+ },
+ "spare": [],
+ "cut": [
+  {
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDU95kQhDlpm_1_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDU95kQhDlpm",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPTtG3rXwtQ8Gllz5jtSadkG-NuNi4PzgPfF5HaRD5yAu_Q3JUtDI8ZPITbpCV-FPO1OPNjtLgaYrn45eXgU-TyHIndvltEQhYCGKo.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=eho-snBUCDUQ7kNvwFdSzhf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MDYzMzg5OTIzNjA4MjAsImFzc2V0X2FnZV9kYXlzIjozMTMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=798aa5d1b83c776f&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FMTlGODgzREM4NDA0MDE1QjlFN0MzN0IyQkU0QTY1Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0QyNENDOEY5OTgzM0YxNUY5NUU3RTRFMEM2RkQ5RDhFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbotfDtje7OPxUCKAJDMywXQEdEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VFNF3fCiM2XJuO5gUIjObX5Dn8SQYHFtRKEqPIg-SW2RmiXTNUdD-scM6HVq3RgJ_Dp6DOFajF5ovLWRQnKJautG_YhSRLnxk85WDmAGWZUcUF8xKT3L-MBdK_Q&oh=00_AQYr_8iLLcQE81fWHnPHO8Izei0sKRSFgV8_Z2eTQeQe8Q&oe=6B3B55DA",
+    "start": 9.51,
+    "dur": 1.35
+   },
+   "look": "hair coloring",
+   "shows": "dark color applied to hair sections"
+  },
+  {
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDTf8YX4Djd__0.mp4",
+   "dur": 1.5,
+   "own": true,
+   "donor": {
+    "id": "oiDTf8YX4Djd_",
+    "media": "https://scontent-ams4-1.cdninstagram.com/o1/v/t2/f2/m367/AQONtVJjqqYU0weHLQQoSNcRxNESdQuAoitw1jg7eOtaG51_XRzt1X4gBx0C5UVSP-4_zq3JPgxqfXMTHPUnlVFIU9oVRNR5r1AHG3w.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-ams4-1.cdninstagram.com&_nc_ohc=4_oOAVJKKx4Q7kNvwE3rEpX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg0NjE2ODczMjczMzc1NSwiYXNzZXRfYWdlX2RheXMiOjM1MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5659fa000576ddf8&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9BNDQwNjk2MjZDMUNGQkRGNjc2RjYwQUJCMTE2N0ZCN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84NjIxNDA5MzAwNzU5NjBfNjM0NTA1MjczMjE5MjYwNDE3MC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm9sSU-JTFxwYVAigCQzMsF0AwxBiTdLxqGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VI2g8n7VrDrsCqKMrJIck6B41hkSfG8mdlvCiJxeb82iziZw8b25qugIaEg0eYynisFG8RId6sORGC4e3v40Jp3aDrcNuKi6j7dYt2ydzj8kqBma5eS0Ou5dStM&oh=00_AQZS3eE33JvZrSh5cXsQu7Qk8zOm_7l46cgdmkuh0-dtcw&oe=6B3B3A78",
+    "start": 4.0,
+    "dur": 2.0
+   },
+   "look": "hair display",
+   "end": true,
+   "shows": "finished straight dark hair, front view"
+  },
+  {
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDU95kQhDlpm_3.mp4",
+   "dur": 1.5,
+   "own": true,
+   "donor": {
+    "id": "oiDU95kQhDlpm",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPTtG3rXwtQ8Gllz5jtSadkG-NuNi4PzgPfF5HaRD5yAu_Q3JUtDI8ZPITbpCV-FPO1OPNjtLgaYrn45eXgU-TyHIndvltEQhYCGKo.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=eho-snBUCDUQ7kNvwFdSzhf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MDYzMzg5OTIzNjA4MjAsImFzc2V0X2FnZV9kYXlzIjozMTMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=798aa5d1b83c776f&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FMTlGODgzREM4NDA0MDE1QjlFN0MzN0IyQkU0QTY1Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0QyNENDOEY5OTgzM0YxNUY5NUU3RTRFMEM2RkQ5RDhFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbotfDtje7OPxUCKAJDMywXQEdEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VFNF3fCiM2XJuO5gUIjObX5Dn8SQYHFtRKEqPIg-SW2RmiXTNUdD-scM6HVq3RgJ_Dp6DOFajF5ovLWRQnKJautG_YhSRLnxk85WDmAGWZUcUF8xKT3L-MBdK_Q&oh=00_AQYr_8iLLcQE81fWHnPHO8Izei0sKRSFgV8_Z2eTQeQe8Q&oe=6B3B55DA",
+    "start": 36.0,
+    "dur": 2.0
+   },
+   "look": "hair close-up",
+   "shows": "dark hair roots and strands close-up"
+  },
+  {
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDQO2zl3Dv9o_2.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDQO2zl3Dv9o",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m367/AQMLedb819t9GPDf7aW3w4Respw83q1rNrUVG0Q0vDYpwjiB2jX6rQzW8mjQvl5S6c4xFpHSKHpmxzokWe9A3LKGCz0aNlK78wBh_Dw.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=a5JXbg_By34Q7kNvwEKkUII&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzE4NzQwODczMTQyMDA4NCwiYXNzZXRfYWdlX2RheXMiOjQzMSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=3d40c5c499daae4f&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC83QTUzREUzMTY1RTk0MUQzQkVDNzZDNjg2RkQ0NTNEN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xMTA4NzgzNTYxMzM2NjQ0Xzc0MzE2MTczNTMzMzYwMDY1MjgubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJujWhdPNu6kLFQIoAkMzLBdAO6IMSbpeNRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VE6ZJga8LiEn8y8c4QV_032SZncN3rz8BtBIADejv4a0vWw7W_y7lh7TDwP1hQKDlENg-NrlmOEY5wTtL26CWfPFyehSKUU2DUFurXbjwJGQwUdTdH-E_ufTb4k&oh=00_AQbthU7Xi8lpS0ZFimdgkA1XwoXk-Wh6-AGF9DdEJsq1_A&oe=6B3B617D",
+    "start": 13.14,
+    "dur": 1.35
+   },
+   "look": "facial treatment",
+   "end": true,
+   "shows": "woman with towel during face treatment"
+  },
+  {
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDU95kQhDlpm_0.mp4",
+   "dur": 1.32,
+   "own": true,
+   "donor": {
+    "id": "oiDU95kQhDlpm",
+    "media": "https://scontent-ams2-1.cdninstagram.com/o1/v/t2/f2/m367/AQPTtG3rXwtQ8Gllz5jtSadkG-NuNi4PzgPfF5HaRD5yAu_Q3JUtDI8ZPITbpCV-FPO1OPNjtLgaYrn45eXgU-TyHIndvltEQhYCGKo.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ams2-1.cdninstagram.com&_nc_ohc=eho-snBUCDUQ7kNvwFdSzhf&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc5MDYzMzg5OTIzNjA4MjAsImFzc2V0X2FnZV9kYXlzIjozMTMsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0NiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=798aa5d1b83c776f&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FMTlGODgzREM4NDA0MDE1QjlFN0MzN0IyQkU0QTY1Ml92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0QyNENDOEY5OTgzM0YxNUY5NUU3RTRFMEM2RkQ5RDhFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbotfDtje7OPxUCKAJDMywXQEdEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VFNF3fCiM2XJuO5gUIjObX5Dn8SQYHFtRKEqPIg-SW2RmiXTNUdD-scM6HVq3RgJ_Dp6DOFajF5ovLWRQnKJautG_YhSRLnxk85WDmAGWZUcUF8xKT3L-MBdK_Q&oh=00_AQYr_8iLLcQE81fWHnPHO8Izei0sKRSFgV8_Z2eTQeQe8Q&oe=6B3B55DA",
+    "start": 2.61,
+    "dur": 1.35
+   },
+   "look": "hair coloring",
+   "end": true,
+   "shows": "gloved hands applying color to hair"
+  },
+  {
+   "src": "clients/2bb37c98258d6ee889aa/donor_oiDTf8YX4Djd__1.mp4",
+   "dur": 1.48,
+   "own": true,
+   "donor": {
+    "id": "oiDTf8YX4Djd_",
+    "media": "https://scontent-ams4-1.cdninstagram.com/o1/v/t2/f2/m367/AQONtVJjqqYU0weHLQQoSNcRxNESdQuAoitw1jg7eOtaG51_XRzt1X4gBx0C5UVSP-4_zq3JPgxqfXMTHPUnlVFIU9oVRNR5r1AHG3w.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-ams4-1.cdninstagram.com&_nc_ohc=4_oOAVJKKx4Q7kNvwE3rEpX&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg0NjE2ODczMjczMzc1NSwiYXNzZXRfYWdlX2RheXMiOjM1MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=5659fa000576ddf8&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9BNDQwNjk2MjZDMUNGQkRGNjc2RjYwQUJCMTE2N0ZCN192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYRmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84NjIxNDA5MzAwNzU5NjBfNjM0NTA1MjczMjE5MjYwNDE3MC5tcDQVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm9sSU-JTFxwYVAigCQzMsF0AwxBiTdLxqGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=aEopsETfhwO7npDFgayKfg&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VI2g8n7VrDrsCqKMrJIck6B41hkSfG8mdlvCiJxeb82iziZw8b25qugIaEg0eYynisFG8RId6sORGC4e3v40Jp3aDrcNuKi6j7dYt2ydzj8kqBma5eS0Ou5dStM&oh=00_AQZS3eE33JvZrSh5cXsQu7Qk8zOm_7l46cgdmkuh0-dtcw&oe=6B3B3A78",
+    "start": 8.0,
+    "dur": 2.0
+   },
+   "look": "hair display",
+   "end": true,
+   "shows": "finished shiny brown hair, back view"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 80,
+  "parts": {
+   "hook": 14,
+   "relevance": 15,
+   "alive": 15,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Кадр 4.3–5.7 показывает косметологическую процедуру на лице с кистью, что выбивается из темы реконструкции волос",
+   "Кадры 1.4–2.9 и 7.0–8.5 визуально дублируют демонстрацию блестящих волос со спины"
+  ],
+  "fix": "Замените кадр с уходом за лицом на процесс нанесения холодного ухода на волосы или макро-кадр текстуры прядей.",
+  "attempts": 1,
+  "ladder": [
+   "base:80"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.1004,
+  "calls": 50,
+  "parts": {
+   "express_script": 0.03,
+   "_clean_windows": 0.0129,
+   "script": 0.0102,
+   "_donor_clips": 0.0089,
+   "fit_xm": 0.0077,
+   "face_zones": 0.0063,
+   "edit_pass": 0.0053,
+   "idea_judge": 0.0041,
+   "forbidden_drop": 0.0036,
+   "storyboard_check": 0.0035,
+   "fit_filter": 0.0026,
+   "judge_once": 0.0023,
+   "viral": 0.0011,
+   "seat_scores": 0.0007,
+   "brand_latin": 0.0003,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002,
+   "niche_of": 0.0001
+  }
+ }
+}

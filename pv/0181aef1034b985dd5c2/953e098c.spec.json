@@ -1,0 +1,309 @@
+{
+ "id": "0181aef1034b985dd5c2",
+ "pv": "viral",
+ "plan_usd": 0.0325,
+ "company": "Accord Real Estate",
+ "lang": "en",
+ "hook": "Your neighbor's sale prices your home",
+ "lines": [
+  "Online algorithms often misjudge true Brooklyn property values.",
+  "Real value comes from recent neighborhood comparable sales.",
+  "We have represented local Brooklyn sellers since 2007.",
+  "quality"
+ ],
+ "say": [
+  "Online algorithms often misjudge true Brooklyn property values.",
+  "Real value comes from recent neighborhood comparable sales.",
+  "We have represented local Brooklyn sellers since two thousand seven.",
+  "quality"
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "brick townhouse facade row",
+   "cam": null,
+   "look": "building",
+   "end": true,
+   "src": "clients/0181aef1034b985dd5c2/donor_igDTg1M8LjXkC_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "igDTg1M8LjXkC",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t16/f2/m69/AQNqsoZ2jg5YmpKykWuJncyDtCYa3aD38E1g3U2IS1SuoT-AbnmG5sMClLmVdd7Q0KmOOQ_hDwUAOi0a1Pela0YF.mp4?strext=1&_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=QLuhQ2Tr0ysQ7kNvwGksvEB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTIzNzQ3NDM2NzQzNzEyLCJhc3NldF9hZ2VfZGF5cyI6MzQ5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6ODEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5f1765295f82f9b4&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HTXRya2lSaVB1dGFya2dHQUpOa3pkcHMyQzBhYnNwVEFRQUYVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDE0NjMzMDcwMTg2MjgxXzM1Nzc3NDU5NTc3MjE1NjQyNTIubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJsCwot2WiaQDFQIoAkMzLBdAVGiDEm6XjRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=qYhwfmcJENJDqtqe5mnnbw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJ7tcKnqd9dw9K_SXbVmgxj7jdAXZWonrpKde_BBSIAdcXB7X1xUHdCvZ6wSeEwDKCZmYuku1YOcO6K6SkaLdcARB5rktUMJhpzb_yCSa0nwngjNsoxAADfP8Kk&oh=00_AQbL4AqkFyhNso-jO-35apq6rSfOONPopUnmvjN52jgeYw&oe=6B3AE6EF",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top"
+  },
+  {
+   "src": "stock/pexels_13433105.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "street",
+   "end": false,
+   "shows": "Person standing on residential street"
+  },
+  {
+   "line": 2,
+   "shows": "turquoise townhouse with dark door",
+   "cam": null,
+   "look": "building",
+   "end": true,
+   "src": "stock/pexels_37066463.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "line": 2,
+   "shows": "red brick building facade up close",
+   "cam": null,
+   "look": "building",
+   "end": true,
+   "src": "stock/pexels_34785722.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_15813181.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "street",
+   "end": false,
+   "shows": "Top down aerial suburban crossroads",
+   "line": 1
+  },
+  {
+   "src": "clients/0181aef1034b985dd5c2/donor_oiDgBMWeKtwCU_1_c.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "donor": {
+    "id": "oiDgBMWeKtwCU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMFEl0J4YUzw6h_r0MYflWhmdPm9Lgxk5lklKtXfximdfsqh_Wb0P-VRR1q4a6iInwkCB6QeZTNjcBdo8Tb_UAdEAtbcxNVJ-NDP9A.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=xHT5FNYOokkQ7kNvwG3Sd2l&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTExNzk1ODg3NzUyOTMzMywiYXNzZXRfYWdlX2RheXMiOjM4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3eb91fa300faaa36&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRDVGNjAzNTRCNEU0OTQ2QjVCNThCNzVEODdGQzJBQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzJCRDdGODQ2RURENTRFMjVCNzA0RDA5MkUyOTgzNkYzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqk6bc4rH8AxUCKAJDMywXQEUAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=55kCUnzOAKJXBIz8BMmyaQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VO-pixNEm-xqGjCHlOR5uX47fsJGSo2NzSJpOSARKTEzc65akfPGsL9WfSlAj8TTVcodu1-MFnVoe3-0f_lz1dI4T8ZmCgvZf0bEUDguBSRjQqd-fiM8fsZe_t8&oh=00_AQZGtmvlY9enlMEaLPGnA2MODMNlr3Gty23qGNpDMoBaAQ&oe=6B370290",
+    "start": 5.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "slide": true,
+   "strength": 4,
+   "crop": [
+    0.35229166666666667,
+    0.0
+   ],
+   "line": 0,
+   "shows": "living room with sofa and window",
+   "cam": null,
+   "look": "room",
+   "end": true
+  },
+  {
+   "line": 1,
+   "shows": "dining table set in apartment",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "stock/pexels_35308496.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "brownstone street at dusk",
+   "cam": null,
+   "look": "street",
+   "end": true,
+   "src": "stock/pexels_35923574.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "brooklyn brownstone townhouse street daylight",
+  "brooklyn apartment interior bright living room",
+  "brooklyn residential street exterior sunlit"
+ ],
+ "llm_usd": 0.0536,
+ "niche": "real estate",
+ "hookscore": 64.2,
+ "ideascore": 60,
+ "ideascore_first": 60,
+ "end_text": [
+  "quality",
+  "Serving sellers since 20"
+ ],
+ "offer": "complimentary property valuation",
+ "ad_end": true,
+ "end": "quality · accordrealestategroup.com",
+ "palette": {
+  "key": "638695",
+  "band": "3c687b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "638695",
+  "band": "3c687b"
+ },
+ "why": "Following Series 1 on human property valuations versus algorithms, borrowing the Brooklyn pricing hook mechanics from viral short #0 (792k views) to drive requests for a valuation.\nSome shots come from a viral video in your niche (307K views) to boost reach; your product and call to action open and close the video.",
+ "rules": "Voice and all on-screen text in English only. On-screen hook, word for word: \"Your neighbor's sale prices your home\". No memes, stickers, animals or celebrities. No footage of the company's customers, testimonials or people talking to camera. One idea from hook to call to action, spoken plain English, no filler like \"quality\", \"seamless\", \"unique\". Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. No promised price, “highest price” or time to sell. Do not show listings as currently available. Fair Housing: nothing about who lives in a neighborhood. Experience of partners differs between pages (35+/38+): use only «since 2007» or the home page number. Instagram is not linked on the pages opened (taken from clients.md).",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "tech",
+  "grade": "neutral"
+ },
+ "spare": [
+  {
+   "src": "clients/0181aef1034b985dd5c2/donor_igDTg1M8LjXkC_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "igDTg1M8LjXkC",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t16/f2/m69/AQNqsoZ2jg5YmpKykWuJncyDtCYa3aD38E1g3U2IS1SuoT-AbnmG5sMClLmVdd7Q0KmOOQ_hDwUAOi0a1Pela0YF.mp4?strext=1&_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=QLuhQ2Tr0ysQ7kNvwGksvEB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTIzNzQ3NDM2NzQzNzEyLCJhc3NldF9hZ2VfZGF5cyI6MzQ5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6ODEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5f1765295f82f9b4&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HTXRya2lSaVB1dGFya2dHQUpOa3pkcHMyQzBhYnNwVEFRQUYVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDE0NjMzMDcwMTg2MjgxXzM1Nzc3NDU5NTc3MjE1NjQyNTIubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJsCwot2WiaQDFQIoAkMzLBdAVGiDEm6XjRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=qYhwfmcJENJDqtqe5mnnbw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJ7tcKnqd9dw9K_SXbVmgxj7jdAXZWonrpKde_BBSIAdcXB7X1xUHdCvZ6wSeEwDKCZmYuku1YOcO6K6SkaLdcARB5rktUMJhpzb_yCSa0nwngjNsoxAADfP8Kk&oh=00_AQbL4AqkFyhNso-jO-35apq6rSfOONPopUnmvjN52jgeYw&oe=6B3AE6EF",
+    "start": 7.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "line": 1,
+   "shows": "open living room with dining table",
+   "cam": null,
+   "look": "room",
+   "end": true
+  }
+ ],
+ "cut": [
+  {
+   "src": "clients/0181aef1034b985dd5c2/donor_oiDgBMWeKtwCU_1_c.mp4",
+   "dur": 1.45,
+   "own": true,
+   "donor": {
+    "id": "oiDgBMWeKtwCU",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMFEl0J4YUzw6h_r0MYflWhmdPm9Lgxk5lklKtXfximdfsqh_Wb0P-VRR1q4a6iInwkCB6QeZTNjcBdo8Tb_UAdEAtbcxNVJ-NDP9A.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=xHT5FNYOokkQ7kNvwG3Sd2l&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTExNzk1ODg3NzUyOTMzMywiYXNzZXRfYWdlX2RheXMiOjM4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NDIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=3eb91fa300faaa36&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRDVGNjAzNTRCNEU0OTQ2QjVCNThCNzVEODdGQzJBQV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzJCRDdGODQ2RURENTRFMjVCNzA0RDA5MkUyOTgzNkYzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbqk6bc4rH8AxUCKAJDMywXQEUAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=55kCUnzOAKJXBIz8BMmyaQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VO-pixNEm-xqGjCHlOR5uX47fsJGSo2NzSJpOSARKTEzc65akfPGsL9WfSlAj8TTVcodu1-MFnVoe3-0f_lz1dI4T8ZmCgvZf0bEUDguBSRjQqd-fiM8fsZe_t8&oh=00_AQZGtmvlY9enlMEaLPGnA2MODMNlr3Gty23qGNpDMoBaAQ&oe=6B370290",
+    "start": 5.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "room",
+   "end": true,
+   "shows": "living room with sofa and window"
+  },
+  {
+   "src": "clients/0181aef1034b985dd5c2/donor_igDTg1M8LjXkC_0.mp4",
+   "dur": 1.45,
+   "donor": {
+    "id": "igDTg1M8LjXkC",
+    "media": "https://scontent-bru2-1.cdninstagram.com/o1/v/t16/f2/m69/AQNqsoZ2jg5YmpKykWuJncyDtCYa3aD38E1g3U2IS1SuoT-AbnmG5sMClLmVdd7Q0KmOOQ_hDwUAOi0a1Pela0YF.mp4?strext=1&_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-bru2-1.cdninstagram.com&_nc_ohc=QLuhQ2Tr0ysQ7kNvwGksvEB&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6OTIzNzQ3NDM2NzQzNzEyLCJhc3NldF9hZ2VfZGF5cyI6MzQ5LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6ODEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=5f1765295f82f9b4&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HTXRya2lSaVB1dGFya2dHQUpOa3pkcHMyQzBhYnNwVEFRQUYVAALIARIAFQIYR2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNDE0NjMzMDcwMTg2MjgxXzM1Nzc3NDU5NTc3MjE1NjQyNTIubXA0FQICyAESACgAGAAbA4gHdXNlX29pbAExEnByb2dyZXNzaXZlX3JlY2lwZQExEmNvcHlfc2FtcGxlX2dyb3VwcwExFQAAJsCwot2WiaQDFQIoAkMzLBdAVGiDEm6XjRgSZGFzaF9iYXNlbGluZV8xX3YxEQB1_gdl5p0BAA&_nc_gid=qYhwfmcJENJDqtqe5mnnbw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJ7tcKnqd9dw9K_SXbVmgxj7jdAXZWonrpKde_BBSIAdcXB7X1xUHdCvZ6wSeEwDKCZmYuku1YOcO6K6SkaLdcARB5rktUMJhpzb_yCSa0nwngjNsoxAADfP8Kk&oh=00_AQbL4AqkFyhNso-jO-35apq6rSfOONPopUnmvjN52jgeYw&oe=6B3AE6EF",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "look": "building",
+   "end": true,
+   "shows": "brick townhouse facade row"
+  },
+  {
+   "src": "stock/pexels_13433105.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "street",
+   "shows": "Person standing on residential street"
+  },
+  {
+   "src": "stock/pexels_37066463.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "speed": 1.7,
+   "look": "building",
+   "end": true,
+   "shows": "turquoise townhouse with dark door"
+  },
+  {
+   "src": "stock/pexels_34785722.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "building",
+   "end": true,
+   "shows": "red brick building facade up close"
+  },
+  {
+   "src": "stock/pexels_15813181.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "speed": 1.7,
+   "look": "street",
+   "shows": "Top down aerial suburban crossroads"
+  },
+  {
+   "src": "stock/pexels_35308496.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "room",
+   "end": true,
+   "shows": "dining table set in apartment"
+  },
+  {
+   "src": "stock/pexels_35923574.mp4",
+   "ss": 1,
+   "dur": 1.82,
+   "look": "street",
+   "end": true,
+   "shows": "brownstone street at dusk"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 10,
+   "alive": 15,
+   "text": 10,
+   "match": 10,
+   "cta": 6
+  },
+  "rule_break": true,
+  "problems": [
+   "Voiceover explicitly uses forbidden filler word 'quality'",
+   "Stock footage shows identifiable strangers' faces",
+   "Ending voice track awkwardly cuts off saying just 'quality'"
+  ],
+  "fix": "Remove the stray word 'quality' from the voiceover and captions, and replace the generic international stock footage with authentic Brooklyn streetscapes and properties.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0672,
+  "calls": 41,
+  "parts": {
+   "judge_once": 0.0146,
+   "script": 0.0101,
+   "edit_pass": 0.0082,
+   "storyboard_check": 0.0069,
+   "_donor_clips": 0.0048,
+   "forbidden_drop": 0.0045,
+   "_clean_windows": 0.0041,
+   "idea_judge": 0.0039,
+   "person_check": 0.0039,
+   "seat_scores": 0.0027,
+   "fit_filter": 0.002,
+   "text_odds": 0.0005,
+   "viral": 0.0004,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002
+  }
+ }
+}

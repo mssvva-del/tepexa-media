@@ -1,0 +1,388 @@
+{
+ "id": "74900e5dc09996aab683",
+ "plan_usd": 0.0374,
+ "company": "CaliHome Kitchen",
+ "lang": "ru",
+ "hook": "Кухня мечты без поездок по салонам",
+ "lines": [
+  "Создаем продуманный проект и аккуратно монтируем шкафы.",
+  "Выбирайте фурнитуру и надежные фасады в вашем интерьере.",
+  "Напишите нам, чтобы заказать замер бесплатно и без обязательств."
+ ],
+ "say": [
+  "Создаем продуманный проект и аккуратно монтируем шкафы.",
+  "Выбирайте фурнитуру и надежные фасады в вашем интерьере.",
+  "Напишите нам, чтобы заказать замер бесплатно и без обязательств."
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "мастер работает над столешницей",
+   "cam": null,
+   "look": "countertop install",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDheVYs3vyZ0_0.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDheVYs3vyZ0",
+    "media": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQNizapExKkPY_czCaFgFQSp7ddndYA90XQF0vVlleP5f2YlBdP_ud-Sv1B9k6mclwSa-mqbKb2nZ52o9ld6V0auhCDYnljR0TxEMZ0.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=7GiJXokGuSMQ7kNvwG9jnhm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQyNjAyMTg1MTQ2ODUyNSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=690af9845af8fc66&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DQkFCRDcyOUU3RTU0MDkxQjIwNENGNTU1MEZDMDdCMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NBRjQ5Nzk1MEM0NzQ5QUFBNDhGRjExN0REMTZENDVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbay-Sqh53PCBUCKAJDMywXQC9U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VF_GM0TWfk0l7mHvGUj_D7E5U4_Ln_kfb3C-A1pOuH-TkOgNti1dyHKntvShSLA2WRltJtiCbeHHydCaA2FQMCnUUmS9bRv61Zc-AfnMHBbjT8RdTVxHK1AqoRE&oh=00_AQbQDO4q_LuDOR9HBykyDfwp4LQXMi6prCT5Lf4r0Su_VQ&oe=6B36FD74",
+    "start": 0.0,
+    "dur": 1.35
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "line": 2,
+   "shows": "close-up руки с дрелью у шкафа",
+   "cam": null,
+   "look": "drill work",
+   "end": false,
+   "src": "clients/74900e5dc09996aab683/donor_oiDXkX1LsDtVY_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDXkX1LsDtVY",
+    "media": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m367/AQPIa-QtbVBvOWsA7TrPAF95E0mc9Z7WeJWoo45j73VKnVzm23QIAEKj1ea6o7bjiZArjLbLW1q2Wa6gAJlOYCbwZ2R_lWq3SbMywrE.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=TZEKjcsmbtwQ7kNvwHIMSbv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODU4MzQ0NDI0Nzc0NDksImFzc2V0X2FnZV9kYXlzIjoyNDgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bbaecab1999e230e&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wNDRERjUxRTNFODNBRjQ3QkYyNEUwQkI0NTAwM0ZBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA5NEE1RjQyOUY5OTNEMTE2N0NFMTc1QTIwMzBEQkJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSvqSHy8TFPxUCKAJDMywXQDQZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMWIXfZBWOPNWMPxw32xdAhEOmRc0Qs6YfsDbCBinxsWTumeo4Y62_YTN4B6VEMgqTgWlJxTAX5iCIXpT0zSpRbZC3vWz6TZSSE6WMeWk9_bV7H0IRcXlvR6Ljw&oh=00_AQYOlB8WcfUpFpXIvEizO0Xj6zTwSapywp8c6DtZUBGN6A&oe=6B3AD1F1",
+    "start": 5.0,
+    "dur": 1.84
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/gal_10.jpg",
+   "dur": 1.5,
+   "fit": "pad",
+   "own": true,
+   "line": 2,
+   "shows": "мастер у шкафа на кухне",
+   "cam": null,
+   "look": "installer at cabinet",
+   "end": true
+  },
+  {
+   "line": 2,
+   "shows": "close-up золотые ручки на фасадах",
+   "cam": null,
+   "look": "cabinet hardware",
+   "end": false,
+   "src": "clients/74900e5dc09996aab683/donor_oiDXkX1LsDtVY_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDXkX1LsDtVY",
+    "media": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m367/AQPIa-QtbVBvOWsA7TrPAF95E0mc9Z7WeJWoo45j73VKnVzm23QIAEKj1ea6o7bjiZArjLbLW1q2Wa6gAJlOYCbwZ2R_lWq3SbMywrE.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=TZEKjcsmbtwQ7kNvwHIMSbv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODU4MzQ0NDI0Nzc0NDksImFzc2V0X2FnZV9kYXlzIjoyNDgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bbaecab1999e230e&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wNDRERjUxRTNFODNBRjQ3QkYyNEUwQkI0NTAwM0ZBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA5NEE1RjQyOUY5OTNEMTE2N0NFMTc1QTIwMzBEQkJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSvqSHy8TFPxUCKAJDMywXQDQZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMWIXfZBWOPNWMPxw32xdAhEOmRc0Qs6YfsDbCBinxsWTumeo4Y62_YTN4B6VEMgqTgWlJxTAX5iCIXpT0zSpRbZC3vWz6TZSSE6WMeWk9_bV7H0IRcXlvR6Ljw&oh=00_AQYOlB8WcfUpFpXIvEizO0Xj6zTwSapywp8c6DtZUBGN6A&oe=6B3AD1F1",
+    "start": 15.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 1,
+   "shows": "кухня с белыми фасадами и плитой",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDYF07S-x2Zs_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDYF07S-x2Zs",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPsWKW_QsgL7NLNFuiYN5Fv4nuE-1B8gJwXkpdhfnd_sOikVWfqQkJ1f9SObXTu2oZWxQdkZE7ANEOmUvLeYmKdFENs3JdRgkY1tuY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=ESrYcmjoIfMQ7kNvwEpCQgj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUxNzYxMTk1MzMwMDg2NywiYXNzZXRfYWdlX2RheXMiOjIzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9b23dbebaffe00ff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjQ3NjNBMkQ1NDUwNzU5MEYzMDFDNkY0NDI2QUY4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlBNDI5MjQxM0ZBOUNCNDMyOUU1MThFNkJBNzIxOTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGlpGW0pCyBRUCKAJDMywXQDvMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VIS_5NDSXJKqPzDkFwjLUq0uc_f5-HEnKzN8j8GnDB9LnNXWEZ5u1YpZy32lokBK_0pkaeLP4SAVdbD2PACjNSN1GyKue8y4zbFxgPVFppQ7SBfgwNn039gxuNM&oh=00_AQZTstponW5gM7nQJ2oaROA3EfTGixbC8DiyYmFjes-fHQ&oe=6B36EF22",
+    "start": 23.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 1,
+   "shows": "ремонт и готовая комната с полом",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDVOy64QjGQG_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDVOy64QjGQG",
+    "media": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNPdaN0u_F-8McLHLYPAQ8-G0vNiczU82l-RrWMJjNibf-VoG4Hp_iZDunkW5qDLuwvL_RrtfgtXHknHI9tF5G5fmNgqv4ASc5xAjw.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=hgFv6WQeyQMQ7kNvwHZ3Hm0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4NzgxMDA4ODA0Nzc0NDksImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjo4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8ae29f223614a753&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjQyMjE2MTdGNTBBQUMxRTdEMERDRTg2ODNCRTBCMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI5NDVGOEU2RjIwODIyMDhFMjRGOTU1QTg3MzVCNDkzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaStOrDt4LCPxUCKAJDMywXQCAAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMWj7GYxW9cTIvT8LfZd5EvsJvZ5R7SOjCtHpEo_5cBM5ZOl_Vw2aHj6B8F5Asa1C0yrLb6PnhNhcjIjG10djoolTuk6OInm-CoKJKSgobntkTjOW_RBqWOFnWI&oh=00_AQZaU4sNjUnvBlmuzlzHsKtdECNxQcuQz5bFu-4PV0mASA&oe=6B36E418",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 1
+  },
+  {
+   "line": 1,
+   "shows": "ванная с тумбой и зеркалом",
+   "cam": null,
+   "look": "bathroom vanity",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDhJJM5toDhg_2_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhJJM5toDhg",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOGOeuCjpBoq_uR2pWEY-6ngdcZiWk6aNaOOthBJiB3ElE2EDlSMGpFMb497WIs11MdX2cu4Qos2Spx59TJT1ykg8I5356QepWdZFg.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=Ira_4VE_tAAQ7kNvwEEOgGe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ5NDM1NzY5MjkwNDkxNywiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a19a465fb4b0cd88&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMjRCRDNENTY5NTA0Njg0ODBDQzE3NjI1ODY4NzRDNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzZENDkwMERCRjZGRTRCRDY5OTAwRDhFRDM4QjAxNjM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq15-3iMenBRUCKAJDMywXQEBZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMyeD_pj-nYQ8M4Ei4Bo58BmE8arta2rgRg8u4cCeWkQnR-dvMCI-LDbSYmt89rlb-fBgaZ9wP_9E61bqm2tTLll8cMdMYObKUG-wUrwIccbz_TTXv4hMe_ekME&oh=00_AQZAiFS8a1hNKM8sPPjExN-aVDXocV8c25PKiatWLvFmKw&oe=6B370190",
+    "start": 17.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "slide": true,
+   "strength": 4,
+   "crop": [
+    0.0,
+    0.0819791666666667
+   ]
+  },
+  {
+   "line": 3,
+   "shows": "мужчина в футболке на кухне",
+   "cam": null,
+   "look": "person in kitchen",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDheVYs3vyZ0_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDheVYs3vyZ0",
+    "media": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQNizapExKkPY_czCaFgFQSp7ddndYA90XQF0vVlleP5f2YlBdP_ud-Sv1B9k6mclwSa-mqbKb2nZ52o9ld6V0auhCDYnljR0TxEMZ0.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=7GiJXokGuSMQ7kNvwG9jnhm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQyNjAyMTg1MTQ2ODUyNSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=690af9845af8fc66&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DQkFCRDcyOUU3RTU0MDkxQjIwNENGNTU1MEZDMDdCMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NBRjQ5Nzk1MEM0NzQ5QUFBNDhGRjExN0REMTZENDVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbay-Sqh53PCBUCKAJDMywXQC9U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VF_GM0TWfk0l7mHvGUj_D7E5U4_Ln_kfb3C-A1pOuH-TkOgNti1dyHKntvShSLA2WRltJtiCbeHHydCaA2FQMCnUUmS9bRv61Zc-AfnMHBbjT8RdTVxHK1AqoRE&oh=00_AQbQDO4q_LuDOR9HBykyDfwp4LQXMi6prCT5Lf4r0Su_VQ&oe=6B36FD74",
+    "start": 8.8,
+    "dur": 1.62
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 9
+  }
+ ],
+ "stock_queries": [
+  "interior designer holding wooden cabinet texture samples sunlight",
+  "modern wardrobe sliding doors ribbed glass close up daylight",
+  "architect measuring empty kitchen wall tape measure daylight"
+ ],
+ "llm_usd": 0.0662,
+ "niche": "custom cabinetry",
+ "hookscore": 56.8,
+ "ideascore": 79,
+ "ideascore_first": 59,
+ "end_text": [
+  "Закажите выезд",
+  "Замер бесплатно"
+ ],
+ "offer": "Замер бесплатно и без обязательств",
+ "ad_end": true,
+ "end": "Закажите выезд · calihomekitchen.com",
+ "palette": {
+  "key": "c9944b",
+  "band": "b58544",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "c9944b",
+  "band": "b58544"
+ },
+ "why": "Серия 1 из стратегии (Шоурум дома) с хуком через типичную ошибку планирования и потерю времени в трафике. Механика вирусного рила #7 (смарт-решения для шкафов) привлекает домовладельцев и ведет к бесплатному выездному замеру.",
+ "rules": "Язык голоса и всех надписей: русский. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Стоковые фото (iStock в имени файла) и рендеры не выдавать за работы CaliHome. Не называть цены и сроки, их на открытых страницах нет. Сама галерея описана как проекты, которые «готовы реализовать», а не выполненные.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "food",
+  "grade": "warm"
+ },
+ "spare": [
+  {
+   "line": 1,
+   "shows": "кухня с деревянными шкафами и микроволновкой",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/74900e5dc09996aab683/donor_oiDYF07S-x2Zs_2_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDYF07S-x2Zs",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPsWKW_QsgL7NLNFuiYN5Fv4nuE-1B8gJwXkpdhfnd_sOikVWfqQkJ1f9SObXTu2oZWxQdkZE7ANEOmUvLeYmKdFENs3JdRgkY1tuY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=ESrYcmjoIfMQ7kNvwEpCQgj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUxNzYxMTk1MzMwMDg2NywiYXNzZXRfYWdlX2RheXMiOjIzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9b23dbebaffe00ff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjQ3NjNBMkQ1NDUwNzU5MEYzMDFDNkY0NDI2QUY4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlBNDI5MjQxM0ZBOUNCNDMyOUU1MThFNkJBNzIxOTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGlpGW0pCyBRUCKAJDMywXQDvMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VIS_5NDSXJKqPzDkFwjLUq0uc_f5-HEnKzN8j8GnDB9LnNXWEZ5u1YpZy32lokBK_0pkaeLP4SAVdbD2PACjNSN1GyKue8y4zbFxgPVFppQ7SBfgwNn039gxuNM&oh=00_AQZTstponW5gM7nQJ2oaROA3EfTGixbC8DiyYmFjes-fHQ&oe=6B36EF22",
+    "start": 12.0,
+    "dur": 1.54,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "strength": 8,
+   "crop": [
+    0.0,
+    0.2778125
+   ]
+  }
+ ],
+ "cut": [
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDheVYs3vyZ0_0.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDheVYs3vyZ0",
+    "media": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQNizapExKkPY_czCaFgFQSp7ddndYA90XQF0vVlleP5f2YlBdP_ud-Sv1B9k6mclwSa-mqbKb2nZ52o9ld6V0auhCDYnljR0TxEMZ0.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=7GiJXokGuSMQ7kNvwG9jnhm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQyNjAyMTg1MTQ2ODUyNSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=690af9845af8fc66&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DQkFCRDcyOUU3RTU0MDkxQjIwNENGNTU1MEZDMDdCMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NBRjQ5Nzk1MEM0NzQ5QUFBNDhGRjExN0REMTZENDVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbay-Sqh53PCBUCKAJDMywXQC9U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VF_GM0TWfk0l7mHvGUj_D7E5U4_Ln_kfb3C-A1pOuH-TkOgNti1dyHKntvShSLA2WRltJtiCbeHHydCaA2FQMCnUUmS9bRv61Zc-AfnMHBbjT8RdTVxHK1AqoRE&oh=00_AQbQDO4q_LuDOR9HBykyDfwp4LQXMi6prCT5Lf4r0Su_VQ&oe=6B36FD74",
+    "start": 0.0,
+    "dur": 1.35
+   },
+   "look": "countertop install",
+   "end": true,
+   "shows": "мастер работает над столешницей"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDXkX1LsDtVY_0.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDXkX1LsDtVY",
+    "media": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m367/AQPIa-QtbVBvOWsA7TrPAF95E0mc9Z7WeJWoo45j73VKnVzm23QIAEKj1ea6o7bjiZArjLbLW1q2Wa6gAJlOYCbwZ2R_lWq3SbMywrE.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=TZEKjcsmbtwQ7kNvwHIMSbv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODU4MzQ0NDI0Nzc0NDksImFzc2V0X2FnZV9kYXlzIjoyNDgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bbaecab1999e230e&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wNDRERjUxRTNFODNBRjQ3QkYyNEUwQkI0NTAwM0ZBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA5NEE1RjQyOUY5OTNEMTE2N0NFMTc1QTIwMzBEQkJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSvqSHy8TFPxUCKAJDMywXQDQZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMWIXfZBWOPNWMPxw32xdAhEOmRc0Qs6YfsDbCBinxsWTumeo4Y62_YTN4B6VEMgqTgWlJxTAX5iCIXpT0zSpRbZC3vWz6TZSSE6WMeWk9_bV7H0IRcXlvR6Ljw&oh=00_AQYOlB8WcfUpFpXIvEizO0Xj6zTwSapywp8c6DtZUBGN6A&oe=6B3AD1F1",
+    "start": 5.0,
+    "dur": 1.84
+   },
+   "look": "drill work",
+   "shows": "close-up руки с дрелью у шкафа"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/gal_10.jpg",
+   "dur": 1.34,
+   "own": true,
+   "fit": "pad",
+   "zoom": 1.35,
+   "look": "installer at cabinet",
+   "end": true,
+   "shows": "мастер у шкафа на кухне"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDXkX1LsDtVY_2.mp4",
+   "dur": 1.48,
+   "own": true,
+   "donor": {
+    "id": "oiDXkX1LsDtVY",
+    "media": "https://scontent-fra3-1.cdninstagram.com/o1/v/t2/f2/m367/AQPIa-QtbVBvOWsA7TrPAF95E0mc9Z7WeJWoo45j73VKnVzm23QIAEKj1ea6o7bjiZArjLbLW1q2Wa6gAJlOYCbwZ2R_lWq3SbMywrE.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-fra3-1.cdninstagram.com&_nc_ohc=TZEKjcsmbtwQ7kNvwHIMSbv&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODU4MzQ0NDI0Nzc0NDksImFzc2V0X2FnZV9kYXlzIjoyNDgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=bbaecab1999e230e&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC8wNDRERjUxRTNFODNBRjQ3QkYyNEUwQkI0NTAwM0ZBNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzA5NEE1RjQyOUY5OTNEMTE2N0NFMTc1QTIwMzBEQkJCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaSvqSHy8TFPxUCKAJDMywXQDQZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMWIXfZBWOPNWMPxw32xdAhEOmRc0Qs6YfsDbCBinxsWTumeo4Y62_YTN4B6VEMgqTgWlJxTAX5iCIXpT0zSpRbZC3vWz6TZSSE6WMeWk9_bV7H0IRcXlvR6Ljw&oh=00_AQYOlB8WcfUpFpXIvEizO0Xj6zTwSapywp8c6DtZUBGN6A&oe=6B3AD1F1",
+    "start": 15.0,
+    "dur": 2.0
+   },
+   "look": "cabinet hardware",
+   "shows": "close-up золотые ручки на фасадах"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDYF07S-x2Zs_3.mp4",
+   "dur": 1.23,
+   "own": true,
+   "donor": {
+    "id": "oiDYF07S-x2Zs",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQPsWKW_QsgL7NLNFuiYN5Fv4nuE-1B8gJwXkpdhfnd_sOikVWfqQkJ1f9SObXTu2oZWxQdkZE7ANEOmUvLeYmKdFENs3JdRgkY1tuY.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=ESrYcmjoIfMQ7kNvwEpCQgj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTUxNzYxMTk1MzMwMDg2NywiYXNzZXRfYWdlX2RheXMiOjIzNSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjI3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=9b23dbebaffe00ff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yMjQ3NjNBMkQ1NDUwNzU5MEYzMDFDNkY0NDI2QUY4OV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzlBNDI5MjQxM0ZBOUNCNDMyOUU1MThFNkJBNzIxOTk2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaGlpGW0pCyBRUCKAJDMywXQDvMzMzMzM0YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VIS_5NDSXJKqPzDkFwjLUq0uc_f5-HEnKzN8j8GnDB9LnNXWEZ5u1YpZy32lokBK_0pkaeLP4SAVdbD2PACjNSN1GyKue8y4zbFxgPVFppQ7SBfgwNn039gxuNM&oh=00_AQZTstponW5gM7nQJ2oaROA3EfTGixbC8DiyYmFjes-fHQ&oe=6B36EF22",
+    "start": 23.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "room",
+   "end": true,
+   "shows": "кухня с белыми фасадами и плитой"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDVOy64QjGQG_0.mp4",
+   "dur": 1.25,
+   "own": true,
+   "donor": {
+    "id": "oiDVOy64QjGQG",
+    "media": "https://scontent-fra5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNPdaN0u_F-8McLHLYPAQ8-G0vNiczU82l-RrWMJjNibf-VoG4Hp_iZDunkW5qDLuwvL_RrtfgtXHknHI9tF5G5fmNgqv4ASc5xAjw.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra5-1.cdninstagram.com&_nc_ohc=hgFv6WQeyQMQ7kNvwHZ3Hm0&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4NzgxMDA4ODA0Nzc0NDksImFzc2V0X2FnZV9kYXlzIjozMDYsInZpX3VzZWNhc2VfaWQiOjEwODI3LCJkdXJhdGlvbl9zIjo4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=8ae29f223614a753&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNjQyMjE2MTdGNTBBQUMxRTdEMERDRTg2ODNCRTBCMF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzI5NDVGOEU2RjIwODIyMDhFMjRGOTU1QTg3MzVCNDkzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaStOrDt4LCPxUCKAJDMywXQCAAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMWj7GYxW9cTIvT8LfZd5EvsJvZ5R7SOjCtHpEo_5cBM5ZOl_Vw2aHj6B8F5Asa1C0yrLb6PnhNhcjIjG10djoolTuk6OInm-CoKJKSgobntkTjOW_RBqWOFnWI&oh=00_AQZaU4sNjUnvBlmuzlzHsKtdECNxQcuQz5bFu-4PV0mASA&oe=6B36E418",
+    "start": 1.0,
+    "dur": 2.0
+   },
+   "look": "room",
+   "end": true,
+   "shows": "ремонт и готовая комната с полом"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDhJJM5toDhg_2_c.mp4",
+   "dur": 1.48,
+   "own": true,
+   "donor": {
+    "id": "oiDhJJM5toDhg",
+    "media": "https://scontent-fra3-2.cdninstagram.com/o1/v/t2/f2/m86/AQOGOeuCjpBoq_uR2pWEY-6ngdcZiWk6aNaOOthBJiB3ElE2EDlSMGpFMb497WIs11MdX2cu4Qos2Spx59TJT1ykg8I5356QepWdZFg.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-fra3-2.cdninstagram.com&_nc_ohc=Ira_4VE_tAAQ7kNvwEEOgGe&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ5NDM1NzY5MjkwNDkxNywiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=a19a465fb4b0cd88&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMjRCRDNENTY5NTA0Njg0ODBDQzE3NjI1ODY4NzRDNl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzZENDkwMERCRjZGRTRCRDY5OTAwRDhFRDM4QjAxNjM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq15-3iMenBRUCKAJDMywXQEBZmZmZmZoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VMyeD_pj-nYQ8M4Ei4Bo58BmE8arta2rgRg8u4cCeWkQnR-dvMCI-LDbSYmt89rlb-fBgaZ9wP_9E61bqm2tTLll8cMdMYObKUG-wUrwIccbz_TTXv4hMe_ekME&oh=00_AQZAiFS8a1hNKM8sPPjExN-aVDXocV8c25PKiatWLvFmKw&oe=6B370190",
+    "start": 17.5,
+    "dur": 2.0
+   },
+   "look": "bathroom vanity",
+   "end": true,
+   "shows": "ванная с тумбой и зеркалом"
+  },
+  {
+   "src": "clients/74900e5dc09996aab683/donor_oiDheVYs3vyZ0_1.mp4",
+   "dur": 1.31,
+   "own": true,
+   "donor": {
+    "id": "oiDheVYs3vyZ0",
+    "media": "https://scontent-fra9-1.cdninstagram.com/o1/v/t2/f2/m86/AQNizapExKkPY_czCaFgFQSp7ddndYA90XQF0vVlleP5f2YlBdP_ud-Sv1B9k6mclwSa-mqbKb2nZ52o9ld6V0auhCDYnljR0TxEMZ0.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-fra9-1.cdninstagram.com&_nc_ohc=7GiJXokGuSMQ7kNvwG9jnhm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjQyNjAyMTg1MTQ2ODUyNSwiYXNzZXRfYWdlX2RheXMiOjIsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxNSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=690af9845af8fc66&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DQkFCRDcyOUU3RTU0MDkxQjIwNENGNTU1MEZDMDdCMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NBRjQ5Nzk1MEM0NzQ5QUFBNDhGRjExN0REMTZENDVEX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbay-Sqh53PCBUCKAJDMywXQC9U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=-_AwGMDwzSNmZTjraVXvWA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VF_GM0TWfk0l7mHvGUj_D7E5U4_Ln_kfb3C-A1pOuH-TkOgNti1dyHKntvShSLA2WRltJtiCbeHHydCaA2FQMCnUUmS9bRv61Zc-AfnMHBbjT8RdTVxHK1AqoRE&oh=00_AQbQDO4q_LuDOR9HBykyDfwp4LQXMi6prCT5Lf4r0Su_VQ&oe=6B36FD74",
+    "start": 8.8,
+    "dur": 1.62
+   },
+   "look": "person in kitchen",
+   "end": true,
+   "shows": "мужчина в футболке на кухне"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 88,
+  "parts": {
+   "hook": 17,
+   "relevance": 18,
+   "alive": 16,
+   "text": 14,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Сделать начальный кадр более четким и динамичным для усиления хука.",
+  "attempts": 1,
+  "ladder": [
+   "base:88"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0536,
+  "calls": 40,
+  "parts": {
+   "script": 0.0124,
+   "_clean_windows": 0.0071,
+   "_donor_clips": 0.0061,
+   "edit_pass": 0.006,
+   "forbidden_drop": 0.0055,
+   "idea_judge": 0.0046,
+   "storyboard_check": 0.0035,
+   "fit_filter": 0.0029,
+   "judge_once": 0.0024,
+   "seat_scores": 0.0012,
+   "viral": 0.0008,
+   "style_pick": 0.0004,
+   "brand_latin": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002,
+   "stress": 0.0001
+  }
+ }
+}

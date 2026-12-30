@@ -1,0 +1,291 @@
+{
+ "id": "26a7304c0e3af9d7703a_own",
+ "pv": "own",
+ "plan_usd": 0.0208,
+ "company": "DreamLine",
+ "lang": "en",
+ "hook": "Custom Kitchen Cabinetry Done Right",
+ "lines": [
+  "Custom cabinets bring style and seamless function.",
+  "DreamLine designs, builds, and installs everything directly.",
+  "Book an in-home consultation with a 3D layout."
+ ],
+ "say": [
+  "Custom cabinets bring style and seamless function.",
+  "Dream Line designs, builds, and installs everything directly.",
+  "Book an in-home consultation with a three D layout."
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "presenter opening cabinet drawer",
+   "cam": null,
+   "look": "drawer",
+   "end": false,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDftFZN_DJdd",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsjZ1pFIAw-4QNgyPt6xncr82ADqcREwVoiwALx9IYUTym7Ad6GVE3NkaEg70bxwOSng3TG_1NdiaLWVo1uN9_LN_wsoOoYVjEBR8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=3Q2k3WGLhSQQ7kNvwGH52P_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwOTQ0MzIwMzQyODY4NTMsImFzc2V0X2FnZV9kYXlzIjo0NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e47a206ac715007a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMDhCNDhFRDBBQzE0OTk1QjZDNDhFOTZBNUNBNUJFNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwOTAxNUZBODBCNjREOEFBNDFCMTU3MDUwMUU0NTQ4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKtIedyLKkQBUCKAJDMywXQDN8an752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pWFe9YxrnFa28qIPjItH1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCEOcFeE2kBDoVyzcLxEjx4DjqrZOS_RJ_9IYuWcbNWcuuMYcLZ65jWZCZTTm2bQuNHEmQORgq0-SSVvSXSlnIWBsJiF8L4ZNdxGD7ccbJw5EDm48UWr4iF6yaY&oh=00_AQZH__plOIiSSMaAhINB9m8kuZ2MSDOEULGqMzBQEBCfwQ&oe=6B370772",
+    "start": 0.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8,
+   "crop": [
+    0.29864583333333333,
+    0.0
+   ]
+  },
+  {
+   "line": 0,
+   "shows": "kitchen with wood cabinets and stools",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/26a7304c0e3af9d7703a/prod_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.45,
+   "z0": 1.0
+  },
+  {
+   "line": 2,
+   "shows": "close-up of open drawers",
+   "cam": null,
+   "look": "drawers",
+   "end": false,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDftFZN_DJdd",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsjZ1pFIAw-4QNgyPt6xncr82ADqcREwVoiwALx9IYUTym7Ad6GVE3NkaEg70bxwOSng3TG_1NdiaLWVo1uN9_LN_wsoOoYVjEBR8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=3Q2k3WGLhSQQ7kNvwGH52P_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwOTQ0MzIwMzQyODY4NTMsImFzc2V0X2FnZV9kYXlzIjo0NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e47a206ac715007a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMDhCNDhFRDBBQzE0OTk1QjZDNDhFOTZBNUNBNUJFNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwOTAxNUZBODBCNjREOEFBNDFCMTU3MDUwMUU0NTQ4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKtIedyLKkQBUCKAJDMywXQDN8an752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pWFe9YxrnFa28qIPjItH1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCEOcFeE2kBDoVyzcLxEjx4DjqrZOS_RJ_9IYuWcbNWcuuMYcLZ65jWZCZTTm2bQuNHEmQORgq0-SSVvSXSlnIWBsJiF8L4ZNdxGD7ccbJw5EDm48UWr4iF6yaY&oh=00_AQZH__plOIiSSMaAhINB9m8kuZ2MSDOEULGqMzBQEBCfwQ&oe=6B370772",
+    "start": 7.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "presenter beside dark cabinets",
+   "cam": null,
+   "look": "cabinets",
+   "end": true,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDeKa1E7v9Dv_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDeKa1E7v9Dv",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPKZrAWV4odESsZQ3B4o5NMLW7L3XnW3alz7gySI9L1T3xtMlEPC9r3BYKAcFhZ3S43W0e8nzQe_wlCPwUtADVz_Fa0t1V-muR3I5Q.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=v-ecISKYiuQQ7kNvwETuNA6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA5OTU0MTk3NjE0MDU4NiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=76ba4406347babff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BMjRFMzNDQjI4MTQ0Mzg5OUZBNzlCMTlBMDUzOTJDRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM3RkNCMzgzQTlCNDQ5N0U5QUMyMENBNTBDREU5NDVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUrLqO4oH0AxUCKAJDMywXQB1U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pWFe9YxrnFa28qIPjItH1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKWHnKNpcUbWX77Oq3PrJp5qDF8v_RHSnZTH4Fi-yNgU7iEL_LzNe85ZDwG71YUemNYvANILsk3fvnAqsCDSLs7WImgUHZ6v5DzWy8hAbMMf8aDSY-rjLK1NkHs&oh=00_AQadmMOznU87ZXVbq58y1b7TLwk-ob_r20NiZ9luncBGRg&oe=6B36E3F4",
+    "start": 0.5,
+    "dur": 1.91
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 9
+  },
+  {
+   "line": 2,
+   "shows": "presenter walking past cabinets",
+   "cam": null,
+   "look": "kitchen room",
+   "end": true,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDeKa1E7v9Dv_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDeKa1E7v9Dv",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPKZrAWV4odESsZQ3B4o5NMLW7L3XnW3alz7gySI9L1T3xtMlEPC9r3BYKAcFhZ3S43W0e8nzQe_wlCPwUtADVz_Fa0t1V-muR3I5Q.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=v-ecISKYiuQQ7kNvwETuNA6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA5OTU0MTk3NjE0MDU4NiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=76ba4406347babff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BMjRFMzNDQjI4MTQ0Mzg5OUZBNzlCMTlBMDUzOTJDRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM3RkNCMzgzQTlCNDQ5N0U5QUMyMENBNTBDREU5NDVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUrLqO4oH0AxUCKAJDMywXQB1U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pWFe9YxrnFa28qIPjItH1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKWHnKNpcUbWX77Oq3PrJp5qDF8v_RHSnZTH4Fi-yNgU7iEL_LzNe85ZDwG71YUemNYvANILsk3fvnAqsCDSLs7WImgUHZ6v5DzWy8hAbMMf8aDSY-rjLK1NkHs&oh=00_AQadmMOznU87ZXVbq58y1b7TLwk-ob_r20NiZ9luncBGRg&oe=6B36E3F4",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 9
+  },
+  {
+   "line": 1,
+   "shows": "kitchen with pendant lights and cooktops",
+   "cam": null,
+   "look": "kitchen room",
+   "end": true,
+   "src": "clients/26a7304c0e3af9d7703a/gal_1.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.5,
+   "fy": 0.5
+  }
+ ],
+ "stock_queries": [
+  "modern custom kitchen cabinets detail close up",
+  "cabinetmaker workshop woodworking precision daylight",
+  "luxury kitchen island interior architecture bright"
+ ],
+ "llm_usd": 0.058,
+ "niche": "custom cabinetry",
+ "hookscore": 56.8,
+ "ideascore": 93,
+ "ideascore_first": 68,
+ "end_text": [
+  "Book your consultation",
+  "One team start to finish"
+ ],
+ "offer": "in-home consultation with a 3D layout",
+ "ad_end": true,
+ "end": "Book your consultation · dreamlinecabinetry.com",
+ "palette": {
+  "key": "b68f3a",
+  "band": "b68f3a",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "b68f3a",
+  "band": "b68f3a"
+ },
+ "why": "Series 1 from the strategy addressing the remodel breakdown point. Uses the proven single-team accountability hook to contrast separate contractor pitfalls against DreamLine's integrated design, fabrication, and installation.",
+ "rules": "Voice and all on-screen text in English only. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. No prices or lead times. Warranty only with exact wording from the warranty PDF, better not mention. «Since 2001» is the family business, not the DreamLine brand (2019).",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "graphic",
+  "scenes": [],
+  "ending": "logo",
+  "font": "craft",
+  "grade": "film"
+ },
+ "spare": [],
+ "cut": [
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_0_c.mp4",
+   "dur": 1.5,
+   "own": true,
+   "donor": {
+    "id": "oiDftFZN_DJdd",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsjZ1pFIAw-4QNgyPt6xncr82ADqcREwVoiwALx9IYUTym7Ad6GVE3NkaEg70bxwOSng3TG_1NdiaLWVo1uN9_LN_wsoOoYVjEBR8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=3Q2k3WGLhSQQ7kNvwGH52P_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwOTQ0MzIwMzQyODY4NTMsImFzc2V0X2FnZV9kYXlzIjo0NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e47a206ac715007a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMDhCNDhFRDBBQzE0OTk1QjZDNDhFOTZBNUNBNUJFNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwOTAxNUZBODBCNjREOEFBNDFCMTU3MDUwMUU0NTQ4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKtIedyLKkQBUCKAJDMywXQDN8an752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pWFe9YxrnFa28qIPjItH1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCEOcFeE2kBDoVyzcLxEjx4DjqrZOS_RJ_9IYuWcbNWcuuMYcLZ65jWZCZTTm2bQuNHEmQORgq0-SSVvSXSlnIWBsJiF8L4ZNdxGD7ccbJw5EDm48UWr4iF6yaY&oh=00_AQZH__plOIiSSMaAhINB9m8kuZ2MSDOEULGqMzBQEBCfwQ&oe=6B370772",
+    "start": 0.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "drawer",
+   "shows": "presenter opening cabinet drawer"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/prod_0.jpg",
+   "dur": 1.82,
+   "own": true,
+   "zoom": 1.45,
+   "z0": 1.0,
+   "look": "room",
+   "end": true,
+   "shows": "kitchen with wood cabinets and stools"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_1.mp4",
+   "dur": 1.82,
+   "own": true,
+   "donor": {
+    "id": "oiDftFZN_DJdd",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsjZ1pFIAw-4QNgyPt6xncr82ADqcREwVoiwALx9IYUTym7Ad6GVE3NkaEg70bxwOSng3TG_1NdiaLWVo1uN9_LN_wsoOoYVjEBR8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=3Q2k3WGLhSQQ7kNvwGH52P_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwOTQ0MzIwMzQyODY4NTMsImFzc2V0X2FnZV9kYXlzIjo0NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e47a206ac715007a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMDhCNDhFRDBBQzE0OTk1QjZDNDhFOTZBNUNBNUJFNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwOTAxNUZBODBCNjREOEFBNDFCMTU3MDUwMUU0NTQ4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKtIedyLKkQBUCKAJDMywXQDN8an752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pWFe9YxrnFa28qIPjItH1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VCEOcFeE2kBDoVyzcLxEjx4DjqrZOS_RJ_9IYuWcbNWcuuMYcLZ65jWZCZTTm2bQuNHEmQORgq0-SSVvSXSlnIWBsJiF8L4ZNdxGD7ccbJw5EDm48UWr4iF6yaY&oh=00_AQZH__plOIiSSMaAhINB9m8kuZ2MSDOEULGqMzBQEBCfwQ&oe=6B370772",
+    "start": 7.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "drawers",
+   "shows": "close-up of open drawers"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDeKa1E7v9Dv_0.mp4",
+   "dur": 1.82,
+   "own": true,
+   "donor": {
+    "id": "oiDeKa1E7v9Dv",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPKZrAWV4odESsZQ3B4o5NMLW7L3XnW3alz7gySI9L1T3xtMlEPC9r3BYKAcFhZ3S43W0e8nzQe_wlCPwUtADVz_Fa0t1V-muR3I5Q.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=v-ecISKYiuQQ7kNvwETuNA6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA5OTU0MTk3NjE0MDU4NiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=76ba4406347babff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BMjRFMzNDQjI4MTQ0Mzg5OUZBNzlCMTlBMDUzOTJDRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM3RkNCMzgzQTlCNDQ5N0U5QUMyMENBNTBDREU5NDVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUrLqO4oH0AxUCKAJDMywXQB1U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pWFe9YxrnFa28qIPjItH1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKWHnKNpcUbWX77Oq3PrJp5qDF8v_RHSnZTH4Fi-yNgU7iEL_LzNe85ZDwG71YUemNYvANILsk3fvnAqsCDSLs7WImgUHZ6v5DzWy8hAbMMf8aDSY-rjLK1NkHs&oh=00_AQadmMOznU87ZXVbq58y1b7TLwk-ob_r20NiZ9luncBGRg&oe=6B36E3F4",
+    "start": 0.5,
+    "dur": 1.91
+   },
+   "look": "cabinets",
+   "end": true,
+   "shows": "presenter beside dark cabinets"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDeKa1E7v9Dv_2.mp4",
+   "dur": 1.82,
+   "own": true,
+   "donor": {
+    "id": "oiDeKa1E7v9Dv",
+    "media": "https://scontent-dus1-1.cdninstagram.com/o1/v/t2/f2/m86/AQPKZrAWV4odESsZQ3B4o5NMLW7L3XnW3alz7gySI9L1T3xtMlEPC9r3BYKAcFhZ3S43W0e8nzQe_wlCPwUtADVz_Fa0t1V-muR3I5Q.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-dus1-1.cdninstagram.com&_nc_ohc=v-ecISKYiuQQ7kNvwETuNA6&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA5OTU0MTk3NjE0MDU4NiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=76ba4406347babff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BMjRFMzNDQjI4MTQ0Mzg5OUZBNzlCMTlBMDUzOTJDRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM3RkNCMzgzQTlCNDQ5N0U5QUMyMENBNTBDREU5NDVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUrLqO4oH0AxUCKAJDMywXQB1U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=pWFe9YxrnFa28qIPjItH1g&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKWHnKNpcUbWX77Oq3PrJp5qDF8v_RHSnZTH4Fi-yNgU7iEL_LzNe85ZDwG71YUemNYvANILsk3fvnAqsCDSLs7WImgUHZ6v5DzWy8hAbMMf8aDSY-rjLK1NkHs&oh=00_AQadmMOznU87ZXVbq58y1b7TLwk-ob_r20NiZ9luncBGRg&oe=6B36E3F4",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "look": "kitchen room",
+   "end": true,
+   "shows": "presenter walking past cabinets"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/gal_1.jpg",
+   "dur": 1.51,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.5,
+   "look": "kitchen room",
+   "end": true,
+   "shows": "kitchen with pendant lights and cooktops"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 84,
+  "parts": {
+   "hook": 14,
+   "relevance": 18,
+   "alive": 16,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Hook text 'Custom Kitchen Cabinetry Done Right' is generic and weak on direct emotional pain or hook curiosity",
+   "Static photo inserted at 1.5-3.3s drops kinetic energy compared to the moving live demo shots"
+  ],
+  "fix": "Replace the static kitchen photo with an active shot of custom drawer mechanisms or workshop assembly, and sharpen the hook headline around getting seamless cabinets without contractor delays.",
+  "attempts": 1,
+  "ladder": [
+   "base:84"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0306,
+  "calls": 14,
+  "parts": {
+   "script": 0.0109,
+   "edit_pass": 0.0051,
+   "idea_judge": 0.0039,
+   "storyboard_check": 0.0036,
+   "forbidden_drop": 0.0026,
+   "judge_once": 0.0025,
+   "fit_filter": 0.0008,
+   "seat_scores": 0.0007,
+   "style_pick": 0.0003,
+   "style_judge": 0.0002
+  }
+ }
+}

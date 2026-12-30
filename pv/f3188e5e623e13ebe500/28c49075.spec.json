@@ -1,0 +1,206 @@
+{
+ "id": "f3188e5e623e13ebe500",
+ "plan_usd": 0.0238,
+ "company": "J&F Custom Closets",
+ "lang": "en",
+ "hook": "Your closet is wasting this corner",
+ "lines": [
+  "We build wall-to-wall cabinetry to your exact room measurements.",
+  "quality"
+ ],
+ "say": [
+  "We build wall to wall cabinetry to your exact room measurements.",
+  "quality"
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_5704984.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "shows": "woman seated by shoe boxes in closet",
+   "cam": null,
+   "look": "room",
+   "end": true
+  },
+  {
+   "line": 1,
+   "shows": "wood closet with island finished",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/f3188e5e623e13ebe500/gal_8.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "fy": 0.5
+  },
+  {
+   "src": "stock/pexels_6790700.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "workshop",
+   "end": false,
+   "shows": "carpenter working in wood workshop"
+  },
+  {
+   "line": 2,
+   "shows": "white glass-front closet room",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/f3188e5e623e13ebe500/gal_7.jpg",
+   "dur": 1.5,
+   "own": true
+  },
+  {
+   "line": 2,
+   "shows": "finished dressing room with mirror",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "stock/pexels_41352460.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "modern luxury walk in closet daylight",
+  "custom wardrobe cabinet interior shelves built in",
+  "woodworking cabinet manufacturing detail hands at work"
+ ],
+ "llm_usd": 0.0285,
+ "niche": "custom closets",
+ "hookscore": 60.5,
+ "ideascore": 81,
+ "end_text": [
+  "quality",
+  "Manufacturer-direct pric"
+ ],
+ "offer": "Free in-home measurement",
+ "ad_end": true,
+ "end": "quality · jfcustomclosets.com",
+ "palette": {
+  "key": "8e82d5",
+  "band": "1c06ab",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "8e82d5",
+  "band": "1c06ab"
+ },
+ "why": "Series 1 Store-Bought vs. Custom fit using donor #5 (1.8M views) layout comparison to highlight elimination of dead closet corners, driving bookings for free in-home measurement.",
+ "rules": "Voice and all on-screen text in English only. On-screen hook, word for word: \"Your closet is wasting this corner\". No memes, stickers, animals or celebrities. No footage of the company's customers, testimonials or people talking to camera. One idea from hook to call to action, spoken plain English, no filler like \"quality\", \"seamless\", \"unique\". Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Никаких картинок ai-/gen-/enh- в ролик. «25 years» это опыт до основания J&F, не возраст фирмы. No prices, timelines or warranty terms (they are per project).",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "logo",
+  "font": "beauty",
+  "grade": "pastel"
+ },
+ "cut": [
+  {
+   "src": "stock/pexels_41352460.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "room",
+   "end": true,
+   "shows": "finished dressing room with mirror"
+  },
+  {
+   "src": "stock/pexels_5704984.mp4",
+   "ss": 1,
+   "dur": 1.54,
+   "look": "room",
+   "end": true,
+   "shows": "woman seated by shoe boxes in closet"
+  },
+  {
+   "src": "stock/pexels_6790700.mp4",
+   "ss": 1,
+   "dur": 1.46,
+   "look": "workshop",
+   "shows": "carpenter working in wood workshop"
+  },
+  {
+   "src": "clients/f3188e5e623e13ebe500/gal_8.jpg",
+   "dur": 1.5,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.85,
+   "look": "room",
+   "end": true,
+   "shows": "wood closet with island finished"
+  },
+  {
+   "src": "clients/f3188e5e623e13ebe500/gal_7.jpg",
+   "dur": 2.5,
+   "own": true,
+   "zoom": 1.3,
+   "look": "room",
+   "end": true,
+   "shows": "white glass-front closet room"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 12,
+   "relevance": 10,
+   "alive": 8,
+   "text": 10,
+   "match": 6,
+   "cta": 7
+  },
+  "rule_break": true,
+  "problems": [
+   "Voice and on-screen text explicitly use banned filler word 'quality'",
+   "Stock workshop clip at 3.0s is presented while voiceover says 'We build', passing stock off as own team/workshop",
+   "Voiceover cuts off abruptly on the single word 'quality' at the end"
+  ],
+  "fix": "Remove the prohibited filler word 'quality', eliminate all stock footage featuring people, and showcase actual custom corner closet installations from J&F.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "alive",
+   "match",
+   "rule_break",
+   "foreign_footage",
+   "text"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0519,
+  "calls": 37,
+  "parts": {
+   "judge_once": 0.0108,
+   "storyboard_check": 0.0068,
+   "script": 0.0053,
+   "edit_pass": 0.0051,
+   "person_check": 0.0049,
+   "forbidden_drop": 0.004,
+   "fit_filter": 0.0036,
+   "_clean_windows": 0.0035,
+   "_donor_clips": 0.0028,
+   "idea_judge": 0.002,
+   "seat_scores": 0.0013,
+   "viral": 0.0005,
+   "text_odds": 0.0005,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002
+  }
+ }
+}

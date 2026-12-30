@@ -1,0 +1,35 @@
+{
+ "lang": "ru",
+ "paid": true,
+ "id": "ch_drug",
+ "hook": "Отправь это другу",
+ "lines": [
+  "Отправь это другу",
+  "Не ответит за 5 минут — везёт тебя на Мёртвое море",
+  "Ответит сразу — едете вместе"
+ ],
+ "say": [],
+ "end_text": [
+  "едете вместе",
+  "mdbaisrael.com"
+ ],
+ "caption": "Проверь, кто из твоих отвечает быстрее 😄\n\nНе ответит за 5 минут, значит, он за рулём до Мёртвого моря. Куда поедете первым делом: Масада, Эйн-Геди или Кумран? Напиши в комментариях 👇\nmdbaisrael.com\n\n#Израиль #МёртвоеМоре #друзья #выходные #библиябезмифов",
+ "qa": {
+  "score": 47,
+  "parts": {
+   "hook": 8,
+   "relevance": 5,
+   "alive": 12,
+   "text": 10,
+   "match": 10,
+   "cta": 2
+  },
+  "rule_break": true,
+  "problems": [],
+  "fix": "Rewrite the script to share an insight about faith or Hebrew roots from Scripture, extend duration to 15-20 seconds, and add a comment CTA with a specific keyword.",
+  "hard": [],
+  "by": "gate",
+  "pass": false,
+  "fact": null
+ }
+}

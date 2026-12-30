@@ -1,0 +1,250 @@
+{
+ "id": "c8337b957af5021bc5ea_own",
+ "pv": "own",
+ "plan_usd": 0.0234,
+ "company": "Arden Cabinet Mfg",
+ "lang": "en",
+ "hook": "Custom cabinetry built for your home",
+ "lines": [
+  "Our Sacramento team handcrafts custom cabinets directly for you.",
+  "Book your free in-home consultation to measure your layout."
+ ],
+ "say": [
+  "Our Sacramento team handcrafts custom cabinets directly for you.",
+  "Book your free in-home consultation to measure your layout."
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "men assembling curved wood piece",
+   "cam": null,
+   "look": "assembling",
+   "end": false,
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDajcKlWj12R_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDajcKlWj12R",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m266/AQPIfuyEQPTIAJgR4FRz1LeFvid673Nz2NWKXszTnHAFDvEIGtnhiIePp4yvnQpQkV7hBtGObBziMcS-vYeJv1ZySlFDtBx2tpk.mp4?strext=1&_nc_cat=109&_nc_sid=8bf8fe&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=CvKhdfuElo0Q7kNvwFfBrVU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTA4MC5jb21wcmVzc2VkX3NvdXJjZSIsInhwdl9hc3NldF9pZCI6MTgwNjA0NzA4NjE3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxNzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=FkdRnXPzeYRZ-tosO7kmVQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVBAAAAA&_nc_enc=VBldhEcB0AiUF-vC7sZo4NcOgC2x6UBm6BUkQoxJBDqWEL8IHUMqZBmUCx82WJUBEqmyrrIMcaR9XbmdEAscoAqfdrX8sMkq63hPFHc8xyW0LBUd55fPTXrGQao&oh=00_AQbt14kMvlLCAauRqRhkDXX6yQvdh9h9Tt2PcXgAsMupcQ&oe=6B36E233",
+    "start": 3.28,
+    "dur": 1.88,
+    "band": "top"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "line": 0,
+   "shows": "finished kitchen with green cabinets",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/c8337b957af5021bc5ea/igp_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "strength": 7
+  },
+  {
+   "line": 2,
+   "shows": "man cutting wood at table saw",
+   "cam": null,
+   "look": "workshop",
+   "end": false,
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDaEe2J0khXC_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDaEe2J0khXC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNuiRqFFIBfDY1M-QYNQ5ubGFI0t3Thhzk5qapQGjnINQm6lxl_g4dSOtAGFZC5Q7KoEBeHwBuN13wjsAjQLmCnX3LuS0W433D24WY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=EfZyzl5ZbPcQ7kNvwHTPpUJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNTg1OTI0NTM3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dfac1ebbfae281a9&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEY1NDA3MkUzNDk0MUFEQTIwODNFMzgzOUQ5QkRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NDE2RjFFOEM0NDNCMUM2QTg3MzFCRjMwMThBMzg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbepcjFtoyUQBUCKAJDMywXQDJij1wo9cMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=FkdRnXPzeYRZ-tosO7kmVQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VPo1exrkFTfp_Dtnrp8gh9SJs6U8f_VHbNXJj7ScyTKfSQM9fcGmdV4R9dqykEU7PqUc0CeMctio1_yUckUiDSEBh1s8FKmZMVSevmjLtDek7arPfbEFXKobtGI&oh=00_AQY4CamHOGGaS2IU7AmSyd7c7tq9uZ_2aoe2H7flwAbxQg&oe=6B3AFE77",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "line": 0,
+   "shows": "close-up red strip on white surface",
+   "cam": null,
+   "look": "material",
+   "end": false,
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDaEe2J0khXC_3.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDaEe2J0khXC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNuiRqFFIBfDY1M-QYNQ5ubGFI0t3Thhzk5qapQGjnINQm6lxl_g4dSOtAGFZC5Q7KoEBeHwBuN13wjsAjQLmCnX3LuS0W433D24WY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=EfZyzl5ZbPcQ7kNvwHTPpUJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNTg1OTI0NTM3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dfac1ebbfae281a9&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEY1NDA3MkUzNDk0MUFEQTIwODNFMzgzOUQ5QkRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NDE2RjFFOEM0NDNCMUM2QTg3MzFCRjMwMThBMzg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbepcjFtoyUQBUCKAJDMywXQDJij1wo9cMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=FkdRnXPzeYRZ-tosO7kmVQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VPo1exrkFTfp_Dtnrp8gh9SJs6U8f_VHbNXJj7ScyTKfSQM9fcGmdV4R9dqykEU7PqUc0CeMctio1_yUckUiDSEBh1s8FKmZMVSevmjLtDek7arPfbEFXKobtGI&oh=00_AQY4CamHOGGaS2IU7AmSyd7c7tq9uZ_2aoe2H7flwAbxQg&oe=6B3AFE77",
+    "start": 13.5,
+    "dur": 1.35,
+    "band": "top"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 4
+  },
+  {
+   "line": 1,
+   "shows": "white kitchen with stools and ceiling fan",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/c8337b957af5021bc5ea/gal_4.jpg",
+   "dur": 3,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.5,
+   "fy": 0.5
+  }
+ ],
+ "stock_queries": [
+  "custom wood cabinetry kitchen detail close up daylight",
+  "cabinet maker workshop woodworking joinery close up",
+  "modern luxury kitchen cabinetry interior daylight architectural"
+ ],
+ "llm_usd": 0.0555,
+ "niche": "custom cabinetry",
+ "hookscore": 70.2,
+ "ideascore": 92,
+ "ideascore_first": 65,
+ "end_text": [
+  "Book your consultation",
+  "Sacramento made since 19"
+ ],
+ "offer": "Free in-home consultation",
+ "ad_end": true,
+ "end": "Book your consultation · ardencabinet.com",
+ "palette": {
+  "key": "bd8915",
+  "band": "bd8915",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "bd8915",
+  "band": "bd8915"
+ },
+ "why": "Series #1 'Made for Your Home, Not a Shelf' using the viral contractor space-utilization hook mechanic (donor #6, 2,737 views) to highlight wasted inches from stock boxes vs. true custom joinery.",
+ "rules": "Voice and all on-screen text in English only. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Do not say «kitchen in 4–6 weeks» (that is manufacturing only; total 8–12 weeks). No prices. Counters on the home page are animated (show 10+/0★), do not quote them. Do not use TV show names (Mrs. Maisel) in the video.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "comment",
+  "font": "edu2",
+  "grade": "neutral"
+ },
+ "spare": [],
+ "cut": [
+  {
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDajcKlWj12R_0.mp4",
+   "dur": 1.45,
+   "own": true,
+   "donor": {
+    "id": "oiDajcKlWj12R",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m266/AQPIfuyEQPTIAJgR4FRz1LeFvid673Nz2NWKXszTnHAFDvEIGtnhiIePp4yvnQpQkV7hBtGObBziMcS-vYeJv1ZySlFDtBx2tpk.mp4?strext=1&_nc_cat=109&_nc_sid=8bf8fe&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=CvKhdfuElo0Q7kNvwFfBrVU&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTA4MC5jb21wcmVzc2VkX3NvdXJjZSIsInhwdl9hc3NldF9pZCI6MTgwNjA0NzA4NjE3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxNzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=FkdRnXPzeYRZ-tosO7kmVQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVBAAAAA&_nc_enc=VBldhEcB0AiUF-vC7sZo4NcOgC2x6UBm6BUkQoxJBDqWEL8IHUMqZBmUCx82WJUBEqmyrrIMcaR9XbmdEAscoAqfdrX8sMkq63hPFHc8xyW0LBUd55fPTXrGQao&oh=00_AQbt14kMvlLCAauRqRhkDXX6yQvdh9h9Tt2PcXgAsMupcQ&oe=6B36E233",
+    "start": 3.28,
+    "dur": 1.88,
+    "band": "top"
+   },
+   "look": "assembling",
+   "shows": "men assembling curved wood piece"
+  },
+  {
+   "src": "clients/c8337b957af5021bc5ea/igp_0.jpg",
+   "dur": 1.45,
+   "own": true,
+   "zoom": 1.3,
+   "look": "room",
+   "end": true,
+   "shows": "finished kitchen with green cabinets"
+  },
+  {
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDaEe2J0khXC_0.mp4",
+   "dur": 1.45,
+   "own": true,
+   "donor": {
+    "id": "oiDaEe2J0khXC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNuiRqFFIBfDY1M-QYNQ5ubGFI0t3Thhzk5qapQGjnINQm6lxl_g4dSOtAGFZC5Q7KoEBeHwBuN13wjsAjQLmCnX3LuS0W433D24WY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=EfZyzl5ZbPcQ7kNvwHTPpUJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNTg1OTI0NTM3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dfac1ebbfae281a9&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEY1NDA3MkUzNDk0MUFEQTIwODNFMzgzOUQ5QkRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NDE2RjFFOEM0NDNCMUM2QTg3MzFCRjMwMThBMzg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbepcjFtoyUQBUCKAJDMywXQDJij1wo9cMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=FkdRnXPzeYRZ-tosO7kmVQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VPo1exrkFTfp_Dtnrp8gh9SJs6U8f_VHbNXJj7ScyTKfSQM9fcGmdV4R9dqykEU7PqUc0CeMctio1_yUckUiDSEBh1s8FKmZMVSevmjLtDek7arPfbEFXKobtGI&oh=00_AQY4CamHOGGaS2IU7AmSyd7c7tq9uZ_2aoe2H7flwAbxQg&oe=6B3AFE77",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "look": "workshop",
+   "shows": "man cutting wood at table saw"
+  },
+  {
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDaEe2J0khXC_3.mp4",
+   "dur": 1.32,
+   "own": true,
+   "donor": {
+    "id": "oiDaEe2J0khXC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNuiRqFFIBfDY1M-QYNQ5ubGFI0t3Thhzk5qapQGjnINQm6lxl_g4dSOtAGFZC5Q7KoEBeHwBuN13wjsAjQLmCnX3LuS0W433D24WY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=EfZyzl5ZbPcQ7kNvwHTPpUJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNTg1OTI0NTM3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dfac1ebbfae281a9&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEY1NDA3MkUzNDk0MUFEQTIwODNFMzgzOUQ5QkRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NDE2RjFFOEM0NDNCMUM2QTg3MzFCRjMwMThBMzg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbepcjFtoyUQBUCKAJDMywXQDJij1wo9cMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=FkdRnXPzeYRZ-tosO7kmVQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VPo1exrkFTfp_Dtnrp8gh9SJs6U8f_VHbNXJj7ScyTKfSQM9fcGmdV4R9dqykEU7PqUc0CeMctio1_yUckUiDSEBh1s8FKmZMVSevmjLtDek7arPfbEFXKobtGI&oh=00_AQY4CamHOGGaS2IU7AmSyd7c7tq9uZ_2aoe2H7flwAbxQg&oe=6B3AFE77",
+    "start": 13.5,
+    "dur": 1.35,
+    "band": "top"
+   },
+   "look": "material",
+   "shows": "close-up red strip on white surface"
+  },
+  {
+   "src": "clients/c8337b957af5021bc5ea/gal_4.jpg",
+   "dur": 1.83,
+   "own": true,
+   "zoom": 1.5,
+   "z0": 1.15,
+   "fx": 0.5,
+   "look": "room",
+   "end": true,
+   "shows": "white kitchen with stools and ceiling fan"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 84,
+  "parts": {
+   "hook": 14,
+   "relevance": 19,
+   "alive": 15,
+   "text": 13,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "The opening shot is slightly cluttered and visually tight, reducing its thumb-stopping impact",
+   "Static photo shots at 00:01 and 00:06 slightly drop the dynamic momentum"
+  ],
+  "fix": "Start with a more dramatic, wide reveal of a custom finished kitchen or an eye-catching action woodworking shot to create a stronger initial hook.",
+  "attempts": 1,
+  "ladder": [
+   "base:84"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0328,
+  "calls": 15,
+  "parts": {
+   "script": 0.0104,
+   "edit_pass": 0.0051,
+   "idea_judge": 0.0041,
+   "storyboard_check": 0.0035,
+   "forbidden_drop": 0.0027,
+   "_clean_windows": 0.0025,
+   "judge_once": 0.0023,
+   "fit_filter": 0.001,
+   "seat_scores": 0.0007,
+   "style_pick": 0.0003,
+   "style_judge": 0.0002
+  }
+ }
+}

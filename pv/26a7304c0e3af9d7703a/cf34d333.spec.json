@@ -1,0 +1,334 @@
+{
+ "id": "26a7304c0e3af9d7703a",
+ "plan_usd": 0.0322,
+ "company": "DreamLine",
+ "lang": "en",
+ "hook": "Designer blames installer, installer blames shop",
+ "lines": [
+  "Tired of multiple contractors pointing fingers at each other?",
+  "At DreamLine, our dedicated team designs your dream kitchen.",
+  "Book your in-home consultation"
+ ],
+ "say": [
+  "Tired of multiple contractors pointing fingers at each other?",
+  "At Dream Line, our dedicated team designs your dream kitchen.",
+  "Book your in-home consultation"
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "hands fitting corner tray insert",
+   "cam": null,
+   "look": "hands installing",
+   "end": false,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDe3BcHpMJJA_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDe3BcHpMJJA",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMXMQ2gp0RjsG6xMRDl8sG-KCboOTgZME4DybAh85SEk2VqQB8noBMw2C0X3T_QzWIerNi7AA5XLL_vd9FhG9hEHKoTqDlo2RFTO3A.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=8PgzVsOiCPAQ7kNvwHZjlYs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExMTA2NzIxNjE4NzY3OCwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e191be4b71d2c176&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RDBEQzI3RkQ5OUQ0Nzk4OTVFODdGOTc0RUJGRTI5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NFNDBGNUI0Q0ZBNjRCRDdBNTIyNEM2OURGQUJGNTUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8xKS4pIDABxUCKAJDMywXQDAiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBsXZGHh-ormz2w9hc0ypgAf42HJa0lTomoNcnTi6t4da7X8RBiSHaO395F9SDvjMXK0mLXdFHIpIH4hl7VWi_S1f8b63fujADhXt7QMYc8wHz7jweJlUe8EMIo&oh=00_AQasECJcOryacsFiKrYck7fG1WMHjMyOvLpv9u8Sp5jOKQ&oe=6B36FF67",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "person": true,
+   "strength": 10
+  },
+  {
+   "line": 1,
+   "shows": "man in polo gesturing in showroom",
+   "cam": true,
+   "look": "presenter",
+   "end": true,
+   "src": "/home/runner/work/tpx-runner/tpx-runner/clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_3_still7.jpg",
+   "dur": 1.5,
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "hands fitting under-cabinet pull-out",
+   "cam": null,
+   "look": "hands installing",
+   "end": false,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDe3BcHpMJJA_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDe3BcHpMJJA",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMXMQ2gp0RjsG6xMRDl8sG-KCboOTgZME4DybAh85SEk2VqQB8noBMw2C0X3T_QzWIerNi7AA5XLL_vd9FhG9hEHKoTqDlo2RFTO3A.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=8PgzVsOiCPAQ7kNvwHZjlYs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExMTA2NzIxNjE4NzY3OCwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e191be4b71d2c176&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RDBEQzI3RkQ5OUQ0Nzk4OTVFODdGOTc0RUJGRTI5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NFNDBGNUI0Q0ZBNjRCRDdBNTIyNEM2OURGQUJGNTUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8xKS4pIDABxUCKAJDMywXQDAiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBsXZGHh-ormz2w9hc0ypgAf42HJa0lTomoNcnTi6t4da7X8RBiSHaO395F9SDvjMXK0mLXdFHIpIH4hl7VWi_S1f8b63fujADhXt7QMYc8wHz7jweJlUe8EMIo&oh=00_AQasECJcOryacsFiKrYck7fG1WMHjMyOvLpv9u8Sp5jOKQ&oe=6B36FF67",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "close-up wire drawer interior",
+   "cam": null,
+   "look": "drawer",
+   "end": false,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_2.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "donor": {
+    "id": "oiDftFZN_DJdd",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsjZ1pFIAw-4QNgyPt6xncr82ADqcREwVoiwALx9IYUTym7Ad6GVE3NkaEg70bxwOSng3TG_1NdiaLWVo1uN9_LN_wsoOoYVjEBR8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=3Q2k3WGLhSQQ7kNvwFi0hKW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwOTQ0MzIwMzQyODY4NTMsImFzc2V0X2FnZV9kYXlzIjo0NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e47a206ac715007a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMDhCNDhFRDBBQzE0OTk1QjZDNDhFOTZBNUNBNUJFNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwOTAxNUZBODBCNjREOEFBNDFCMTU3MDUwMUU0NTQ4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKtIedyLKkQBUCKAJDMywXQDN8an752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKfMaGT8IUlUOmm8p5KBYScK82_d0maMhj4AAvv_eT3MF2264qVYluHhuP8K6_pId0JM5jIShXBZgDLhd2NBmSDtoG8e87L7czPIJv6das3viC6Smkdp-y91zBc&oh=00_AQb4fiyxtFw5phPniAQwtf6D8IBTPdUg2CJlwgAYbPRevA&oe=6B370772",
+    "start": 6.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "strength": 7
+  },
+  {
+   "line": 2,
+   "shows": "man pulling out drawer in kitchen",
+   "cam": null,
+   "look": "wine storage",
+   "end": true,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDeKa1E7v9Dv_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDeKa1E7v9Dv",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPKZrAWV4odESsZQ3B4o5NMLW7L3XnW3alz7gySI9L1T3xtMlEPC9r3BYKAcFhZ3S43W0e8nzQe_wlCPwUtADVz_Fa0t1V-muR3I5Q.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=v-ecISKYiuQQ7kNvwHATkDN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA5OTU0MTk3NjE0MDU4NiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=76ba4406347babff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BMjRFMzNDQjI4MTQ0Mzg5OUZBNzlCMTlBMDUzOTJDRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM3RkNCMzgzQTlCNDQ5N0U5QUMyMENBNTBDREU5NDVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUrLqO4oH0AxUCKAJDMywXQB1U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEF4WxhOLcsMAL6cGMr3cRWfSIAVH6jOh70HG1oBXMUm702yPqH-hH3bJOtwsNTL2ImUUx5SUufFwmMvTJ4vyttjbUpVp74m9CdT-DUQbNqKdnqj3k9gq6mX1VA&oh=00_AQbNxrND72C2CefsjwCJ3M4Omi3qS0D0YcOqDoMfrQuXBg&oe=6B36E3F4",
+    "start": 2.51,
+    "dur": 1.35
+   },
+   "own": true,
+   "person": true,
+   "strength": 9
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDe3BcHpMJJA_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDe3BcHpMJJA",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMXMQ2gp0RjsG6xMRDl8sG-KCboOTgZME4DybAh85SEk2VqQB8noBMw2C0X3T_QzWIerNi7AA5XLL_vd9FhG9hEHKoTqDlo2RFTO3A.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=8PgzVsOiCPAQ7kNvwHZjlYs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExMTA2NzIxNjE4NzY3OCwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e191be4b71d2c176&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RDBEQzI3RkQ5OUQ0Nzk4OTVFODdGOTc0RUJGRTI5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NFNDBGNUI0Q0ZBNjRCRDdBNTIyNEM2OURGQUJGNTUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8xKS4pIDABxUCKAJDMywXQDAiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBsXZGHh-ormz2w9hc0ypgAf42HJa0lTomoNcnTi6t4da7X8RBiSHaO395F9SDvjMXK0mLXdFHIpIH4hl7VWi_S1f8b63fujADhXt7QMYc8wHz7jweJlUe8EMIo&oh=00_AQasECJcOryacsFiKrYck7fG1WMHjMyOvLpv9u8Sp5jOKQ&oe=6B36FF67",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "person": true,
+   "strength": 9,
+   "shows": "hands adjusting lazy susan shelf",
+   "cam": null,
+   "look": "hands installing",
+   "end": true
+  },
+  {
+   "line": 1,
+   "shows": "man in polo at kitchen island",
+   "cam": null,
+   "look": "presenter",
+   "end": true,
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_0_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDftFZN_DJdd",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsjZ1pFIAw-4QNgyPt6xncr82ADqcREwVoiwALx9IYUTym7Ad6GVE3NkaEg70bxwOSng3TG_1NdiaLWVo1uN9_LN_wsoOoYVjEBR8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=3Q2k3WGLhSQQ7kNvwFi0hKW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwOTQ0MzIwMzQyODY4NTMsImFzc2V0X2FnZV9kYXlzIjo0NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e47a206ac715007a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMDhCNDhFRDBBQzE0OTk1QjZDNDhFOTZBNUNBNUJFNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwOTAxNUZBODBCNjREOEFBNDFCMTU3MDUwMUU0NTQ4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKtIedyLKkQBUCKAJDMywXQDN8an752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKfMaGT8IUlUOmm8p5KBYScK82_d0maMhj4AAvv_eT3MF2264qVYluHhuP8K6_pId0JM5jIShXBZgDLhd2NBmSDtoG8e87L7czPIJv6das3viC6Smkdp-y91zBc&oh=00_AQb4fiyxtFw5phPniAQwtf6D8IBTPdUg2CJlwgAYbPRevA&oe=6B370772",
+    "start": 0.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 8,
+   "crop": [
+    0.29864583333333333,
+    0.0
+   ]
+  }
+ ],
+ "stock_queries": [
+  "luxury modern kitchen island daylight panning",
+  "custom wood kitchen cabinets opening drawer close up",
+  "spacious contemporary kitchen interior architectural daylight"
+ ],
+ "llm_usd": 0.0609,
+ "niche": "custom cabinetry",
+ "hookscore": 52.8,
+ "ideascore": 92,
+ "ideascore_first": 92,
+ "engine": "fish",
+ "fish_voice": "536d3a5e000945adb7038665781a4aca",
+ "end_text": [
+  "Book your in-home consul",
+  "Design, build, install"
+ ],
+ "offer": "In-home design consultation with 3D layout",
+ "ad_end": true,
+ "end": "Book your in-home consultation · dreamlinecabinetry.com",
+ "palette": {
+  "key": "b68f3a",
+  "band": "b68f3a",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "b68f3a",
+  "band": "b68f3a"
+ },
+ "why": "Following the client's mandatory redo instruction, the hook uses the exact required wording highlighting remodel finger-pointing. The narrative emphasizes DreamLine's single-team accountability from design to local manufacturing and installation, directly fulfilling the client's requested voice line and call to action.",
+ "rules": "The client's request for this video (must be visible on screen): Keep hook and live kitchen clips. Remove both stock workshop clips and the flat-pack room, use only DreamLine's own kitchen footage. Voice: One team designs it, builds it and installs it. Then the call to action from the rules.\nVoice and all on-screen text in English only. Call to action: \"Book your in-home consultation\". On-screen title, word for word: Designer blames installer. Installer blames shop. No memes, stickers, animals or celebrities. No footage of the company's customers or testimonials. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. No prices or lead times. Warranty only with exact wording from the warranty PDF, better not mention. Since 2001 is the family business, not the DreamLine brand (2019).\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #2: «New script. Hook word for word: \"Designer blames installer. Installer blames shop.\" Then: at DreamLine one team designs, builds and installs. Only the company's own kitchens and workshop footage, no memes, no stickers.» | comment on clip #2: «Keep hook and live kitchen clips. Remove both stock workshop clips and the flat-pack room, use only DreamLine's own kitchen footage. Voice: One team designs it, builds it and installs it. Then the call to action from the rules.»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "craft",
+  "grade": "film"
+ },
+ "cut": [
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDe3BcHpMJJA_1.mp4",
+   "dur": 1.4,
+   "own": true,
+   "donor": {
+    "id": "oiDe3BcHpMJJA",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMXMQ2gp0RjsG6xMRDl8sG-KCboOTgZME4DybAh85SEk2VqQB8noBMw2C0X3T_QzWIerNi7AA5XLL_vd9FhG9hEHKoTqDlo2RFTO3A.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=8PgzVsOiCPAQ7kNvwHZjlYs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExMTA2NzIxNjE4NzY3OCwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e191be4b71d2c176&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RDBEQzI3RkQ5OUQ0Nzk4OTVFODdGOTc0RUJGRTI5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NFNDBGNUI0Q0ZBNjRCRDdBNTIyNEM2OURGQUJGNTUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8xKS4pIDABxUCKAJDMywXQDAiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBsXZGHh-ormz2w9hc0ypgAf42HJa0lTomoNcnTi6t4da7X8RBiSHaO395F9SDvjMXK0mLXdFHIpIH4hl7VWi_S1f8b63fujADhXt7QMYc8wHz7jweJlUe8EMIo&oh=00_AQasECJcOryacsFiKrYck7fG1WMHjMyOvLpv9u8Sp5jOKQ&oe=6B36FF67",
+    "start": 5.0,
+    "dur": 2.0
+   },
+   "look": "hands installing",
+   "shows": "hands fitting corner tray insert"
+  },
+  {
+   "src": "/home/runner/work/tpx-runner/tpx-runner/clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_3_still7.jpg",
+   "dur": 1.4,
+   "own": true,
+   "zoom": 1.3,
+   "look": "presenter",
+   "end": true,
+   "shows": "man in polo gesturing in showroom"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDe3BcHpMJJA_0.mp4",
+   "dur": 1.4,
+   "own": true,
+   "donor": {
+    "id": "oiDe3BcHpMJJA",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMXMQ2gp0RjsG6xMRDl8sG-KCboOTgZME4DybAh85SEk2VqQB8noBMw2C0X3T_QzWIerNi7AA5XLL_vd9FhG9hEHKoTqDlo2RFTO3A.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=8PgzVsOiCPAQ7kNvwHZjlYs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExMTA2NzIxNjE4NzY3OCwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e191be4b71d2c176&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RDBEQzI3RkQ5OUQ0Nzk4OTVFODdGOTc0RUJGRTI5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NFNDBGNUI0Q0ZBNjRCRDdBNTIyNEM2OURGQUJGNTUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8xKS4pIDABxUCKAJDMywXQDAiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBsXZGHh-ormz2w9hc0ypgAf42HJa0lTomoNcnTi6t4da7X8RBiSHaO395F9SDvjMXK0mLXdFHIpIH4hl7VWi_S1f8b63fujADhXt7QMYc8wHz7jweJlUe8EMIo&oh=00_AQasECJcOryacsFiKrYck7fG1WMHjMyOvLpv9u8Sp5jOKQ&oe=6B36FF67",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "look": "hands installing",
+   "shows": "hands fitting under-cabinet pull-out"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_2.mp4",
+   "dur": 1.4,
+   "own": true,
+   "donor": {
+    "id": "oiDftFZN_DJdd",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsjZ1pFIAw-4QNgyPt6xncr82ADqcREwVoiwALx9IYUTym7Ad6GVE3NkaEg70bxwOSng3TG_1NdiaLWVo1uN9_LN_wsoOoYVjEBR8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=3Q2k3WGLhSQQ7kNvwFi0hKW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwOTQ0MzIwMzQyODY4NTMsImFzc2V0X2FnZV9kYXlzIjo0NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e47a206ac715007a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMDhCNDhFRDBBQzE0OTk1QjZDNDhFOTZBNUNBNUJFNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwOTAxNUZBODBCNjREOEFBNDFCMTU3MDUwMUU0NTQ4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKtIedyLKkQBUCKAJDMywXQDN8an752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKfMaGT8IUlUOmm8p5KBYScK82_d0maMhj4AAvv_eT3MF2264qVYluHhuP8K6_pId0JM5jIShXBZgDLhd2NBmSDtoG8e87L7czPIJv6das3viC6Smkdp-y91zBc&oh=00_AQb4fiyxtFw5phPniAQwtf6D8IBTPdUg2CJlwgAYbPRevA&oe=6B370772",
+    "start": 6.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "drawer",
+   "shows": "close-up wire drawer interior"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDeKa1E7v9Dv_0.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDeKa1E7v9Dv",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPKZrAWV4odESsZQ3B4o5NMLW7L3XnW3alz7gySI9L1T3xtMlEPC9r3BYKAcFhZ3S43W0e8nzQe_wlCPwUtADVz_Fa0t1V-muR3I5Q.mp4?_nc_cat=103&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=v-ecISKYiuQQ7kNvwHATkDN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTA5OTU0MTk3NjE0MDU4NiwiYXNzZXRfYWdlX2RheXMiOjg0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=76ba4406347babff&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9BMjRFMzNDQjI4MTQ0Mzg5OUZBNzlCMTlBMDUzOTJDRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzM3RkNCMzgzQTlCNDQ5N0U5QUMyMENBNTBDREU5NDVBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbUrLqO4oH0AxUCKAJDMywXQB1U_fO2RaIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEF4WxhOLcsMAL6cGMr3cRWfSIAVH6jOh70HG1oBXMUm702yPqH-hH3bJOtwsNTL2ImUUx5SUufFwmMvTJ4vyttjbUpVp74m9CdT-DUQbNqKdnqj3k9gq6mX1VA&oh=00_AQbNxrND72C2CefsjwCJ3M4Omi3qS0D0YcOqDoMfrQuXBg&oe=6B36E3F4",
+    "start": 2.51,
+    "dur": 1.35
+   },
+   "look": "wine storage",
+   "end": true,
+   "shows": "man pulling out drawer in kitchen"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDe3BcHpMJJA_2.mp4",
+   "dur": 1.4,
+   "own": true,
+   "donor": {
+    "id": "oiDe3BcHpMJJA",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQMXMQ2gp0RjsG6xMRDl8sG-KCboOTgZME4DybAh85SEk2VqQB8noBMw2C0X3T_QzWIerNi7AA5XLL_vd9FhG9hEHKoTqDlo2RFTO3A.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=8PgzVsOiCPAQ7kNvwHZjlYs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjExMTA2NzIxNjE4NzY3OCwiYXNzZXRfYWdlX2RheXMiOjY3LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=e191be4b71d2c176&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC84RDBEQzI3RkQ5OUQ0Nzk4OTVFODdGOTc0RUJGRTI5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0NFNDBGNUI0Q0ZBNjRCRDdBNTIyNEM2OURGQUJGNTUyX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACa8xKS4pIDABxUCKAJDMywXQDAiDEm6XjUYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VBsXZGHh-ormz2w9hc0ypgAf42HJa0lTomoNcnTi6t4da7X8RBiSHaO395F9SDvjMXK0mLXdFHIpIH4hl7VWi_S1f8b63fujADhXt7QMYc8wHz7jweJlUe8EMIo&oh=00_AQasECJcOryacsFiKrYck7fG1WMHjMyOvLpv9u8Sp5jOKQ&oe=6B36FF67",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "look": "hands installing",
+   "end": true,
+   "shows": "hands adjusting lazy susan shelf"
+  },
+  {
+   "src": "clients/26a7304c0e3af9d7703a/donor_oiDftFZN_DJdd_0_c.mp4",
+   "dur": 1.43,
+   "own": true,
+   "donor": {
+    "id": "oiDftFZN_DJdd",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsjZ1pFIAw-4QNgyPt6xncr82ADqcREwVoiwALx9IYUTym7Ad6GVE3NkaEg70bxwOSng3TG_1NdiaLWVo1uN9_LN_wsoOoYVjEBR8.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=3Q2k3WGLhSQQ7kNvwFi0hKW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwOTQ0MzIwMzQyODY4NTMsImFzc2V0X2FnZV9kYXlzIjo0NiwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjE5LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=e47a206ac715007a&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zMDhCNDhFRDBBQzE0OTk1QjZDNDhFOTZBNUNBNUJFNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0MwOTAxNUZBODBCNjREOEFBNDFCMTU3MDUwMUU0NTQ4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaKtIedyLKkQBUCKAJDMywXQDN8an752yMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=9KaQC00qvTMGvDgAAHrBMA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VKfMaGT8IUlUOmm8p5KBYScK82_d0maMhj4AAvv_eT3MF2264qVYluHhuP8K6_pId0JM5jIShXBZgDLhd2NBmSDtoG8e87L7czPIJv6das3viC6Smkdp-y91zBc&oh=00_AQb4fiyxtFw5phPniAQwtf6D8IBTPdUg2CJlwgAYbPRevA&oe=6B370772",
+    "start": 0.5,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "presenter",
+   "end": true,
+   "shows": "man in polo at kitchen island"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 90,
+  "parts": {
+   "hook": 17,
+   "relevance": 18,
+   "alive": 18,
+   "text": 14,
+   "match": 13,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [
+   "Voice line does not follow required script: 'Voice: One team designs it, builds it and installs it.'"
+  ],
+  "fix": "Re-record the voiceover line to say: 'One team designs it, builds it and installs it. Book your in-home consultation' as requested in the client notes.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "nostock:90"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0661,
+  "calls": 38,
+  "parts": {
+   "judge_once": 0.0136,
+   "script": 0.0114,
+   "edit_pass": 0.0085,
+   "_clean_windows": 0.0083,
+   "forbidden_drop": 0.0054,
+   "_donor_clips": 0.0053,
+   "idea_judge": 0.004,
+   "fit_filter": 0.0033,
+   "storyboard_check": 0.0026,
+   "seat_scores": 0.0025,
+   "viral": 0.0005,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002
+  }
+ }
+}

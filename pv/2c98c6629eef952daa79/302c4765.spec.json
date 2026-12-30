@@ -1,0 +1,310 @@
+{
+ "id": "2c98c6629eef952daa79",
+ "plan_usd": 0.032,
+ "company": "Bogatov Realty",
+ "lang": "ru",
+ "hook": "Сначала дом, потом квартира",
+ "lines": [
+  "В одном районе Майами дома действительно очень разные.",
+  "Здания собраны по районам с фото и планировками.",
+  "Выберите свой дом на bogatovrealty.com"
+ ],
+ "say": [
+  "В одном районе Майами дома действительно очень разные.",
+  "Здания собраны по районам с фото и планировками.",
+  "Выберите свой дом на bogatovrealty.com"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "shows": "Tall towers seen from below",
+   "cam": null,
+   "look": "building",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiCeCYdMbrIu1_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCeCYdMbrIu1",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNLU79-aOQxF1SZodE1tJhL3GcJQQxMcKfMpId2sCblP2ZVitEnnwE5bHa2vNRWK8PdvE9DSjwENMadSURiIBLixADIm0x2ONfrkFI.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=2Mr9tnoZ5v8Q7kNvwHDUYlb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTAyMzAxMTQ5ODMzNTMwMiwiYXNzZXRfYWdlX2RheXMiOjE2NzgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1de88d2391be644e&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMDQ5RTYwQkIxNDcwNDFGMDQ3ODM3RkVFQ0REMzY5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmjPGsz42b0QMVAigCQzMsF0A03bItDlYEGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJhOttizvXQv1MOpO0RR4G1fbPrdBn0_mMeXA814opDKql99T7qRYAVE5RbUbuLfBTD2iFYCtKJpuepP8h3bst7OIQ4YlVUfrQXA_7t80Df6SDkqMhWx2-3a8Bg&oh=00_AQYOBchGm05scWdRmucAlQIeMgj8JrjHT-XNXq0Fl5mVLQ&oe=6B36F7AF",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 4
+  },
+  {
+   "line": 1,
+   "shows": "Bay skyline with towers and water",
+   "cam": null,
+   "look": "skyline",
+   "end": true,
+   "src": "stock/pexels_28962905.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "Bay with boats and city edge",
+   "cam": null,
+   "look": "aerial",
+   "end": false,
+   "src": "stock/pexels_39402632.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "Pool and umbrella near beach",
+   "cam": null,
+   "look": "pool",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiCaJYlESN0C-_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCaJYlESN0C-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNanPhQ6jhwr5PZ34i683sehFOBkjecNdIAHvVC6TcDOXD-zeG-VSFxAorE1yIGCD9cP6eCW2Yn3srCGcqUKOfZoVfru_MvQhkJFog.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=crO1PSz8CHgQ7kNvwF0JL_G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzM3MDIyNDkxNjgzNzUyLCJhc3NldF9hZ2VfZGF5cyI6MTc3NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f0dc2d0eb69b85bf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzQ2OEFCRjI0NTVBOUZCQUZFMjhFMTQyNEMxOTFBRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HR2xVVmhCUzVmOEstbDhDQUJBdWQtZ19wMk5OYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0K6vnqWhmQEVAigCQzMsF0BDLtkWhysCGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNkNgtkUXhu86mA1EKq2-S6tRVJi2ezZaSdqVmQ9dbf860bmF5O1EaWXL_q5fp5xccLGB7TZqo5psRkEjwrTD0QSBV4P2bKEqXmbp6GtEo3Tp7nq7n1K0Fwua5M&oh=00_AQZAVL92lGd7giTMLqPVj6wOvY_wda5jd5Fkvf8wx0yhmg&oe=6B36EB4E",
+    "start": 16.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "line": 0,
+   "shows": "Glass tower facade close-up",
+   "cam": null,
+   "look": "building",
+   "end": true,
+   "src": "stock/pexels_37461913.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 0,
+   "shows": "Tower facade with palms and pool",
+   "cam": null,
+   "look": "building",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiCaJYlESN0C-_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCaJYlESN0C-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNanPhQ6jhwr5PZ34i683sehFOBkjecNdIAHvVC6TcDOXD-zeG-VSFxAorE1yIGCD9cP6eCW2Yn3srCGcqUKOfZoVfru_MvQhkJFog.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=crO1PSz8CHgQ7kNvwF0JL_G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzM3MDIyNDkxNjgzNzUyLCJhc3NldF9hZ2VfZGF5cyI6MTc3NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f0dc2d0eb69b85bf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzQ2OEFCRjI0NTVBOUZCQUZFMjhFMTQyNEMxOTFBRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HR2xVVmhCUzVmOEstbDhDQUJBdWQtZ19wMk5OYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0K6vnqWhmQEVAigCQzMsF0BDLtkWhysCGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNkNgtkUXhu86mA1EKq2-S6tRVJi2ezZaSdqVmQ9dbf860bmF5O1EaWXL_q5fp5xccLGB7TZqo5psRkEjwrTD0QSBV4P2bKEqXmbp6GtEo3Tp7nq7n1K0Fwua5M&oh=00_AQZAVL92lGd7giTMLqPVj6wOvY_wda5jd5Fkvf8wx0yhmg&oe=6B36EB4E",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 4,
+   "crop": [
+    0.0,
+    0.0897916666666667
+   ]
+  },
+  {
+   "line": 0,
+   "shows": "Palms above beach and ocean",
+   "cam": null,
+   "look": "beach",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiCeCYdMbrIu1_3.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCeCYdMbrIu1",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNLU79-aOQxF1SZodE1tJhL3GcJQQxMcKfMpId2sCblP2ZVitEnnwE5bHa2vNRWK8PdvE9DSjwENMadSURiIBLixADIm0x2ONfrkFI.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=2Mr9tnoZ5v8Q7kNvwHDUYlb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTAyMzAxMTQ5ODMzNTMwMiwiYXNzZXRfYWdlX2RheXMiOjE2NzgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1de88d2391be644e&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMDQ5RTYwQkIxNDcwNDFGMDQ3ODM3RkVFQ0REMzY5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmjPGsz42b0QMVAigCQzMsF0A03bItDlYEGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJhOttizvXQv1MOpO0RR4G1fbPrdBn0_mMeXA814opDKql99T7qRYAVE5RbUbuLfBTD2iFYCtKJpuepP8h3bst7OIQ4YlVUfrQXA_7t80Df6SDkqMhWx2-3a8Bg&oh=00_AQYOBchGm05scWdRmucAlQIeMgj8JrjHT-XNXq0Fl5mVLQ&oe=6B36F7AF",
+    "start": 12.0,
+    "dur": 2.0
+   },
+   "free": "top",
+   "own": true,
+   "strength": 4
+  },
+  {
+   "line": 0,
+   "shows": "Pool with blue umbrella and palms",
+   "cam": null,
+   "look": "pool",
+   "end": true,
+   "src": "clients/2c98c6629eef952daa79/donor_oiCaJYlESN0C-_1.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiCaJYlESN0C-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNanPhQ6jhwr5PZ34i683sehFOBkjecNdIAHvVC6TcDOXD-zeG-VSFxAorE1yIGCD9cP6eCW2Yn3srCGcqUKOfZoVfru_MvQhkJFog.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=crO1PSz8CHgQ7kNvwF0JL_G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzM3MDIyNDkxNjgzNzUyLCJhc3NldF9hZ2VfZGF5cyI6MTc3NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f0dc2d0eb69b85bf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzQ2OEFCRjI0NTVBOUZCQUZFMjhFMTQyNEMxOTFBRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HR2xVVmhCUzVmOEstbDhDQUJBdWQtZ19wMk5OYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0K6vnqWhmQEVAigCQzMsF0BDLtkWhysCGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNkNgtkUXhu86mA1EKq2-S6tRVJi2ezZaSdqVmQ9dbf860bmF5O1EaWXL_q5fp5xccLGB7TZqo5psRkEjwrTD0QSBV4P2bKEqXmbp6GtEo3Tp7nq7n1K0Fwua5M&oh=00_AQZAVL92lGd7giTMLqPVj6wOvY_wda5jd5Fkvf8wx0yhmg&oe=6B36EB4E",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 3
+  }
+ ],
+ "stock_queries": [
+  "miami luxury condo highrise aerial waterfront",
+  "modern residential architecture balcony sunny daylight",
+  "luxury apartment interior layout floor plan views"
+ ],
+ "llm_usd": 0.0614,
+ "niche": "real estate",
+ "hookscore": 46.8,
+ "ideascore": 53,
+ "engine": "fish",
+ "fish_voice": "48ec28a45588422b977a86460c11977f",
+ "end_text": [
+  "Выберите свой дом на bog",
+  "bogatovrealty.com"
+ ],
+ "ad_end": true,
+ "end": "Выберите свой дом на bogatovrealty.com",
+ "palette": {
+  "key": "cf5d5d",
+  "band": "c33434",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "cf5d5d",
+  "band": "c33434"
+ },
+ "why": "Серия по каталогу районов и зданий. Скрипт в точности исполняет комментарий клиента: сохранён исходный хук, убрано название компании из голоса, раскрыта разница зданий по районам и поставлен требуемый призыв.",
+ "rules": "The client's request for this video (must be visible on screen): Кадры и хук оставить. Имя компании голосом не произносить. Текст: В одном районе Майами дома очень разные. Здания собраны по районам, с фото и планировками. Затем призыв из правил полностью.\nЯзык голоса и всех надписей: русский. Призыв: «Выберите свой дом на bogatovrealty.com». Первый титр дословно: Сначала дом, потом квартира. Без мемов, наклеек, животных и знаменитостей. Не брать кадры с клиентами компании и отзывы. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Не повторять низкие цены из описания сайта. Не называть цены, доходность, наличие квартир (каталог старый, файлы фото 2015 года по ссылкам похожи на архив). Не выдавать здания за объекты, которые агентство сейчас продаёт. Число лет опыта на сайте не названо.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «Кадры и хук оставить. Имя компании голосом не произносить. Текст: В одном районе Майами дома очень разные. Здания собраны по районам, с фото и планировками. Затем призыв из правил полностью.»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "realty2",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiCaJYlESN0C-_2.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiCaJYlESN0C-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNanPhQ6jhwr5PZ34i683sehFOBkjecNdIAHvVC6TcDOXD-zeG-VSFxAorE1yIGCD9cP6eCW2Yn3srCGcqUKOfZoVfru_MvQhkJFog.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=crO1PSz8CHgQ7kNvwF0JL_G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzM3MDIyNDkxNjgzNzUyLCJhc3NldF9hZ2VfZGF5cyI6MTc3NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f0dc2d0eb69b85bf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzQ2OEFCRjI0NTVBOUZCQUZFMjhFMTQyNEMxOTFBRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HR2xVVmhCUzVmOEstbDhDQUJBdWQtZ19wMk5OYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0K6vnqWhmQEVAigCQzMsF0BDLtkWhysCGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNkNgtkUXhu86mA1EKq2-S6tRVJi2ezZaSdqVmQ9dbf860bmF5O1EaWXL_q5fp5xccLGB7TZqo5psRkEjwrTD0QSBV4P2bKEqXmbp6GtEo3Tp7nq7n1K0Fwua5M&oh=00_AQZAVL92lGd7giTMLqPVj6wOvY_wda5jd5Fkvf8wx0yhmg&oe=6B36EB4E",
+    "start": 16.0,
+    "dur": 2.0
+   },
+   "look": "pool",
+   "end": true,
+   "shows": "Pool and umbrella near beach"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiCeCYdMbrIu1_0.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiCeCYdMbrIu1",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNLU79-aOQxF1SZodE1tJhL3GcJQQxMcKfMpId2sCblP2ZVitEnnwE5bHa2vNRWK8PdvE9DSjwENMadSURiIBLixADIm0x2ONfrkFI.mp4?_nc_cat=110&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=2Mr9tnoZ5v8Q7kNvwHDUYlb&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTAyMzAxMTQ5ODMzNTMwMiwiYXNzZXRfYWdlX2RheXMiOjE2NzgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoyMCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=1de88d2391be644e&_nc_vs=HBkcFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9EMDQ5RTYwQkIxNDcwNDFGMDQ3ODM3RkVFQ0REMzY5Ql92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAmjPGsz42b0QMVAigCQzMsF0A03bItDlYEGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VJhOttizvXQv1MOpO0RR4G1fbPrdBn0_mMeXA814opDKql99T7qRYAVE5RbUbuLfBTD2iFYCtKJpuepP8h3bst7OIQ4YlVUfrQXA_7t80Df6SDkqMhWx2-3a8Bg&oh=00_AQYOBchGm05scWdRmucAlQIeMgj8JrjHT-XNXq0Fl5mVLQ&oe=6B36F7AF",
+    "start": 0.0,
+    "dur": 2.0
+   },
+   "look": "building",
+   "end": true,
+   "shows": "Tall towers seen from below"
+  },
+  {
+   "src": "stock/pexels_28962905.mp4",
+   "ss": 1,
+   "dur": 1.14,
+   "look": "skyline",
+   "end": true,
+   "shows": "Bay skyline with towers and water"
+  },
+  {
+   "src": "stock/pexels_39402632.mp4",
+   "ss": 1,
+   "dur": 1.26,
+   "speed": 1.7,
+   "look": "aerial",
+   "shows": "Bay with boats and city edge"
+  },
+  {
+   "src": "stock/pexels_37461913.mp4",
+   "ss": 1,
+   "dur": 1.22,
+   "look": "building",
+   "end": true,
+   "shows": "Glass tower facade close-up"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiCaJYlESN0C-_0_c.mp4",
+   "dur": 1.18,
+   "own": true,
+   "donor": {
+    "id": "oiCaJYlESN0C-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNanPhQ6jhwr5PZ34i683sehFOBkjecNdIAHvVC6TcDOXD-zeG-VSFxAorE1yIGCD9cP6eCW2Yn3srCGcqUKOfZoVfru_MvQhkJFog.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=crO1PSz8CHgQ7kNvwF0JL_G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzM3MDIyNDkxNjgzNzUyLCJhc3NldF9hZ2VfZGF5cyI6MTc3NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f0dc2d0eb69b85bf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzQ2OEFCRjI0NTVBOUZCQUZFMjhFMTQyNEMxOTFBRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HR2xVVmhCUzVmOEstbDhDQUJBdWQtZ19wMk5OYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0K6vnqWhmQEVAigCQzMsF0BDLtkWhysCGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNkNgtkUXhu86mA1EKq2-S6tRVJi2ezZaSdqVmQ9dbf860bmF5O1EaWXL_q5fp5xccLGB7TZqo5psRkEjwrTD0QSBV4P2bKEqXmbp6GtEo3Tp7nq7n1K0Fwua5M&oh=00_AQZAVL92lGd7giTMLqPVj6wOvY_wda5jd5Fkvf8wx0yhmg&oe=6B36EB4E",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "look": "building",
+   "end": true,
+   "shows": "Tower facade with palms and pool"
+  },
+  {
+   "src": "clients/2c98c6629eef952daa79/donor_oiCaJYlESN0C-_1.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiCaJYlESN0C-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQNanPhQ6jhwr5PZ34i683sehFOBkjecNdIAHvVC6TcDOXD-zeG-VSFxAorE1yIGCD9cP6eCW2Yn3srCGcqUKOfZoVfru_MvQhkJFog.mp4?_nc_cat=101&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=crO1PSz8CHgQ7kNvwF0JL_G&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzM3MDIyNDkxNjgzNzUyLCJhc3NldF9hZ2VfZGF5cyI6MTc3NSwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM4LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f0dc2d0eb69b85bf&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8xNzQ2OEFCRjI0NTVBOUZCQUZFMjhFMTQyNEMxOTFBRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HR2xVVmhCUzVmOEstbDhDQUJBdWQtZ19wMk5OYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm0K6vnqWhmQEVAigCQzMsF0BDLtkWhysCGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=ZnZr0Nn_J_QhLY6R4KAzxw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNkNgtkUXhu86mA1EKq2-S6tRVJi2ezZaSdqVmQ9dbf860bmF5O1EaWXL_q5fp5xccLGB7TZqo5psRkEjwrTD0QSBV4P2bKEqXmbp6GtEo3Tp7nq7n1K0Fwua5M&oh=00_AQZAVL92lGd7giTMLqPVj6wOvY_wda5jd5Fkvf8wx0yhmg&oe=6B36EB4E",
+    "start": 6.5,
+    "dur": 2.0
+   },
+   "look": "pool",
+   "end": true,
+   "shows": "Pool with blue umbrella and palms"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 89,
+  "parts": {
+   "hook": 16,
+   "relevance": 18,
+   "alive": 17,
+   "text": 14,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Ролик полностью соответствует брифу и всем инструкциям клиента.",
+  "attempts": 1,
+  "ladder": [
+   "base:89"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0453,
+  "calls": 34,
+  "parts": {
+   "script": 0.0115,
+   "edit_pass": 0.0061,
+   "_clean_windows": 0.0051,
+   "_donor_clips": 0.0046,
+   "idea_judge": 0.0045,
+   "storyboard_check": 0.0036,
+   "judge_once": 0.0024,
+   "fit_filter": 0.0023,
+   "forbidden_drop": 0.0022,
+   "seat_scores": 0.0014,
+   "viral": 0.0005,
+   "style_pick": 0.0004,
+   "place_of": 0.0002,
+   "brand_latin": 0.0002,
+   "style_judge": 0.0002,
+   "stress": 0.0001
+  }
+ }
+}

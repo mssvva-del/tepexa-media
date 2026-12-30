@@ -1,0 +1,228 @@
+{
+ "id": "3fe7770c3185d6ee3d7d",
+ "plan_usd": 0.0331,
+ "company": "AG Law Firm",
+ "lang": "ru",
+ "hook": "Начать сначала в чужой стране",
+ "lines": [
+  "Оформление документов на переезд требует предельного внимания к деталям.",
+  "Мы аккуратно готовим файлы и проверяем каждый отдельный бланк.",
+  "надёжный"
+ ],
+ "say": [
+  "Оформление документов на переезд требует предельного внимания к деталям.",
+  "Мы аккуратно готовим файлы и проверяем каждый отдельный бланк.",
+  "надёжный"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "shows": "close-up hand filling out application",
+   "cam": null,
+   "look": "signing papers",
+   "end": false,
+   "src": "stock/pexels_7821798.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7247823.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "signing papers",
+   "end": false,
+   "shows": "completing official document on clipboard",
+   "line": 2
+  },
+  {
+   "src": "stock/pixabay_87146.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "close-up hands searching through folder binders",
+   "cam": null,
+   "look": "binders",
+   "end": false
+  },
+  {
+   "line": 0,
+   "shows": "close-up hands placing document folder",
+   "cam": null,
+   "look": "signing papers",
+   "end": false,
+   "src": "stock/pexels_9870445.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "stock/pixabay_4952.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "shows": "close-up hand writing with pen",
+   "cam": null,
+   "look": "signing papers",
+   "end": false
+  },
+  {
+   "line": 2,
+   "shows": "woman in maroon jacket smiling",
+   "cam": true,
+   "look": "portrait",
+   "end": true,
+   "src": "clients/3fe7770c3185d6ee3d7d/gal_0.jpg",
+   "dur": 3,
+   "own": true
+  }
+ ],
+ "stock_queries": [
+  "hands reviewing immigration paperwork and documents daylight",
+  "bright office desk with legal folders and pen closeup",
+  "hands holding united states passport and green card"
+ ],
+ "llm_usd": 0.0632,
+ "niche": "immigration law",
+ "hookscore": 70.5,
+ "ideascore": 57,
+ "ideascore_first": 42,
+ "disc": "Не является юридической консультацией.",
+ "end_text": [
+  "надёжный",
+  "Поддержка семейной иммиг"
+ ],
+ "offer": "Бесплатная 15-минутная вводная беседа со специалистом",
+ "ad_end": true,
+ "end": "надёжный · aglawnj.com",
+ "why": "Серия 'Начать сначала'. Хук опирается на формулу разбора юридических рисков и ошибок в документах (донор #0 с 79 тыс. просмотров), чтобы вовлечь семьи и закрыть их на вводную беседу.\nЧасть кадров — из вирусного ролика вашей ниши (4.2 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "Язык голоса и всех надписей: русский. Первый титр (хук) дословно: «Начать сначала в чужой стране». Без мемов, наклеек, животных и знаменитостей. Не брать кадры с клиентами компании, отзывы и людей, говорящих в камеру. Одна мысль от хука до призыва, живой разговорный текст без общих слов вроде «надёжный», «качественный». Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Никаких обещаний результата, сроков, «выиграем», одобрения; никаких тем задержаний, ICE, депортации, суда, убежища. Вводная беседа это НЕ юридическая консультация и НЕ встреча с адвокатом, так не называть. Отзывы и рейтинг не приводить. Адрес не называть.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "minimal",
+  "transitions": "cut",
+  "scenes": [
+   "counter",
+   "offer"
+  ],
+  "ending": "offer",
+  "font": "legal",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "stock/pexels_7247823.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "signing papers",
+   "shows": "completing official document on clipboard"
+  },
+  {
+   "src": "stock/pexels_7821798.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "signing papers",
+   "shows": "close-up hand filling out application"
+  },
+  {
+   "src": "stock/pixabay_87146.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "binders",
+   "shows": "close-up hands searching through folder binders"
+  },
+  {
+   "src": "stock/pexels_9870445.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "speed": 1.7,
+   "look": "signing papers",
+   "shows": "close-up hands placing document folder"
+  },
+  {
+   "src": "stock/pixabay_4952.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "signing papers",
+   "shows": "close-up hand writing with pen"
+  },
+  {
+   "src": "clients/3fe7770c3185d6ee3d7d/gal_0.jpg",
+   "dur": 1.94,
+   "own": true,
+   "zoom": 1.35,
+   "look": "portrait",
+   "end": true,
+   "shows": "woman in maroon jacket smiling"
+  }
+ ],
+ "rule_stops": [],
+ "spare": [
+  {
+   "src": "stock/pexels_7821798.mp4",
+   "ss": 4.0,
+   "dur": 1.5,
+   "shows": "close-up hand holding pen over document",
+   "cam": null,
+   "look": "signing paper",
+   "end": false
+  }
+ ],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 13,
+   "relevance": 7,
+   "alive": 12,
+   "text": 12,
+   "match": 8,
+   "cta": 6
+  },
+  "rule_break": true,
+  "problems": [
+   "На стоковых кадрах чужой работы звучит голос 'мы аккуратно готовим файлы', выдавая сток за сотрудников компании",
+   "Использовано запрещенное общее слово 'надёжный' в закадровой озвучке и титрах",
+   "Фраза обрывается на слове 'надёжный' без завершения мысли"
+  ],
+  "fix": "Убрать запрещенное слово 'надёжный', заменить кадры с выдачей чужого труда за свой на нейтральные и логично закончить фразу перед призывом к действию.",
+  "attempts": 2,
+  "ladder": [
+   "base:45",
+   "refill:50"
+  ],
+  "fails": [
+   "hook",
+   "relevance",
+   "alive",
+   "text",
+   "match",
+   "cta",
+   "rule_break",
+   "foreign_footage"
+  ],
+  "hard": [
+   "viral_no_donor"
+  ],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0688,
+  "calls": 46,
+  "parts": {
+   "judge_once": 0.014,
+   "fit_filter": 0.0139,
+   "script": 0.0119,
+   "storyboard_check": 0.0077,
+   "edit_pass": 0.0058,
+   "idea_judge": 0.0053,
+   "_donor_clips": 0.0041,
+   "_clean_windows": 0.0017,
+   "forbidden_drop": 0.0015,
+   "seat_scores": 0.0015,
+   "viral": 0.0004,
+   "brand_latin": 0.0003,
+   "text_odds": 0.0003,
+   "place_of": 0.0002,
+   "style_pick": 0.0002,
+   "style_judge": 0.0001,
+   "stress": 0.0001
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_luz",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿En casa, perfecta, y en la calle, no?",
+ "lines": [
+  "Es la luz del baño.",
+  "Ponte frente a una ventana,",
+  "con la luz en la cara, no detrás.",
+  "¿Dónde te maquillas tú?"
+ ],
+ "caption": "En casa, perfecta. En la calle… no 😅 Es la luz: ponte frente a una ventana. ¿Dónde te maquillas tú?\n\n#maquillajenatural #tipsdemaquillaje #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch7",
+ "date": "2027-01-09 10:47 UTC",
+ "qa": {
+  "pass": true,
+  "score": 89,
+  "note": "gate 30.12"
+ }
+}

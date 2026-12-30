@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_vieja",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu brocha ya pide jubilarse?",
+ "lines": [
+  "Uno: suelta pelos.",
+  "Dos: pincha la piel.",
+  "Tres: perdió la forma.",
+  "¿Cuántas señales tiene la tuya?"
+ ],
+ "caption": "3 señales de que tu brocha pide jubilarse 👵 Suelta pelos, pincha o perdió la forma. ¿Cuántas tiene la tuya?\n\n#cuidadodebrochas #tipsdemaquillaje #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "fact",
+ "style": "new format batch7",
+ "date": "2027-01-12 10:29 UTC",
+ "qa": {
+  "pass": true,
+  "score": 87,
+  "note": "gate 30.12"
+ }
+}

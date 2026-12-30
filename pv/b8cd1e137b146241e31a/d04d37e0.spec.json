@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_humeda",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu sombra metálica queda apagada?",
+ "lines": [
+  "Humedece un poco la brocha.",
+  "Carga el color",
+  "y presiona, no arrastres.",
+  "¿Seca o húmeda?"
+ ],
+ "caption": "¿Tu sombra metálica queda apagada? ✨ Humedece un poco la brocha, carga y presiona. ¿Tú, seca o húmeda?\n\n#sombrasmetalicas #maquillajedeojos #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch7",
+ "date": "2027-01-10 18:36 UTC",
+ "qa": {
+  "pass": true,
+  "score": 87,
+  "note": "gate 30.12"
+ }
+}

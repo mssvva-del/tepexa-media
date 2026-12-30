@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_tarrito",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Has visto este tarrito con un número?",
+ "lines": [
+  "Son los meses que dura",
+  "desde que lo abres.",
+  "Doce eme: un año.",
+  "¿El tuyo ya caducó?"
+ ],
+ "caption": "¿Sabías qué significa el tarrito abierto con «12M»? 👀 Son los meses que dura tu producto desde que lo abres. ¿El tuyo ya caducó?\n\n#cosmetica #paletadesombras #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "fact",
+ "style": "new format batch7",
+ "date": "2027-01-08 18:13 UTC",
+ "qa": {
+  "pass": true,
+  "score": 81,
+  "note": "gate 30.12"
+ }
+}

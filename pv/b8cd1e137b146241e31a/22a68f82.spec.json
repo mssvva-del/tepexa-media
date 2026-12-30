@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_bolso",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Llevas la brocha suelta en el bolso?",
+ "lines": [
+  "Coge polvo y migas,",
+  "y se le doblan las puntas.",
+  "Mejor en una funda.",
+  "¿Cómo está la tuya ahora mismo?"
+ ],
+ "caption": "¿Llevas la brocha suelta en el bolso? 👜 Polvo, migas y puntas dobladas. Mejor en una funda. ¿Cómo está la tuya ahora mismo?\n\n#neceser #cuidadodebrochas #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "fact",
+ "style": "new format batch7",
+ "date": "2027-01-12 18:04 UTC",
+ "qa": {
+  "pass": true,
+  "score": 86,
+  "note": "gate 30.12"
+ }
+}

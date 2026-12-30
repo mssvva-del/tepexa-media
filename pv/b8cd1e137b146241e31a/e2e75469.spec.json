@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_dosbrochas",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Usas la misma brocha para todo?",
+ "lines": [
+  "La plana pone el color.",
+  "La esponjosa lo difumina.",
+  "Con las dos, cero manchas.",
+  "¿Cuál te falta?"
+ ],
+ "caption": "¿La misma brocha para todo? 🖌️ La plana pone el color, la esponjosa lo difumina. ¿Cuál te falta?\n\n#sombrasdeojos #brochasdeojos #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch7",
+ "date": "2027-01-07 10:34 UTC",
+ "qa": {
+  "pass": true,
+  "score": 89,
+  "note": "gate 30.12"
+ }
+}

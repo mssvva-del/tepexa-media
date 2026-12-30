@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_inicioceja",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tu ceja parece un bloque?",
+ "lines": [
+  "Error: empezar por delante.",
+  "Empieza por la mitad,",
+  "sigue hacia la punta",
+  "y deja el inicio para el final. ¿Te pasa?"
+ ],
+ "caption": "¿Tu ceja parece un bloque? 🤨 Empieza por la mitad, sigue hacia la punta y deja el inicio para el final. ¿Te pasa?\n\n#cejas #cejasperfectas #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch7",
+ "date": "2027-01-10 10:16 UTC",
+ "qa": {
+  "pass": true,
+  "score": 81,
+  "note": "gate 30.12"
+ }
+}

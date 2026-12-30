@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_fria",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Lavas tus brochas con agua caliente?",
+ "lines": [
+  "Error: usa agua tibia.",
+  "Jabón suave, solo en las puntas,",
+  "y aclara hasta que salga limpia.",
+  "¿Cada cuánto las lavas tú?"
+ ],
+ "caption": "¿Lavas tus brochas con agua caliente? 💧 Mejor tibia, con jabón suave y solo en las puntas. ¿Cada cuánto las lavas tú?\n\n#limpiezadebrochas #cuidadodebrochas #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "fact",
+ "style": "new format batch7",
+ "date": "2027-01-11 10:53 UTC",
+ "qa": {
+  "pass": true,
+  "score": 90,
+  "note": "gate 30.12"
+ }
+}

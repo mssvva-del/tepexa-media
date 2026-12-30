@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_colorojos",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿De qué color son tus ojos?",
+ "lines": [
+  "Azules: cobre.",
+  "Verdes: ciruela.",
+  "Marrones: azul o bronce.",
+  "¿Cuál es tu combinación?"
+ ],
+ "caption": "¿De qué color son tus ojos? 👁️ Azules con cobre, verdes con ciruela, marrones con azul o bronce. Escribe tu combinación 👇\n\n#colordeojos #sombrasdeojos #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "quiz",
+ "style": "new format batch7",
+ "date": "2027-01-06 18:22 UTC",
+ "qa": {
+  "pass": true,
+  "score": 79,
+  "note": "gate 30.12"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_colaceja",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Hasta dónde llega tu ceja?",
+ "lines": [
+  "Pon el mango de la brocha",
+  "de la nariz al final del ojo.",
+  "Ahí termina la ceja.",
+  "¿La tuya llega?"
+ ],
+ "caption": "¿Hasta dónde llega tu ceja? 📏 Pon el mango de la brocha de la nariz al final del ojo: ahí termina. ¿La tuya llega?\n\n#cejas #cejasperfectas #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch7",
+ "date": "2027-01-07 17:49 UTC",
+ "qa": {
+  "pass": true,
+  "score": 84,
+  "note": "gate 30.12"
+ }
+}

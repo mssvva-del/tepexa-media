@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_mate",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Brillo por todo el párpado?",
+ "lines": [
+  "En el pliegue, sombra mate:",
+  "da profundidad.",
+  "El brillo, solo en el centro.",
+  "¿Mate o brillo?"
+ ],
+ "caption": "¿Brillo por todo el párpado? ✨ Mate en el pliegue, brillo solo en el centro. ¿Equipo mate o brillo?\n\n#sombrasdeojos #maquillajedeojos #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch7",
+ "date": "2027-01-09 17:28 UTC",
+ "qa": {
+  "pass": true,
+  "score": 91,
+  "note": "gate 30.12"
+ }
+}

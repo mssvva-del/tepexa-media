@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_entrecolores",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿Tus sombras acaban todas marrones?",
+ "lines": [
+  "Es la brocha con el color anterior.",
+  "Pásala por una toalla seca",
+  "antes de cambiar de tono.",
+  "¿Lo hacías?"
+ ],
+ "caption": "¿Todas tus sombras acaban marrones? 🎨 Limpia la brocha en una toalla seca antes de cambiar de tono. ¿Lo hacías?\n\n#sombrasdeojos #paletadesombras #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch7",
+ "date": "2027-01-11 17:41 UTC",
+ "qa": {
+  "pass": true,
+  "score": 89,
+  "note": "gate 30.12"
+ }
+}

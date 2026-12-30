@@ -1,0 +1,22 @@
+{
+ "id": "enc_b7_ojosprimero",
+ "paid": true,
+ "company": "ENCANTO",
+ "lang": "es",
+ "hook": "¿La sombra se te cae en la mejilla?",
+ "lines": [
+  "Haz los ojos primero",
+  "y la base después.",
+  "Así limpias sin borrar nada.",
+  "¿Tú qué haces antes?"
+ ],
+ "caption": "¿La sombra se te cae en la mejilla? 😩 Haz los ojos primero y la base después: limpias sin borrar nada. ¿Tú qué haces antes?\n\n#maquillajedeojos #sombrasdeojos #maquillaje #trucosdemaquillaje #brochasdemaquillaje #encanto",
+ "kind": "trick",
+ "style": "new format batch7",
+ "date": "2027-01-08 10:21 UTC",
+ "qa": {
+  "pass": true,
+  "score": 90,
+  "note": "gate 30.12"
+ }
+}

@@ -1,0 +1,347 @@
+{
+ "id": "8db7a5d7bebd0d439097",
+ "plan_usd": 0.0353,
+ "company": "Demin Kitchen Atelier",
+ "lang": "en",
+ "hook": "Never choose a kitchen from a picture",
+ "lines": [
+  "Seeing cabinetry in person beats guessing from photos.",
+  "Explore lit cabinets and smooth modern storage systems.",
+  "Visit our showroom on Baltic Street, Brooklyn"
+ ],
+ "say": [
+  "Seeing cabinetry in person beats guessing from photos.",
+  "Explore lit cabinets and smooth modern storage systems.",
+  "Visit our showroom on Baltic Street, Brooklyn"
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "close-up: hand over cutlery drawer organizer",
+   "cam": null,
+   "look": "drawer",
+   "end": false,
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDg2nrGax1Z0_1_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDg2nrGax1Z0",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOA4VjKba8SLZJvbGkGSGMonJ4iDhoJzGuzAfr1HyoSMg0qDldw2TGLKrxNUjjobh1phkLsu4oPY4LRnmStdFhHxTI6pEnsjQ1Kb5U.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=ung4FZ1ImnYQ7kNvwG7R2hN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQxNTk4Nzg2NzA2NjgxNCwiYXNzZXRfYWdlX2RheXMiOjE4LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2298e696444fb8d8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FODg0OTA3RDFERjg0REQwODBDNzZDQUVFOThCM0VCNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VEMjg0MTQ5NDgyNzQ4OUQ4RTAwMEY1QjM5MkY1REM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8hpXdq_WDBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=XQB8W7yaJXt_wM-uyiRVXA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VLJtCiwkYHAtSinFfQDdoL4ONWhKWiXa9GQAA-rkGNPJVSa8xuFgZTslaAfSLGg9z1rdQvIqtwPbxrLbfr2iIL9k_SxvUB8CM3ioKehv-FpmQpBgU8HLEAej1aE&oh=00_AQbEyDTU73SQRf8A_ImdF180KT5cP-V8n3QvxkZ118ZHvw&oe=6B36FD69",
+    "start": 13.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 9,
+   "crop": [
+    0.32,
+    0.0
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "hand reaching into white shelves",
+   "cam": null,
+   "look": "shelving",
+   "end": false,
+   "src": "stock/pexels_39109119.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 2,
+   "shows": "wood corner cabinet opening",
+   "cam": null,
+   "look": "corner pullout",
+   "end": false,
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDV_mONnkYg5_0_c_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDV_mONnkYg5",
+    "media": "https://scontent-lhr11-1.cdninstagram.com/o1/v/t16/f2/m69/AQOEjzH86XAyssbl76VBOZDq31VpiT4X5vCxPmA43mYEfaqCQlkyCZptAfc78FPCf1vT3ZRVDWRJrE3hoN6wG-kl.mp4?strext=1&_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_ohc=2nT83b1f-XkQ7kNvwGmpVDp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODg1NDUyNTE0NDgwODUsImFzc2V0X2FnZV9kYXlzIjoyODcsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=71bf856bc7f06cd0&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUDJBLWlhdElDVHpya1FEQUw3N1pzd21JUVVtYnNwVEFRQUYVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0FENDQyMEIxQkZDMzBBOEM5NDY2NjczQ0M3RTY1NTlGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq1JaUsOLGPxUCKAJDMywXQEVd0vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=_aemG92u4cJEV79laKG7aw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VF7h_OeOZV7IrdPELGCbrieqh0S__fGq0_a3Chw8gMv1kETs9GPc96nWk6oru5uB_qEUeFjrQKijjDAGpH7NXeoAMp2KNjow1dFM5O7m-RvyXbTXd50DQuru1jg&oh=00_AQaIDXFi_X_ERHscjvoNTFPME9I5Fuc1YyHC8QqsZL7MaA&oe=6B3ADD5F",
+    "start": 21.0,
+    "dur": 2.2,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 9,
+   "crop": [
+    0.116875,
+    0.0
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "hand opening white drawer",
+   "cam": null,
+   "look": "drawer",
+   "end": false,
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDdgwEI4xuYV_2_c.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDdgwEI4xuYV",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPf-DiGDldqlrRncxmz1TBdXW5b9NyALVAGE_QvF0HRdkeHHwr-3WBnWYMPQuZzlbrSJTnbwuLvojA8Peq9TfUULGBi2Gp3Gp3-Nu8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=m6vsRkriIDMQ7kNvwHKipSP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mzk2MTU0MTM1Mzk4MTQ0MCwiYXNzZXRfYWdlX2RheXMiOjEwMSwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjQzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f76a11b52e1ed14&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wQzRCNEY5NzZEQTk5MTFEOEJERTM1OUNBQjEyNkQ5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0E0NDUzNDY2MTVCNjNBMUY2RDVGRTk5NTY2NDNDRDlBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAmNaSh8CJDhUCKAJDMywXQEXEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=XQB8W7yaJXt_wM-uyiRVXA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VCGjSDZRiut20KOfhAIYZE7xXHNcu-OZ2MhE5tAXLodUQcC5ClLi9aYvSuZNVPqZWKYpi_oh8CZUJtJSxBkaT9LGn3ictHXOqnB4RnzYkTnetWfvvL-JazrSx-0&oh=00_AQYTE-ikwZhMHHXAsJ4FUbfKg9HzkboFt9AB7DlvTm0ZOA&oe=6B36F3F9",
+    "start": 21.87,
+    "dur": 1.35,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8,
+   "crop": [
+    0.36895833333333333,
+    0.0
+   ]
+  },
+  {
+   "line": 1,
+   "shows": "close-up: hands by lit glass cabinet",
+   "cam": null,
+   "look": "cabinet",
+   "end": false,
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDg2nrGax1Z0_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDg2nrGax1Z0",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOA4VjKba8SLZJvbGkGSGMonJ4iDhoJzGuzAfr1HyoSMg0qDldw2TGLKrxNUjjobh1phkLsu4oPY4LRnmStdFhHxTI6pEnsjQ1Kb5U.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=ung4FZ1ImnYQ7kNvwG7R2hN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQxNTk4Nzg2NzA2NjgxNCwiYXNzZXRfYWdlX2RheXMiOjE4LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2298e696444fb8d8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FODg0OTA3RDFERjg0REQwODBDNzZDQUVFOThCM0VCNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VEMjg0MTQ5NDgyNzQ4OUQ4RTAwMEY1QjM5MkY1REM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8hpXdq_WDBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=XQB8W7yaJXt_wM-uyiRVXA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VLJtCiwkYHAtSinFfQDdoL4ONWhKWiXa9GQAA-rkGNPJVSa8xuFgZTslaAfSLGg9z1rdQvIqtwPbxrLbfr2iIL9k_SxvUB8CM3ioKehv-FpmQpBgU8HLEAej1aE&oh=00_AQbEyDTU73SQRf8A_ImdF180KT5cP-V8n3QvxkZ118ZHvw&oe=6B36FD69",
+    "start": 7.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8,
+   "crop": [
+    0.32052083333333337,
+    0.0
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "hands pulling drawer from white cabinet",
+   "cam": null,
+   "look": "pullout",
+   "end": false,
+   "src": "stock/pexels_39109105.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 2,
+   "shows": "white cabinet corner pullout opening",
+   "cam": null,
+   "look": "corner pullout",
+   "end": false,
+   "src": "stock/pexels_39109109.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 2,
+   "shows": "man opening base cabinet pullout",
+   "cam": null,
+   "look": "corner pullout",
+   "end": true,
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDV_mONnkYg5_2_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDV_mONnkYg5",
+    "media": "https://scontent-lhr11-1.cdninstagram.com/o1/v/t16/f2/m69/AQOEjzH86XAyssbl76VBOZDq31VpiT4X5vCxPmA43mYEfaqCQlkyCZptAfc78FPCf1vT3ZRVDWRJrE3hoN6wG-kl.mp4?strext=1&_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_ohc=2nT83b1f-XkQ7kNvwGmpVDp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODg1NDUyNTE0NDgwODUsImFzc2V0X2FnZV9kYXlzIjoyODcsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=71bf856bc7f06cd0&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUDJBLWlhdElDVHpya1FEQUw3N1pzd21JUVVtYnNwVEFRQUYVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0FENDQyMEIxQkZDMzBBOEM5NDY2NjczQ0M3RTY1NTlGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq1JaUsOLGPxUCKAJDMywXQEVd0vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=_aemG92u4cJEV79laKG7aw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VF7h_OeOZV7IrdPELGCbrieqh0S__fGq0_a3Chw8gMv1kETs9GPc96nWk6oru5uB_qEUeFjrQKijjDAGpH7NXeoAMp2KNjow1dFM5O7m-RvyXbTXd50DQuru1jg&oh=00_AQaIDXFi_X_ERHscjvoNTFPME9I5Fuc1YyHC8QqsZL7MaA&oe=6B3ADD5F",
+    "start": 27.5,
+    "dur": 2.2,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 9,
+   "crop": [
+    0.23145833333333332,
+    0.0
+   ]
+  }
+ ],
+ "stock_queries": [
+  "hand opening modern kitchen cabinet door close up",
+  "pull out kitchen corner organizer mechanism close up",
+  "kitchen cabinet drawer smooth glide soft close interior"
+ ],
+ "llm_usd": 0.0584,
+ "niche": "custom kitchens",
+ "hookscore": 53.6,
+ "ideascore": 76,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Visit our showroom on Ba",
+  "12 full displays"
+ ],
+ "offer": "Designer consultation with rough measurements or sketch",
+ "ad_end": true,
+ "end": "Visit our showroom on Baltic Street",
+ "why": "Series 1 Showroom Experience tailored strictly to client correction: title 'Never choose a kitchen from a picture' and focus on physical mechanics (12 displays, Blum hardware, drawer glides) without couples or catalog renders.",
+ "rules": "The client's request for this video (must be visible on screen): Remove both couples and catalog renders. Use only the real showroom video from the website and the company's own live clips: doors, drawers, corner pullout, hands. Title: Never choose a kitchen from a picture. Keep voice and call to action.\nVoice and all on-screen text in English only. Call to action: \"Visit our showroom on Baltic Street, Brooklyn\". On-screen title, word for word: Never choose a kitchen from a picture No memes, stickers, animals or celebrities. No footage of the company's customers or testimonials. Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Каталожные картинки и возможные рендеры не выдавать за выполненные работы. Без цен, best price, срока 10 недель и обещаний. Шуточные Shorts и чужие звуки из них не брать. Real showroom footage: https://deminkitchenatelier.com/wp-content/themes/astra-child/showroom-assets/showroom-hero-1080.mp4 . No catalog renders, no couples.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «Remove both couples and catalog renders. Use only the real showroom video from the website and the company's own live clips: doors, drawers, corner pullout, hands. Title: Never choose a kitchen from a picture. Keep voice and call to action.»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "card",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDg2nrGax1Z0_1_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDg2nrGax1Z0",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOA4VjKba8SLZJvbGkGSGMonJ4iDhoJzGuzAfr1HyoSMg0qDldw2TGLKrxNUjjobh1phkLsu4oPY4LRnmStdFhHxTI6pEnsjQ1Kb5U.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=ung4FZ1ImnYQ7kNvwG7R2hN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQxNTk4Nzg2NzA2NjgxNCwiYXNzZXRfYWdlX2RheXMiOjE4LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2298e696444fb8d8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FODg0OTA3RDFERjg0REQwODBDNzZDQUVFOThCM0VCNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VEMjg0MTQ5NDgyNzQ4OUQ4RTAwMEY1QjM5MkY1REM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8hpXdq_WDBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=XQB8W7yaJXt_wM-uyiRVXA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VLJtCiwkYHAtSinFfQDdoL4ONWhKWiXa9GQAA-rkGNPJVSa8xuFgZTslaAfSLGg9z1rdQvIqtwPbxrLbfr2iIL9k_SxvUB8CM3ioKehv-FpmQpBgU8HLEAej1aE&oh=00_AQbEyDTU73SQRf8A_ImdF180KT5cP-V8n3QvxkZ118ZHvw&oe=6B36FD69",
+    "start": 13.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "drawer",
+   "shows": "close-up: hand over cutlery drawer organizer"
+  },
+  {
+   "src": "stock/pexels_39109119.mp4",
+   "ss": 1,
+   "dur": 1.35,
+   "look": "shelving",
+   "shows": "hand reaching into white shelves"
+  },
+  {
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDV_mONnkYg5_0_c_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDV_mONnkYg5",
+    "media": "https://scontent-lhr11-1.cdninstagram.com/o1/v/t16/f2/m69/AQOEjzH86XAyssbl76VBOZDq31VpiT4X5vCxPmA43mYEfaqCQlkyCZptAfc78FPCf1vT3ZRVDWRJrE3hoN6wG-kl.mp4?strext=1&_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_ohc=2nT83b1f-XkQ7kNvwGmpVDp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODg1NDUyNTE0NDgwODUsImFzc2V0X2FnZV9kYXlzIjoyODcsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=71bf856bc7f06cd0&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUDJBLWlhdElDVHpya1FEQUw3N1pzd21JUVVtYnNwVEFRQUYVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0FENDQyMEIxQkZDMzBBOEM5NDY2NjczQ0M3RTY1NTlGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq1JaUsOLGPxUCKAJDMywXQEVd0vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=_aemG92u4cJEV79laKG7aw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VF7h_OeOZV7IrdPELGCbrieqh0S__fGq0_a3Chw8gMv1kETs9GPc96nWk6oru5uB_qEUeFjrQKijjDAGpH7NXeoAMp2KNjow1dFM5O7m-RvyXbTXd50DQuru1jg&oh=00_AQaIDXFi_X_ERHscjvoNTFPME9I5Fuc1YyHC8QqsZL7MaA&oe=6B3ADD5F",
+    "start": 21.0,
+    "dur": 2.2,
+    "band": "bottom"
+   },
+   "look": "corner pullout",
+   "shows": "wood corner cabinet opening"
+  },
+  {
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDdgwEI4xuYV_2_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDdgwEI4xuYV",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPf-DiGDldqlrRncxmz1TBdXW5b9NyALVAGE_QvF0HRdkeHHwr-3WBnWYMPQuZzlbrSJTnbwuLvojA8Peq9TfUULGBi2Gp3Gp3-Nu8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=m6vsRkriIDMQ7kNvwHKipSP&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6Mzk2MTU0MTM1Mzk4MTQ0MCwiYXNzZXRfYWdlX2RheXMiOjEwMSwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjQzLCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f76a11b52e1ed14&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wQzRCNEY5NzZEQTk5MTFEOEJERTM1OUNBQjEyNkQ5M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0E0NDUzNDY2MTVCNjNBMUY2RDVGRTk5NTY2NDNDRDlBX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaAmNaSh8CJDhUCKAJDMywXQEXEOVgQYk4YEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=XQB8W7yaJXt_wM-uyiRVXA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VCGjSDZRiut20KOfhAIYZE7xXHNcu-OZ2MhE5tAXLodUQcC5ClLi9aYvSuZNVPqZWKYpi_oh8CZUJtJSxBkaT9LGn3ictHXOqnB4RnzYkTnetWfvvL-JazrSx-0&oh=00_AQYTE-ikwZhMHHXAsJ4FUbfKg9HzkboFt9AB7DlvTm0ZOA&oe=6B36F3F9",
+    "start": 21.87,
+    "dur": 1.35,
+    "band": "bottom"
+   },
+   "look": "drawer",
+   "shows": "hand opening white drawer"
+  },
+  {
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDg2nrGax1Z0_0_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDg2nrGax1Z0",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQOA4VjKba8SLZJvbGkGSGMonJ4iDhoJzGuzAfr1HyoSMg0qDldw2TGLKrxNUjjobh1phkLsu4oPY4LRnmStdFhHxTI6pEnsjQ1Kb5U.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=ung4FZ1ImnYQ7kNvwG7R2hN&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQxNTk4Nzg2NzA2NjgxNCwiYXNzZXRfYWdlX2RheXMiOjE4LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=2298e696444fb8d8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9FODg0OTA3RDFERjg0REQwODBDNzZDQUVFOThCM0VCNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0VEMjg0MTQ5NDgyNzQ4OUQ4RTAwMEY1QjM5MkY1REM2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb8hpXdq_WDBRUCKAJDMywXQD4AAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=XQB8W7yaJXt_wM-uyiRVXA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VLJtCiwkYHAtSinFfQDdoL4ONWhKWiXa9GQAA-rkGNPJVSa8xuFgZTslaAfSLGg9z1rdQvIqtwPbxrLbfr2iIL9k_SxvUB8CM3ioKehv-FpmQpBgU8HLEAej1aE&oh=00_AQbEyDTU73SQRf8A_ImdF180KT5cP-V8n3QvxkZ118ZHvw&oe=6B36FD69",
+    "start": 7.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "cabinet",
+   "shows": "close-up: hands by lit glass cabinet"
+  },
+  {
+   "src": "stock/pexels_39109105.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "speed": 1.7,
+   "look": "pullout",
+   "shows": "hands pulling drawer from white cabinet"
+  },
+  {
+   "src": "stock/pexels_39109109.mp4",
+   "ss": 1,
+   "dur": 1.48,
+   "look": "corner pullout",
+   "shows": "white cabinet corner pullout opening"
+  },
+  {
+   "src": "clients/8db7a5d7bebd0d439097/donor_oiDV_mONnkYg5_2_c.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDV_mONnkYg5",
+    "media": "https://scontent-lhr11-1.cdninstagram.com/o1/v/t16/f2/m69/AQOEjzH86XAyssbl76VBOZDq31VpiT4X5vCxPmA43mYEfaqCQlkyCZptAfc78FPCf1vT3ZRVDWRJrE3hoN6wG-kl.mp4?strext=1&_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-lhr11-1.cdninstagram.com&_nc_ohc=2nT83b1f-XkQ7kNvwGmpVDp&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQUQuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTc4ODg1NDUyNTE0NDgwODUsImFzc2V0X2FnZV9kYXlzIjoyODcsInZpX3VzZWNhc2VfaWQiOjEyMzc0LCJkdXJhdGlvbl9zIjo0MiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=71bf856bc7f06cd0&_nc_vs=HBksFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HUDJBLWlhdElDVHpya1FEQUw3N1pzd21JUVVtYnNwVEFRQUYVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0FENDQyMEIxQkZDMzBBOEM5NDY2NjczQ0M3RTY1NTlGX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaq1JaUsOLGPxUCKAJDMywXQEVd0vGp--cYEmRhc2hfYmFzZWxpbmVfMV92MREAdfAHZazBAQA&_nc_gid=_aemG92u4cJEV79laKG7aw&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlEhUKAA&_nc_enc=VF7h_OeOZV7IrdPELGCbrieqh0S__fGq0_a3Chw8gMv1kETs9GPc96nWk6oru5uB_qEUeFjrQKijjDAGpH7NXeoAMp2KNjow1dFM5O7m-RvyXbTXd50DQuru1jg&oh=00_AQaIDXFi_X_ERHscjvoNTFPME9I5Fuc1YyHC8QqsZL7MaA&oe=6B3ADD5F",
+    "start": 27.5,
+    "dur": 2.2,
+    "band": "bottom"
+   },
+   "look": "corner pullout",
+   "end": true,
+   "shows": "man opening base cabinet pullout"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 17,
+   "relevance": 12,
+   "alive": 16,
+   "text": 14,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": true,
+  "problems": [
+   "The client explicitly instructed: 'Use only the real showroom video from the website and the company's own live clips', but 38% of the video uses third-party stock footage (including low-end kitchen cabinets)."
+  ],
+  "fix": "Replace all stock clips with Demin's authentic showroom footage and live hardware clips as specifically requested.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "nostock:50"
+  ],
+  "fails": [
+   "rule_break",
+   "foreign_footage"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0707,
+  "calls": 43,
+  "parts": {
+   "judge_once": 0.0176,
+   "script": 0.011,
+   "edit_pass": 0.0084,
+   "_clean_windows": 0.0081,
+   "_donor_clips": 0.0074,
+   "idea_judge": 0.0043,
+   "forbidden_drop": 0.0043,
+   "fit_filter": 0.0033,
+   "storyboard_check": 0.0029,
+   "seat_scores": 0.0021,
+   "viral": 0.0005,
+   "style_pick": 0.0004,
+   "place_of": 0.0002,
+   "style_judge": 0.0002
+  }
+ }
+}

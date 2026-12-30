@@ -1,0 +1,114 @@
+{
+ "id": "igor_v5",
+ "company": "E-Z Sell Realty",
+ "lang": "en",
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "niche": "real estate",
+ "hook": "The page your co-op board asked for:",
+ "lines": [
+  "The page your co-op board asked for:",
+  "In NYC the board can say no",
+  "and never tell you why",
+  "So don't hand them a reason",
+  "Send this to whoever still owes you a document"
+ ],
+ "say": [
+  "The page your co-op board asked for.",
+  "In New York City, the board can say no.",
+  "And never tell you why.",
+  "So don't hand them a reason.",
+  "Send this to whoever still owes you a document."
+ ],
+ "shots": [
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/d/7719581754780093726.mp4",
+   "ss": 5.33,
+   "dur": 1.1,
+   "zoom": 1.1
+  },
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/d/7719581754780093726.mp4",
+   "ss": 10.13,
+   "dur": 1.1,
+   "zoom": 1.12
+  },
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/o/hero_fast.mp4",
+   "ss": 0,
+   "dur": 1.17,
+   "zoom": 1.15
+  },
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/d/7719581754780093726.mp4",
+   "ss": 8.9,
+   "dur": 1.17,
+   "zoom": 1.25
+  },
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/d/7719581754780093726.mp4",
+   "ss": 11.0,
+   "dur": 0.97,
+   "zoom": 1.18
+  },
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/d/7719581754780093726.mp4",
+   "ss": 6.3,
+   "dur": 0.93,
+   "zoom": 1.18
+  },
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/d/7719581754780093726.mp4",
+   "ss": 7.5,
+   "dur": 1.1,
+   "zoom": 1.25
+  },
+  {
+   "src": "p/1031842_2.jpg",
+   "ss": 0,
+   "dur": 1.1,
+   "zoom": 1.38
+  },
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/d/7719581754780093726.mp4",
+   "ss": 10.5,
+   "dur": 1.2,
+   "zoom": 1.15
+  },
+  {
+   "src": "/Users/sergejmolodan/work/ezsell/d/7719581754780093726.mp4",
+   "ss": 5.5,
+   "dur": 1.2,
+   "zoom": 1.15
+  },
+  {
+   "src": "p/1076459_1.jpg",
+   "ss": 0,
+   "dur": 1.2,
+   "zoom": 1.38
+  }
+ ],
+ "disc": "General information, not legal advice",
+ "end": "E-Z Sell Realty, ezsellrealty.com",
+ "caption": "Your co-op board asked for one page. It is probably somewhere in your kitchen.\n\nIn New York City a co-op board can turn a buyer down and does not have to explain why. So do not hand them a reason: send a complete package.\n\nSince July 28, 2026, boards in buildings with 10+ units have 45 days to decide, counted from a complete application.\n\nBuying a co-op in Queens? Go through the package with E-Z Sell Realty before the board sees it: ezsellrealty.com\n\nGeneral information, not legal advice.\n\n#queensrealestate #coopnyc #regopark #nycrealestate #firsttimehomebuyer",
+ "qa": {
+  "pass": true,
+  "score": 89,
+  "looks": [
+   89
+  ],
+  "hard": [],
+  "parts": {
+   "hook": 17,
+   "relevance": 18,
+   "alive": 17,
+   "text": 14,
+   "match": 14,
+   "cta": 9
+  },
+  "why": [],
+  "problems": [],
+  "fix": ""
+ },
+ "why": "Живая сценка вместо объяснений: страница для совета кооператива забыта дома, а совет в Нью-Йорке может отказать, не называя причину. В кадре ваши объекты в Квинсе."
+}

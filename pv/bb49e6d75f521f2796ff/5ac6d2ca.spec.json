@@ -1,0 +1,290 @@
+{
+ "id": "bb49e6d75f521f2796ff",
+ "plan_usd": 0.0237,
+ "company": "Julia Sharifov, Esq.",
+ "lang": "en",
+ "hook": "One family. A stack of forms.",
+ "lines": [
+  "One wrong form can delay your green card application.",
+  "Immigration paperwork easily overwhelms even the most prepared families.",
+  "Julia Sharifov guides family and business petitions since 2003.",
+  "quality"
+ ],
+ "say": [
+  "One wrong form can delay your green card application.",
+  "Immigration paperwork easily overwhelms even the most prepared families.",
+  "Julia Sharifov guides family and business petitions since two thousand three.",
+  "quality"
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "hands signing papers at desk",
+   "cam": null,
+   "look": "desk paperwork",
+   "end": true,
+   "src": "stock/pexels_7247862.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "hands signing clipboard form",
+   "cam": null,
+   "look": "hands signing",
+   "end": true,
+   "src": "stock/pexels_7247823.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "line": 1,
+   "shows": "close-up hand writing on forms",
+   "cam": null,
+   "look": "hands writing",
+   "end": true,
+   "src": "stock/pexels_7821798.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "close-up hand writing, sticky notes",
+   "cam": null,
+   "look": "desk sticky notes",
+   "end": true,
+   "src": "stock/pexels_8970368.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "person signing papers at desk",
+   "cam": null,
+   "look": "signing documents",
+   "end": true,
+   "src": "stock/pexels_8731585.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "clients/bb49e6d75f521f2796ff/prod_0.jpg",
+   "dur": 1.5,
+   "own": true,
+   "line": 2,
+   "shows": "woman portrait, black and white",
+   "cam": true,
+   "look": "portrait",
+   "end": true
+  },
+  {
+   "line": 1,
+   "shows": "close-up hand signing document",
+   "cam": null,
+   "look": "hands signing",
+   "end": true,
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "clients/bb49e6d75f521f2796ff/gal_0.jpg",
+   "dur": 3,
+   "fit": "pad",
+   "own": true,
+   "line": 2,
+   "shows": "woman portrait, black and white",
+   "cam": true,
+   "look": "portrait",
+   "end": true
+  }
+ ],
+ "stock_queries": [
+  "hands reviewing official immigration application papers on desk",
+  "close up signing legal documents with fountain pen daylight",
+  "stamping official legal document desk paperwork daylight"
+ ],
+ "llm_usd": 0.0532,
+ "niche": "immigration law",
+ "hookscore": 70.5,
+ "ideascore": 71,
+ "ideascore_first": 44,
+ "disc": "Attorney advertising. Prior results do not guarantee a similar outcome.",
+ "end_text": [
+  "quality",
+  "Brooklyn immigration cou"
+ ],
+ "ad_end": true,
+ "end": "quality · lawfirmsr.com",
+ "palette": {
+  "key": "aa7f3b",
+  "band": "aa7f3b",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "aa7f3b",
+  "band": "aa7f3b"
+ },
+ "why": "Following Series 1 addressing paperwork overwhelm and the common filing mistakes that delay green cards, drawing on high-retention legal advice formats to generate qualified consultation inquiries.",
+ "rules": "Voice and all on-screen text in English only. On-screen hook, word for word: \"One family. A stack of forms.\". No memes, stickers, animals or celebrities. No footage of the company's customers, testimonials or people talking to camera. One idea from hook to call to action, spoken plain English, no filler like \"quality\", \"seamless\", \"unique\". Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Никаких обещаний результата, сроков, «выиграем», одобрения; никаких тем задержаний, ICE, депортации, убежища через суд о высылке. Не брать уголовную практику фирмы и «24/7» (это про уголовные дела). Super Lawyers не превращать в «лучший адвокат» (правила рекламы юристов NY).",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "comment",
+  "font": "legal2",
+  "grade": "neutral"
+ },
+ "spare": [
+  {
+   "line": 1,
+   "shows": "close-up document on table",
+   "cam": null,
+   "look": "document table",
+   "end": false,
+   "src": "stock/pexels_7967930.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "src": "stock/pexels_15689201.mp4",
+   "ss": 1,
+   "dur": 1.5
+  }
+ ],
+ "cut": [
+  {
+   "src": "stock/pexels_7247823.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "hands signing",
+   "end": true,
+   "shows": "hands signing clipboard form"
+  },
+  {
+   "src": "stock/pexels_7247862.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "desk paperwork",
+   "end": true,
+   "shows": "hands signing papers at desk"
+  },
+  {
+   "src": "stock/pexels_7821798.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "hands writing",
+   "end": true,
+   "shows": "close-up hand writing on forms"
+  },
+  {
+   "src": "stock/pexels_8970368.mp4",
+   "ss": 1,
+   "dur": 1.32,
+   "look": "desk sticky notes",
+   "end": true,
+   "shows": "close-up hand writing, sticky notes"
+  },
+  {
+   "src": "stock/pexels_8731585.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "signing documents",
+   "end": true,
+   "shows": "person signing papers at desk"
+  },
+  {
+   "src": "clients/bb49e6d75f521f2796ff/prod_0.jpg",
+   "dur": 1.48,
+   "own": true,
+   "zoom": 1.35,
+   "look": "portrait",
+   "end": true,
+   "shows": "woman portrait, black and white"
+  },
+  {
+   "src": "stock/pexels_7579664.mp4",
+   "ss": 1,
+   "dur": 1.3,
+   "look": "hands signing",
+   "end": true,
+   "shows": "close-up hand signing document"
+  },
+  {
+   "src": "stock/pexels_7967930.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "speed": 1.7,
+   "look": "document table",
+   "shows": "close-up document on table"
+  },
+  {
+   "src": "clients/bb49e6d75f521f2796ff/gal_0.jpg",
+   "dur": 1.86,
+   "own": true,
+   "fit": "pad",
+   "zoom": 1.35,
+   "look": "portrait",
+   "end": true,
+   "shows": "woman portrait, black and white"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 12,
+   "text": 8,
+   "match": 9,
+   "cta": 6
+  },
+  "rule_break": true,
+  "problems": [
+   "Voiceover speaks the filler word 'quality' which is strictly forbidden by the client rules, and ends abruptly with it",
+   "Dynamic word captions are placed directly over the attorney's face and eyes",
+   "CTA audio is cut off and incomplete with just the word 'quality' instead of a clear next step",
+   "Word 'quality' randomly spoken at the end without sentence context, covering the attorney's face and CTA"
+  ],
+  "fix": "Remove the forbidden filler word 'quality' from the audio and on-screen text, and reposition subtitles so they do not cover faces.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "refill:50"
+  ],
+  "fails": [
+   "text",
+   "rule_break",
+   "foreign_footage",
+   "relevance",
+   "match",
+   "cta"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0485,
+  "calls": 27,
+  "parts": {
+   "judge_once": 0.0146,
+   "script": 0.01,
+   "edit_pass": 0.0055,
+   "idea_judge": 0.0042,
+   "person_check": 0.0033,
+   "storyboard_check": 0.0029,
+   "fit_filter": 0.0025,
+   "seat_scores": 0.0018,
+   "forbidden_drop": 0.0015,
+   "_clean_windows": 0.0008,
+   "_donor_clips": 0.0004,
+   "viral": 0.0003,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002
+  }
+ }
+}

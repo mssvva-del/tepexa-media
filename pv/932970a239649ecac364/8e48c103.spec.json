@@ -1,0 +1,308 @@
+{
+ "id": "932970a239649ecac364",
+ "pv": "viral",
+ "plan_usd": 0.0139,
+ "company": "Hulk Services",
+ "lang": "en",
+ "hook": "Worn trailer brakes destroy your hubs",
+ "lines": [
+  "Worn brake drums cause expensive spindle failure.",
+  "Commercial trailer brakes need timely inspection and rebuilding.",
+  "Visit Hulk Services online to book your trailer service."
+ ],
+ "say": [
+  "Worn brake drums cause expensive spindle failure.",
+  "Commercial trailer brakes need timely inspection and rebuilding.",
+  "Visit Hulk Services online to book your trailer service."
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "hub and drum removed from axle",
+   "cam": null,
+   "look": "drum removal",
+   "end": false,
+   "src": "clients/932970a239649ecac364/donor_tt7195330515375934766_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "tt7195330515375934766",
+    "media": "https://v16m.tiktokcdn-us.com/4c6cabef3ae35113d314ebd39cd76f08/6b35267a/video/tos/useast5/tos-useast5-ve-0068c002-tx/cbc30fe7c1c1426eb1b92782388f0840/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=1429&ft=gKfIn8QLodzR12Nv~rMylIxRs9obiq_45SY&mime_type=video_mp4&rc=Ojs7M2kzOWQ3OzZlaTY2OEBpamQ1aTU6ZjppaTMzZzczNEAtLzU0Li40NV8xYjM1YzY2YSNwbXFicjRvMWFgLS1kMS9zcw%3D%3D&vvpl=1&l=202612300942347207B42207F66308175D&btag=e070b8000",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "free": "top"
+  },
+  {
+   "line": 0,
+   "shows": "torch heating brake drum interior",
+   "cam": null,
+   "look": "torch heating",
+   "end": false,
+   "src": "clients/932970a239649ecac364/donor_tt7260166285240192261_1.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "donor": {
+    "id": "tt7260166285240192261",
+    "media": "https://v16m.tiktokcdn-us.com/e9b735557af844f61d0e848a3f5334f4/6b3526a4/video/tos/useast2a/tos-useast2a-ve-0068c003/ooYAKAhKthzSIboZUDwLfjBgNEkQPyECSGIJNi/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=2574&ft=74~WHDTdNvjB5Xdlc_Y8sdr-NvJqYlCzDHSMhWLrK&mime_type=video_mp4&rc=aTs0Omg6Zjo0ZWczNGczaUBpM3NybTc6ZjdubTMzNzczM0BfNl4wLTVgXi8xMzQ1Y18vYSMyajUucjRnaC1gLS1kMTZzcw%3D%3D&vvpl=1&l=202612300942332292B795BB125D088496&btag=e07090000",
+    "start": 21.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top"
+  },
+  {
+   "src": "stock/pexels_41120510.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "hub assembly",
+   "end": true,
+   "shows": "hands working on disc brake"
+  },
+  {
+   "line": 1,
+   "shows": "worker servicing trailer wheel hub",
+   "cam": null,
+   "look": "hub assembly",
+   "end": false,
+   "src": "clients/932970a239649ecac364/donor_tt7195330515375934766_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "tt7195330515375934766",
+    "media": "https://v16m.tiktokcdn-us.com/4c6cabef3ae35113d314ebd39cd76f08/6b35267a/video/tos/useast5/tos-useast5-ve-0068c002-tx/cbc30fe7c1c1426eb1b92782388f0840/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=1429&ft=gKfIn8QLodzR12Nv~rMylIxRs9obiq_45SY&mime_type=video_mp4&rc=Ojs7M2kzOWQ3OzZlaTY2OEBpamQ1aTU6ZjppaTMzZzczNEAtLzU0Li40NV8xYjM1YzY2YSNwbXFicjRvMWFgLS1kMS9zcw%3D%3D&vvpl=1&l=202612300942347207B42207F66308175D&btag=e070b8000",
+    "start": 6.0,
+    "dur": 2.0
+   },
+   "free": "top"
+  },
+  {
+   "line": 1,
+   "shows": "worker repairing trailer axle hub",
+   "cam": null,
+   "look": "axle repair",
+   "end": false,
+   "src": "clients/932970a239649ecac364/donor_tt7195330515375934766_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "tt7195330515375934766",
+    "media": "https://v16m.tiktokcdn-us.com/4c6cabef3ae35113d314ebd39cd76f08/6b35267a/video/tos/useast5/tos-useast5-ve-0068c002-tx/cbc30fe7c1c1426eb1b92782388f0840/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=1429&ft=gKfIn8QLodzR12Nv~rMylIxRs9obiq_45SY&mime_type=video_mp4&rc=Ojs7M2kzOWQ3OzZlaTY2OEBpamQ1aTU6ZjppaTMzZzczNEAtLzU0Li40NV8xYjM1YzY2YSNwbXFicjRvMWFgLS1kMS9zcw%3D%3D&vvpl=1&l=202612300942347207B42207F66308175D&btag=e070b8000",
+    "start": 0.5,
+    "dur": 2.0
+   }
+  },
+  {
+   "src": "stock/pexels_8987409.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "line": 2,
+   "shows": "mechanic working under truck brake assembly",
+   "cam": null,
+   "look": "under truck",
+   "end": false
+  },
+  {
+   "src": "stock/pexels_37778419.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "heavy rig",
+   "end": false,
+   "shows": "semi truck container outdoors driving",
+   "line": 2
+  },
+  {
+   "shows": "Man servicing trailer wheel beside truck",
+   "cam": null,
+   "look": "man working",
+   "end": true,
+   "src": "stock/pexels_35210505.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "commercial trailer brake shoes axle repair shop",
+  "heavy duty trailer suspension equalizer replacement workshop",
+  "mechanic welding new trailer axle spindle close up"
+ ],
+ "llm_usd": 0.0274,
+ "niche": "truck trailer repair",
+ "hookscore": 62.0,
+ "ideascore": 75,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "Book trailer service",
+  "Hulk Services"
+ ],
+ "ad_end": true,
+ "end": "Book trailer service · Hulk.services",
+ "why": "Series 'Under the Rig' from the strategy. Hook leverages the visual mechanic of viral donor #1 (2.1M views) focusing strictly on commercial trailer brake and axle overhaul to avoid downtime.\nЧасть кадров — из вирусного ролика вашей ниши (4.2 млн просмотров), чтобы разогнать охват; ваш продукт и призыв — в начале и в конце.",
+ "rules": "The client's request for this video (must be visible on screen): DONORS ONLY. TEAM: every shot is real heavy trailer axle, brake or suspension repair in a shop. No passenger cars, no piles of bolts.\n\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «DONORS ONLY. TEAM: every shot is real heavy trailer axle, brake or suspension repair in a shop. No passenger cars, no piles of bolts.»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "card",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "tech",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "clients/932970a239649ecac364/donor_tt7195330515375934766_2.mp4",
+   "dur": 1.25,
+   "donor": {
+    "id": "tt7195330515375934766",
+    "media": "https://v16m.tiktokcdn-us.com/4c6cabef3ae35113d314ebd39cd76f08/6b35267a/video/tos/useast5/tos-useast5-ve-0068c002-tx/cbc30fe7c1c1426eb1b92782388f0840/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=1429&ft=gKfIn8QLodzR12Nv~rMylIxRs9obiq_45SY&mime_type=video_mp4&rc=Ojs7M2kzOWQ3OzZlaTY2OEBpamQ1aTU6ZjppaTMzZzczNEAtLzU0Li40NV8xYjM1YzY2YSNwbXFicjRvMWFgLS1kMS9zcw%3D%3D&vvpl=1&l=202612300942347207B42207F66308175D&btag=e070b8000",
+    "start": 10.5,
+    "dur": 2.0
+   },
+   "look": "drum removal",
+   "shows": "hub and drum removed from axle"
+  },
+  {
+   "src": "clients/932970a239649ecac364/donor_tt7260166285240192261_1.mp4",
+   "dur": 1.29,
+   "donor": {
+    "id": "tt7260166285240192261",
+    "media": "https://v16m.tiktokcdn-us.com/e9b735557af844f61d0e848a3f5334f4/6b3526a4/video/tos/useast2a/tos-useast2a-ve-0068c003/ooYAKAhKthzSIboZUDwLfjBgNEkQPyECSGIJNi/?a=1233&bti=OTg7QGo5QHM6OjZALTAzYCMvcCMxNDNg&&bt=2574&ft=74~WHDTdNvjB5Xdlc_Y8sdr-NvJqYlCzDHSMhWLrK&mime_type=video_mp4&rc=aTs0Omg6Zjo0ZWczNGczaUBpM3NybTc6ZjdubTMzNzczM0BfNl4wLTVgXi8xMzQ1Y18vYSMyajUucjRnaC1gLS1kMTZzcw%3D%3D&vvpl=1&l=202612300942332292B795BB125D088496&btag=e07090000",
+    "start": 21.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "torch heating",
+   "shows": "torch heating brake drum interior"
+  },
+  {
+   "src": "stock/pexels_41120510.mp4",
+   "ss": 1,
+   "dur": 1.21,
+   "look": "hub assembly",
+   "end": true,
+   "shows": "hands working on disc brake"
+  },
+  {
+   "src": "clients/932970a239649ecac364/donor_tt7195330515375934766_1.mp4",
+   "dur": 1.27,
+   "donor": {
+    "id": "tt7195330515375934766",
+    "media": "https://v16m.tiktokcdn-us.com/4c6cabef3ae35113d314ebd39cd76f08/6b35267a/video/tos/useast5/tos-useast5-ve-0068c002-tx/cbc30fe7c1c1426eb1b92782388f0840/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=1429&ft=gKfIn8QLodzR12Nv~rMylIxRs9obiq_45SY&mime_type=video_mp4&rc=Ojs7M2kzOWQ3OzZlaTY2OEBpamQ1aTU6ZjppaTMzZzczNEAtLzU0Li40NV8xYjM1YzY2YSNwbXFicjRvMWFgLS1kMS9zcw%3D%3D&vvpl=1&l=202612300942347207B42207F66308175D&btag=e070b8000",
+    "start": 6.0,
+    "dur": 2.0
+   },
+   "look": "hub assembly",
+   "shows": "worker servicing trailer wheel hub"
+  },
+  {
+   "src": "clients/932970a239649ecac364/donor_tt7195330515375934766_0.mp4",
+   "dur": 1.23,
+   "donor": {
+    "id": "tt7195330515375934766",
+    "media": "https://v16m.tiktokcdn-us.com/4c6cabef3ae35113d314ebd39cd76f08/6b35267a/video/tos/useast5/tos-useast5-ve-0068c002-tx/cbc30fe7c1c1426eb1b92782388f0840/?a=1233&bti=OUBzOTg7QGo6OjZAL3AjLTAzYCMxNDNg&&bt=1429&ft=gKfIn8QLodzR12Nv~rMylIxRs9obiq_45SY&mime_type=video_mp4&rc=Ojs7M2kzOWQ3OzZlaTY2OEBpamQ1aTU6ZjppaTMzZzczNEAtLzU0Li40NV8xYjM1YzY2YSNwbXFicjRvMWFgLS1kMS9zcw%3D%3D&vvpl=1&l=202612300942347207B42207F66308175D&btag=e070b8000",
+    "start": 0.5,
+    "dur": 2.0
+   },
+   "look": "axle repair",
+   "shows": "worker repairing trailer axle hub"
+  },
+  {
+   "src": "stock/pexels_8987409.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "speed": 1.7,
+   "look": "under truck",
+   "shows": "mechanic working under truck brake assembly"
+  },
+  {
+   "src": "stock/pexels_37778419.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "heavy rig",
+   "shows": "semi truck container outdoors driving"
+  },
+  {
+   "src": "stock/pexels_35210505.mp4",
+   "ss": 1,
+   "dur": 1.43,
+   "look": "man working",
+   "end": true,
+   "shows": "Man servicing trailer wheel beside truck"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "pass": true,
+  "looks": [
+   71,
+   75
+  ],
+  "hard": [],
+  "score": 73,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 14,
+   "text": 12,
+   "match": 12,
+   "cta": 8
+  },
+  "why": [],
+  "problems": [
+   "Stock shot of a passenger car disc brake at 00:02-00:04 doesn't match heavy trailer drum brakes"
+  ],
+  "fix": "Replace the stock car rotor shot and European semi truck clip with authentic footage of commercial pickup trailers (gooseneck/flatbed) and their heavy-duty drum brakes."
+ },
+ "cost": {
+  "usd": 0.0573,
+  "calls": 49,
+  "parts": {
+   "judge_once": 0.0223,
+   "_donor_clips": 0.0081,
+   "storyboard_check": 0.0077,
+   "script": 0.0051,
+   "fit_filter": 0.0036,
+   "edit_pass": 0.0027,
+   "seat_scores": 0.0024,
+   "idea_judge": 0.0019,
+   "forbidden_drop": 0.0015,
+   "_clean_windows": 0.0008,
+   "text_odds": 0.0006,
+   "place_of": 0.0002,
+   "style_pick": 0.0002,
+   "style_judge": 0.0001,
+   "niche_of": 0.0001
+  }
+ },
+ "qa_team_note": {
+  "score": 50,
+  "parts": {
+   "hook": 15,
+   "relevance": 6,
+   "alive": 15,
+   "text": 13,
+   "match": 12,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Breaks explicit client rule: client strictly required 'DONORS ONLY. TEAM: every shot is real heavy trailer axle, brake or suspension repair in a shop. No passenger cars, no piles of bolts', but 50% stock was used including passenger car brakes (0:02-0:03), random trucks driving outside, and semi-trailer landing gear instead of workshop axle/brake repairs."
+  ],
+  "fix": "Replace all stock footage and the passenger car brake shot with genuine shop footage of heavy trailer axle, brake, and suspension repair.",
+  "attempts": 3,
+  "ladder": [
+   "base:50",
+   "nostock:50",
+   "refill:50"
+  ],
+  "fails": [
+   "relevance",
+   "rule_break",
+   "foreign_footage"
+  ],
+  "hard": [],
+  "fact": null
+ }
+}

@@ -1,0 +1,317 @@
+{
+ "id": "c8337b957af5021bc5ea",
+ "plan_usd": 0.04,
+ "company": "Arden Cabinet Mfg",
+ "lang": "en",
+ "hook": "Kitchens built here since 1948",
+ "lines": [
+  "A family shop in Sacramento shapes every wooden piece.",
+  "The same team measures, builds, and finishes each part.",
+  "Our own workshop builds custom cabinets for your home.",
+  "quality"
+ ],
+ "say": [
+  "A family shop in Sacramento shapes every wooden piece.",
+  "The same team measures, builds, and finishes each part.",
+  "Our own workshop builds custom cabinets for your home.",
+  "quality"
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "dark cabinet kitchen with appliances",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "stock/pexels_34208848.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "hand sanding wood board",
+   "cam": null,
+   "look": "sanding",
+   "end": false,
+   "src": "stock/pexels_6790430.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "hands carving wood on workbench",
+   "cam": null,
+   "look": "hands carving",
+   "end": false,
+   "src": "stock/pexels_41966224.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 1,
+   "shows": "workshop with bench and tools",
+   "cam": null,
+   "look": "workshop",
+   "end": false,
+   "src": "stock/pexels_6790700.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 2,
+   "shows": "man working at wood workbench",
+   "cam": null,
+   "look": "woodworking",
+   "end": false,
+   "src": "stock/pexels_5972916.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "line": 2,
+   "shows": "man working at workshop machine",
+   "cam": null,
+   "look": "machine",
+   "end": false,
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDaEe2J0khXC_0_c.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDaEe2J0khXC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNuiRqFFIBfDY1M-QYNQ5ubGFI0t3Thhzk5qapQGjnINQm6lxl_g4dSOtAGFZC5Q7KoEBeHwBuN13wjsAjQLmCnX3LuS0W433D24WY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=EfZyzl5ZbPcQ7kNvwGwM1Wy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNTg1OTI0NTM3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dfac1ebbfae281a9&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEY1NDA3MkUzNDk0MUFEQTIwODNFMzgzOUQ5QkRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NDE2RjFFOEM0NDNCMUM2QTg3MzFCRjMwMThBMzg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbepcjFtoyUQBUCKAJDMywXQDJij1wo9cMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=u24-NRYv5ds39o2wZahFCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNsXJeb4RKrm48FSKkQTFgE5-fcIuBgGkmnEKmBD5f_4x2CZ_gBnimN_x5_uUraM29b8_Ncd3535JnDtylzgEIR7q0vVG5y-3EUPSQxpbcZHwPOKC-FXEVDbdAw&oh=00_AQaSlTdmcr7EU-wx-JBWO3L24hkGmzpDh-sP8bAGG1iRyg&oe=6B3AFE77",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 5,
+   "crop": [
+    0.33614583333333337,
+    0.0
+   ]
+  },
+  {
+   "line": 2,
+   "shows": "man drilling wooden cabinet box",
+   "cam": null,
+   "look": "drilling",
+   "end": false,
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDajcKlWj12R_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDajcKlWj12R",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m266/AQPIfuyEQPTIAJgR4FRz1LeFvid673Nz2NWKXszTnHAFDvEIGtnhiIePp4yvnQpQkV7hBtGObBziMcS-vYeJv1ZySlFDtBx2tpk.mp4?strext=1&_nc_cat=109&_nc_sid=8bf8fe&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=CvKhdfuElo0Q7kNvwG6VHAJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTA4MC5jb21wcmVzc2VkX3NvdXJjZSIsInhwdl9hc3NldF9pZCI6MTgwNjA0NzA4NjE3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxNzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=u24-NRYv5ds39o2wZahFCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVBAAAAA&_nc_enc=VNpPdZM9iWRA7DMB5To4RHEQG0KIbXkChmeKx4wTpMN9fOqPQLEl0ga7PeVJ5Y-V6RGo08yjxf1LRluZPSq86vsNcBK3y0miQLK0boHxYoK0ewu5AbFg0R6z4y4&oh=00_AQbgloSu7cm4AmefevjqYVRASb_jmuA4GAcZn4xE23mYnA&oe=6B36E233",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 1
+  },
+  {
+   "line": 2,
+   "shows": "man leaning over workshop machine",
+   "cam": null,
+   "look": "machine",
+   "end": false,
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDaEe2J0khXC_1_c.mp4",
+   "ss": 0,
+   "dur": 3,
+   "donor": {
+    "id": "oiDaEe2J0khXC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNuiRqFFIBfDY1M-QYNQ5ubGFI0t3Thhzk5qapQGjnINQm6lxl_g4dSOtAGFZC5Q7KoEBeHwBuN13wjsAjQLmCnX3LuS0W433D24WY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=EfZyzl5ZbPcQ7kNvwGwM1Wy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNTg1OTI0NTM3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dfac1ebbfae281a9&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEY1NDA3MkUzNDk0MUFEQTIwODNFMzgzOUQ5QkRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NDE2RjFFOEM0NDNCMUM2QTg3MzFCRjMwMThBMzg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbepcjFtoyUQBUCKAJDMywXQDJij1wo9cMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=u24-NRYv5ds39o2wZahFCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNsXJeb4RKrm48FSKkQTFgE5-fcIuBgGkmnEKmBD5f_4x2CZ_gBnimN_x5_uUraM29b8_Ncd3535JnDtylzgEIR7q0vVG5y-3EUPSQxpbcZHwPOKC-FXEVDbdAw&oh=00_AQaSlTdmcr7EU-wx-JBWO3L24hkGmzpDh-sP8bAGG1iRyg&oe=6B3AFE77",
+    "start": 5.98,
+    "dur": 1.35,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 5,
+   "crop": [
+    0.33614583333333337,
+    0.0
+   ]
+  }
+ ],
+ "stock_queries": [
+  "custom wood cabinet workshop carpentry details daylight",
+  "craftsman measuring custom wooden kitchen cabinet joinery",
+  "modern luxury custom kitchen cabinets daylight close up"
+ ],
+ "llm_usd": 0.057,
+ "niche": "custom cabinetry",
+ "hookscore": 54.0,
+ "ideascore": 67,
+ "ideascore_first": 46,
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "end_text": [
+  "quality",
+  "Built in Sacramento"
+ ],
+ "offer": "Free in-home consultation and initial estimate",
+ "ad_end": true,
+ "end": "quality · ardencabinet.com",
+ "palette": {
+  "key": "bd8915",
+  "band": "bd8915",
+  "from": "instagram"
+ },
+ "caption_style": {
+  "key": "bd8915",
+  "band": "bd8915"
+ },
+ "why": "Series #1 targeting kitchen remodelers tired of standard box cabinets. Uses a clear conflict hook about dead filler space, presenting Arden's local measurement-to-install craftsmanship and driving to a free consultation.",
+ "rules": "The client's request for this video (must be visible on screen): New script. Hook word for word: \"Kitchens built here since 1948\". Then: a family shop in Sacramento, the same team measures, builds and installs. Keep the own workshop and kitchen footage.\nVoice and all on-screen text in English only. On-screen hook, word for word: \"Kitchens built here since 1948\". No memes, stickers, animals or celebrities. No footage of the company's customers, testimonials or people talking to camera. One idea from hook to call to action, spoken plain English, no filler like \"quality\", \"seamless\", \"unique\". Говорить только то, что есть в брифе. Без цен, гарантий, выдуманных цифр и сроков. Без чужих логотипов и чужих вывесок. Без лиц чужих людей. Do not say «kitchen in 4–6 weeks» (that is manufacturing only; total 8–12 weeks). No prices. Counters on the home page are animated (show 10+/0★), do not quote them. Do not use TV show names (Mrs. Maisel) in the video.\nThe client's own corrections (hard requirements — they beat the site and Instagram): comment on clip #1: «New script. Hook word for word: \"Kitchens built here since 1948\". Then: a family shop in Sacramento, the same team measures, builds and installs. Keep the own workshop and kitchen footage.»",
+ "style": {
+  "edit": "dynamic",
+  "hook": "counter",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [
+   "offer",
+   "counter"
+  ],
+  "ending": "logo",
+  "font": "mont",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDaEe2J0khXC_0_c.mp4",
+   "dur": 1.45,
+   "own": true,
+   "donor": {
+    "id": "oiDaEe2J0khXC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNuiRqFFIBfDY1M-QYNQ5ubGFI0t3Thhzk5qapQGjnINQm6lxl_g4dSOtAGFZC5Q7KoEBeHwBuN13wjsAjQLmCnX3LuS0W433D24WY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=EfZyzl5ZbPcQ7kNvwGwM1Wy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNTg1OTI0NTM3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dfac1ebbfae281a9&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEY1NDA3MkUzNDk0MUFEQTIwODNFMzgzOUQ5QkRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NDE2RjFFOEM0NDNCMUM2QTg3MzFCRjMwMThBMzg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbepcjFtoyUQBUCKAJDMywXQDJij1wo9cMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=u24-NRYv5ds39o2wZahFCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNsXJeb4RKrm48FSKkQTFgE5-fcIuBgGkmnEKmBD5f_4x2CZ_gBnimN_x5_uUraM29b8_Ncd3535JnDtylzgEIR7q0vVG5y-3EUPSQxpbcZHwPOKC-FXEVDbdAw&oh=00_AQaSlTdmcr7EU-wx-JBWO3L24hkGmzpDh-sP8bAGG1iRyg&oe=6B3AFE77",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "machine",
+   "shows": "man working at workshop machine"
+  },
+  {
+   "src": "stock/pexels_34208848.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "speed": 1.7,
+   "look": "room",
+   "end": true,
+   "shows": "dark cabinet kitchen with appliances"
+  },
+  {
+   "src": "stock/pexels_6790430.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "sanding",
+   "shows": "hand sanding wood board"
+  },
+  {
+   "src": "stock/pexels_41966224.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "hands carving",
+   "shows": "hands carving wood on workbench"
+  },
+  {
+   "src": "stock/pexels_6790700.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "workshop",
+   "shows": "workshop with bench and tools"
+  },
+  {
+   "src": "stock/pexels_5972916.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "woodworking",
+   "shows": "man working at wood workbench"
+  },
+  {
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDajcKlWj12R_0.mp4",
+   "dur": 1.45,
+   "own": true,
+   "donor": {
+    "id": "oiDajcKlWj12R",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t16/f2/m266/AQPIfuyEQPTIAJgR4FRz1LeFvid673Nz2NWKXszTnHAFDvEIGtnhiIePp4yvnQpQkV7hBtGObBziMcS-vYeJv1ZySlFDtBx2tpk.mp4?strext=1&_nc_cat=109&_nc_sid=8bf8fe&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=CvKhdfuElo0Q7kNvwG6VHAJ&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuMTA4MC5jb21wcmVzc2VkX3NvdXJjZSIsInhwdl9hc3NldF9pZCI6MTgwNjA0NzA4NjE3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxNzQsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&_nc_gid=u24-NRYv5ds39o2wZahFCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKLBwVBAAAAA&_nc_enc=VNpPdZM9iWRA7DMB5To4RHEQG0KIbXkChmeKx4wTpMN9fOqPQLEl0ga7PeVJ5Y-V6RGo08yjxf1LRluZPSq86vsNcBK3y0miQLK0boHxYoK0ewu5AbFg0R6z4y4&oh=00_AQbgloSu7cm4AmefevjqYVRASb_jmuA4GAcZn4xE23mYnA&oe=6B36E233",
+    "start": 0.0,
+    "dur": 2.0,
+    "band": "top"
+   },
+   "look": "drilling",
+   "shows": "man drilling wooden cabinet box"
+  },
+  {
+   "src": "clients/c8337b957af5021bc5ea/donor_oiDaEe2J0khXC_1_c.mp4",
+   "dur": 1.6,
+   "own": true,
+   "donor": {
+    "id": "oiDaEe2J0khXC",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m367/AQNuiRqFFIBfDY1M-QYNQ5ubGFI0t3Thhzk5qapQGjnINQm6lxl_g4dSOtAGFZC5Q7KoEBeHwBuN13wjsAjQLmCnX3LuS0W433D24WY.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=EfZyzl5ZbPcQ7kNvwGwM1Wy&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTgwNTg1OTI0NTM3MjQ1MjcsImFzc2V0X2FnZV9kYXlzIjoxODYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxOCwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=dfac1ebbfae281a9&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC9FOEY1NDA3MkUzNDk0MUFEQTIwODNFMzgzOUQ5QkRCOV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzg2NDE2RjFFOEM0NDNCMUM2QTg3MzFCRjMwMThBMzg5X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbepcjFtoyUQBUCKAJDMywXQDJij1wo9cMYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=u24-NRYv5ds39o2wZahFCQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNsXJeb4RKrm48FSKkQTFgE5-fcIuBgGkmnEKmBD5f_4x2CZ_gBnimN_x5_uUraM29b8_Ncd3535JnDtylzgEIR7q0vVG5y-3EUPSQxpbcZHwPOKC-FXEVDbdAw&oh=00_AQaSlTdmcr7EU-wx-JBWO3L24hkGmzpDh-sP8bAGG1iRyg&oe=6B3AFE77",
+    "start": 5.98,
+    "dur": 1.35,
+    "band": "bottom"
+   },
+   "look": "machine",
+   "shows": "man leaning over workshop machine"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 17,
+   "relevance": 12,
+   "alive": 16,
+   "text": 13,
+   "match": 9,
+   "cta": 8
+  },
+  "rule_break": true,
+  "problems": [
+   "Voiceover explicitly uses forbidden filler word 'quality' at the end",
+   "Stock footage of random workshops (5.8-8.7s) is shown while voice claims 'Our own workshop'",
+   "The required voice line mentions 'finishes each part' instead of the required 'installs'"
+  ],
+  "fix": "Remove the word 'quality', follow the requested script mentioning 'installs' instead of 'finishes', and replace stock workshop clips with Arden Cabinet's actual shop footage.",
+  "attempts": 2,
+  "ladder": [
+   "base:50",
+   "nostock:50"
+  ],
+  "fails": [
+   "rule_break",
+   "foreign_footage"
+  ],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0773,
+  "calls": 45,
+  "parts": {
+   "judge_once": 0.0119,
+   "script": 0.0107,
+   "_clean_windows": 0.01,
+   "forbidden_drop": 0.0089,
+   "edit_pass": 0.0084,
+   "_donor_clips": 0.0077,
+   "idea_judge": 0.0041,
+   "person_check": 0.0041,
+   "fit_filter": 0.0038,
+   "storyboard_check": 0.0035,
+   "seat_scores": 0.0028,
+   "viral": 0.0007,
+   "style_pick": 0.0003,
+   "place_of": 0.0002,
+   "style_judge": 0.0002
+  }
+ }
+}

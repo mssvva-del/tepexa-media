@@ -1,0 +1,229 @@
+{
+ "id": "932970a239649ecac364",
+ "plan_usd": 0.0221,
+ "company": "Hulk Services",
+ "lang": "en",
+ "hook": "A seized axle killed his haul",
+ "lines": [
+  "A loaded commercial trailer ground to sudden halt.",
+  "The driver suspected a destroyed hub on highway.",
+  "Book your heavy duty repair on hulk.services today."
+ ],
+ "say": [
+  "A loaded commercial trailer ground to sudden halt.",
+  "The driver suspected a destroyed hub on highway.",
+  "Book your heavy duty repair on Hulk dot services today."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_37778419.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "man servicing trailer",
+   "end": false,
+   "shows": "commercial semi trailer truck stopped"
+  },
+  {
+   "src": "stock/pexels_33870727.mp4",
+   "ss": 1,
+   "dur": 1.4,
+   "look": "man servicing trailer",
+   "end": false,
+   "shows": "parked white commercial freight truck"
+  },
+  {
+   "shows": "hands working under truck with flashlight",
+   "cam": null,
+   "look": "hands under truck",
+   "end": true,
+   "src": "stock/pexels_18104089.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "line": 2,
+   "shows": "man working beside trailer tire",
+   "cam": null,
+   "look": "man servicing trailer",
+   "end": true,
+   "src": "stock/pexels_35210505.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "shows": "close-up hands working on wheel hub",
+   "cam": null,
+   "look": "hands wheel hub",
+   "end": false,
+   "src": "stock/pexels_41120510.mp4",
+   "ss": 1,
+   "dur": 1.4
+  },
+  {
+   "src": "stock/pexels_7564882.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "line": 2,
+   "shows": "close-up of hands on truck part",
+   "cam": null,
+   "look": "hands repairing",
+   "end": true
+  },
+  {
+   "shows": "yellow truck in service bay",
+   "cam": null,
+   "look": "truck service bay",
+   "end": false,
+   "src": "stock/pexels_7564887.mp4",
+   "ss": 1,
+   "dur": 1.5
+  },
+  {
+   "line": 1,
+   "shows": "woman standing before red truck grille",
+   "cam": null,
+   "look": "woman truck",
+   "end": true,
+   "src": "stock/pexels_7006124.mp4",
+   "ss": 1,
+   "dur": 3
+  }
+ ],
+ "stock_queries": [
+  "heavy duty truck brake drum mechanic hands close up",
+  "commercial trailer wheel axle repair tools daylight",
+  "diesel mechanic inspecting truck chassis undercarriage garage"
+ ],
+ "llm_usd": 0.0537,
+ "niche": "truck repair",
+ "hookscore": 58.2,
+ "ideascore": 92,
+ "ideascore_first": 64,
+ "end_text": [
+  "Book online now",
+  "Heavy trailer repair"
+ ],
+ "offer": "Mobile breakdown service within 50 miles",
+ "ad_end": true,
+ "end": "Book online now · Hulk.services",
+ "why": "Series 1 Under the Rig mechanic breakdown. Leverages diagnostic detective storytelling showing a real mechanical failure to capture commercial hotshot haulers needing downtime prevention.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [
+   "offer"
+  ],
+  "ending": "comment",
+  "font": "edu2",
+  "grade": "neutral"
+ },
+ "cut": [
+  {
+   "src": "stock/pexels_37778419.mp4",
+   "ss": 1,
+   "dur": 1.2,
+   "look": "man servicing trailer",
+   "shows": "commercial semi trailer truck stopped"
+  },
+  {
+   "src": "stock/pexels_33870727.mp4",
+   "ss": 1,
+   "dur": 1.15,
+   "speed": 1.7,
+   "look": "man servicing trailer",
+   "shows": "parked white commercial freight truck"
+  },
+  {
+   "src": "stock/pexels_18104089.mp4",
+   "ss": 1,
+   "dur": 1.19,
+   "look": "hands under truck",
+   "end": true,
+   "shows": "hands working under truck with flashlight"
+  },
+  {
+   "src": "stock/pexels_35210505.mp4",
+   "ss": 1,
+   "dur": 1.11,
+   "look": "man servicing trailer",
+   "end": true,
+   "shows": "man working beside trailer tire"
+  },
+  {
+   "src": "stock/pexels_41120510.mp4",
+   "ss": 1,
+   "dur": 1.15,
+   "look": "hands wheel hub",
+   "shows": "close-up hands working on wheel hub"
+  },
+  {
+   "src": "stock/pexels_7564882.mp4",
+   "ss": 1,
+   "dur": 1.22,
+   "look": "hands repairing",
+   "end": true,
+   "shows": "close-up of hands on truck part"
+  },
+  {
+   "src": "stock/pexels_7564887.mp4",
+   "ss": 1,
+   "dur": 1.08,
+   "look": "truck service bay",
+   "shows": "yellow truck in service bay"
+  },
+  {
+   "src": "stock/pexels_7006124.mp4",
+   "ss": 1,
+   "dur": 1.45,
+   "look": "woman truck",
+   "end": true,
+   "shows": "woman standing before red truck grille"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 77,
+  "parts": {
+   "hook": 14,
+   "relevance": 12,
+   "alive": 16,
+   "text": 13,
+   "match": 13,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "Entire video consists of generic stock footage instead of real repair work on heavy pickups and commercial trailers",
+   "First shot depicts a semi-truck doing donuts/drifting rather than a breakdown scenario matching the hook"
+  ],
+  "fix": "Replace stock clips with authentic footage of heavy pickups and commercial trailers being repaired at your shop or on site.",
+  "attempts": 1,
+  "ladder": [
+   "base:77"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.033,
+  "calls": 27,
+  "parts": {
+   "script": 0.0101,
+   "storyboard_check": 0.0065,
+   "idea_judge": 0.0038,
+   "fit_filter": 0.003,
+   "edit_pass": 0.0026,
+   "judge_once": 0.0025,
+   "_donor_clips": 0.0023,
+   "seat_scores": 0.001,
+   "viral": 0.0007,
+   "place_of": 0.0002,
+   "style_pick": 0.0002,
+   "niche_of": 0.0001,
+   "style_judge": 0.0001
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "id": "ch_live_moses",
+ "lang": "ru",
+ "paid": true,
+ "hook": "Едем с Моисеем. День первый",
+ "lines": [
+  "Едем с Моисеем. День первый",
+  "Год сороковой",
+  "Отправь тому, кто всегда знает короткую дорогу"
+ ],
+ "say": [],
+ "end_text": [
+  "Отправь тому, кто всегда знает короткую дорогу",
+  "Числа 14:33",
+  "mdbaisrael.com"
+ ],
+ "caption": "«Я знаю короткую дорогу» 😅\n\nНарод Израиля шёл по пустыне сорок лет (Числа 14:33). И дело было не в карте, а в недоверии.\n\nОтправь тому, кто всегда ведёт без навигатора 👇\nmdbaisrael.com\n\n#Библия #Моисей #юмор #Израиль #библиябезмифов",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 14,
+   "relevance": 10,
+   "alive": 12,
+   "text": 11,
+   "match": 11,
+   "cta": 4
+  },
+  "rule_break": true,
+  "problems": [
+   "Missing required insight/Hebrew root or verse deep-dive required by rules (DEEPER + MORE VIRAL)"
+  ],
+  "fix": "Extend the video to 15–20 seconds by adding a real biblical insight with Hebrew root explanation, and finish with a comment-bait keyword CTA alongside the community site.",
+  "hard": [],
+  "by": "gate",
+  "pass": false,
+  "fact": null
+ }
+}

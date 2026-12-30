@@ -1,0 +1,37 @@
+{
+ "id": "ch_live_babel",
+ "lang": "ru",
+ "paid": true,
+ "hook": "POV: вы строите башню до неба",
+ "lines": [
+  "POV: вы строите башню до неба",
+  "и вдруг никто никого не понимает",
+  "или это просто первый день в ульпане",
+  "Отправь тому, с кем учил иврит"
+ ],
+ "say": [],
+ "end_text": [
+  "Отправь тому, с кем учил иврит",
+  "Бытие 11",
+  "mdbaisrael.com"
+ ],
+ "caption": "Вавилонская башня или первый день в ульпане? 😄\n\nВ Библии люди строили башню до небес и вдруг перестали понимать друг друга (Бытие 11).\n\nОтправь тому, с кем учил иврит 👇\nmdbaisrael.com\n\n#ульпан #иврит #репатриация #Израиль #библиябезмифов",
+ "qa": {
+  "score": 50,
+  "parts": {
+   "hook": 13,
+   "relevance": 5,
+   "alive": 12,
+   "text": 8,
+   "match": 8,
+   "cta": 4
+  },
+  "rule_break": true,
+  "problems": [],
+  "fix": "Film original youth footage in Israel, lengthen to 15-20s, place captions away from faces, and use a comment-word CTA.",
+  "hard": [],
+  "by": "gate",
+  "pass": false,
+  "fact": null
+ }
+}

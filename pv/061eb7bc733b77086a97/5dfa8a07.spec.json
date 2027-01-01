@@ -1,0 +1,261 @@
+{
+ "id": "061eb7bc733b77086a97",
+ "plan_usd": 0.0482,
+ "company": "Mimoda Jazzo",
+ "lang": "ru",
+ "hook": "Скованность в теле блокирует движения",
+ "lines": [
+  "Скованность в теле крадет плавность каждого движения.",
+  "Хронические мышечные зажимы блокируют естественную подвижность суставов.",
+  "Напишите в Direct для выбора онлайн курса."
+ ],
+ "say": [
+  "Скованность в теле крадет плавность каждого движения.",
+  "Хронические мышечные зажимы блокируют естественную подвижность суставов.",
+  "Напишите в директ для выбора онлайн курса."
+ ],
+ "shots": [
+  {
+   "src": "stock/pexels_7299360.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "leg cramp",
+   "end": false,
+   "shows": "man grimacing holding painful leg"
+  },
+  {
+   "src": "stock/pexels_7424169.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "solo dance",
+   "end": false,
+   "shows": "female dancer arching back fluidly",
+   "line": 2
+  },
+  {
+   "line": 2,
+   "shows": "man dancing on railway tracks",
+   "cam": null,
+   "look": "tracks dance",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhVxzd1R05o_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhVxzd1R05o",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM0dWE7mJ2YvztUFY9CY06yflSO1JZkl6FoK8-YQB6geNCoog46niF53fADXCtxwnr1PPTF4l3GL4OwqcWSoSUXNb9snLchhkavmWQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=E_CHhDtxWrgQ7kNvwGGrP5C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTczODEzNjI5NDYwNzg0NiwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3cb0743ec6e760c2&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zQ0Y3MTc5OTJGMUM0OTg1OTNBNjBEMUI3NDREMkVDMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRFODJBOUE1RjQ4QTQ0RDlBRjY2QzZBMjI2NDE3MkFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMr8rG7LSWBhUCKAJDMywXQEWRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLkhcF-YRz5WKVgXEois0dkvGnXIWnlEhI6DOhi4ru7-Hc60SjoS_uImJ1FkXVJ9KKAL63iyJltEA1-RMl_LGM43PWvPkoDkfzpet7gFgSCc4CPnfRQ9iskQL1Y&oh=00_AQZDUN1KF5APSWxzZqy_0n-b_CwozwtjGc06_LpvS-ZTXQ&oe=6B39F595",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "src": "stock/pexels_13770981.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "shoulder clamp",
+   "end": false,
+   "shows": "hand grabbing sore shoulder muscle"
+  },
+  {
+   "src": "stock/pexels_8313048.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "acupuncture",
+   "end": false,
+   "shows": "acupuncture needles inserted into shoulder",
+   "line": 1
+  },
+  {
+   "src": "stock/pexels_7477552.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "holding arm",
+   "end": false,
+   "shows": "hand gripping shoulder in tension"
+  },
+  {
+   "src": "stock/pexels_7322853.mp4",
+   "ss": 1,
+   "dur": 1.5,
+   "look": "modern dance",
+   "end": false,
+   "shows": "two dancers gracefully moving studio"
+  },
+  {
+   "line": 3,
+   "shows": "black and white man arms raised",
+   "cam": true,
+   "look": "bw dancer",
+   "end": true,
+   "src": "/home/runner/work/tpx-runner/tpx-runner/clients/061eb7bc733b77086a97/donor_oiCwulVNbN-4O_3_still15.jpg",
+   "dur": 3,
+   "own": true,
+   "person": true,
+   "strength": 8
+  }
+ ],
+ "stock_queries": [
+  "human spine skeleton motion slow daylight",
+  "joint biomechanics movement demonstration close up",
+  "bare feet moving fluidly wood floor"
+ ],
+ "llm_usd": 0.0584,
+ "niche": "biomechanics movement course",
+ "hookscore": 68.8,
+ "ideascore": 83,
+ "ideascore_first": 52,
+ "end_text": [
+  "Напишите в Direct",
+  "Курсы по биомеханике"
+ ],
+ "ad_end": true,
+ "end": "Напишите в Direct · @mimodajazzo",
+ "why": "Серия 1. Формат разбора скрытого напряжения в суставах, вдохновленный виральным анализом биомеханики плеча и суставов (10.1M просмотров у донора 5). Цель — наглядно показать телесный зажим и перевести зрителя в WhatsApp на подбор онлайн-курса.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "comment",
+  "font": "auto",
+  "grade": "cold"
+ },
+ "spare": [
+  {
+   "line": 2,
+   "shows": "black and white man raising arm",
+   "cam": null,
+   "look": "bw dancer",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/donor_oiCwulVNbN-4O_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCwulVNbN-4O",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOBZkexExGTTCqmD9_m4EqvVR5YJgqcWo62TBfPmRDPMkzgPRcYilANzvDulp6YZmSdhzaysEgivCieNqfkTOIa3kaHC-vV_ibwPvQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=tt16HNZLz3gQ7kNvwETq3fi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzQyMjU3NzcyMTMzMDU1NiwiYXNzZXRfYWdlX2RheXMiOjEyMTYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7bf32315ab6d473b&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC8yOTRGOTREN0MxQjczODJCNEIyMzRGQTM2RjE5RTQ5NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSDBUVHhhV2NfMDRDU2NCQUVvMzNnUTlQbU5ZYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm-K3elJ-0lAwVAigCQzMsF0BNpmZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VG1W1-8Ok_H5nQ5CkaU764xl2uu58197JdgqCVioMa8-MISlPzmpqDvTPnlcXzXj27lSdsDgDRhNhHOCaNKiIL-mvtJTGfW1GL5AHPpj5nrasiwSC97novcRI-g&oh=00_AQanhORZ0VvQJAq5a0kW0FIkSPVPm8cKvhgsD09BLOvtaA&oe=6B3A0302",
+    "start": 30.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8
+  }
+ ],
+ "cut": [
+  {
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhVxzd1R05o_1.mp4",
+   "dur": 1.25,
+   "own": true,
+   "donor": {
+    "id": "oiDhVxzd1R05o",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM0dWE7mJ2YvztUFY9CY06yflSO1JZkl6FoK8-YQB6geNCoog46niF53fADXCtxwnr1PPTF4l3GL4OwqcWSoSUXNb9snLchhkavmWQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=E_CHhDtxWrgQ7kNvwGGrP5C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTczODEzNjI5NDYwNzg0NiwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3cb0743ec6e760c2&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zQ0Y3MTc5OTJGMUM0OTg1OTNBNjBEMUI3NDREMkVDMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRFODJBOUE1RjQ4QTQ0RDlBRjY2QzZBMjI2NDE3MkFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMr8rG7LSWBhUCKAJDMywXQEWRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLkhcF-YRz5WKVgXEois0dkvGnXIWnlEhI6DOhi4ru7-Hc60SjoS_uImJ1FkXVJ9KKAL63iyJltEA1-RMl_LGM43PWvPkoDkfzpet7gFgSCc4CPnfRQ9iskQL1Y&oh=00_AQZDUN1KF5APSWxzZqy_0n-b_CwozwtjGc06_LpvS-ZTXQ&oe=6B39F595",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "look": "tracks dance",
+   "end": true,
+   "shows": "man dancing on railway tracks"
+  },
+  {
+   "src": "stock/pexels_7299360.mp4",
+   "ss": 1,
+   "dur": 1.29,
+   "look": "leg cramp",
+   "shows": "man grimacing holding painful leg"
+  },
+  {
+   "src": "stock/pexels_7424169.mp4",
+   "ss": 1,
+   "dur": 1.21,
+   "look": "solo dance",
+   "shows": "female dancer arching back fluidly"
+  },
+  {
+   "src": "stock/pexels_13770981.mp4",
+   "ss": 1,
+   "dur": 1.27,
+   "look": "shoulder clamp",
+   "shows": "hand grabbing sore shoulder muscle"
+  },
+  {
+   "src": "stock/pexels_8313048.mp4",
+   "ss": 1,
+   "dur": 1.23,
+   "look": "acupuncture",
+   "shows": "acupuncture needles inserted into shoulder"
+  },
+  {
+   "src": "stock/pexels_7477552.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "holding arm",
+   "shows": "hand gripping shoulder in tension"
+  },
+  {
+   "src": "stock/pexels_7322853.mp4",
+   "ss": 1,
+   "dur": 1.25,
+   "look": "modern dance",
+   "shows": "two dancers gracefully moving studio"
+  },
+  {
+   "src": "/home/runner/work/tpx-runner/tpx-runner/clients/061eb7bc733b77086a97/donor_oiCwulVNbN-4O_3_still15.jpg",
+   "dur": 1.47,
+   "own": true,
+   "zoom": 1.3,
+   "look": "bw dancer",
+   "end": true,
+   "shows": "black and white man arms raised"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 84,
+  "parts": {
+   "hook": 16,
+   "relevance": 15,
+   "alive": 16,
+   "text": 14,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Увеличьте процент авторских кадров практики Mimoda Jazzo вместо стоковых видео.",
+  "attempts": 1,
+  "ladder": [
+   "base:84"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0801,
+  "calls": 34,
+  "parts": {
+   "script": 0.0219,
+   "storyboard_check": 0.0219,
+   "idea_judge": 0.0087,
+   "edit_pass": 0.0058,
+   "_clean_windows": 0.0051,
+   "judge_once": 0.0047,
+   "_donor_clips": 0.0037,
+   "forbidden_drop": 0.0034,
+   "fit_filter": 0.0022,
+   "seat_scores": 0.0014,
+   "viral": 0.0004,
+   "brand_latin": 0.0003,
+   "place_of": 0.0002,
+   "style_pick": 0.0002,
+   "style_judge": 0.0001,
+   "stress": 0.0001
+  }
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "id": "f81f699f4cef79efbac8_own",
+ "pv": "own",
+ "plan_usd": 0.0401,
+ "company": "VIP Construction",
+ "lang": "en",
+ "hook": "Awkward alcoves waste valuable space",
+ "lines": [
+  "Awkward alcoves and empty corners waste living space.",
+  "Message us on Instagram for a project estimate today."
+ ],
+ "say": [
+  "Awkward alcoves and empty corners waste living space.",
+  "Message us on Instagram for a project estimate today."
+ ],
+ "shots": [
+  {
+   "line": 1,
+   "shows": "Small bedroom alcove with bed",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDbv917bRWWV_3.mp4",
+   "ss": 0,
+   "dur": 1.36,
+   "donor": {
+    "id": "oiDbv917bRWWV",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m367/AQMnoxSzMHyhkAoaIY0wi3mZveg1uu4vQ2R3WI8lGp29SX8FS77OBZ-QhER-9wAs-bdFqEEmDAM1_kuYCpgE2Br1pCAY0lU11gjvQbU.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=ourLpuV9Tt4Q7kNvwG0WwGY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM3ODE0MTY1MDkyNzg2NSwiYXNzZXRfYWdlX2RheXMiOjE0NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=96b825b874d9c341&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC80Rjc1NTY4QUEzRTU0OEJGODA5MTczMkU4MTcwNDExRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcyNDIzNkEzNTFGQzI3NjBGRkU1OTFENzk1QjcyMDg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbyg-64s9ryBBUCKAJDMywXQEKAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VD-lTvnIKZ5bXD2ZRVoI4kcllhLw93CM7Iyaz57o83DwpGTmEedq3mDNG6j7WRxL2VYs-N5BnwapQFH2y92BD-J3-mpwqhmI0DobLPelrcuTfhHblRHwTUMaq-M&oh=00_AQb-2jyQaQl_YjpjNaddfn1MunCGxZu1bBCep_SwmK9HLw&oe=6B3E0355",
+    "start": 30.0,
+    "dur": 1.41
+   },
+   "own": true,
+   "strength": 7
+  },
+  {
+   "line": 1,
+   "shows": "Bunk bed nook with pillows and lamp",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDbv917bRWWV_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDbv917bRWWV",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m367/AQMnoxSzMHyhkAoaIY0wi3mZveg1uu4vQ2R3WI8lGp29SX8FS77OBZ-QhER-9wAs-bdFqEEmDAM1_kuYCpgE2Br1pCAY0lU11gjvQbU.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=ourLpuV9Tt4Q7kNvwG0WwGY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM3ODE0MTY1MDkyNzg2NSwiYXNzZXRfYWdlX2RheXMiOjE0NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=96b825b874d9c341&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC80Rjc1NTY4QUEzRTU0OEJGODA5MTczMkU4MTcwNDExRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcyNDIzNkEzNTFGQzI3NjBGRkU1OTFENzk1QjcyMDg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbyg-64s9ryBBUCKAJDMywXQEKAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VD-lTvnIKZ5bXD2ZRVoI4kcllhLw93CM7Iyaz57o83DwpGTmEedq3mDNG6j7WRxL2VYs-N5BnwapQFH2y92BD-J3-mpwqhmI0DobLPelrcuTfhHblRHwTUMaq-M&oh=00_AQb-2jyQaQl_YjpjNaddfn1MunCGxZu1bBCep_SwmK9HLw&oe=6B3E0355",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "strength": 7
+  },
+  {
+   "line": 2,
+   "shows": "Hand with roller on bare wall",
+   "cam": null,
+   "look": "painting",
+   "end": false,
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDdzs8AgxZoK_2.mp4",
+   "ss": 0,
+   "dur": 1.3,
+   "donor": {
+    "id": "oiDdzs8AgxZoK",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPbjg0Bam4adF1G14kHDrZPn2OEx51qn9A21jOCzjqzjSvF5i4HawfvL2i9WTxMwG1qpjlD-WZDpUHE7zFScQJXLRVOgGeRfTxSknU.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=bUAjg0BA3CYQ7kNvwF6C-m_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjA5OTU5NTIzNDI1NTM1MCwiYXNzZXRfYWdlX2RheXMiOjk1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7dd407a7a9658981&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yQzRBMjlCRUEwMUUwMkYzMTk5Q0RCN0RDQjQzREY5NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNGNDVCNkNCODkzNDg1RUYzRTZEM0VGQUQyREVBRUFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbsh-HBw-S6BxUCKAJDMywXQDxmZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNcCgvbXcGZYdY5HSpO-3SxpV3QKbaXizDx-YKkJW60npqfvytYZJvoKrHAZYHEkyUFq_qDUTOnx6VQiOWnwj5f5PomtWI-zpoQOTYhPCmlcn4O2gPMSoC7LFSM&oh=00_AQb9ijN_RakzOFVje-ojGRCw4LJisnFp6A079xtehgqTbg&oe=6B39FACE",
+    "start": 8.31,
+    "dur": 1.35
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 5
+  },
+  {
+   "line": 2,
+   "shows": "Kitchen with pull-down faucet and cabinets",
+   "cam": null,
+   "look": "kitchen",
+   "end": true,
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDeGAb7vxTS1_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDeGAb7vxTS1",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m86/AQP_ZIiuGeCWSVRDTGhVJmH5XGaasRPlV5xtmh24T9sJzkLpfVBEn0JJZE1hahRc14myBaTdsxOTp_jCrHB22G9TApu0gp9Nyw6CRdc.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=0D8fZNH7cBwQ7kNvwHiJmfC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0NTQzNTg0MTk3NjA0MiwiYXNzZXRfYWdlX2RheXMiOjg4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=aaed05c8c1ee18bd&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83QzE1NjY4N0ZBMTI0NzY2QUMzRjgyMURGOTQ1RDRERV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc1NDREQjZGNkVEQTRDMjhBOTQ0MzY3QTI0Q0UyNjk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU28CeuKeRBRUCKAJDMywXQEARBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VAn7y_pAmOujglhyIq-f4edQgJu2wP1IgCjbIlI49I8Or3tN7FY_ZSPD3IcDbnk0kt5RXwRVh_48k59kSiY3XMHsza1zZxgDibzngpTqlHG__8oUrhhVERMShsE&oh=00_AQaFKFjnEmqeOW1ersHWG3ixcrsTir-3UcCrUzvqqSp-6w&oe=6B39E699",
+    "start": 13.21,
+    "dur": 1.59
+   },
+   "own": true,
+   "strength": 7
+  },
+  {
+   "line": 1,
+   "shows": "Bunk bed nook with wall lamp",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDbv917bRWWV_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDbv917bRWWV",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m367/AQMnoxSzMHyhkAoaIY0wi3mZveg1uu4vQ2R3WI8lGp29SX8FS77OBZ-QhER-9wAs-bdFqEEmDAM1_kuYCpgE2Br1pCAY0lU11gjvQbU.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=ourLpuV9Tt4Q7kNvwG0WwGY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM3ODE0MTY1MDkyNzg2NSwiYXNzZXRfYWdlX2RheXMiOjE0NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=96b825b874d9c341&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC80Rjc1NTY4QUEzRTU0OEJGODA5MTczMkU4MTcwNDExRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcyNDIzNkEzNTFGQzI3NjBGRkU1OTFENzk1QjcyMDg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbyg-64s9ryBBUCKAJDMywXQEKAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VD-lTvnIKZ5bXD2ZRVoI4kcllhLw93CM7Iyaz57o83DwpGTmEedq3mDNG6j7WRxL2VYs-N5BnwapQFH2y92BD-J3-mpwqhmI0DobLPelrcuTfhHblRHwTUMaq-M&oh=00_AQb-2jyQaQl_YjpjNaddfn1MunCGxZu1bBCep_SwmK9HLw&oe=6B3E0355",
+    "start": 0.0,
+    "dur": 1.35
+   },
+   "own": true,
+   "strength": 8
+  },
+  {
+   "line": 0,
+   "shows": "built-in window seat with drawers",
+   "cam": null,
+   "look": "room",
+   "end": true,
+   "src": "clients/f81f699f4cef79efbac8/igp_6.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8
+  }
+ ],
+ "stock_queries": [
+  "modern custom built in shelving living room daylight",
+  "carpenter fitting white shaker cabinet door close up",
+  "bright living room interior built in storage wooden details"
+ ],
+ "llm_usd": 0.0538,
+ "niche": "custom cabinetry",
+ "hookscore": 56.8,
+ "ideascore": 79,
+ "ideascore_first": 64,
+ "end_text": [
+  "Message on Instagram",
+  "Custom Built-ins"
+ ],
+ "offer": "project estimate",
+ "ad_end": true,
+ "end": "Message on Instagram · @vip.construction.inc",
+ "why": "Uses the 2.4M-view dramatic before-and-after problem-solving format from the research, opening directly on the loss of wasted square footage in awkward nooks and showing the functional built-in solution to convert homeowners.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "soft",
+  "scenes": [],
+  "ending": "offer",
+  "font": "craft",
+  "grade": "film"
+ },
+ "cut": [
+  {
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDdzs8AgxZoK_2.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDdzs8AgxZoK",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPbjg0Bam4adF1G14kHDrZPn2OEx51qn9A21jOCzjqzjSvF5i4HawfvL2i9WTxMwG1qpjlD-WZDpUHE7zFScQJXLRVOgGeRfTxSknU.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=bUAjg0BA3CYQ7kNvwF6C-m_&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjA5OTU5NTIzNDI1NTM1MCwiYXNzZXRfYWdlX2RheXMiOjk1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MjgsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7dd407a7a9658981&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8yQzRBMjlCRUEwMUUwMkYzMTk5Q0RCN0RDQjQzREY5NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzNGNDVCNkNCODkzNDg1RUYzRTZEM0VGQUQyREVBRUFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbsh-HBw-S6BxUCKAJDMywXQDxmZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VNcCgvbXcGZYdY5HSpO-3SxpV3QKbaXizDx-YKkJW60npqfvytYZJvoKrHAZYHEkyUFq_qDUTOnx6VQiOWnwj5f5PomtWI-zpoQOTYhPCmlcn4O2gPMSoC7LFSM&oh=00_AQb9ijN_RakzOFVje-ojGRCw4LJisnFp6A079xtehgqTbg&oe=6B39FACE",
+    "start": 8.31,
+    "dur": 1.35
+   },
+   "look": "painting",
+   "shows": "Hand with roller on bare wall"
+  },
+  {
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDbv917bRWWV_3.mp4",
+   "dur": 1.35,
+   "own": true,
+   "donor": {
+    "id": "oiDbv917bRWWV",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m367/AQMnoxSzMHyhkAoaIY0wi3mZveg1uu4vQ2R3WI8lGp29SX8FS77OBZ-QhER-9wAs-bdFqEEmDAM1_kuYCpgE2Br1pCAY0lU11gjvQbU.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=ourLpuV9Tt4Q7kNvwG0WwGY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM3ODE0MTY1MDkyNzg2NSwiYXNzZXRfYWdlX2RheXMiOjE0NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=96b825b874d9c341&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC80Rjc1NTY4QUEzRTU0OEJGODA5MTczMkU4MTcwNDExRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcyNDIzNkEzNTFGQzI3NjBGRkU1OTFENzk1QjcyMDg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbyg-64s9ryBBUCKAJDMywXQEKAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VD-lTvnIKZ5bXD2ZRVoI4kcllhLw93CM7Iyaz57o83DwpGTmEedq3mDNG6j7WRxL2VYs-N5BnwapQFH2y92BD-J3-mpwqhmI0DobLPelrcuTfhHblRHwTUMaq-M&oh=00_AQb-2jyQaQl_YjpjNaddfn1MunCGxZu1bBCep_SwmK9HLw&oe=6B3E0355",
+    "start": 30.0,
+    "dur": 1.41
+   },
+   "look": "room",
+   "end": true,
+   "shows": "Small bedroom alcove with bed"
+  },
+  {
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDbv917bRWWV_1.mp4",
+   "dur": 1.34,
+   "own": true,
+   "donor": {
+    "id": "oiDbv917bRWWV",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m367/AQMnoxSzMHyhkAoaIY0wi3mZveg1uu4vQ2R3WI8lGp29SX8FS77OBZ-QhER-9wAs-bdFqEEmDAM1_kuYCpgE2Br1pCAY0lU11gjvQbU.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=ourLpuV9Tt4Q7kNvwG0WwGY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM3ODE0MTY1MDkyNzg2NSwiYXNzZXRfYWdlX2RheXMiOjE0NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=96b825b874d9c341&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC80Rjc1NTY4QUEzRTU0OEJGODA5MTczMkU4MTcwNDExRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcyNDIzNkEzNTFGQzI3NjBGRkU1OTFENzk1QjcyMDg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbyg-64s9ryBBUCKAJDMywXQEKAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VD-lTvnIKZ5bXD2ZRVoI4kcllhLw93CM7Iyaz57o83DwpGTmEedq3mDNG6j7WRxL2VYs-N5BnwapQFH2y92BD-J3-mpwqhmI0DobLPelrcuTfhHblRHwTUMaq-M&oh=00_AQb-2jyQaQl_YjpjNaddfn1MunCGxZu1bBCep_SwmK9HLw&oe=6B3E0355",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "look": "room",
+   "end": true,
+   "shows": "Bunk bed nook with pillows and lamp"
+  },
+  {
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDeGAb7vxTS1_1.mp4",
+   "dur": 1.48,
+   "own": true,
+   "donor": {
+    "id": "oiDeGAb7vxTS1",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m86/AQP_ZIiuGeCWSVRDTGhVJmH5XGaasRPlV5xtmh24T9sJzkLpfVBEn0JJZE1hahRc14myBaTdsxOTp_jCrHB22G9TApu0gp9Nyw6CRdc.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=0D8fZNH7cBwQ7kNvwHiJmfC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ0NTQzNTg0MTk3NjA0MiwiYXNzZXRfYWdlX2RheXMiOjg4LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=aaed05c8c1ee18bd&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC83QzE1NjY4N0ZBMTI0NzY2QUMzRjgyMURGOTQ1RDRERV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc1NDREQjZGNkVEQTRDMjhBOTQ0MzY3QTI0Q0UyNjk1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU28CeuKeRBRUCKAJDMywXQEARBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VAn7y_pAmOujglhyIq-f4edQgJu2wP1IgCjbIlI49I8Or3tN7FY_ZSPD3IcDbnk0kt5RXwRVh_48k59kSiY3XMHsza1zZxgDibzngpTqlHG__8oUrhhVERMShsE&oh=00_AQaFKFjnEmqeOW1ersHWG3ixcrsTir-3UcCrUzvqqSp-6w&oe=6B39E699",
+    "start": 13.21,
+    "dur": 1.59
+   },
+   "look": "kitchen",
+   "end": true,
+   "shows": "Kitchen with pull-down faucet and cabinets"
+  },
+  {
+   "src": "clients/f81f699f4cef79efbac8/donor_oiDbv917bRWWV_0.mp4",
+   "dur": 1.2,
+   "own": true,
+   "donor": {
+    "id": "oiDbv917bRWWV",
+    "media": "https://scontent-ham3-1.cdninstagram.com/o1/v/t2/f2/m367/AQMnoxSzMHyhkAoaIY0wi3mZveg1uu4vQ2R3WI8lGp29SX8FS77OBZ-QhER-9wAs-bdFqEEmDAM1_kuYCpgE2Br1pCAY0lU11gjvQbU.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-ham3-1.cdninstagram.com&_nc_ohc=ourLpuV9Tt4Q7kNvwG0WwGY&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTM3ODE0MTY1MDkyNzg2NSwiYXNzZXRfYWdlX2RheXMiOjE0NywidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjM3LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=96b825b874d9c341&_nc_vs=HBksFQIYQGlnX2VwaGVtZXJhbC80Rjc1NTY4QUEzRTU0OEJGODA5MTczMkU4MTcwNDExRl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcyNDIzNkEzNTFGQzI3NjBGRkU1OTFENzk1QjcyMDg2X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbyg-64s9ryBBUCKAJDMywXQEKAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=vmR5LUpPztHd9c-iylp7QQ&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VD-lTvnIKZ5bXD2ZRVoI4kcllhLw93CM7Iyaz57o83DwpGTmEedq3mDNG6j7WRxL2VYs-N5BnwapQFH2y92BD-J3-mpwqhmI0DobLPelrcuTfhHblRHwTUMaq-M&oh=00_AQb-2jyQaQl_YjpjNaddfn1MunCGxZu1bBCep_SwmK9HLw&oe=6B3E0355",
+    "start": 0.0,
+    "dur": 1.35
+   },
+   "look": "room",
+   "end": true,
+   "shows": "Bunk bed nook with wall lamp"
+  },
+  {
+   "src": "clients/f81f699f4cef79efbac8/igp_6.jpg",
+   "dur": 1.78,
+   "own": true,
+   "zoom": 1.35,
+   "look": "room",
+   "end": true,
+   "shows": "built-in window seat with drawers"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 86,
+  "parts": {
+   "hook": 15,
+   "relevance": 18,
+   "alive": 16,
+   "text": 14,
+   "match": 14,
+   "cta": 9
+  },
+  "rule_break": false,
+  "problems": [
+   "The opening shot shows wall skimming/plastering which does not immediately visualize awkward alcoves or custom built-ins"
+  ],
+  "fix": "Start the video directly with a shot of an awkward alcove or custom built-in space to immediately match the hook text.",
+  "attempts": 1,
+  "ladder": [
+   "base:86"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0573,
+  "calls": 15,
+  "parts": {
+   "script": 0.0202,
+   "edit_pass": 0.0097,
+   "idea_judge": 0.0076,
+   "storyboard_check": 0.007,
+   "forbidden_drop": 0.0053,
+   "judge_once": 0.0044,
+   "_clean_windows": 0.0011,
+   "fit_filter": 0.0009,
+   "seat_scores": 0.0008,
+   "style_pick": 0.0002,
+   "style_judge": 0.0001
+  }
+ }
+}

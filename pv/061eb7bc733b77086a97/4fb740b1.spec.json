@@ -1,0 +1,350 @@
+{
+ "id": "061eb7bc733b77086a97_own",
+ "pv": "own",
+ "plan_usd": 0.0457,
+ "company": "Mimoda Jazzo",
+ "lang": "ru",
+ "hook": "Свобода движений без страха и скованности",
+ "lines": [
+  "Осознанное владение телом начинается с ощущения внутренней пластики.",
+  "Биомеханика учит двигаться без страха и резких нагрузок.",
+  "Напишите в Direct, чтобы выбрать онлайн курс."
+ ],
+ "say": [
+  "Осознанное владение телом начинается с ощущения внутренней пластики.",
+  "Биомеханика учит двигаться без страха и резких нагрузок.",
+  "Напишите в директ, чтобы выбрать онлайн курс."
+ ],
+ "shots": [
+  {
+   "line": 2,
+   "shows": "man dancing on railway tracks",
+   "cam": null,
+   "look": "tracks dance",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhVxzd1R05o_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhVxzd1R05o",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM0dWE7mJ2YvztUFY9CY06yflSO1JZkl6FoK8-YQB6geNCoog46niF53fADXCtxwnr1PPTF4l3GL4OwqcWSoSUXNb9snLchhkavmWQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=E_CHhDtxWrgQ7kNvwGGrP5C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTczODEzNjI5NDYwNzg0NiwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3cb0743ec6e760c2&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zQ0Y3MTc5OTJGMUM0OTg1OTNBNjBEMUI3NDREMkVDMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRFODJBOUE1RjQ4QTQ0RDlBRjY2QzZBMjI2NDE3MkFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMr8rG7LSWBhUCKAJDMywXQEWRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLkhcF-YRz5WKVgXEois0dkvGnXIWnlEhI6DOhi4ru7-Hc60SjoS_uImJ1FkXVJ9KKAL63iyJltEA1-RMl_LGM43PWvPkoDkfzpet7gFgSCc4CPnfRQ9iskQL1Y&oh=00_AQZDUN1KF5APSWxzZqy_0n-b_CwozwtjGc06_LpvS-ZTXQ&oe=6B39F595",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "man posing on railway tracks",
+   "cam": null,
+   "look": "tracks dance",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhVxzd1R05o_2.mp4",
+   "ss": 0,
+   "dur": 1.0,
+   "donor": {
+    "id": "oiDhVxzd1R05o",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM0dWE7mJ2YvztUFY9CY06yflSO1JZkl6FoK8-YQB6geNCoog46niF53fADXCtxwnr1PPTF4l3GL4OwqcWSoSUXNb9snLchhkavmWQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=E_CHhDtxWrgQ7kNvwGGrP5C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTczODEzNjI5NDYwNzg0NiwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3cb0743ec6e760c2&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zQ0Y3MTc5OTJGMUM0OTg1OTNBNjBEMUI3NDREMkVDMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRFODJBOUE1RjQ4QTQ0RDlBRjY2QzZBMjI2NDE3MkFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMr8rG7LSWBhUCKAJDMywXQEWRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLkhcF-YRz5WKVgXEois0dkvGnXIWnlEhI6DOhi4ru7-Hc60SjoS_uImJ1FkXVJ9KKAL63iyJltEA1-RMl_LGM43PWvPkoDkfzpet7gFgSCc4CPnfRQ9iskQL1Y&oh=00_AQZDUN1KF5APSWxzZqy_0n-b_CwozwtjGc06_LpvS-ZTXQ&oe=6B39F595",
+    "start": 20.0,
+    "dur": 2.0
+   },
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "man dancing at outdoor stall",
+   "cam": null,
+   "look": "stall dance",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhQvJW2xQ2-_0.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhQvJW2xQ2-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsvnhn1H3Wn8qh0UkzEKN6dQ72rTb-ltdzPCg368Z--AuZjCsdFJZU6Z4w9fIhjcxDCjEGdaTq1cyIVpDmLyagNv1J91VZf97_qn8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pO-Zluam3TAQ7kNvwEc9E8o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU5NDU0NzQ5OTE0NzExNCwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7160be9599723df8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85Qzk3REJBN0MwNjY0NEQ5OTFGRjVDMkFDNENCMTc2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAyNzlFRjZFNThFMDQ2N0NCNzg1NjJCRDA2OUMzMDMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU_ZzU8I7VBRUCKAJDMywXQEo7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEGtbszn0FTmbFauz0tyV8_e9Gt4QMmJQhhskzIafAt0eYph7HkU-SOVcQUz1-bC188w7DumtjgGdtW-nDB1ct7loDz9W0VLGCENcLlPOsEod1GpZCRzaHpqHSo&oh=00_AQaHOGa4GJJVrgkPN3PKh8A_bamNU-AP7bHqwPkcOZlu0w&oe=6B3A0925",
+    "start": 26.0,
+    "dur": 2.2
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 3,
+   "shows": "crowd dancing outdoors",
+   "cam": null,
+   "look": "crowd dance",
+   "end": false,
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhQvJW2xQ2-_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhQvJW2xQ2-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsvnhn1H3Wn8qh0UkzEKN6dQ72rTb-ltdzPCg368Z--AuZjCsdFJZU6Z4w9fIhjcxDCjEGdaTq1cyIVpDmLyagNv1J91VZf97_qn8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pO-Zluam3TAQ7kNvwEc9E8o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU5NDU0NzQ5OTE0NzExNCwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7160be9599723df8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85Qzk3REJBN0MwNjY0NEQ5OTFGRjVDMkFDNENCMTc2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAyNzlFRjZFNThFMDQ2N0NCNzg1NjJCRDA2OUMzMDMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU_ZzU8I7VBRUCKAJDMywXQEo7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEGtbszn0FTmbFauz0tyV8_e9Gt4QMmJQhhskzIafAt0eYph7HkU-SOVcQUz1-bC188w7DumtjgGdtW-nDB1ct7loDz9W0VLGCENcLlPOsEod1GpZCRzaHpqHSo&oh=00_AQaHOGa4GJJVrgkPN3PKh8A_bamNU-AP7bHqwPkcOZlu0w&oe=6B3A0925",
+    "start": 36.5,
+    "dur": 2.2
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 6
+  },
+  {
+   "line": 2,
+   "shows": "black and white man gesturing",
+   "cam": null,
+   "look": "bw dancer",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/donor_oiCwulVNbN-4O_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCwulVNbN-4O",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOBZkexExGTTCqmD9_m4EqvVR5YJgqcWo62TBfPmRDPMkzgPRcYilANzvDulp6YZmSdhzaysEgivCieNqfkTOIa3kaHC-vV_ibwPvQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=tt16HNZLz3gQ7kNvwETq3fi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzQyMjU3NzcyMTMzMDU1NiwiYXNzZXRfYWdlX2RheXMiOjEyMTYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7bf32315ab6d473b&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC8yOTRGOTREN0MxQjczODJCNEIyMzRGQTM2RjE5RTQ5NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSDBUVHhhV2NfMDRDU2NCQUVvMzNnUTlQbU5ZYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm-K3elJ-0lAwVAigCQzMsF0BNpmZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VG1W1-8Ok_H5nQ5CkaU764xl2uu58197JdgqCVioMa8-MISlPzmpqDvTPnlcXzXj27lSdsDgDRhNhHOCaNKiIL-mvtJTGfW1GL5AHPpj5nrasiwSC97novcRI-g&oh=00_AQanhORZ0VvQJAq5a0kW0FIkSPVPm8cKvhgsD09BLOvtaA&oe=6B3A0302",
+    "start": 25.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "man dancing at outdoor stall",
+   "cam": null,
+   "look": "stall dance",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhQvJW2xQ2-_1.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiDhQvJW2xQ2-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsvnhn1H3Wn8qh0UkzEKN6dQ72rTb-ltdzPCg368Z--AuZjCsdFJZU6Z4w9fIhjcxDCjEGdaTq1cyIVpDmLyagNv1J91VZf97_qn8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pO-Zluam3TAQ7kNvwEc9E8o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU5NDU0NzQ5OTE0NzExNCwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7160be9599723df8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85Qzk3REJBN0MwNjY0NEQ5OTFGRjVDMkFDNENCMTc2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAyNzlFRjZFNThFMDQ2N0NCNzg1NjJCRDA2OUMzMDMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU_ZzU8I7VBRUCKAJDMywXQEo7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEGtbszn0FTmbFauz0tyV8_e9Gt4QMmJQhhskzIafAt0eYph7HkU-SOVcQUz1-bC188w7DumtjgGdtW-nDB1ct7loDz9W0VLGCENcLlPOsEod1GpZCRzaHpqHSo&oh=00_AQaHOGa4GJJVrgkPN3PKh8A_bamNU-AP7bHqwPkcOZlu0w&oe=6B3A0925",
+    "start": 30.5,
+    "dur": 2.0
+   },
+   "free": "bottom",
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "black and white man raising arm",
+   "cam": null,
+   "look": "bw dancer",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/donor_oiCwulVNbN-4O_2.mp4",
+   "ss": 0,
+   "dur": 1.5,
+   "donor": {
+    "id": "oiCwulVNbN-4O",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOBZkexExGTTCqmD9_m4EqvVR5YJgqcWo62TBfPmRDPMkzgPRcYilANzvDulp6YZmSdhzaysEgivCieNqfkTOIa3kaHC-vV_ibwPvQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=tt16HNZLz3gQ7kNvwETq3fi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzQyMjU3NzcyMTMzMDU1NiwiYXNzZXRfYWdlX2RheXMiOjEyMTYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7bf32315ab6d473b&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC8yOTRGOTREN0MxQjczODJCNEIyMzRGQTM2RjE5RTQ5NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSDBUVHhhV2NfMDRDU2NCQUVvMzNnUTlQbU5ZYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm-K3elJ-0lAwVAigCQzMsF0BNpmZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VG1W1-8Ok_H5nQ5CkaU764xl2uu58197JdgqCVioMa8-MISlPzmpqDvTPnlcXzXj27lSdsDgDRhNhHOCaNKiIL-mvtJTGfW1GL5AHPpj5nrasiwSC97novcRI-g&oh=00_AQanhORZ0VvQJAq5a0kW0FIkSPVPm8cKvhgsD09BLOvtaA&oe=6B3A0302",
+    "start": 30.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "free": "top",
+   "own": true,
+   "person": true,
+   "strength": 8
+  },
+  {
+   "line": 2,
+   "shows": "man in black t-shirt outdoors",
+   "cam": null,
+   "look": "outdoor portrait",
+   "end": true,
+   "src": "clients/061eb7bc733b77086a97/igp_3.jpg",
+   "dur": 3,
+   "own": true,
+   "strength": 8
+  }
+ ],
+ "stock_queries": [
+  "dance studio floor warm sunlight slow pan",
+  "flowing fabric moving in daylight abstract texture",
+  "minimalist sunlit loft interior empty space"
+ ],
+ "llm_usd": 0.0597,
+ "niche": "somatic movement",
+ "hookscore": 68.8,
+ "ideascore": 92,
+ "ideascore_first": 64,
+ "end_text": [
+  "Напишите в Direct",
+  "Курсы биомеханики движен"
+ ],
+ "ad_end": true,
+ "end": "Напишите в Direct · @mimodajazzo",
+ "why": "Серия 1 из стратегии (презентация онлайн-курса по биомеханике движения). Использован хук с конфликтом и конкретным возрастом 35 лет на базе вирусного паттерна автора (21 623 просмотров), цель — направить аудиторию в WhatsApp для подбора курса.",
+ "style": {
+  "edit": "dynamic",
+  "hook": "breaker",
+  "captions": "marker",
+  "transitions": "sharp",
+  "scenes": [],
+  "ending": "logo",
+  "font": "edu",
+  "grade": "neutral"
+ },
+ "spare": [],
+ "cut": [
+  {
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhVxzd1R05o_1.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDhVxzd1R05o",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM0dWE7mJ2YvztUFY9CY06yflSO1JZkl6FoK8-YQB6geNCoog46niF53fADXCtxwnr1PPTF4l3GL4OwqcWSoSUXNb9snLchhkavmWQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=E_CHhDtxWrgQ7kNvwGGrP5C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTczODEzNjI5NDYwNzg0NiwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3cb0743ec6e760c2&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zQ0Y3MTc5OTJGMUM0OTg1OTNBNjBEMUI3NDREMkVDMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRFODJBOUE1RjQ4QTQ0RDlBRjY2QzZBMjI2NDE3MkFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMr8rG7LSWBhUCKAJDMywXQEWRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLkhcF-YRz5WKVgXEois0dkvGnXIWnlEhI6DOhi4ru7-Hc60SjoS_uImJ1FkXVJ9KKAL63iyJltEA1-RMl_LGM43PWvPkoDkfzpet7gFgSCc4CPnfRQ9iskQL1Y&oh=00_AQZDUN1KF5APSWxzZqy_0n-b_CwozwtjGc06_LpvS-ZTXQ&oe=6B39F595",
+    "start": 10.0,
+    "dur": 2.0
+   },
+   "look": "tracks dance",
+   "end": true,
+   "shows": "man dancing on railway tracks"
+  },
+  {
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhVxzd1R05o_2.mp4",
+   "dur": 1.24,
+   "own": true,
+   "donor": {
+    "id": "oiDhVxzd1R05o",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQM0dWE7mJ2YvztUFY9CY06yflSO1JZkl6FoK8-YQB6geNCoog46niF53fADXCtxwnr1PPTF4l3GL4OwqcWSoSUXNb9snLchhkavmWQ.mp4?_nc_cat=100&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=E_CHhDtxWrgQ7kNvwGGrP5C&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTczODEzNjI5NDYwNzg0NiwiYXNzZXRfYWdlX2RheXMiOjgsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo0MywidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=3cb0743ec6e760c2&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zQ0Y3MTc5OTJGMUM0OTg1OTNBNjBEMUI3NDREMkVDMV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzRFODJBOUE1RjQ4QTQ0RDlBRjY2QzZBMjI2NDE3MkFCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbMr8rG7LSWBhUCKAJDMywXQEWRBiTdLxsYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VLkhcF-YRz5WKVgXEois0dkvGnXIWnlEhI6DOhi4ru7-Hc60SjoS_uImJ1FkXVJ9KKAL63iyJltEA1-RMl_LGM43PWvPkoDkfzpet7gFgSCc4CPnfRQ9iskQL1Y&oh=00_AQZDUN1KF5APSWxzZqy_0n-b_CwozwtjGc06_LpvS-ZTXQ&oe=6B39F595",
+    "start": 20.0,
+    "dur": 2.0
+   },
+   "look": "tracks dance",
+   "end": true,
+   "shows": "man posing on railway tracks"
+  },
+  {
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhQvJW2xQ2-_0.mp4",
+   "dur": 1.36,
+   "own": true,
+   "donor": {
+    "id": "oiDhQvJW2xQ2-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsvnhn1H3Wn8qh0UkzEKN6dQ72rTb-ltdzPCg368Z--AuZjCsdFJZU6Z4w9fIhjcxDCjEGdaTq1cyIVpDmLyagNv1J91VZf97_qn8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pO-Zluam3TAQ7kNvwEc9E8o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU5NDU0NzQ5OTE0NzExNCwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7160be9599723df8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85Qzk3REJBN0MwNjY0NEQ5OTFGRjVDMkFDNENCMTc2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAyNzlFRjZFNThFMDQ2N0NCNzg1NjJCRDA2OUMzMDMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU_ZzU8I7VBRUCKAJDMywXQEo7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEGtbszn0FTmbFauz0tyV8_e9Gt4QMmJQhhskzIafAt0eYph7HkU-SOVcQUz1-bC188w7DumtjgGdtW-nDB1ct7loDz9W0VLGCENcLlPOsEod1GpZCRzaHpqHSo&oh=00_AQaHOGa4GJJVrgkPN3PKh8A_bamNU-AP7bHqwPkcOZlu0w&oe=6B3A0925",
+    "start": 26.0,
+    "dur": 2.2
+   },
+   "look": "stall dance",
+   "end": true,
+   "shows": "man dancing at outdoor stall"
+  },
+  {
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhQvJW2xQ2-_2.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiDhQvJW2xQ2-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsvnhn1H3Wn8qh0UkzEKN6dQ72rTb-ltdzPCg368Z--AuZjCsdFJZU6Z4w9fIhjcxDCjEGdaTq1cyIVpDmLyagNv1J91VZf97_qn8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pO-Zluam3TAQ7kNvwEc9E8o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU5NDU0NzQ5OTE0NzExNCwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7160be9599723df8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85Qzk3REJBN0MwNjY0NEQ5OTFGRjVDMkFDNENCMTc2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAyNzlFRjZFNThFMDQ2N0NCNzg1NjJCRDA2OUMzMDMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU_ZzU8I7VBRUCKAJDMywXQEo7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEGtbszn0FTmbFauz0tyV8_e9Gt4QMmJQhhskzIafAt0eYph7HkU-SOVcQUz1-bC188w7DumtjgGdtW-nDB1ct7loDz9W0VLGCENcLlPOsEod1GpZCRzaHpqHSo&oh=00_AQaHOGa4GJJVrgkPN3PKh8A_bamNU-AP7bHqwPkcOZlu0w&oe=6B3A0925",
+    "start": 36.5,
+    "dur": 2.2
+   },
+   "look": "crowd dance",
+   "shows": "crowd dancing outdoors"
+  },
+  {
+   "src": "clients/061eb7bc733b77086a97/donor_oiCwulVNbN-4O_1.mp4",
+   "dur": 1.32,
+   "own": true,
+   "donor": {
+    "id": "oiCwulVNbN-4O",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOBZkexExGTTCqmD9_m4EqvVR5YJgqcWo62TBfPmRDPMkzgPRcYilANzvDulp6YZmSdhzaysEgivCieNqfkTOIa3kaHC-vV_ibwPvQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=tt16HNZLz3gQ7kNvwETq3fi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzQyMjU3NzcyMTMzMDU1NiwiYXNzZXRfYWdlX2RheXMiOjEyMTYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7bf32315ab6d473b&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC8yOTRGOTREN0MxQjczODJCNEIyMzRGQTM2RjE5RTQ5NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSDBUVHhhV2NfMDRDU2NCQUVvMzNnUTlQbU5ZYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm-K3elJ-0lAwVAigCQzMsF0BNpmZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VG1W1-8Ok_H5nQ5CkaU764xl2uu58197JdgqCVioMa8-MISlPzmpqDvTPnlcXzXj27lSdsDgDRhNhHOCaNKiIL-mvtJTGfW1GL5AHPpj5nrasiwSC97novcRI-g&oh=00_AQanhORZ0VvQJAq5a0kW0FIkSPVPm8cKvhgsD09BLOvtaA&oe=6B3A0302",
+    "start": 25.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "bw dancer",
+   "end": true,
+   "shows": "black and white man gesturing"
+  },
+  {
+   "src": "clients/061eb7bc733b77086a97/donor_oiDhQvJW2xQ2-_1.mp4",
+   "dur": 1.28,
+   "own": true,
+   "donor": {
+    "id": "oiDhQvJW2xQ2-",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsvnhn1H3Wn8qh0UkzEKN6dQ72rTb-ltdzPCg368Z--AuZjCsdFJZU6Z4w9fIhjcxDCjEGdaTq1cyIVpDmLyagNv1J91VZf97_qn8.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=pO-Zluam3TAQ7kNvwEc9E8o&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNDgwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTU5NDU0NzQ5OTE0NzExNCwiYXNzZXRfYWdlX2RheXMiOjEwLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6NTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=7160be9599723df8&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC85Qzk3REJBN0MwNjY0NEQ5OTFGRjVDMkFDNENCMTc2RV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAyNzlFRjZFNThFMDQ2N0NCNzg1NjJCRDA2OUMzMDMzX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbU_ZzU8I7VBRUCKAJDMywXQEo7peNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VEGtbszn0FTmbFauz0tyV8_e9Gt4QMmJQhhskzIafAt0eYph7HkU-SOVcQUz1-bC188w7DumtjgGdtW-nDB1ct7loDz9W0VLGCENcLlPOsEod1GpZCRzaHpqHSo&oh=00_AQaHOGa4GJJVrgkPN3PKh8A_bamNU-AP7bHqwPkcOZlu0w&oe=6B3A0925",
+    "start": 30.5,
+    "dur": 2.0
+   },
+   "look": "stall dance",
+   "end": true,
+   "shows": "man dancing at outdoor stall"
+  },
+  {
+   "src": "clients/061eb7bc733b77086a97/donor_oiCwulVNbN-4O_2.mp4",
+   "dur": 1.3,
+   "own": true,
+   "donor": {
+    "id": "oiCwulVNbN-4O",
+    "media": "https://scontent-cph2-1.cdninstagram.com/o1/v/t2/f2/m82/AQOBZkexExGTTCqmD9_m4EqvVR5YJgqcWo62TBfPmRDPMkzgPRcYilANzvDulp6YZmSdhzaysEgivCieNqfkTOIa3kaHC-vV_ibwPvQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-cph2-1.cdninstagram.com&_nc_ohc=tt16HNZLz3gQ7kNvwETq3fi&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MzQyMjU3NzcyMTMzMDU1NiwiYXNzZXRfYWdlX2RheXMiOjEyMTYsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjo1OSwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=7bf32315ab6d473b&_nc_vs=HBksFQIYT2lnX3hwdl9yZWVsc19wZXJtYW5lbnRfcHJvZC8yOTRGOTREN0MxQjczODJCNEIyMzRGQTM2RjE5RTQ5NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYOnBhc3N0aHJvdWdoX2V2ZXJzdG9yZS9HSDBUVHhhV2NfMDRDU2NCQUVvMzNnUTlQbU5ZYnFfRUFBQUYVAgLIARIAKAAYABsDiAd1c2Vfb2lsATEScHJvZ3Jlc3NpdmVfcmVjaXBlATESY29weV9zYW1wbGVfZ3JvdXBzATEVAAAm-K3elJ-0lAwVAigCQzMsF0BNpmZmZmZmGBJkYXNoX2Jhc2VsaW5lXzFfdjERAHX-B2XmnQEA&_nc_gid=JGGTbGusn64GJekvmjW-eA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_ct=FQQlBhUKAA&_nc_enc=VG1W1-8Ok_H5nQ5CkaU764xl2uu58197JdgqCVioMa8-MISlPzmpqDvTPnlcXzXj27lSdsDgDRhNhHOCaNKiIL-mvtJTGfW1GL5AHPpj5nrasiwSC97novcRI-g&oh=00_AQanhORZ0VvQJAq5a0kW0FIkSPVPm8cKvhgsD09BLOvtaA&oe=6B3A0302",
+    "start": 30.0,
+    "dur": 2.0,
+    "band": "bottom"
+   },
+   "look": "bw dancer",
+   "end": true,
+   "shows": "black and white man raising arm"
+  },
+  {
+   "src": "clients/061eb7bc733b77086a97/igp_3.jpg",
+   "dur": 1.71,
+   "own": true,
+   "zoom": 1.3,
+   "look": "outdoor portrait",
+   "end": true,
+   "shows": "man in black t-shirt outdoors"
+  }
+ ],
+ "rule_stops": [],
+ "qa": {
+  "score": 91,
+  "parts": {
+   "hook": 17,
+   "relevance": 18,
+   "alive": 18,
+   "text": 14,
+   "match": 14,
+   "cta": 10
+  },
+  "rule_break": false,
+  "problems": [],
+  "fix": "Ролик отлично смонтирован и полностью соответствует бренду, доработок не требуется.",
+  "attempts": 1,
+  "ladder": [
+   "base:91"
+  ],
+  "fails": [],
+  "hard": [],
+  "fact": null
+ },
+ "cost": {
+  "usd": 0.0652,
+  "calls": 18,
+  "parts": {
+   "script": 0.0224,
+   "edit_pass": 0.0113,
+   "idea_judge": 0.0092,
+   "storyboard_check": 0.0077,
+   "forbidden_drop": 0.0064,
+   "judge_once": 0.0047,
+   "seat_scores": 0.0012,
+   "_clean_windows": 0.001,
+   "fit_filter": 0.0008,
+   "brand_latin": 0.0002,
+   "style_pick": 0.0002,
+   "style_judge": 0.0001,
+   "stress": 0.0001
+  }
+ }
+}

@@ -1,0 +1,97 @@
+{
+ "id": "an_w7b",
+ "company": "Art Novel Studio",
+ "lang": "en",
+ "niche": "wall art",
+ "hook": "He left the diamonds. Took this.",
+ "hook_key": "this",
+ "lines": [
+  "He left the diamonds. Took this.",
+  "A bag full of gold, and he walked right past it.",
+  "Would you?",
+  "Comment PROMO."
+ ],
+ "say": [
+  "He left the diamonds. Took this.",
+  "A bag full of gold, and he walked right past it.",
+  "Would you?",
+  "Comment PROMO."
+ ],
+ "shots": [
+  {
+   "src": "clients/artnovel/b1.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 0
+  },
+  {
+   "src": "clients/artnovel/b6.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 0
+  },
+  {
+   "src": "clients/artnovel/b2.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 1
+  },
+  {
+   "src": "clients/artnovel/b4.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 1
+  },
+  {
+   "src": "clients/artnovel/b3.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 2
+  },
+  {
+   "src": "clients/artnovel/b7.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 3
+  }
+ ],
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "own_voice": true,
+ "no_talk": true,
+ "ad_end": true,
+ "end": "Comment PROMO",
+ "end_site": "artnovel.studio",
+ "caption_style": {
+  "key": "d7263d",
+  "band": "d7263d"
+ },
+ "anim": [],
+ "live_end": false,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "tech",
+  "grade": "neutral"
+ },
+ "caption": "He left the diamonds. Took this.\n\nA bag full of gold on the floor, and he walked out with the canvas. Would you?\n\nComment PROMO.\nBold canvas wall art, ready to hang. artnovel.studio\n\n#wallart #canvasart #homedecor #popart #interiordesign",
+ "sync": true,
+ "paid": true,
+ "date": "2027-01-02 16:23",
+ "qa": {
+  "score": 86,
+  "pass": true,
+  "by": "gate",
+  "problems": []
+ }
+}

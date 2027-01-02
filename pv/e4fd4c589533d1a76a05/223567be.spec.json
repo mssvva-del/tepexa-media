@@ -1,0 +1,101 @@
+{
+ "id": "an_w3",
+ "company": "Art Novel Studio",
+ "lang": "en",
+ "niche": "wall art",
+ "hook": "Lincoln finally got braces.",
+ "hook_key": "braces",
+ "lines": [
+  "Lincoln finally got braces.",
+  "So did Napoleon.",
+  "Even the vampire gave in.",
+  "Canvas art, made for dental offices.",
+  "Your dentist needs to see this.",
+  "Comment PROMO."
+ ],
+ "say": [
+  "Lincoln finally got braces.",
+  "So did Napoleon.",
+  "Even the vampire gave in.",
+  "Canvas art, made for dental offices.",
+  "Your dentist needs to see this.",
+  "Comment PROMO."
+ ],
+ "shots": [
+  {
+   "src": "clients/artnovel/d1.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 0
+  },
+  {
+   "src": "clients/artnovel/d2.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 1
+  },
+  {
+   "src": "clients/artnovel/d3.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 2
+  },
+  {
+   "src": "clients/artnovel/d5.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 3
+  },
+  {
+   "src": "clients/artnovel/d4.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 4
+  },
+  {
+   "src": "clients/artnovel/e3.mp4",
+   "own": true,
+   "ss": 0,
+   "dur": 1.5,
+   "line": 5
+  }
+ ],
+ "engine": "fish",
+ "fish_voice": "933563129e564b19a115bedd57b7406a",
+ "own_voice": true,
+ "no_talk": true,
+ "ad_end": true,
+ "end": "Comment PROMO",
+ "end_site": "artnovel.studio",
+ "caption_style": {
+  "key": "d7263d",
+  "band": "d7263d"
+ },
+ "anim": [],
+ "live_end": false,
+ "style": {
+  "edit": "dynamic",
+  "hook": "slam",
+  "captions": "marker",
+  "transitions": "cut",
+  "scenes": [],
+  "ending": "logo",
+  "font": "tech",
+  "grade": "neutral"
+ },
+ "caption": "Lincoln finally got braces.\n\nSo did Napoleon. Even the vampire gave in. Canvas wall art made for dental offices.\n\nComment PROMO.\nReady to hang. artnovel.studio\n\n#dentaloffice #dentist #orthodontist #wallart #canvasart",
+ "sync": true,
+ "paid": true,
+ "date": "2027-01-03 17:08",
+ "qa": {
+  "score": 83,
+  "pass": true,
+  "by": "gate",
+  "problems": []
+ }
+}
